@@ -1,0 +1,578 @@
+[
+ {
+  "id": "smd_tantalum_a",
+  "name": "SMD-Tantalkondensator A (3216)",
+  "name_en": "SMD tantalum capacitor A (3216)",
+  "prefix": "C",
+  "category": "Capacitors",
+  "group": "SMD",
+  "group_en": "SMD",
+  "generic": true,
+  "smd": true,
+  "symbol": "cap_pol",
+  "info": "Gepolter Tantalkondensator, Bauform A, 3,2 × 1,6 mm, Achtung: Der Strich auf dem Gehäuse kennzeichnet hier den Pluspol, beim Elko dagegen den Minuspol. Verpolt kann er brennen. Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine jeder Anschluss auf einem eigenen Pad, auf Loch- und Streifenraster sitzt es auf der Lötseite.",
+  "info_en": "Polarised tantalum capacitor, case A, 3.2 × 1.6 mm. Caution: here the bar on the case marks the positive terminal, on an electrolytic capacitor it marks the negative one. It can catch fire if reversed. Sits between two adjacent grid points, on a pad board each terminal on its own pad, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "+"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "-"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.13,
+    "y": -0.236,
+    "w": 1.26,
+    "h": 0.472,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": -0.051,
+    "y": -0.315,
+    "w": 1.102,
+    "h": 0.63,
+    "fill": "#e9a63a"
+   },
+   {
+    "shape": "rect",
+    "x": -0.051,
+    "y": -0.315,
+    "w": 0.164,
+    "h": 0.63,
+    "fill": "#4a2a10"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.66,
+    "text": "+",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "specs": [
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "47",
+    "cond": "6,3 V Nennspannung",
+    "cond_en": "6.3 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "22",
+    "cond": "10 V Nennspannung",
+    "cond_en": "10 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "10",
+    "cond": "16 V Nennspannung",
+    "cond_en": "16 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "4.7",
+    "cond": "25 V Nennspannung",
+    "cond_en": "25 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "1",
+    "cond": "35 V Nennspannung",
+    "cond_en": "35 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "0.47",
+    "cond": "50 V Nennspannung",
+    "cond_en": "50 V rated"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "75"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−55",
+    "max": "125"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "3.2"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "1.6"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "1.6"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Die Nennspannung gilt bis 85 °C, darüber weniger. Üblich ist, höchstens die halbe Nennspannung anzulegen, vor allem direkt an einer Versorgung. Reststrom höchstens etwa 0,01 × C × U (µF × V = µA), bei kleinen Werten 0,5 µA. Quelle: Vishay 293D, Dokument 40002, 02.07.2025.",
+  "specs_note_en": "At 25 °C. The rated voltage applies up to 85 °C, less above. It is common to use no more than half the rated voltage, especially directly across a supply. Leakage current at most about 0.01 × C × V (µF × V = µA), 0.5 µA for small values. Source: Vishay 293D, document 40002, 2025-07-02."
+ },
+ {
+  "id": "smd_tantalum_b",
+  "name": "SMD-Tantalkondensator B (3528)",
+  "name_en": "SMD tantalum capacitor B (3528)",
+  "prefix": "C",
+  "category": "Capacitors",
+  "group": "SMD",
+  "group_en": "SMD",
+  "generic": true,
+  "smd": true,
+  "symbol": "cap_pol",
+  "info": "Gepolter Tantalkondensator, Bauform B, 3,5 × 2,8 mm, Achtung: Der Strich auf dem Gehäuse kennzeichnet hier den Pluspol, beim Elko dagegen den Minuspol. Verpolt kann er brennen. Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine jeder Anschluss auf einem eigenen Pad, auf Loch- und Streifenraster sitzt es auf der Lötseite.",
+  "info_en": "Polarised tantalum capacitor, case B, 3.5 × 2.8 mm. Caution: here the bar on the case marks the positive terminal, on an electrolytic capacitor it marks the negative one. It can catch fire if reversed. Sits between two adjacent grid points, on a pad board each terminal on its own pad, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "+"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "-"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.189,
+    "y": -0.433,
+    "w": 1.378,
+    "h": 0.866,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": -0.11,
+    "y": -0.551,
+    "w": 1.22,
+    "h": 1.102,
+    "fill": "#e9a63a"
+   },
+   {
+    "shape": "rect",
+    "x": -0.11,
+    "y": -0.551,
+    "w": 0.179,
+    "h": 1.102,
+    "fill": "#4a2a10"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.9,
+    "text": "+",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "specs": [
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "100",
+    "cond": "6,3 V Nennspannung",
+    "cond_en": "6.3 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "100",
+    "cond": "10 V Nennspannung",
+    "cond_en": "10 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "33",
+    "cond": "16 V Nennspannung",
+    "cond_en": "16 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "15",
+    "cond": "25 V Nennspannung",
+    "cond_en": "25 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "4.7",
+    "cond": "35 V Nennspannung",
+    "cond_en": "35 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "2.2",
+    "cond": "50 V Nennspannung",
+    "cond_en": "50 V rated"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "85"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−55",
+    "max": "125"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "3.5"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "2.8"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "1.9"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Die Nennspannung gilt bis 85 °C, darüber weniger. Üblich ist, höchstens die halbe Nennspannung anzulegen, vor allem direkt an einer Versorgung. Reststrom höchstens etwa 0,01 × C × U (µF × V = µA), bei kleinen Werten 0,5 µA. Quelle: Vishay 293D, Dokument 40002, 02.07.2025.",
+  "specs_note_en": "At 25 °C. The rated voltage applies up to 85 °C, less above. It is common to use no more than half the rated voltage, especially directly across a supply. Leakage current at most about 0.01 × C × V (µF × V = µA), 0.5 µA for small values. Source: Vishay 293D, document 40002, 2025-07-02."
+ },
+ {
+  "id": "smd_tantalum_c",
+  "name": "SMD-Tantalkondensator C (6032)",
+  "name_en": "SMD tantalum capacitor C (6032)",
+  "prefix": "C",
+  "category": "Capacitors",
+  "group": "SMD",
+  "group_en": "SMD",
+  "generic": true,
+  "smd": true,
+  "symbol": "cap_pol",
+  "info": "Gepolter Tantalkondensator, Bauform C, 6 × 3,2 mm, Achtung: Der Strich auf dem Gehäuse kennzeichnet hier den Pluspol, beim Elko dagegen den Minuspol. Verpolt kann er brennen. Zwischen den Anschlüssen liegt ein Rasterpunkt (5,08 mm), auf der Pad-Platine jeder Anschluss auf einem eigenen Pad, auf Loch- und Streifenraster sitzt es auf der Lötseite.",
+  "info_en": "Polarised tantalum capacitor, case C, 6 × 3.2 mm. Caution: here the bar on the case marks the positive terminal, on an electrolytic capacitor it marks the negative one. It can catch fire if reversed. One grid point lies between the terminals (5.08 mm), on a pad board each terminal on its own pad, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "+"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "-"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.181,
+    "y": -0.433,
+    "w": 2.362,
+    "h": 0.866,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": -0.102,
+    "y": -0.63,
+    "w": 2.205,
+    "h": 1.26,
+    "fill": "#e9a63a"
+   },
+   {
+    "shape": "rect",
+    "x": -0.102,
+    "y": -0.63,
+    "w": 0.307,
+    "h": 1.26,
+    "fill": "#4a2a10"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.98,
+    "text": "+",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "specs": [
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "220",
+    "cond": "6,3 V Nennspannung",
+    "cond_en": "6.3 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "150",
+    "cond": "10 V Nennspannung",
+    "cond_en": "10 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "47",
+    "cond": "16 V Nennspannung",
+    "cond_en": "16 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "22",
+    "cond": "25 V Nennspannung",
+    "cond_en": "25 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "15",
+    "cond": "35 V Nennspannung",
+    "cond_en": "35 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "4.7",
+    "cond": "50 V Nennspannung",
+    "cond_en": "50 V rated"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "110"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−55",
+    "max": "125"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "6"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "3.2"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "2.5"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Die Nennspannung gilt bis 85 °C, darüber weniger. Üblich ist, höchstens die halbe Nennspannung anzulegen, vor allem direkt an einer Versorgung. Reststrom höchstens etwa 0,01 × C × U (µF × V = µA), bei kleinen Werten 0,5 µA. Quelle: Vishay 293D, Dokument 40002, 02.07.2025.",
+  "specs_note_en": "At 25 °C. The rated voltage applies up to 85 °C, less above. It is common to use no more than half the rated voltage, especially directly across a supply. Leakage current at most about 0.01 × C × V (µF × V = µA), 0.5 µA for small values. Source: Vishay 293D, document 40002, 2025-07-02."
+ },
+ {
+  "id": "smd_tantalum_d",
+  "name": "SMD-Tantalkondensator D (7343)",
+  "name_en": "SMD tantalum capacitor D (7343)",
+  "prefix": "C",
+  "category": "Capacitors",
+  "group": "SMD",
+  "group_en": "SMD",
+  "generic": true,
+  "smd": true,
+  "symbol": "cap_pol",
+  "info": "Gepolter Tantalkondensator, Bauform D, 7,3 × 4,3 mm, Achtung: Der Strich auf dem Gehäuse kennzeichnet hier den Pluspol, beim Elko dagegen den Minuspol. Verpolt kann er brennen. Bauform E (7343-43) hat dieselbe Grundfläche, ist aber 4 mm hoch. Zwischen den Anschlüssen liegt ein Rasterpunkt (5,08 mm), auf der Pad-Platine jeder Anschluss auf einem eigenen Pad, auf Loch- und Streifenraster sitzt es auf der Lötseite.",
+  "info_en": "Polarised tantalum capacitor, case D, 7.3 × 4.3 mm. Caution: here the bar on the case marks the positive terminal, on an electrolytic capacitor it marks the negative one. It can catch fire if reversed. Case E (7343-43) has the same footprint but is 4 mm high. One grid point lies between the terminals (5.08 mm), on a pad board each terminal on its own pad, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "+"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "-"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.437,
+    "y": -0.472,
+    "w": 2.874,
+    "h": 0.945,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": -0.358,
+    "y": -0.846,
+    "w": 2.717,
+    "h": 1.693,
+    "fill": "#e9a63a"
+   },
+   {
+    "shape": "rect",
+    "x": -0.358,
+    "y": -0.846,
+    "w": 0.374,
+    "h": 1.693,
+    "fill": "#4a2a10"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.2,
+    "text": "+",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "specs": [
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "470",
+    "cond": "6,3 V Nennspannung",
+    "cond_en": "6.3 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "330",
+    "cond": "10 V Nennspannung",
+    "cond_en": "10 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "150",
+    "cond": "16 V Nennspannung",
+    "cond_en": "16 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "47",
+    "cond": "25 V Nennspannung",
+    "cond_en": "25 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "33",
+    "cond": "35 V Nennspannung",
+    "cond_en": "35 V rated"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "µF",
+    "max": "10",
+    "cond": "50 V Nennspannung",
+    "cond_en": "50 V rated"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "150"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−55",
+    "max": "125"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "7.3"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "4.3"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "2.8"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Die Nennspannung gilt bis 85 °C, darüber weniger. Üblich ist, höchstens die halbe Nennspannung anzulegen, vor allem direkt an einer Versorgung. Reststrom höchstens etwa 0,01 × C × U (µF × V = µA), bei kleinen Werten 0,5 µA. Quelle: Vishay 293D, Dokument 40002, 02.07.2025.",
+  "specs_note_en": "At 25 °C. The rated voltage applies up to 85 °C, less above. It is common to use no more than half the rated voltage, especially directly across a supply. Leakage current at most about 0.01 × C × V (µF × V = µA), 0.5 µA for small values. Source: Vishay 293D, document 40002, 2025-07-02."
+ }
+]

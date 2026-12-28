@@ -1,0 +1,165 @@
+{
+ "id": "elko_radial",
+ "name": "Elko radial",
+ "name_en": "Electrolytic cap radial",
+ "prefix": "C",
+ "category": "Capacitors",
+ "info": "Radialer Elektrolytkondensator. Pin 1 (Quadrat) = Plus, Pin 2 = Minus (Streifen). Der Anschlussabstand wird auf das nächstliegende 2,54-mm-Raster gelegt (2,5 mm = 1 Loch, 5 = 2, 7,5 = 3, 10 = 4, 12,5 = 5, 15 = 6, 17,5 = 7, 20 = 8). Der Gehäusedurchmesser ist ein typischer Wert und einstellbar.",
+ "info_en": "Radial electrolytic capacitor. Pin 1 (square) = plus, pin 2 = minus (stripe). The lead spacing is placed on the nearest 2.54 mm grid (2.5 mm = 1 hole, 5 = 2, 7.5 = 3, 10 = 4, 12.5 = 5, 15 = 6, 17.5 = 7, 20 = 8). The case diameter is a typical value and adjustable.",
+ "params": {
+  "f": {
+   "label": "Anschlussabstand (0,1 mm)",
+   "label_en": "Lead spacing (0.1 mm)",
+   "default": 50,
+   "min": 25,
+   "max": 300,
+   "step": 25
+  },
+  "d": {
+   "label": "Gehäusedurchmesser (0,1 mm)",
+   "label_en": "Case diameter (0.1 mm)",
+   "default": 100,
+   "min": 40,
+   "max": 600,
+   "step": 10
+  }
+ },
+ "vars": {
+  "n": "round(f/25.4)",
+  "r": "d/50.8",
+  "cx": "n/2"
+ },
+ "pins": [
+  [
+   0,
+   0
+  ],
+  [
+   "n",
+   0
+  ]
+ ],
+ "pin_names": [
+  "+",
+  "-"
+ ],
+ "shapes": [
+  {
+   "shape": "circ",
+   "cx": "cx",
+   "cy": 0,
+   "r": "r",
+   "fill": "#2a5db0"
+  },
+  {
+   "shape": "poly",
+   "pts": [
+    [
+     "cx+r*cos(radians(-45))",
+     "r*sin(radians(-45))"
+    ],
+    [
+     "cx+r*cos(radians(-30))",
+     "r*sin(radians(-30))"
+    ],
+    [
+     "cx+r*cos(radians(-15))",
+     "r*sin(radians(-15))"
+    ],
+    [
+     "cx+r*cos(radians(0))",
+     "r*sin(radians(0))"
+    ],
+    [
+     "cx+r*cos(radians(15))",
+     "r*sin(radians(15))"
+    ],
+    [
+     "cx+r*cos(radians(30))",
+     "r*sin(radians(30))"
+    ],
+    [
+     "cx+r*cos(radians(45))",
+     "r*sin(radians(45))"
+    ]
+   ],
+   "fill": "#cfd8e8"
+  },
+  {
+   "shape": "text",
+   "x": 0,
+   "y": 0.55,
+   "text": "+",
+   "size": 0.62,
+   "color": "#ffffff",
+   "pinlabel": true
+  }
+ ],
+ "presets": [
+  {
+   "name": "Elko radial, Anschlussabstand 2,5 mm",
+   "name_en": "Electrolytic cap radial, lead spacing 2.5 mm",
+   "p": {
+    "f": 25,
+    "d": 63
+   }
+  },
+  {
+   "name": "Elko radial, Anschlussabstand 5 mm",
+   "name_en": "Electrolytic cap radial, lead spacing 5 mm",
+   "p": {
+    "f": 50,
+    "d": 100
+   }
+  },
+  {
+   "name": "Elko radial, Anschlussabstand 7,5 mm",
+   "name_en": "Electrolytic cap radial, lead spacing 7.5 mm",
+   "p": {
+    "f": 75,
+    "d": 160
+   }
+  },
+  {
+   "name": "Elko radial, Anschlussabstand 10 mm",
+   "name_en": "Electrolytic cap radial, lead spacing 10 mm",
+   "p": {
+    "f": 100,
+    "d": 220
+   }
+  },
+  {
+   "name": "Elko radial, Anschlussabstand 12,5 mm",
+   "name_en": "Electrolytic cap radial, lead spacing 12.5 mm",
+   "p": {
+    "f": 125,
+    "d": 300
+   }
+  },
+  {
+   "name": "Elko radial, Anschlussabstand 15 mm",
+   "name_en": "Electrolytic cap radial, lead spacing 15 mm",
+   "p": {
+    "f": 150,
+    "d": 350
+   }
+  },
+  {
+   "name": "Elko radial, Anschlussabstand 17,5 mm",
+   "name_en": "Electrolytic cap radial, lead spacing 17.5 mm",
+   "p": {
+    "f": 175,
+    "d": 400
+   }
+  },
+  {
+   "name": "Elko radial, Anschlussabstand 20 mm",
+   "name_en": "Electrolytic cap radial, lead spacing 20 mm",
+   "p": {
+    "f": 200,
+    "d": 500
+   }
+  }
+ ],
+ "generic": true
+}

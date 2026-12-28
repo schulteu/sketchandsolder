@@ -1,0 +1,1478 @@
+[
+ {
+  "id": "smd_ferrite_bead_0805",
+  "name": "SMD-Ferritperle 0805",
+  "name_en": "SMD ferrite bead 0805",
+  "prefix": "FB",
+  "category": "Inductors",
+  "group": "SMD",
+  "group_en": "SMD",
+  "generic": true,
+  "smd": true,
+  "symbol": "bead",
+  "info": "Baugröße 0805: 2 × 1,25 mm, 7 Ω bis 2200 Ω bei 100 MHz. Hält HF von Versorgungsleitungen fern und wandelt sie in Wärme um, dazu gehört ein Kondensator gegen Masse. Keine Spule für Schwingkreise. Trage die Impedanz als Wert ein, z. B. 600 Ω, dann stehen ihre Kennwerte in den Eigenschaften. Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt, auf Loch- und Streifenraster sitzt sie auf der Lötseite.",
+  "info_en": "Size 0805: 2 × 1.25 mm, 7 Ω to 2200 Ω at 100 MHz. Keeps RF off supply lines and turns it into heat, together with a capacitor to ground. Not an inductor for tuned circuits. Enter the impedance as value, e.g. 600 Ω, and its key data appears in the properties. Sits between two adjacent grid points, on a pad board across the isolation gap, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": 0.106,
+    "y": -0.246,
+    "w": 0.787,
+    "h": 0.492,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": 0.264,
+    "y": -0.246,
+    "w": 0.472,
+    "h": 0.492,
+    "fill": "#33363b"
+   }
+  ],
+  "value_kind": "Z",
+  "specs_by_value": {
+   "7 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "7",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "600",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.06",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "11 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "11",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "600",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.06",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "17 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "17",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "600",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.06",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "26 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "26",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "600",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.06",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "30 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "30",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "6000",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.015",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    }
+   ],
+   "32 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "32",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "600",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.06",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "40 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "40",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.15",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "50 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "50",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.15",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "60 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "60",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.15",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "3000",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.040",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    }
+   ],
+   "75 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "75",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.15",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "80 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "80",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.15",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "90 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "90",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.15",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "5000",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.020",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    }
+   ],
+   "100 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "100",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.15",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "120 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "120",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.15",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "5000",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.020",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    }
+   ],
+   "150 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "150",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.15",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "180 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "180",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "200",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.20",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "220 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "220",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "200",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.20",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "250 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "250",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "3000",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.040",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    }
+   ],
+   "300 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "300",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "200",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.20",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "400 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "400",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "200",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.30",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "600 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "600",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "200",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.30",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "2000",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.090",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    }
+   ],
+   "1000 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "1000",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "100",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.35",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "1500 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "1500",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "100",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.40",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "2000 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "2000",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "80",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.50",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "2200 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "2200",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "80",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.60",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ]
+  },
+  "specs": [
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−55",
+    "max": "125"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "2"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "1.25"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "0.9"
+   }
+  ],
+  "specs_note": "Die Impedanz gilt bei der genannten Frequenz. Auf Kurzwelle ist sie viel kleiner: Eine 300-Ω-Perle 0805 hat bei 10 MHz laut Diagramm nur etwa 100 Ω, bei 3 MHz etwa 30 Ω. Andere Hersteller weichen ab. Quelle: Vishay ILBB-0805 (Dokument 34025, 21.06.2011), Hochstrom: Vishay ILHB (Dokument 34102, 03.03.2025).",
+  "specs_note_en": "The impedance applies at the stated frequency. On shortwave it is much lower: according to the chart a 300 Ω bead 0805 only has about 100 Ω at 10 MHz and about 30 Ω at 3 MHz. Other manufacturers differ. Source: Vishay ILBB-0805 (document 34025, 2011-06-21), high current: Vishay ILHB (document 34102, 2025-03-03)."
+ },
+ {
+  "id": "smd_ferrite_bead_1206",
+  "name": "SMD-Ferritperle 1206",
+  "name_en": "SMD ferrite bead 1206",
+  "prefix": "FB",
+  "category": "Inductors",
+  "group": "SMD",
+  "group_en": "SMD",
+  "generic": true,
+  "smd": true,
+  "symbol": "bead",
+  "info": "Baugröße 1206: 3,2 × 1,6 mm, 19 Ω bis 2000 Ω bei 100 MHz. Hält HF von Versorgungsleitungen fern und wandelt sie in Wärme um, dazu gehört ein Kondensator gegen Masse. Keine Spule für Schwingkreise. Trage die Impedanz als Wert ein, z. B. 600 Ω, dann stehen ihre Kennwerte in den Eigenschaften. Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt, auf Loch- und Streifenraster sitzt sie auf der Lötseite.",
+  "info_en": "Size 1206: 3.2 × 1.6 mm, 19 Ω to 2000 Ω at 100 MHz. Keeps RF off supply lines and turns it into heat, together with a capacitor to ground. Not an inductor for tuned circuits. Enter the impedance as value, e.g. 600 Ω, and its key data appears in the properties. Sits between two adjacent grid points, on a pad board across the isolation gap, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.13,
+    "y": -0.315,
+    "w": 1.26,
+    "h": 0.63,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": 0.067,
+    "y": -0.315,
+    "w": 0.866,
+    "h": 0.63,
+    "fill": "#33363b"
+   }
+  ],
+  "value_kind": "Z",
+  "specs_by_value": {
+   "19 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "19",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "500",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.05",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "26 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "26",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "500",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.05",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "31 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "31",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "500",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.05",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "50 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "50",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "600",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.10",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "6000",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.015",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    }
+   ],
+   "60 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "60",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "600",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.10",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "70 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "70",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "600",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.10",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "75 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "75",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "3000",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.040",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    }
+   ],
+   "80 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "80",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "400",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.20",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "90 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "90",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "400",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.20",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "100 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "100",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "400",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.20",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "120 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "120",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "400",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.20",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "6000",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.015",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    }
+   ],
+   "150 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "150",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.20",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "200 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "200",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.20",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "300 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "300",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.30",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "500 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "500",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "200",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.30",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "2500",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.070",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    }
+   ],
+   "600 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "600",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "200",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.30",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "2500",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.070",
+     "cond": "Hochstromausführung",
+     "cond_en": "high-current version"
+    }
+   ],
+   "800 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "800",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "200",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.30",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "1000 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "1000",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "200",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.40",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "1200 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "1200",
+     "cond": "100 MHz, ±25 %",
+     "cond_en": "100 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "100",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.40",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "1500 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "1500",
+     "cond": "50 MHz, ±25 %",
+     "cond_en": "50 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "100",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.50",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ],
+   "2000 Ω": [
+    {
+     "name": "Impedanz",
+     "name_en": "Impedance",
+     "unit": "Ω",
+     "typ": "2000",
+     "cond": "30 MHz, ±25 %",
+     "cond_en": "30 MHz, ±25 %"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "100",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.50",
+     "cond": "normale Ausführung",
+     "cond_en": "standard version"
+    }
+   ]
+  },
+  "specs": [
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−55",
+    "max": "125"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "3.2"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "1.6"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "1.1"
+   }
+  ],
+  "specs_note": "Die Impedanz gilt bei der genannten Frequenz. Auf Kurzwelle ist sie viel kleiner: Eine 300-Ω-Perle 0805 hat bei 10 MHz laut Diagramm nur etwa 100 Ω, bei 3 MHz etwa 30 Ω. Andere Hersteller weichen ab. Quelle: Vishay ILB-1206 (Dokument 34023, 04.02.2011), Hochstrom: Vishay ILHB (Dokument 34102, 03.03.2025).",
+  "specs_note_en": "The impedance applies at the stated frequency. On shortwave it is much lower: according to the chart a 300 Ω bead 0805 only has about 100 Ω at 10 MHz and about 30 Ω at 3 MHz. Other manufacturers differ. Source: Vishay ILB-1206 (document 34023, 2011-02-04), high current: Vishay ILHB (document 34102, 2025-03-03)."
+ }
+]

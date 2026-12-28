@@ -1,0 +1,40 @@
+{
+  "format": "lochraster-projektdaten",
+  "format_version": 1,
+  "name": "Example NF-Amplifier with TDA1519C",
+  "author": "Uwe Schultes",
+  "started": "2026-12-27",
+  "description": "Example NF-Amplifier with TDA1519C",
+  "history": [
+    {
+      "rev": "1",
+      "date": "2026-12-27",
+      "author": "Uwe Schultes",
+      "text": "Projekt angelegt"
+    },
+    {
+      "rev": "2",
+      "date": "2026-12-27",
+      "author": "Uwe Schultes",
+      "text": "Schaltung aufgebaut"
+    },
+    {
+      "rev": "3",
+      "date": "2026-12-27",
+      "author": "Uwe Schultes",
+      "text": "4 Dioden für Gleichrichtung hinugefügt"
+    }
+  ],
+  "file": "Example NF-Amplifier with TDA1519C.lrp",
+  "board": {
+    "kind": "perfboard",
+    "width_mm": 80.0,
+    "height_mm": 100.0,
+    "columns": 31,
+    "rows": 39
+  },
+  "components": 32,
+  "wires": 56,
+  "last_saved": "2026-12-28T13:20:27",
+  "program_version": "2026-12-28f"
+}

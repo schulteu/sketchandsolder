@@ -1,0 +1,46 @@
+{
+ "name": "Trimmer 3296 (liegend)",
+ "name_en": "Trimmer 3296 (horizontal)",
+ "prefix": "RV",
+ "category": "Potentiometers and trimmers",
+ "info": "Spindeltrimmer, 3 Pins im 2,54-mm-Raster",
+ "info_en": "Multi-turn trimmer, 3 pins on 2.54 mm grid",
+ "pins": [
+  [
+   0,
+   0
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   2,
+   0
+  ]
+ ],
+ "pin_names": [
+  "1",
+  "W",
+  "3"
+ ],
+ "shapes": [
+  {
+   "shape": "rect",
+   "x": -0.85,
+   "y": -0.95,
+   "w": 3.7,
+   "h": 1.9,
+   "fill": "#3a6ea5"
+  },
+  {
+   "shape": "circ",
+   "cx": 1,
+   "cy": 0,
+   "r": 0.5,
+   "fill": "#d0d0d0"
+  }
+ ],
+ "group": "Liegend",
+ "group_en": "Horizontal"
+}

@@ -1,0 +1,1535 @@
+[
+ {
+  "name": "Kühlkörper Fischer FK 201 SA 3 (TO-3)",
+  "name_en": "Heat sink Fischer FK 201 SA 3 (TO-3)",
+  "prefix": "KK",
+  "category": "Heat sinks",
+  "info": "Fischer FK 201 SA 3, Fingerkühlkörper für TO-3, schwarz eloxiert, 45 × 45 mm, 25,4 mm hoch, 6 K/W, mit TO-3-Lochbild. Der Transistor liegt auf dem Kühlkörper diagonal; damit das TO-3 gerade im Raster bleibt, ist der Kühlkörper hier um 45° gedreht (braucht ca. 64 × 64 mm). Bezugspunkt = Pin B des Bauteils „TO-3 (Metall, Flansch)“: beide auf dasselbe Loch setzen. M1/M2 = Befestigungsschrauben M3 durch Transistor, Kühlkörper und Platine; Löcher Ø 4,2 mm an den gelben Ringen bohren (Rasterpunkt 0,60–0,88 mm daneben). Die Pins B/E gehen durch die Bohrungen des Kühlkörpers, kleine gelbe Ringe. Kühlkörper steht auf 2,5 mm hohen Füßen. Der Kühlkörper liegt auf Kollektorpotential, wenn keine Glimmerscheibe verwendet wird.",
+  "info_en": "Fischer FK 201 SA 3, finger heat sink for TO-3, black anodized, 45 × 45 mm, 25.4 mm high, 6 K/W, with TO-3 hole pattern. The transistor sits diagonally on the heat sink; to keep the TO-3 straight on the grid, the heat sink is turned by 45° here (needs about 64 × 64 mm). Reference point = pin B of the part \"TO-3 (metal, flange)\": put both on the same hole. M1/M2 = M3 mounting screws through transistor, heat sink and board; drill Ø 4.2 mm holes at the yellow rings (grid point 0.60–0.88 mm off). Pins B/E pass through the heat sink holes, small yellow rings. The heat sink stands on 2.5 mm feet. It is at collector potential unless a mica washer is used.",
+  "pins": [
+   {
+    "x": -5,
+    "y": 2,
+    "name": "M1"
+   },
+   {
+    "x": 7,
+    "y": 2,
+    "name": "M2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.709,
+      -10.527
+     ],
+     [
+      13.236,
+      2.0
+     ],
+     [
+      0.709,
+      14.527
+     ],
+     [
+      -11.819,
+      2.0
+     ]
+    ],
+    "fill": "#1f1f1f"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.709,
+      -7.744
+     ],
+     [
+      10.452,
+      2.0
+     ],
+     [
+      0.709,
+      11.744
+     ],
+     [
+      -9.035,
+      2.0
+     ]
+    ],
+    "fill": "#3a3a3a"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      2.212,
+      -9.024
+     ],
+     [
+      2.546,
+      -8.69
+     ],
+     [
+      1.154,
+      -7.298
+     ],
+     [
+      0.82,
+      -7.632
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      11.733,
+      3.503
+     ],
+     [
+      11.399,
+      3.837
+     ],
+     [
+      10.007,
+      2.445
+     ],
+     [
+      10.341,
+      2.111
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.795,
+      13.024
+     ],
+     [
+      -1.129,
+      12.69
+     ],
+     [
+      0.263,
+      11.298
+     ],
+     [
+      0.597,
+      11.632
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -10.316,
+      0.497
+     ],
+     [
+      -9.981,
+      0.163
+     ],
+     [
+      -8.59,
+      1.555
+     ],
+     [
+      -8.924,
+      1.889
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      3.743,
+      -7.493
+     ],
+     [
+      4.077,
+      -7.159
+     ],
+     [
+      2.685,
+      -5.767
+     ],
+     [
+      2.351,
+      -6.101
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      10.202,
+      5.034
+     ],
+     [
+      9.868,
+      5.369
+     ],
+     [
+      8.476,
+      3.977
+     ],
+     [
+      8.81,
+      3.642
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -2.326,
+      11.493
+     ],
+     [
+      -2.66,
+      11.159
+     ],
+     [
+      -1.268,
+      9.767
+     ],
+     [
+      -0.934,
+      10.101
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -8.784,
+      -1.034
+     ],
+     [
+      -8.45,
+      -1.369
+     ],
+     [
+      -7.058,
+      0.023
+     ],
+     [
+      -7.392,
+      0.358
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      5.274,
+      -5.962
+     ],
+     [
+      5.608,
+      -5.628
+     ],
+     [
+      4.216,
+      -4.236
+     ],
+     [
+      3.882,
+      -4.57
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      8.671,
+      6.566
+     ],
+     [
+      8.337,
+      6.9
+     ],
+     [
+      6.945,
+      5.508
+     ],
+     [
+      7.279,
+      5.174
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -3.857,
+      9.962
+     ],
+     [
+      -4.191,
+      9.628
+     ],
+     [
+      -2.799,
+      8.236
+     ],
+     [
+      -2.465,
+      8.57
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -7.253,
+      -2.566
+     ],
+     [
+      -6.919,
+      -2.9
+     ],
+     [
+      -5.527,
+      -1.508
+     ],
+     [
+      -5.861,
+      -1.174
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      6.805,
+      -4.431
+     ],
+     [
+      7.139,
+      -4.097
+     ],
+     [
+      5.747,
+      -2.705
+     ],
+     [
+      5.413,
+      -3.039
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      7.139,
+      8.097
+     ],
+     [
+      6.805,
+      8.431
+     ],
+     [
+      5.413,
+      7.039
+     ],
+     [
+      5.747,
+      6.705
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -5.388,
+      8.431
+     ],
+     [
+      -5.722,
+      8.097
+     ],
+     [
+      -4.33,
+      6.705
+     ],
+     [
+      -3.996,
+      7.039
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -5.722,
+      -4.097
+     ],
+     [
+      -5.388,
+      -4.431
+     ],
+     [
+      -3.996,
+      -3.039
+     ],
+     [
+      -4.33,
+      -2.705
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      8.337,
+      -2.9
+     ],
+     [
+      8.671,
+      -2.566
+     ],
+     [
+      7.279,
+      -1.174
+     ],
+     [
+      6.945,
+      -1.508
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      5.608,
+      9.628
+     ],
+     [
+      5.274,
+      9.962
+     ],
+     [
+      3.882,
+      8.57
+     ],
+     [
+      4.216,
+      8.236
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -6.919,
+      6.9
+     ],
+     [
+      -7.253,
+      6.566
+     ],
+     [
+      -5.861,
+      5.174
+     ],
+     [
+      -5.527,
+      5.508
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -4.191,
+      -5.628
+     ],
+     [
+      -3.857,
+      -5.962
+     ],
+     [
+      -2.465,
+      -4.57
+     ],
+     [
+      -2.799,
+      -4.236
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      9.868,
+      -1.369
+     ],
+     [
+      10.202,
+      -1.034
+     ],
+     [
+      8.81,
+      0.358
+     ],
+     [
+      8.476,
+      0.023
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      4.077,
+      11.159
+     ],
+     [
+      3.743,
+      11.493
+     ],
+     [
+      2.351,
+      10.101
+     ],
+     [
+      2.685,
+      9.767
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -8.45,
+      5.369
+     ],
+     [
+      -8.784,
+      5.034
+     ],
+     [
+      -7.392,
+      3.642
+     ],
+     [
+      -7.058,
+      3.977
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -2.66,
+      -7.159
+     ],
+     [
+      -2.326,
+      -7.493
+     ],
+     [
+      -0.934,
+      -6.101
+     ],
+     [
+      -1.268,
+      -5.767
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      11.399,
+      0.163
+     ],
+     [
+      11.733,
+      0.497
+     ],
+     [
+      10.341,
+      1.889
+     ],
+     [
+      10.007,
+      1.555
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      2.546,
+      12.69
+     ],
+     [
+      2.212,
+      13.024
+     ],
+     [
+      0.82,
+      11.632
+     ],
+     [
+      1.154,
+      11.298
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -9.981,
+      3.837
+     ],
+     [
+      -10.316,
+      3.503
+     ],
+     [
+      -8.924,
+      2.111
+     ],
+     [
+      -8.59,
+      2.445
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -1.129,
+      -8.69
+     ],
+     [
+      -0.795,
+      -9.024
+     ],
+     [
+      0.597,
+      -7.632
+     ],
+     [
+      0.263,
+      -7.298
+     ]
+    ],
+    "fill": "#555555"
+   },
+   {
+    "shape": "ring",
+    "cx": -5.236,
+    "cy": 2.0,
+    "r": 0.945,
+    "r_inner": 0.827,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 6.654,
+    "cy": 2.0,
+    "r": 0.945,
+    "r_inner": 0.827,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.709,
+    "r_inner": 0.591,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 0,
+    "cy": 4,
+    "r": 0.709,
+    "r_inner": 0.591,
+    "fill": "#e0c040"
+   }
+  ],
+  "group": "Für liegende Bauteile",
+  "group_en": "For horizontal parts",
+  "specs": [
+   {
+    "name": "Wärmewiderstand",
+    "name_en": "Thermal resistance",
+    "unit": "K/W",
+    "typ": "6"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "45"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "45"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "25.4"
+   }
+  ],
+  "specs_note": "Beispiel: 1 W Verlustleistung erwärmt den Kühlkörper um etwa 6 °C gegenüber der Luft. Quelle: Fischer FK 201 SA 3.",
+  "specs_note_en": "Example: 1 W of dissipation heats the heat sink to about 6 °C above the air. Source: Fischer FK 201 SA 3."
+ },
+ {
+  "name": "Kühlkörper Fischer FK 234 SA L 1 (TO-220 liegend)",
+  "name_en": "Heat sink Fischer FK 234 SA L 1 (TO-220 lying)",
+  "prefix": "KK",
+  "category": "Heat sinks",
+  "info": "Fischer FK 234 SA L 1, Fingerkühlkörper für liegende TO-220 mit Schraubmontage, schwarz eloxiert, 28 × 18,5 mm, 15 mm hoch, 17 K/W, ohne Lötfahne. Er steht als U-Profil auf der Platine, der Transistor liegt oben drauf (Loch Ø 3,8 mm); daneben ein Langloch 3 × 8 mm. Bezugspunkt = linker Pin eines liegenden TO-220 (Transistor oder Regler 78xx, 79xx, LM317): beide auf dasselbe Loch setzen, dann liegt das Loch der Kühlfahne auf M1. Die Beinchen nach unten biegen; bei 15 mm Höhe sind sie meist zu kurz, dann mit Draht verlängern. Befestigung auf der Platine optional mit langen M3-Schrauben durch M1 und das Langloch M2 (Rasterpunkt 0,49 mm neben der Langlochmitte); Löcher dann auf 3,2 mm aufbohren.",
+  "info_en": "Fischer FK 234 SA L 1, finger heat sink for TO-220 lying flat with screw mounting, black anodized, 28 × 18.5 mm, 15 mm high, 17 K/W, no solder tab. It stands on the board as a U profile, the transistor lies on top (hole Ø 3.8 mm); next to it a 3 × 8 mm slot. Reference point = left pin of a lying TO-220 (transistor or regulator 78xx, 79xx, LM317): put both on the same hole, then the tab hole is on M1. Bend the leads down; at 15 mm height they are usually too short, then extend them with wire. Optional fixing to the board with long M3 screws through M1 and the slot M2 (grid point 0.49 mm off the slot centre); then drill those holes to 3.2 mm.",
+  "pins": [
+   {
+    "x": 1,
+    "y": -6,
+    "name": "M1"
+   },
+   {
+    "x": 7,
+    "y": -6,
+    "name": "M2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.067,
+    "y": -8.894,
+    "w": 11.024,
+    "h": 5.787,
+    "fill": "#1f1f1f"
+   },
+   {
+    "shape": "rect",
+    "x": -1.067,
+    "y": -9.642,
+    "w": 1.535,
+    "h": 0.748,
+    "fill": "#1f1f1f"
+   },
+   {
+    "shape": "rect",
+    "x": -1.067,
+    "y": -3.106,
+    "w": 1.535,
+    "h": 0.748,
+    "fill": "#1f1f1f"
+   },
+   {
+    "shape": "rect",
+    "x": 2.083,
+    "y": -9.642,
+    "w": 1.535,
+    "h": 0.748,
+    "fill": "#1f1f1f"
+   },
+   {
+    "shape": "rect",
+    "x": 2.083,
+    "y": -3.106,
+    "w": 1.535,
+    "h": 0.748,
+    "fill": "#1f1f1f"
+   },
+   {
+    "shape": "rect",
+    "x": 5.193,
+    "y": -9.642,
+    "w": 1.535,
+    "h": 0.748,
+    "fill": "#1f1f1f"
+   },
+   {
+    "shape": "rect",
+    "x": 5.193,
+    "y": -3.106,
+    "w": 1.535,
+    "h": 0.748,
+    "fill": "#1f1f1f"
+   },
+   {
+    "shape": "rect",
+    "x": 8.343,
+    "y": -9.642,
+    "w": 1.535,
+    "h": 0.748,
+    "fill": "#1f1f1f"
+   },
+   {
+    "shape": "rect",
+    "x": 8.343,
+    "y": -3.106,
+    "w": 1.535,
+    "h": 0.748,
+    "fill": "#1f1f1f"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6.0,
+    "r": 0.866,
+    "r_inner": 0.748,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "rect",
+    "x": 6.217,
+    "y": -7.575,
+    "w": 1.181,
+    "h": 3.15,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "rect",
+    "x": 6.413,
+    "y": -7.378,
+    "w": 0.787,
+    "h": 2.756,
+    "fill": "#1f1f1f"
+   }
+  ],
+  "group": "Für liegende Bauteile",
+  "group_en": "For horizontal parts",
+  "specs": [
+   {
+    "name": "Wärmewiderstand",
+    "name_en": "Thermal resistance",
+    "unit": "K/W",
+    "typ": "17"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "18.5"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "28"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "15"
+   }
+  ],
+  "specs_note": "Beispiel: 1 W Verlustleistung erwärmt den Kühlkörper um etwa 17 °C gegenüber der Luft. Quelle: Fischer FK 234 SA L 1.",
+  "specs_note_en": "Example: 1 W of dissipation heats the heat sink to about 17 °C above the air. Source: Fischer FK 234 SA L 1."
+ },
+ {
+  "name": "Kühlkörper Fischer FK 259 MI 220 O (TO-220 stehend, aufsteckbar)",
+  "name_en": "Heat sink Fischer FK 259 MI 220 O (TO-220 standing, clip-on)",
+  "prefix": "KK",
+  "category": "Heat sinks",
+  "info": "Fischer FK 259 MI 220 O, Aufsteckkühlkörper aus Kupfer (lötfähige Oberfläche) für TO-220 (auch TO-218, TO-247, TO-248, SIP-Multiwatt), 13 × 9 mm in der Draufsicht, 21 mm hoch, Blech 0,6 mm, 24,4 K/W. Wird auf den stehenden Transistor geklemmt und hat keine Verbindung zur Platine, daher ohne Pins. Bezugspunkt = Pin B des Bauteils „TO-220 Transistor (stehend)“: auf dasselbe Loch setzen.",
+  "info_en": "Fischer FK 259 MI 220 O, clip-on copper heat sink (solderable surface) for TO-220 (also TO-218, TO-247, TO-248, SIP Multiwatt), 13 × 9 mm in the top view, 21 mm high, sheet 0.6 mm, 24.4 K/W. It is clipped onto the standing transistor and has no connection to the board, hence no pins. Reference point = pin B of the part \"TO-220 transistor (upright)\": put it on the same hole.",
+  "pins": [],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.559,
+    "y": -1.496,
+    "w": 5.118,
+    "h": 0.236,
+    "fill": "#b87333"
+   },
+   {
+    "shape": "rect",
+    "x": -1.559,
+    "y": -1.496,
+    "w": 0.236,
+    "h": 3.543,
+    "fill": "#b87333"
+   },
+   {
+    "shape": "rect",
+    "x": 3.323,
+    "y": -1.496,
+    "w": 0.236,
+    "h": 3.543,
+    "fill": "#b87333"
+   },
+   {
+    "shape": "rect",
+    "x": -1.559,
+    "y": 1.811,
+    "w": 0.984,
+    "h": 0.236,
+    "fill": "#b87333"
+   },
+   {
+    "shape": "rect",
+    "x": 2.575,
+    "y": 1.811,
+    "w": 0.984,
+    "h": 0.236,
+    "fill": "#b87333"
+   }
+  ],
+  "group": "Für stehende Bauteile",
+  "group_en": "For vertical parts",
+  "specs": [
+   {
+    "name": "Wärmewiderstand",
+    "name_en": "Thermal resistance",
+    "unit": "K/W",
+    "typ": "24.4"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "13"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "21"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "9"
+   },
+   {
+    "name": "Materialstärke",
+    "name_en": "Material thickness",
+    "unit": "mm",
+    "typ": "0.6"
+   }
+  ],
+  "specs_note": "Beispiel: 1 W Verlustleistung erwärmt den Kühlkörper um etwa 24,4 °C gegenüber der Luft. Quelle: Fischer FK 259 MI 220 O.",
+  "specs_note_en": "Example: 1 W of dissipation heats the heat sink to about 24.4 °C above the air. Source: Fischer FK 259 MI 220 O."
+ },
+ {
+  "name": "Kühlkörper Fischer KK 562 GS (TO-5/TO-39, Stern)",
+  "name_en": "Heat sink Fischer KK 562 GS (TO-5/TO-39, star)",
+  "prefix": "KK",
+  "category": "Heat sinks",
+  "info": "Fischer KK 562 GS, Kleinkühlkörper (Sternform, Federbronze 0,3 mm, geschwärzt) für TO-5/TO-39, Ø 19 mm, 8 mm hoch, 60 K/W. Wird auf das Metallgehäuse geschoben und hat keine Verbindung zur Platine, daher ohne Pins. Bezugspunkt = Pin B des Bauteils „TO-39 (Metall)“: auf dasselbe Loch setzen.",
+  "info_en": "Fischer KK 562 GS, small star-shaped heat sink (spring bronze 0.3 mm, blackened) for TO-5/TO-39, Ø 19 mm, 8 mm high, 60 K/W. It is pushed onto the metal can and has no connection to the board, hence no pins. Reference point = pin B of the part \"TO-39 (metal)\": put it on the same hole.",
+  "pins": [],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.252,
+      -2.74
+     ],
+     [
+      1.748,
+      -2.74
+     ],
+     [
+      1.748,
+      -0.594
+     ],
+     [
+      0.252,
+      -0.594
+     ]
+    ],
+    "fill": "#1f1f1f"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      3.865,
+      -1.518
+     ],
+     [
+      4.613,
+      -0.222
+     ],
+     [
+      2.755,
+      0.851
+     ],
+     [
+      2.007,
+      -0.445
+     ]
+    ],
+    "fill": "#1f1f1f"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      4.613,
+      2.222
+     ],
+     [
+      3.865,
+      3.518
+     ],
+     [
+      2.007,
+      2.445
+     ],
+     [
+      2.755,
+      1.149
+     ]
+    ],
+    "fill": "#1f1f1f"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.748,
+      4.74
+     ],
+     [
+      0.252,
+      4.74
+     ],
+     [
+      0.252,
+      2.594
+     ],
+     [
+      1.748,
+      2.594
+     ]
+    ],
+    "fill": "#1f1f1f"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -1.865,
+      3.518
+     ],
+     [
+      -2.613,
+      2.222
+     ],
+     [
+      -0.755,
+      1.149
+     ],
+     [
+      -0.007,
+      2.445
+     ]
+    ],
+    "fill": "#1f1f1f"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -2.613,
+      -0.222
+     ],
+     [
+      -1.865,
+      -1.518
+     ],
+     [
+      -0.007,
+      -0.445
+     ],
+     [
+      -0.755,
+      0.851
+     ]
+    ],
+    "fill": "#1f1f1f"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": 1.0,
+    "r": 1.811,
+    "r_inner": 1.594,
+    "fill": "#1f1f1f"
+   }
+  ],
+  "group": "Für stehende Bauteile",
+  "group_en": "For vertical parts",
+  "specs": [
+   {
+    "name": "Wärmewiderstand",
+    "name_en": "Thermal resistance",
+    "unit": "K/W",
+    "typ": "60"
+   },
+   {
+    "name": "Durchmesser",
+    "name_en": "Diameter",
+    "unit": "mm",
+    "typ": "19"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "8"
+   },
+   {
+    "name": "Materialstärke",
+    "name_en": "Material thickness",
+    "unit": "mm",
+    "typ": "0.3"
+   }
+  ],
+  "specs_note": "Beispiel: 1 W Verlustleistung erwärmt den Kühlkörper um etwa 60 °C gegenüber der Luft. Quelle: Fischer KK 562 GS.",
+  "specs_note_en": "Example: 1 W of dissipation heats the heat sink to about 60 °C above the air. Source: Fischer KK 562 GS."
+ },
+ {
+  "name": "Kühlkörper Fischer SKK 56 (TO-5/TO-39, Ring)",
+  "name_en": "Heat sink Fischer SKK 56 (TO-5/TO-39, ring)",
+  "prefix": "KK",
+  "category": "Heat sinks",
+  "info": "Fischer SKK 56, Kleinkühlkörper (Aluminium, gebeizt, gezahnter Ring) für TO-5/TO-39, außen max. 12,7 mm, innen 8,1 mm, 6 mm hoch, geschlitzt, 63 K/W. Wird auf das Metallgehäuse geschoben und hat keine Verbindung zur Platine, daher ohne Pins. Bezugspunkt = Pin B des Bauteils „TO-39 (Metall)“: auf dasselbe Loch setzen.",
+  "info_en": "Fischer SKK 56, small heat sink (aluminium, pickled, serrated ring) for TO-5/TO-39, outside max. 12.7 mm, inside 8.1 mm, 6 mm high, slotted, 63 K/W. It is pushed onto the metal can and has no connection to the board, hence no pins. Reference point = pin B of the part \"TO-39 (metal)\": put it on the same hole.",
+  "pins": [],
+  "shapes": [
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": 1.0,
+    "r": 2.087,
+    "r_inner": 1.594,
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      3.055,
+      0.638
+     ],
+     [
+      3.5,
+      1.0
+     ],
+     [
+      3.055,
+      1.362
+     ]
+    ],
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      3.055,
+      1.362
+     ],
+     [
+      3.349,
+      1.855
+     ],
+     [
+      2.807,
+      2.043
+     ]
+    ],
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      2.807,
+      2.043
+     ],
+     [
+      2.915,
+      2.607
+     ],
+     [
+      2.341,
+      2.598
+     ]
+    ],
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      2.341,
+      2.598
+     ],
+     [
+      2.25,
+      3.165
+     ],
+     [
+      1.714,
+      2.961
+     ]
+    ],
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.714,
+      2.961
+     ],
+     [
+      1.434,
+      3.462
+     ],
+     [
+      1.0,
+      3.087
+     ]
+    ],
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.0,
+      3.087
+     ],
+     [
+      0.566,
+      3.462
+     ],
+     [
+      0.286,
+      2.961
+     ]
+    ],
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.286,
+      2.961
+     ],
+     [
+      -0.25,
+      3.165
+     ],
+     [
+      -0.341,
+      2.598
+     ]
+    ],
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.341,
+      2.598
+     ],
+     [
+      -0.915,
+      2.607
+     ],
+     [
+      -0.807,
+      2.043
+     ]
+    ],
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.807,
+      2.043
+     ],
+     [
+      -1.349,
+      1.855
+     ],
+     [
+      -1.055,
+      1.362
+     ]
+    ],
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -1.055,
+      1.362
+     ],
+     [
+      -1.5,
+      1.0
+     ],
+     [
+      -1.055,
+      0.638
+     ]
+    ],
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -1.055,
+      0.638
+     ],
+     [
+      -1.349,
+      0.145
+     ],
+     [
+      -0.807,
+      -0.043
+     ]
+    ],
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.807,
+      -0.043
+     ],
+     [
+      -0.915,
+      -0.607
+     ],
+     [
+      -0.341,
+      -0.598
+     ]
+    ],
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.341,
+      -0.598
+     ],
+     [
+      -0.25,
+      -1.165
+     ],
+     [
+      0.286,
+      -0.961
+     ]
+    ],
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.286,
+      -0.961
+     ],
+     [
+      0.566,
+      -1.462
+     ],
+     [
+      1.0,
+      -1.087
+     ]
+    ],
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.0,
+      -1.087
+     ],
+     [
+      1.434,
+      -1.462
+     ],
+     [
+      1.714,
+      -0.961
+     ]
+    ],
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.714,
+      -0.961
+     ],
+     [
+      2.25,
+      -1.165
+     ],
+     [
+      2.341,
+      -0.598
+     ]
+    ],
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      2.341,
+      -0.598
+     ],
+     [
+      2.915,
+      -0.607
+     ],
+     [
+      2.807,
+      -0.043
+     ]
+    ],
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      2.807,
+      -0.043
+     ],
+     [
+      3.349,
+      0.145
+     ],
+     [
+      3.055,
+      0.638
+     ]
+    ],
+    "fill": "#9a9a9a"
+   }
+  ],
+  "group": "Für stehende Bauteile",
+  "group_en": "For vertical parts",
+  "specs": [
+   {
+    "name": "Wärmewiderstand",
+    "name_en": "Thermal resistance",
+    "unit": "K/W",
+    "typ": "63"
+   },
+   {
+    "name": "Durchmesser",
+    "name_en": "Diameter",
+    "unit": "mm",
+    "typ": "12.7"
+   },
+   {
+    "name": "Innendurchmesser",
+    "name_en": "Inner diameter",
+    "unit": "mm",
+    "typ": "8.1"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "6"
+   }
+  ],
+  "specs_note": "Beispiel: 1 W Verlustleistung erwärmt den Kühlkörper um etwa 63 °C gegenüber der Luft. Quelle: Fischer SKK 56.",
+  "specs_note_en": "Example: 1 W of dissipation heats the heat sink to about 63 °C above the air. Source: Fischer SKK 56."
+ }
+]

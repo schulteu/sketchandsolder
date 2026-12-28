@@ -1,0 +1,2758 @@
+[
+ {
+  "id": "smd_bc846_7_8",
+  "name": "BC846/7/8 (NPN, SOT-23)",
+  "name_en": "BC846/7/8 (NPN, SOT-23)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "SMD: NPN-Transistoren",
+  "group_en": "SMD: NPN transistors",
+  "smd": true,
+  "info": "SMD-Gegenstück zu BC546/7/8. Universal-Kleinsignaltransistor, UCEO 65/45/30 V, IC 100 mA. Verstärkungsgruppen A, B, C, z. B. BC847B. Gehäuse SOT-23, 2,9 × 1,3 mm. Auf der Pad-Platine auf eine Kreuzung zweier Trennspalte setzen, leicht schräg, dann liegt jedes Beinchen auf einem eigenen Pad. Auf Lochraster trifft es drei Lötaugen. Auf Streifenraster lägen zwei Pins auf demselben Streifen, dort besser eine Klebeplatine nehmen. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "SMD counterpart of BC546/7/8. General-purpose small-signal transistor, VCEO 65/45/30 V, IC 100 mA. Gain groups A, B, C, e.g. BC847B. Package SOT-23, 2.9 × 1.3 mm. On a pad board place it on a crossing of two isolation gaps, at a slight angle, so each lead has its own pad. On perfboard it meets three solder pads. On stripboard two pins would share a strip, better use a stick-on board there. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "C"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.028,
+      -0.057
+     ],
+     [
+      0.865,
+      -0.116
+     ],
+     [
+      0.777,
+      0.125
+     ],
+     [
+      0.94,
+      0.184
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.325,
+      -0.313
+     ],
+     [
+      0.162,
+      -0.372
+     ],
+     [
+      0.074,
+      -0.131
+     ],
+     [
+      0.237,
+      -0.072
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.925,
+      -0.869
+     ],
+     [
+      0.763,
+      -0.928
+     ],
+     [
+      0.675,
+      -0.688
+     ],
+     [
+      0.838,
+      -0.629
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.3,
+      -0.481
+     ],
+     [
+      0.227,
+      -0.872
+     ],
+     [
+      0.052,
+      -0.391
+     ],
+     [
+      1.125,
+      -0.001
+     ]
+    ],
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.62,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.62,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.62,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "pin": "2",
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   },
+   {
+    "pin": "3",
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "65",
+    "cond": "BC846",
+    "cond_en": "BC846"
+   },
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "45",
+    "cond": "BC847",
+    "cond_en": "BC847"
+   },
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "30",
+    "cond": "BC848",
+    "cond_en": "BC848"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "80",
+    "cond": "BC846",
+    "cond_en": "BC846"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "50",
+    "cond": "BC847",
+    "cond_en": "BC847"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "30",
+    "cond": "BC848",
+    "cond_en": "BC848"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "6",
+    "cond": "BC846/847",
+    "cond_en": "BC846/847"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "5",
+    "cond": "BC848",
+    "cond_en": "BC848"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "100"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "225",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "556"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "110",
+    "typ": "180",
+    "max": "220",
+    "cond": "2 mA, Gruppe A",
+    "cond_en": "2 mA, group A"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "200",
+    "typ": "290",
+    "max": "450",
+    "cond": "2 mA, Gruppe B",
+    "cond_en": "2 mA, group B"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "420",
+    "typ": "520",
+    "max": "800",
+    "cond": "2 mA, Gruppe C",
+    "cond_en": "2 mA, group C"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.25",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.6",
+    "cond": "100 mA",
+    "cond_en": "100 mA"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "min": "0.58",
+    "max": "0.70",
+    "cond": "2 mA",
+    "cond_en": "2 mA"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "max": "0.77",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "min": "100",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "max": "4.5",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "max": "10",
+    "cond": "0,2 mA, 1 kHz",
+    "cond_en": "0.2 mA, 1 kHz"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte, die Verlustleistung gilt auf einer Platine FR-4 oder FR-5. Quelle: onsemi BC846ALT1/D, Rev. 21.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings, power dissipation applies on an FR-4 or FR-5 board. Source: onsemi BC846ALT1/D, Rev. 21."
+ },
+ {
+  "id": "smd_mmbt3904",
+  "name": "MMBT3904 (NPN, SOT-23)",
+  "name_en": "MMBT3904 (NPN, SOT-23)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "SMD: NPN-Transistoren",
+  "group_en": "SMD: NPN transistors",
+  "smd": true,
+  "info": "SMD-Gegenstück zum 2N3904. Universaltransistor, UCEO 40 V, IC 200 mA, fT 300 MHz. Gehäuse SOT-23, 2,9 × 1,3 mm. Auf der Pad-Platine auf eine Kreuzung zweier Trennspalte setzen, leicht schräg, dann liegt jedes Beinchen auf einem eigenen Pad. Auf Lochraster trifft es drei Lötaugen. Auf Streifenraster lägen zwei Pins auf demselben Streifen, dort besser eine Klebeplatine nehmen. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "SMD counterpart of the 2N3904. General-purpose transistor, VCEO 40 V, IC 200 mA, fT 300 MHz. Package SOT-23, 2.9 × 1.3 mm. On a pad board place it on a crossing of two isolation gaps, at a slight angle, so each lead has its own pad. On perfboard it meets three solder pads. On stripboard two pins would share a strip, better use a stick-on board there. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "C"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.028,
+      -0.057
+     ],
+     [
+      0.865,
+      -0.116
+     ],
+     [
+      0.777,
+      0.125
+     ],
+     [
+      0.94,
+      0.184
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.325,
+      -0.313
+     ],
+     [
+      0.162,
+      -0.372
+     ],
+     [
+      0.074,
+      -0.131
+     ],
+     [
+      0.237,
+      -0.072
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.925,
+      -0.869
+     ],
+     [
+      0.763,
+      -0.928
+     ],
+     [
+      0.675,
+      -0.688
+     ],
+     [
+      0.838,
+      -0.629
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.3,
+      -0.481
+     ],
+     [
+      0.227,
+      -0.872
+     ],
+     [
+      0.052,
+      -0.391
+     ],
+     [
+      1.125,
+      -0.001
+     ]
+    ],
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.62,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.62,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.62,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "pin": "2",
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   },
+   {
+    "pin": "3",
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "40"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "60"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "6"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "200"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "900",
+    "cond": "Spitze",
+    "cond_en": "peak"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "225",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "556"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "40",
+    "cond": "0,1 mA",
+    "cond_en": "0.1 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "70",
+    "cond": "1 mA",
+    "cond_en": "1 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "100",
+    "max": "300",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "60",
+    "cond": "50 mA",
+    "cond_en": "50 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "30",
+    "cond": "100 mA",
+    "cond_en": "100 mA"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.2",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.3",
+    "cond": "50 mA",
+    "cond_en": "50 mA"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "min": "300",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "max": "4",
+    "cond": "5 V",
+    "cond_en": "5 V"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "max": "5",
+    "cond": "0,1 mA, 1 kHz",
+    "cond_en": "0.1 mA, 1 kHz"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte, die Verlustleistung gilt auf einer Platine FR-4 oder FR-5. Quelle: onsemi MMBT3904LT1/D, Rev. 15.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings, power dissipation applies on an FR-4 or FR-5 board. Source: onsemi MMBT3904LT1/D, Rev. 15."
+ },
+ {
+  "id": "smd_mmbt2222a",
+  "name": "MMBT2222A (NPN, SOT-23)",
+  "name_en": "MMBT2222A (NPN, SOT-23)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "SMD: NPN-Transistoren",
+  "group_en": "SMD: NPN transistors",
+  "smd": true,
+  "info": "SMD-Gegenstück zum 2N2222A. Schalt- und Treibertransistor, UCEO 40 V, IC 600 mA, fT 300 MHz. Gehäuse SOT-23, 2,9 × 1,3 mm. Auf der Pad-Platine auf eine Kreuzung zweier Trennspalte setzen, leicht schräg, dann liegt jedes Beinchen auf einem eigenen Pad. Auf Lochraster trifft es drei Lötaugen. Auf Streifenraster lägen zwei Pins auf demselben Streifen, dort besser eine Klebeplatine nehmen. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "SMD counterpart of the 2N2222A. Switching and driver transistor, VCEO 40 V, IC 600 mA, fT 300 MHz. Package SOT-23, 2.9 × 1.3 mm. On a pad board place it on a crossing of two isolation gaps, at a slight angle, so each lead has its own pad. On perfboard it meets three solder pads. On stripboard two pins would share a strip, better use a stick-on board there. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "C"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.028,
+      -0.057
+     ],
+     [
+      0.865,
+      -0.116
+     ],
+     [
+      0.777,
+      0.125
+     ],
+     [
+      0.94,
+      0.184
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.325,
+      -0.313
+     ],
+     [
+      0.162,
+      -0.372
+     ],
+     [
+      0.074,
+      -0.131
+     ],
+     [
+      0.237,
+      -0.072
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.925,
+      -0.869
+     ],
+     [
+      0.763,
+      -0.928
+     ],
+     [
+      0.675,
+      -0.688
+     ],
+     [
+      0.838,
+      -0.629
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.3,
+      -0.481
+     ],
+     [
+      0.227,
+      -0.872
+     ],
+     [
+      0.052,
+      -0.391
+     ],
+     [
+      1.125,
+      -0.001
+     ]
+    ],
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.62,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.62,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.62,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "pin": "2",
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   },
+   {
+    "pin": "3",
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "40"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "75"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "6"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "600"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "1100",
+    "cond": "Spitze",
+    "cond_en": "peak"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "225",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "556"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "35",
+    "cond": "0,1 mA",
+    "cond_en": "0.1 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "50",
+    "cond": "1 mA",
+    "cond_en": "1 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "75",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "100",
+    "max": "300",
+    "cond": "150 mA",
+    "cond_en": "150 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "40",
+    "cond": "500 mA",
+    "cond_en": "500 mA"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.3",
+    "cond": "150 mA",
+    "cond_en": "150 mA"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "1.0",
+    "cond": "500 mA",
+    "cond_en": "500 mA"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "min": "300",
+    "cond": "20 mA",
+    "cond_en": "20 mA"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "max": "8",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "max": "4",
+    "cond": "0,1 mA, 1 kHz",
+    "cond_en": "0.1 mA, 1 kHz"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte, die Verlustleistung gilt auf einer Platine FR-4 oder FR-5. Quelle: onsemi MMBT2222LT1/D, Rev. 13.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings, power dissipation applies on an FR-4 or FR-5 board. Source: onsemi MMBT2222LT1/D, Rev. 13."
+ },
+ {
+  "id": "smd_mmbth10",
+  "name": "MMBTH10 (NPN, SOT-23)",
+  "name_en": "MMBTH10 (NPN, SOT-23)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "SMD: NPN-Transistoren",
+  "group_en": "SMD: NPN transistors",
+  "smd": true,
+  "info": "SMD-Gegenstück zum MPSH10. VHF/UHF-Transistor für Oszillatoren, Mischer und Vorstufen, UCEO 25 V, fT mindestens 650 MHz. Gehäuse SOT-23, 2,9 × 1,3 mm. Auf der Pad-Platine auf eine Kreuzung zweier Trennspalte setzen, leicht schräg, dann liegt jedes Beinchen auf einem eigenen Pad. Auf Lochraster trifft es drei Lötaugen. Auf Streifenraster lägen zwei Pins auf demselben Streifen, dort besser eine Klebeplatine nehmen. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "SMD counterpart of the MPSH10. VHF/UHF transistor for oscillators, mixers and preamplifiers, VCEO 25 V, fT at least 650 MHz. Package SOT-23, 2.9 × 1.3 mm. On a pad board place it on a crossing of two isolation gaps, at a slight angle, so each lead has its own pad. On perfboard it meets three solder pads. On stripboard two pins would share a strip, better use a stick-on board there. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "C"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.028,
+      -0.057
+     ],
+     [
+      0.865,
+      -0.116
+     ],
+     [
+      0.777,
+      0.125
+     ],
+     [
+      0.94,
+      0.184
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.325,
+      -0.313
+     ],
+     [
+      0.162,
+      -0.372
+     ],
+     [
+      0.074,
+      -0.131
+     ],
+     [
+      0.237,
+      -0.072
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.925,
+      -0.869
+     ],
+     [
+      0.763,
+      -0.928
+     ],
+     [
+      0.675,
+      -0.688
+     ],
+     [
+      0.838,
+      -0.629
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.3,
+      -0.481
+     ],
+     [
+      0.227,
+      -0.872
+     ],
+     [
+      0.052,
+      -0.391
+     ],
+     [
+      1.125,
+      -0.001
+     ]
+    ],
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.62,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.62,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.62,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "pin": "2",
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   },
+   {
+    "pin": "3",
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "25"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "30"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "3"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "225",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "556"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "60",
+    "cond": "4 mA",
+    "cond_en": "4 mA"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.5",
+    "cond": "4 mA",
+    "cond_en": "4 mA"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "max": "0.95",
+    "cond": "4 mA",
+    "cond_en": "4 mA"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "min": "650",
+    "cond": "4 mA",
+    "cond_en": "4 mA"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "max": "0.7",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   },
+   {
+    "name": "Rückwirkungskapazität",
+    "name_en": "Feedback capacitance",
+    "unit": "pF",
+    "max": "0.65",
+    "cond": "10 V, Basisschaltung",
+    "cond_en": "10 V, common base"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte, die Verlustleistung gilt auf einer Platine FR-4 oder FR-5. Quelle: onsemi MMBTH10LT1/D, Rev. 8.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings, power dissipation applies on an FR-4 or FR-5 board. Source: onsemi MMBTH10LT1/D, Rev. 8."
+ },
+ {
+  "id": "smd_bc856_7_8",
+  "name": "BC856/7/8 (PNP, SOT-23)",
+  "name_en": "BC856/7/8 (PNP, SOT-23)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "SMD: PNP-Transistoren",
+  "group_en": "SMD: PNP transistors",
+  "smd": true,
+  "info": "SMD-Gegenstück zu BC556/7/8, komplementär zu BC846/7/8. UCEO 65/45/30 V, IC 100 mA. Verstärkungsgruppen A, B, C, z. B. BC857B. Gehäuse SOT-23, 2,9 × 1,3 mm. Auf der Pad-Platine auf eine Kreuzung zweier Trennspalte setzen, leicht schräg, dann liegt jedes Beinchen auf einem eigenen Pad. Auf Lochraster trifft es drei Lötaugen. Auf Streifenraster lägen zwei Pins auf demselben Streifen, dort besser eine Klebeplatine nehmen. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "SMD counterpart of BC556/7/8, complementary to BC846/7/8. VCEO 65/45/30 V, IC 100 mA. Gain groups A, B, C, e.g. BC857B. Package SOT-23, 2.9 × 1.3 mm. On a pad board place it on a crossing of two isolation gaps, at a slight angle, so each lead has its own pad. On perfboard it meets three solder pads. On stripboard two pins would share a strip, better use a stick-on board there. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "C"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.028,
+      -0.057
+     ],
+     [
+      0.865,
+      -0.116
+     ],
+     [
+      0.777,
+      0.125
+     ],
+     [
+      0.94,
+      0.184
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.325,
+      -0.313
+     ],
+     [
+      0.162,
+      -0.372
+     ],
+     [
+      0.074,
+      -0.131
+     ],
+     [
+      0.237,
+      -0.072
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.925,
+      -0.869
+     ],
+     [
+      0.763,
+      -0.928
+     ],
+     [
+      0.675,
+      -0.688
+     ],
+     [
+      0.838,
+      -0.629
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.3,
+      -0.481
+     ],
+     [
+      0.227,
+      -0.872
+     ],
+     [
+      0.052,
+      -0.391
+     ],
+     [
+      1.125,
+      -0.001
+     ]
+    ],
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.62,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.62,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.62,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "pin": "2",
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   },
+   {
+    "pin": "3",
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "65",
+    "cond": "BC856",
+    "cond_en": "BC856"
+   },
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "45",
+    "cond": "BC857",
+    "cond_en": "BC857"
+   },
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "30",
+    "cond": "BC858",
+    "cond_en": "BC858"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "80",
+    "cond": "BC856",
+    "cond_en": "BC856"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "50",
+    "cond": "BC857",
+    "cond_en": "BC857"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "30",
+    "cond": "BC858",
+    "cond_en": "BC858"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "100"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "225",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "556"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "125",
+    "typ": "180",
+    "max": "250",
+    "cond": "2 mA, Gruppe A",
+    "cond_en": "2 mA, group A"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "220",
+    "typ": "290",
+    "max": "475",
+    "cond": "2 mA, Gruppe B",
+    "cond_en": "2 mA, group B"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "420",
+    "typ": "520",
+    "max": "800",
+    "cond": "2 mA, Gruppe C",
+    "cond_en": "2 mA, group C"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.3",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.65",
+    "cond": "100 mA",
+    "cond_en": "100 mA"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "min": "0.60",
+    "max": "0.75",
+    "cond": "2 mA",
+    "cond_en": "2 mA"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "max": "0.82",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "min": "100",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "max": "4.5",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "max": "10",
+    "cond": "0,2 mA, 1 kHz",
+    "cond_en": "0.2 mA, 1 kHz"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte, die Verlustleistung gilt auf einer Platine FR-4 oder FR-5. Beträge: Beim PNP-Typ sind Spannungen und Ströme negativ. Quelle: onsemi BC856ALT1/D, Rev. 18.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings, power dissipation applies on an FR-4 or FR-5 board. Magnitudes: voltages and currents of a PNP type are negative. Source: onsemi BC856ALT1/D, Rev. 18."
+ },
+ {
+  "id": "smd_mmbt3906",
+  "name": "MMBT3906 (PNP, SOT-23)",
+  "name_en": "MMBT3906 (PNP, SOT-23)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "SMD: PNP-Transistoren",
+  "group_en": "SMD: PNP transistors",
+  "smd": true,
+  "info": "SMD-Gegenstück zum 2N3906, komplementär zum MMBT3904. UCEO 40 V, IC 200 mA, fT 250 MHz. Gehäuse SOT-23, 2,9 × 1,3 mm. Auf der Pad-Platine auf eine Kreuzung zweier Trennspalte setzen, leicht schräg, dann liegt jedes Beinchen auf einem eigenen Pad. Auf Lochraster trifft es drei Lötaugen. Auf Streifenraster lägen zwei Pins auf demselben Streifen, dort besser eine Klebeplatine nehmen. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "SMD counterpart of the 2N3906, complementary to the MMBT3904. VCEO 40 V, IC 200 mA, fT 250 MHz. Package SOT-23, 2.9 × 1.3 mm. On a pad board place it on a crossing of two isolation gaps, at a slight angle, so each lead has its own pad. On perfboard it meets three solder pads. On stripboard two pins would share a strip, better use a stick-on board there. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "C"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.028,
+      -0.057
+     ],
+     [
+      0.865,
+      -0.116
+     ],
+     [
+      0.777,
+      0.125
+     ],
+     [
+      0.94,
+      0.184
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.325,
+      -0.313
+     ],
+     [
+      0.162,
+      -0.372
+     ],
+     [
+      0.074,
+      -0.131
+     ],
+     [
+      0.237,
+      -0.072
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.925,
+      -0.869
+     ],
+     [
+      0.763,
+      -0.928
+     ],
+     [
+      0.675,
+      -0.688
+     ],
+     [
+      0.838,
+      -0.629
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.3,
+      -0.481
+     ],
+     [
+      0.227,
+      -0.872
+     ],
+     [
+      0.052,
+      -0.391
+     ],
+     [
+      1.125,
+      -0.001
+     ]
+    ],
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.62,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.62,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.62,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "pin": "2",
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   },
+   {
+    "pin": "3",
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "40"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "40"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "200"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "800",
+    "cond": "Spitze",
+    "cond_en": "peak"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "225",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "556"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "60",
+    "cond": "0,1 mA",
+    "cond_en": "0.1 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "80",
+    "cond": "1 mA",
+    "cond_en": "1 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "100",
+    "max": "300",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "60",
+    "cond": "50 mA",
+    "cond_en": "50 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "30",
+    "cond": "100 mA",
+    "cond_en": "100 mA"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.25",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.4",
+    "cond": "50 mA",
+    "cond_en": "50 mA"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "min": "250",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "max": "4.5",
+    "cond": "5 V",
+    "cond_en": "5 V"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "max": "4",
+    "cond": "0,1 mA, 1 kHz",
+    "cond_en": "0.1 mA, 1 kHz"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte, die Verlustleistung gilt auf einer Platine FR-4 oder FR-5. Beträge: Beim PNP-Typ sind Spannungen und Ströme negativ. Quelle: onsemi MMBT3906LT1/D, Rev. 15.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings, power dissipation applies on an FR-4 or FR-5 board. Magnitudes: voltages and currents of a PNP type are negative. Source: onsemi MMBT3906LT1/D, Rev. 15."
+ },
+ {
+  "id": "smd_mmbt2907a",
+  "name": "MMBT2907A (PNP, SOT-23)",
+  "name_en": "MMBT2907A (PNP, SOT-23)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "SMD: PNP-Transistoren",
+  "group_en": "SMD: PNP transistors",
+  "smd": true,
+  "info": "SMD-Gegenstück zum 2N2907A, komplementär zum MMBT2222A. UCEO 60 V, IC 600 mA, fT 200 MHz. Gehäuse SOT-23, 2,9 × 1,3 mm. Auf der Pad-Platine auf eine Kreuzung zweier Trennspalte setzen, leicht schräg, dann liegt jedes Beinchen auf einem eigenen Pad. Auf Lochraster trifft es drei Lötaugen. Auf Streifenraster lägen zwei Pins auf demselben Streifen, dort besser eine Klebeplatine nehmen. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "SMD counterpart of the 2N2907A, complementary to the MMBT2222A. VCEO 60 V, IC 600 mA, fT 200 MHz. Package SOT-23, 2.9 × 1.3 mm. On a pad board place it on a crossing of two isolation gaps, at a slight angle, so each lead has its own pad. On perfboard it meets three solder pads. On stripboard two pins would share a strip, better use a stick-on board there. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "C"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.028,
+      -0.057
+     ],
+     [
+      0.865,
+      -0.116
+     ],
+     [
+      0.777,
+      0.125
+     ],
+     [
+      0.94,
+      0.184
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.325,
+      -0.313
+     ],
+     [
+      0.162,
+      -0.372
+     ],
+     [
+      0.074,
+      -0.131
+     ],
+     [
+      0.237,
+      -0.072
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.925,
+      -0.869
+     ],
+     [
+      0.763,
+      -0.928
+     ],
+     [
+      0.675,
+      -0.688
+     ],
+     [
+      0.838,
+      -0.629
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.3,
+      -0.481
+     ],
+     [
+      0.227,
+      -0.872
+     ],
+     [
+      0.052,
+      -0.391
+     ],
+     [
+      1.125,
+      -0.001
+     ]
+    ],
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.62,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.62,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.62,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "pin": "2",
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   },
+   {
+    "pin": "3",
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "60"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "60"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "600"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "1200",
+    "cond": "Spitze",
+    "cond_en": "peak"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "225",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "556"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "75",
+    "cond": "0,1 mA",
+    "cond_en": "0.1 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "100",
+    "cond": "1 mA",
+    "cond_en": "1 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "100",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "100",
+    "max": "300",
+    "cond": "150 mA",
+    "cond_en": "150 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "50",
+    "cond": "500 mA",
+    "cond_en": "500 mA"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.4",
+    "cond": "150 mA",
+    "cond_en": "150 mA"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "1.6",
+    "cond": "500 mA",
+    "cond_en": "500 mA"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "min": "200",
+    "cond": "50 mA",
+    "cond_en": "50 mA"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "max": "8",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte, die Verlustleistung gilt auf einer Platine FR-4 oder FR-5. Beträge: Beim PNP-Typ sind Spannungen und Ströme negativ. Quelle: onsemi MMBT2907ALT1/D, Rev. 17.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings, power dissipation applies on an FR-4 or FR-5 board. Magnitudes: voltages and currents of a PNP type are negative. Source: onsemi MMBT2907ALT1/D, Rev. 17."
+ },
+ {
+  "id": "smd_mmbfj309_310",
+  "name": "MMBFJ309/310 (N-Kanal-JFET, selbstleitend, SOT-23)",
+  "name_en": "MMBFJ309/310 (N-channel JFET, depletion, SOT-23)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "SMD: Feldeffekttransistoren (FET)",
+  "group_en": "SMD: field-effect transistors (FET)",
+  "smd": true,
+  "info": "SMD-Gegenstück zu J309/J310. VHF/UHF-JFET für Verstärker, Oszillatoren und Mischer, UDS 25 V, rauscharm in Gate-Schaltung. Gehäuse SOT-23, 2,9 × 1,3 mm. Auf der Pad-Platine auf eine Kreuzung zweier Trennspalte setzen, leicht schräg, dann liegt jedes Beinchen auf einem eigenen Pad. Auf Lochraster trifft es drei Lötaugen. Auf Streifenraster lägen zwei Pins auf demselben Streifen, dort besser eine Klebeplatine nehmen. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "SMD counterpart of J309/J310. VHF/UHF JFET for amplifiers, oscillators and mixers, VDS 25 V, low noise in common gate. Package SOT-23, 2.9 × 1.3 mm. On a pad board place it on a crossing of two isolation gaps, at a slight angle, so each lead has its own pad. On perfboard it meets three solder pads. On stripboard two pins would share a strip, better use a stick-on board there. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 1,
+    "y": 0,
+    "name": "D"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "G"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.028,
+      -0.057
+     ],
+     [
+      0.865,
+      -0.116
+     ],
+     [
+      0.777,
+      0.125
+     ],
+     [
+      0.94,
+      0.184
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.325,
+      -0.313
+     ],
+     [
+      0.162,
+      -0.372
+     ],
+     [
+      0.074,
+      -0.131
+     ],
+     [
+      0.237,
+      -0.072
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.925,
+      -0.869
+     ],
+     [
+      0.763,
+      -0.928
+     ],
+     [
+      0.675,
+      -0.688
+     ],
+     [
+      0.838,
+      -0.629
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.3,
+      -0.481
+     ],
+     [
+      0.227,
+      -0.872
+     ],
+     [
+      0.052,
+      -0.391
+     ],
+     [
+      1.125,
+      -0.001
+     ]
+    ],
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.62,
+    "text": "D",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.62,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.62,
+    "text": "G",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "D",
+    "func": "Drain",
+    "func_en": "Drain"
+   },
+   {
+    "pin": "2",
+    "name": "S",
+    "func": "Source",
+    "func_en": "Source"
+   },
+   {
+    "pin": "3",
+    "name": "G",
+    "func": "Gate",
+    "func_en": "Gate"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Drain-Source-Spannung",
+    "name_en": "Drain-source voltage",
+    "unit": "V",
+    "max": "25"
+   },
+   {
+    "name": "Gate-Source-Spannung",
+    "name_en": "Gate-source voltage",
+    "unit": "V",
+    "max": "25"
+   },
+   {
+    "name": "Gatestrom",
+    "name_en": "Gate current",
+    "unit": "mA",
+    "max": "10"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "225",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "556"
+   },
+   {
+    "name": "Drainstrom IDSS",
+    "name_en": "Drain current IDSS",
+    "unit": "mA",
+    "min": "12",
+    "max": "30",
+    "cond": "10 V, MMBFJ309",
+    "cond_en": "10 V, MMBFJ309"
+   },
+   {
+    "name": "Drainstrom IDSS",
+    "name_en": "Drain current IDSS",
+    "unit": "mA",
+    "min": "24",
+    "max": "60",
+    "cond": "10 V, MMBFJ310",
+    "cond_en": "10 V, MMBFJ310"
+   },
+   {
+    "name": "Abschnürspannung UGSoff",
+    "name_en": "Cut-off voltage VGSoff",
+    "unit": "V",
+    "min": "−1",
+    "max": "−4",
+    "cond": "10 V, 1 nA, MMBFJ309",
+    "cond_en": "10 V, 1 nA, MMBFJ309"
+   },
+   {
+    "name": "Abschnürspannung UGSoff",
+    "name_en": "Cut-off voltage VGSoff",
+    "unit": "V",
+    "min": "−2",
+    "max": "−6.5",
+    "cond": "10 V, 1 nA, MMBFJ310",
+    "cond_en": "10 V, 1 nA, MMBFJ310"
+   },
+   {
+    "name": "Steilheit",
+    "name_en": "Transconductance",
+    "unit": "mS",
+    "min": "8",
+    "max": "18",
+    "cond": "10 mA, 1 kHz",
+    "cond_en": "10 mA, 1 kHz"
+   },
+   {
+    "name": "Eingangskapazität",
+    "name_en": "Input capacitance",
+    "unit": "pF",
+    "max": "5",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   },
+   {
+    "name": "Rückwirkungskapazität",
+    "name_en": "Reverse transfer capacitance",
+    "unit": "pF",
+    "max": "2.5",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte, die Verlustleistung gilt auf einer Platine FR-4 oder FR-5. Bei negativen Werten zählt für min. und max. der Betrag. Quelle: onsemi MMBFJ309LT1/D, Rev. 9.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings, power dissipation applies on an FR-4 or FR-5 board. For negative values min. and max. refer to the magnitude. Source: onsemi MMBFJ309LT1/D, Rev. 9."
+ },
+ {
+  "id": "smd_2n7002",
+  "name": "2N7002 (N-Kanal-MOSFET, selbstsperrend, SOT-23)",
+  "name_en": "2N7002 (N-channel MOSFET, enhancement, SOT-23)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "SMD: Feldeffekttransistoren (FET)",
+  "group_en": "SMD: field-effect transistors (FET)",
+  "smd": true,
+  "info": "SMD-Gegenstück zu BS170 und 2N7000. Schalttransistor für kleine Lasten, UDS 60 V, ID 115 mA. Empfindlich gegen elektrostatische Entladung. Gehäuse SOT-23, 2,9 × 1,3 mm. Auf der Pad-Platine auf eine Kreuzung zweier Trennspalte setzen, leicht schräg, dann liegt jedes Beinchen auf einem eigenen Pad. Auf Lochraster trifft es drei Lötaugen. Auf Streifenraster lägen zwei Pins auf demselben Streifen, dort besser eine Klebeplatine nehmen. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "SMD counterpart of BS170 and 2N7000. Switching transistor for small loads, VDS 60 V, ID 115 mA. Sensitive to electrostatic discharge. Package SOT-23, 2.9 × 1.3 mm. On a pad board place it on a crossing of two isolation gaps, at a slight angle, so each lead has its own pad. On perfboard it meets three solder pads. On stripboard two pins would share a strip, better use a stick-on board there. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 1,
+    "y": 0,
+    "name": "G"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "D"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.028,
+      -0.057
+     ],
+     [
+      0.865,
+      -0.116
+     ],
+     [
+      0.777,
+      0.125
+     ],
+     [
+      0.94,
+      0.184
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.325,
+      -0.313
+     ],
+     [
+      0.162,
+      -0.372
+     ],
+     [
+      0.074,
+      -0.131
+     ],
+     [
+      0.237,
+      -0.072
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.925,
+      -0.869
+     ],
+     [
+      0.763,
+      -0.928
+     ],
+     [
+      0.675,
+      -0.688
+     ],
+     [
+      0.838,
+      -0.629
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.3,
+      -0.481
+     ],
+     [
+      0.227,
+      -0.872
+     ],
+     [
+      0.052,
+      -0.391
+     ],
+     [
+      1.125,
+      -0.001
+     ]
+    ],
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.62,
+    "text": "G",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.62,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.62,
+    "text": "D",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "G",
+    "func": "Gate",
+    "func_en": "Gate"
+   },
+   {
+    "pin": "2",
+    "name": "S",
+    "func": "Source",
+    "func_en": "Source"
+   },
+   {
+    "pin": "3",
+    "name": "D",
+    "func": "Drain",
+    "func_en": "Drain"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Drain-Source-Spannung",
+    "name_en": "Drain-source voltage",
+    "unit": "V",
+    "max": "60"
+   },
+   {
+    "name": "Gate-Source-Spannung",
+    "name_en": "Gate-source voltage",
+    "unit": "V",
+    "max": "20"
+   },
+   {
+    "name": "Drainstrom",
+    "name_en": "Drain current",
+    "unit": "mA",
+    "max": "115"
+   },
+   {
+    "name": "Drainstrom",
+    "name_en": "Drain current",
+    "unit": "mA",
+    "max": "800",
+    "cond": "Spitze",
+    "cond_en": "peak"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "225",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "556"
+   },
+   {
+    "name": "Schwellenspannung UGSth",
+    "name_en": "Threshold voltage VGSth",
+    "unit": "V",
+    "min": "1.0",
+    "max": "2.5",
+    "cond": "250 µA",
+    "cond_en": "250 µA"
+   },
+   {
+    "name": "Einschaltwiderstand RDSon",
+    "name_en": "On-resistance RDSon",
+    "unit": "Ω",
+    "max": "7.5",
+    "cond": "10 V, 500 mA",
+    "cond_en": "10 V, 500 mA"
+   },
+   {
+    "name": "Einschaltwiderstand RDSon",
+    "name_en": "On-resistance RDSon",
+    "unit": "Ω",
+    "max": "7.5",
+    "cond": "5 V, 50 mA",
+    "cond_en": "5 V, 50 mA"
+   },
+   {
+    "name": "Steilheit",
+    "name_en": "Transconductance",
+    "unit": "mS",
+    "min": "80",
+    "cond": "200 mA",
+    "cond_en": "200 mA"
+   },
+   {
+    "name": "Eingangskapazität",
+    "name_en": "Input capacitance",
+    "unit": "pF",
+    "max": "50",
+    "cond": "25 V",
+    "cond_en": "25 V"
+   },
+   {
+    "name": "Rückwirkungskapazität",
+    "name_en": "Reverse transfer capacitance",
+    "unit": "pF",
+    "max": "5",
+    "cond": "25 V",
+    "cond_en": "25 V"
+   },
+   {
+    "name": "Einschaltzeit",
+    "name_en": "Turn-on time",
+    "unit": "ns",
+    "max": "20"
+   },
+   {
+    "name": "Ausschaltzeit",
+    "name_en": "Turn-off time",
+    "unit": "ns",
+    "max": "40"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte, die Verlustleistung gilt auf einer Platine FR-4 oder FR-5. Quelle: onsemi 2N7002L/D, Rev. 11.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings, power dissipation applies on an FR-4 or FR-5 board. Source: onsemi 2N7002L/D, Rev. 11."
+ },
+ {
+  "id": "smd_sot23",
+  "name": "Transistor SOT-23 (allgemein)",
+  "name_en": "Transistor SOT-23 (generic)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "SMD: Gehäuse ohne Typ",
+  "group_en": "SMD: packages without type",
+  "smd": true,
+  "info": "Leeres Gehäuse für alle Transistoren und FETs ohne eigenen Eintrag. Die Pins heißen 1, 2, 3, die Belegung steht im Datenblatt deines Typs. Gehäuse SOT-23, 2,9 × 1,3 mm. Auf der Pad-Platine auf eine Kreuzung zweier Trennspalte setzen, leicht schräg, dann liegt jedes Beinchen auf einem eigenen Pad. Auf Lochraster trifft es drei Lötaugen. Auf Streifenraster lägen zwei Pins auf demselben Streifen, dort besser eine Klebeplatine nehmen. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "Plain package for all transistors and FETs without an entry of their own. The pins are called 1, 2, 3, see the datasheet of your type for the pinout. Package SOT-23, 2.9 × 1.3 mm. On a pad board place it on a crossing of two isolation gaps, at a slight angle, so each lead has its own pad. On perfboard it meets three solder pads. On stripboard two pins would share a strip, better use a stick-on board there. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 1,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "2"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "3"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.028,
+      -0.057
+     ],
+     [
+      0.865,
+      -0.116
+     ],
+     [
+      0.777,
+      0.125
+     ],
+     [
+      0.94,
+      0.184
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.325,
+      -0.313
+     ],
+     [
+      0.162,
+      -0.372
+     ],
+     [
+      0.074,
+      -0.131
+     ],
+     [
+      0.237,
+      -0.072
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.925,
+      -0.869
+     ],
+     [
+      0.763,
+      -0.928
+     ],
+     [
+      0.675,
+      -0.688
+     ],
+     [
+      0.838,
+      -0.629
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.3,
+      -0.481
+     ],
+     [
+      0.227,
+      -0.872
+     ],
+     [
+      0.052,
+      -0.391
+     ],
+     [
+      1.125,
+      -0.001
+     ]
+    ],
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.62,
+    "text": "1",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.62,
+    "text": "2",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.62,
+    "text": "3",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "generic": true
+ }
+]

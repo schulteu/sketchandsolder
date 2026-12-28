@@ -1,0 +1,1987 @@
+[
+ {
+  "id": "encoder_ec12e_shaft",
+  "name": "EC12E, Achse 6 mm",
+  "name_en": "EC12E, 6 mm shaft",
+  "prefix": "ENC",
+  "category": "Rotary encoders",
+  "value": "EC12E",
+  "info": "Inkrementaler Drehgeber Alps EC12E, 12 oder 24 Impulse, ohne Taster. Achse Ø 6 mm mit Abflachung, 15 bis 25 mm lang, ohne Gewinde. Draufsicht, Anschlüsse unten: A, C, B von links nach rechts, Abstand 2,5 mm = 1 Loch. Die beiden Haltelaschen (H1, H2) sitzen 0,5 mm weiter außen als das nächste Loch und sind 2 mm breit: Loch nach außen aufbohren oder auffeilen (Alps: 2 × 2,1 mm), oder die Laschen abschneiden. Die Bestellnummer lässt sich in den Eigenschaften auswählen.",
+  "info_en": "Incremental rotary encoder Alps EC12E, 12 or 24 pulses, without push switch. Shaft Ø 6 mm with flat, 15 to 25 mm long, no thread. Top view, terminals at the bottom: A, C, B from left to right, pitch 2.5 mm = 1 hole. The two mounting lugs (H1, H2) sit 0.5 mm further out than the nearest hole and are 2 mm wide: enlarge the hole outwards (Alps: 2 × 2.1 mm) or cut the lugs off. The order number can be selected in the properties.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": -1,
+    "y": -3,
+    "name": "H1"
+   },
+   {
+    "x": 3,
+    "y": -3,
+    "name": "H2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.598,
+    "y": -3.346,
+    "w": 0.787,
+    "h": 0.787,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "rect",
+    "x": 2.811,
+    "y": -3.346,
+    "w": 0.787,
+    "h": 0.787,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "rect",
+    "x": -0.142,
+    "y": -0.591,
+    "w": 0.315,
+    "h": 0.591,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.843,
+    "y": -0.591,
+    "w": 0.315,
+    "h": 0.591,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.827,
+    "y": -0.591,
+    "w": 0.315,
+    "h": 0.591,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -1.441,
+    "y": -5.551,
+    "w": 4.882,
+    "h": 5.197,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "rect",
+    "x": -1.283,
+    "y": -5.394,
+    "w": 4.567,
+    "h": 4.882,
+    "fill": "#c3c8ce"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.614,
+    "cy": -4.961,
+    "r": 0.256,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.614,
+    "cy": -0.945,
+    "r": 0.256,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "circ",
+    "cx": 2.614,
+    "cy": -4.961,
+    "r": 0.256,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "circ",
+    "cx": 2.614,
+    "cy": -0.945,
+    "r": 0.256,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": -2.953,
+    "r": 1.339,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": -2.953,
+    "r": 1.181,
+    "fill": "#7d848c"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      2.023,
+      -3.543
+     ],
+     [
+      2.11,
+      -3.357
+     ],
+     [
+      2.163,
+      -3.158
+     ],
+     [
+      2.181,
+      -2.953
+     ],
+     [
+      2.163,
+      -2.748
+     ],
+     [
+      2.11,
+      -2.549
+     ],
+     [
+      2.023,
+      -2.362
+     ],
+     [
+      1.905,
+      -2.194
+     ],
+     [
+      1.759,
+      -2.048
+     ],
+     [
+      1.591,
+      -1.93
+     ],
+     [
+      1.404,
+      -1.843
+     ],
+     [
+      1.205,
+      -1.79
+     ],
+     [
+      1.0,
+      -1.772
+     ],
+     [
+      0.795,
+      -1.79
+     ],
+     [
+      0.596,
+      -1.843
+     ],
+     [
+      0.409,
+      -1.93
+     ],
+     [
+      0.241,
+      -2.048
+     ],
+     [
+      0.095,
+      -2.194
+     ],
+     [
+      -0.023,
+      -2.362
+     ],
+     [
+      -0.11,
+      -2.549
+     ],
+     [
+      -0.163,
+      -2.748
+     ],
+     [
+      -0.181,
+      -2.953
+     ],
+     [
+      -0.163,
+      -3.158
+     ],
+     [
+      -0.11,
+      -3.357
+     ],
+     [
+      -0.023,
+      -3.543
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.95,
+    "text": "A",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -0.95,
+    "text": "C",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.95,
+    "text": "B",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Ausgang A",
+    "func_en": "Output A",
+    "note": "Pull-up nötig",
+    "note_en": "pull-up required"
+   },
+   {
+    "name": "C",
+    "func": "Gemeinsamer Anschluss",
+    "func_en": "Common",
+    "note": "an Masse",
+    "note_en": "to ground"
+   },
+   {
+    "name": "B",
+    "func": "Ausgang B",
+    "func_en": "Output B",
+    "note": "Pull-up nötig",
+    "note_en": "pull-up required"
+   },
+   {
+    "name": "H1",
+    "func": "Haltelasche",
+    "func_en": "Mounting lug"
+   },
+   {
+    "name": "H2",
+    "func": "Haltelasche",
+    "func_en": "Mounting lug"
+   }
+  ],
+  "pinout_note": "Rechtsdrehung: A schaltet vor B, bei Linksdrehung umgekehrt. Pull-ups von A und B nach 5 V (Messschaltung Alps: 10 kΩ). Die Kontakte prellen, bitte in Software oder mit RC-Glied entprellen. Die Haltelaschen haben keine elektrische Funktion, sind aber aus Metall.",
+  "pinout_note_en": "Clockwise: A switches before B, counter-clockwise the other way round. Pull-ups from A and B to 5 V (Alps test circuit: 10 kΩ). The contacts bounce, debounce in software or with an RC network. The mounting lugs have no electrical function but are made of metal.",
+  "specs": [
+   {
+    "name": "Impulse je Umdrehung",
+    "name_en": "Pulses per revolution",
+    "typ": "12 / 24",
+    "cond": "je nach Bestellnummer",
+    "cond_en": "depending on order number"
+   },
+   {
+    "name": "Rastmoment",
+    "name_en": "Detent torque",
+    "unit": "mN·m",
+    "min": "3",
+    "max": "20",
+    "cond": "Standard",
+    "cond_en": "standard"
+   },
+   {
+    "name": "Rastmoment",
+    "name_en": "Detent torque",
+    "unit": "mN·m",
+    "typ": "3 ±2",
+    "cond": "leichtgängig",
+    "cond_en": "lightest jog"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Rotational torque",
+    "unit": "mN·m",
+    "typ": "25 ±15",
+    "cond": "ohne Rastung",
+    "cond_en": "without detent"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Rotational torque",
+    "unit": "mN·m",
+    "max": "10",
+    "cond": "ohne Rastung, leichtgängig",
+    "cond_en": "without detent, lightest jog"
+   },
+   {
+    "name": "Strom je Kontakt",
+    "name_en": "Contact current",
+    "unit": "mA",
+    "max": "5",
+    "cond": "ohmsche Last",
+    "cond_en": "resistive load"
+   },
+   {
+    "name": "Nennwert",
+    "name_en": "Rating",
+    "unit": "mA",
+    "typ": "0.5",
+    "cond": "5 V DC",
+    "cond_en": "5 V DC"
+   },
+   {
+    "name": "Prellen beim Drehen (chattering)",
+    "name_en": "Chattering",
+    "unit": "ms",
+    "max": "3",
+    "cond": "R = 10 kΩ",
+    "cond_en": "R = 10 kΩ"
+   },
+   {
+    "name": "Prellen (bounce)",
+    "name_en": "Bounce",
+    "unit": "ms",
+    "max": "2",
+    "cond": "R = 10 kΩ",
+    "cond_en": "R = 10 kΩ"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10",
+    "cond": "50 V DC",
+    "cond_en": "50 V DC"
+   },
+   {
+    "name": "Lebensdauer",
+    "name_en": "Rotational life",
+    "typ": "30000",
+    "cond": "Umdrehungszyklen, mit Rastung",
+    "cond_en": "cycles, with detent"
+   },
+   {
+    "name": "Lebensdauer",
+    "name_en": "Rotational life",
+    "typ": "15000",
+    "cond": "Umdrehungszyklen, ohne Rastung",
+    "cond_en": "cycles, without detent"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-10",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Quelle: Alps, EC12 Series, Seite 196–199.",
+  "specs_note_en": "Source: Alps, EC12 Series, pages 196–199.",
+  "orders": [
+   {
+    "no": "EC12E1220407",
+    "info": "15 mm, 12 Rasten, 12 Impulse",
+    "info_en": "15 mm, 12 detents, 12 pulses"
+   },
+   {
+    "no": "EC12E1220406",
+    "info": "20 mm, 12 Rasten, 12 Impulse",
+    "info_en": "20 mm, 12 detents, 12 pulses"
+   },
+   {
+    "no": "EC12E1220405",
+    "info": "25 mm, 12 Rasten, 12 Impulse",
+    "info_en": "25 mm, 12 detents, 12 pulses"
+   },
+   {
+    "no": "EC12E1240405",
+    "info": "20 mm, 12 Rasten, 12 Impulse, leichtgängig",
+    "info_en": "20 mm, 12 detents, 12 pulses, light"
+   },
+   {
+    "no": "EC12E1240406",
+    "info": "25 mm, 12 Rasten, 12 Impulse, leichtgängig",
+    "info_en": "25 mm, 12 detents, 12 pulses, light"
+   },
+   {
+    "no": "EC12E24204A2",
+    "info": "15 mm, 24 Rasten, 24 Impulse",
+    "info_en": "15 mm, 24 detents, 24 pulses"
+   },
+   {
+    "no": "EC12E24204A7",
+    "info": "17,5 mm, 24 Rasten, 24 Impulse",
+    "info_en": "17.5 mm, 24 detents, 24 pulses"
+   },
+   {
+    "no": "EC12E24204A8",
+    "info": "20 mm, 24 Rasten, 24 Impulse",
+    "info_en": "20 mm, 24 detents, 24 pulses"
+   },
+   {
+    "no": "EC12E24204A9",
+    "info": "25 mm, 24 Rasten, 24 Impulse",
+    "info_en": "25 mm, 24 detents, 24 pulses"
+   },
+   {
+    "no": "EC12E24404A8",
+    "info": "20 mm, 24 Rasten, 24 Impulse, leichtgängig",
+    "info_en": "20 mm, 24 detents, 24 pulses, light"
+   },
+   {
+    "no": "EC12E24404A6",
+    "info": "25 mm, 24 Rasten, 24 Impulse, leichtgängig",
+    "info_en": "25 mm, 24 detents, 24 pulses, light"
+   },
+   {
+    "no": "EC12E24104A6",
+    "info": "20 mm, ohne Rastung, 24 Impulse, leichtgängig",
+    "info_en": "20 mm, without detent, 24 pulses, light"
+   },
+   {
+    "no": "EC12E2430404",
+    "info": "20 mm, ohne Rastung, 24 Impulse",
+    "info_en": "20 mm, without detent, 24 pulses"
+   },
+   {
+    "no": "EC12E2430401",
+    "info": "25 mm, ohne Rastung, 24 Impulse",
+    "info_en": "25 mm, without detent, 24 pulses"
+   }
+  ]
+ },
+ {
+  "id": "encoder_ec12e_bushing",
+  "name": "EC12E, Achse 6 mm, Gewinde M9",
+  "name_en": "EC12E, 6 mm shaft, M9 thread",
+  "prefix": "ENC",
+  "category": "Rotary encoders",
+  "value": "EC12E",
+  "info": "Inkrementaler Drehgeber Alps EC12E, 12 oder 24 Impulse, ohne Taster. Achse Ø 6 mm mit Abflachung, 20 bis 30 mm lang, Gewindebuchse M9 × 0,75 für die Frontplatte (Mutter und Scheibe extra). Draufsicht, Anschlüsse unten: A, C, B von links nach rechts, Abstand 2,5 mm = 1 Loch. Die beiden Haltelaschen (H1, H2) sitzen 0,5 mm weiter außen als das nächste Loch und sind 2 mm breit: Loch nach außen aufbohren oder auffeilen (Alps: 2 × 2,1 mm), oder die Laschen abschneiden. Die Bestellnummer lässt sich in den Eigenschaften auswählen.",
+  "info_en": "Incremental rotary encoder Alps EC12E, 12 or 24 pulses, without push switch. Shaft Ø 6 mm with flat, 20 to 30 mm long, threaded bushing M9 × 0.75 for the front panel (nut and washer not included). Top view, terminals at the bottom: A, C, B from left to right, pitch 2.5 mm = 1 hole. The two mounting lugs (H1, H2) sit 0.5 mm further out than the nearest hole and are 2 mm wide: enlarge the hole outwards (Alps: 2 × 2.1 mm) or cut the lugs off. The order number can be selected in the properties.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": -1,
+    "y": -3,
+    "name": "H1"
+   },
+   {
+    "x": 3,
+    "y": -3,
+    "name": "H2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.598,
+    "y": -3.346,
+    "w": 0.787,
+    "h": 0.787,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "rect",
+    "x": 2.811,
+    "y": -3.346,
+    "w": 0.787,
+    "h": 0.787,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "rect",
+    "x": -0.142,
+    "y": -0.591,
+    "w": 0.315,
+    "h": 0.591,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.843,
+    "y": -0.591,
+    "w": 0.315,
+    "h": 0.591,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.827,
+    "y": -0.591,
+    "w": 0.315,
+    "h": 0.591,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -1.441,
+    "y": -5.551,
+    "w": 4.882,
+    "h": 5.197,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "rect",
+    "x": -1.283,
+    "y": -5.394,
+    "w": 4.567,
+    "h": 4.882,
+    "fill": "#c3c8ce"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.614,
+    "cy": -4.961,
+    "r": 0.256,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.614,
+    "cy": -0.945,
+    "r": 0.256,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "circ",
+    "cx": 2.614,
+    "cy": -4.961,
+    "r": 0.256,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "circ",
+    "cx": 2.614,
+    "cy": -0.945,
+    "r": 0.256,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": -2.953,
+    "r": 1.772,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": -2.953,
+    "r": 1.614,
+    "fill": "#9aa1a9"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": -2.953,
+    "r": 1.181,
+    "fill": "#7d848c"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      2.023,
+      -3.543
+     ],
+     [
+      2.11,
+      -3.357
+     ],
+     [
+      2.163,
+      -3.158
+     ],
+     [
+      2.181,
+      -2.953
+     ],
+     [
+      2.163,
+      -2.748
+     ],
+     [
+      2.11,
+      -2.549
+     ],
+     [
+      2.023,
+      -2.362
+     ],
+     [
+      1.905,
+      -2.194
+     ],
+     [
+      1.759,
+      -2.048
+     ],
+     [
+      1.591,
+      -1.93
+     ],
+     [
+      1.404,
+      -1.843
+     ],
+     [
+      1.205,
+      -1.79
+     ],
+     [
+      1.0,
+      -1.772
+     ],
+     [
+      0.795,
+      -1.79
+     ],
+     [
+      0.596,
+      -1.843
+     ],
+     [
+      0.409,
+      -1.93
+     ],
+     [
+      0.241,
+      -2.048
+     ],
+     [
+      0.095,
+      -2.194
+     ],
+     [
+      -0.023,
+      -2.362
+     ],
+     [
+      -0.11,
+      -2.549
+     ],
+     [
+      -0.163,
+      -2.748
+     ],
+     [
+      -0.181,
+      -2.953
+     ],
+     [
+      -0.163,
+      -3.158
+     ],
+     [
+      -0.11,
+      -3.357
+     ],
+     [
+      -0.023,
+      -3.543
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.95,
+    "text": "A",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -0.95,
+    "text": "C",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.95,
+    "text": "B",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Ausgang A",
+    "func_en": "Output A",
+    "note": "Pull-up nötig",
+    "note_en": "pull-up required"
+   },
+   {
+    "name": "C",
+    "func": "Gemeinsamer Anschluss",
+    "func_en": "Common",
+    "note": "an Masse",
+    "note_en": "to ground"
+   },
+   {
+    "name": "B",
+    "func": "Ausgang B",
+    "func_en": "Output B",
+    "note": "Pull-up nötig",
+    "note_en": "pull-up required"
+   },
+   {
+    "name": "H1",
+    "func": "Haltelasche",
+    "func_en": "Mounting lug"
+   },
+   {
+    "name": "H2",
+    "func": "Haltelasche",
+    "func_en": "Mounting lug"
+   }
+  ],
+  "pinout_note": "Rechtsdrehung: A schaltet vor B, bei Linksdrehung umgekehrt. Pull-ups von A und B nach 5 V (Messschaltung Alps: 10 kΩ). Die Kontakte prellen, bitte in Software oder mit RC-Glied entprellen. Die Haltelaschen haben keine elektrische Funktion, sind aber aus Metall.",
+  "pinout_note_en": "Clockwise: A switches before B, counter-clockwise the other way round. Pull-ups from A and B to 5 V (Alps test circuit: 10 kΩ). The contacts bounce, debounce in software or with an RC network. The mounting lugs have no electrical function but are made of metal.",
+  "specs": [
+   {
+    "name": "Impulse je Umdrehung",
+    "name_en": "Pulses per revolution",
+    "typ": "12 / 24",
+    "cond": "je nach Bestellnummer",
+    "cond_en": "depending on order number"
+   },
+   {
+    "name": "Rastmoment",
+    "name_en": "Detent torque",
+    "unit": "mN·m",
+    "min": "3",
+    "max": "20",
+    "cond": "Standard",
+    "cond_en": "standard"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Rotational torque",
+    "unit": "mN·m",
+    "typ": "25 ±15",
+    "cond": "ohne Rastung",
+    "cond_en": "without detent"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Rotational torque",
+    "unit": "mN·m",
+    "typ": "40 ±15",
+    "cond": "ohne Rastung, schwergängig",
+    "cond_en": "without detent, heavy"
+   },
+   {
+    "name": "Strom je Kontakt",
+    "name_en": "Contact current",
+    "unit": "mA",
+    "max": "5",
+    "cond": "ohmsche Last",
+    "cond_en": "resistive load"
+   },
+   {
+    "name": "Nennwert",
+    "name_en": "Rating",
+    "unit": "mA",
+    "typ": "0.5",
+    "cond": "5 V DC",
+    "cond_en": "5 V DC"
+   },
+   {
+    "name": "Prellen beim Drehen (chattering)",
+    "name_en": "Chattering",
+    "unit": "ms",
+    "max": "3",
+    "cond": "R = 10 kΩ",
+    "cond_en": "R = 10 kΩ"
+   },
+   {
+    "name": "Prellen (bounce)",
+    "name_en": "Bounce",
+    "unit": "ms",
+    "max": "2",
+    "cond": "R = 10 kΩ",
+    "cond_en": "R = 10 kΩ"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10",
+    "cond": "50 V DC",
+    "cond_en": "50 V DC"
+   },
+   {
+    "name": "Lebensdauer",
+    "name_en": "Rotational life",
+    "typ": "30000",
+    "cond": "Umdrehungszyklen, mit Rastung",
+    "cond_en": "cycles, with detent"
+   },
+   {
+    "name": "Lebensdauer",
+    "name_en": "Rotational life",
+    "typ": "15000",
+    "cond": "Umdrehungszyklen, ohne Rastung",
+    "cond_en": "cycles, without detent"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-10",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Quelle: Alps, EC12 Series, Seite 196–199.",
+  "specs_note_en": "Source: Alps, EC12 Series, pages 196–199.",
+  "orders": [
+   {
+    "no": "EC12E1220813",
+    "info": "25 mm, 12 Rasten, 12 Impulse",
+    "info_en": "25 mm, 12 detents, 12 pulses"
+   },
+   {
+    "no": "EC12E2420802",
+    "info": "20 mm, 24 Rasten, 24 Impulse",
+    "info_en": "20 mm, 24 detents, 24 pulses"
+   },
+   {
+    "no": "EC12E2420801",
+    "info": "25 mm, 24 Rasten, 24 Impulse",
+    "info_en": "25 mm, 24 detents, 24 pulses"
+   },
+   {
+    "no": "EC12E2420803",
+    "info": "30 mm, 24 Rasten, 24 Impulse",
+    "info_en": "30 mm, 24 detents, 24 pulses"
+   },
+   {
+    "no": "EC12E2430804",
+    "info": "20 mm, ohne Rastung, 24 Impulse",
+    "info_en": "20 mm, without detent, 24 pulses"
+   },
+   {
+    "no": "EC12E2430803",
+    "info": "25 mm, ohne Rastung, 24 Impulse",
+    "info_en": "25 mm, without detent, 24 pulses"
+   },
+   {
+    "no": "EC12E2460802",
+    "info": "30 mm, ohne Rastung, 24 Impulse, schwergängig",
+    "info_en": "30 mm, without detent, 24 pulses, heavy"
+   }
+  ]
+ },
+ {
+  "id": "encoder_ec12e_hollow",
+  "name": "EC12E, Hohlwelle",
+  "name_en": "EC12E, hollow shaft",
+  "prefix": "ENC",
+  "category": "Rotary encoders",
+  "value": "EC12E",
+  "info": "Inkrementaler Drehgeber Alps EC12E, 12 oder 24 Impulse, ohne Taster. Kurze Hohlwelle Ø 6 mm mit Loch Ø 3,1 mm, 8,5 mm hoch. Draufsicht, Anschlüsse unten: A, C, B von links nach rechts, Abstand 2,5 mm = 1 Loch. Die beiden Haltelaschen (H1, H2) sitzen 0,5 mm weiter außen als das nächste Loch und sind 2 mm breit: Loch nach außen aufbohren oder auffeilen (Alps: 2 × 2,1 mm), oder die Laschen abschneiden. Die Bestellnummer lässt sich in den Eigenschaften auswählen.",
+  "info_en": "Incremental rotary encoder Alps EC12E, 12 or 24 pulses, without push switch. Short hollow shaft Ø 6 mm with Ø 3.1 mm hole, 8.5 mm high. Top view, terminals at the bottom: A, C, B from left to right, pitch 2.5 mm = 1 hole. The two mounting lugs (H1, H2) sit 0.5 mm further out than the nearest hole and are 2 mm wide: enlarge the hole outwards (Alps: 2 × 2.1 mm) or cut the lugs off. The order number can be selected in the properties.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": -1,
+    "y": -3,
+    "name": "H1"
+   },
+   {
+    "x": 3,
+    "y": -3,
+    "name": "H2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.598,
+    "y": -3.346,
+    "w": 0.787,
+    "h": 0.787,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "rect",
+    "x": 2.811,
+    "y": -3.346,
+    "w": 0.787,
+    "h": 0.787,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "rect",
+    "x": -0.142,
+    "y": -0.591,
+    "w": 0.315,
+    "h": 0.591,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.843,
+    "y": -0.591,
+    "w": 0.315,
+    "h": 0.591,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.827,
+    "y": -0.591,
+    "w": 0.315,
+    "h": 0.591,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -1.441,
+    "y": -5.551,
+    "w": 4.882,
+    "h": 5.197,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "rect",
+    "x": -1.283,
+    "y": -5.394,
+    "w": 4.567,
+    "h": 4.882,
+    "fill": "#c3c8ce"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.614,
+    "cy": -4.961,
+    "r": 0.256,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.614,
+    "cy": -0.945,
+    "r": 0.256,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "circ",
+    "cx": 2.614,
+    "cy": -4.961,
+    "r": 0.256,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "circ",
+    "cx": 2.614,
+    "cy": -0.945,
+    "r": 0.256,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": -2.953,
+    "r": 1.299,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": -2.953,
+    "r": 1.181,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.571,
+      -3.169
+     ],
+     [
+      1.598,
+      -3.075
+     ],
+     [
+      1.61,
+      -2.977
+     ],
+     [
+      1.606,
+      -2.879
+     ],
+     [
+      1.586,
+      -2.783
+     ],
+     [
+      1.551,
+      -2.691
+     ],
+     [
+      1.502,
+      -2.606
+     ],
+     [
+      1.44,
+      -2.53
+     ],
+     [
+      1.367,
+      -2.465
+     ],
+     [
+      1.284,
+      -2.412
+     ],
+     [
+      1.193,
+      -2.374
+     ],
+     [
+      1.098,
+      -2.35
+     ],
+     [
+      1.0,
+      -2.343
+     ],
+     [
+      0.902,
+      -2.35
+     ],
+     [
+      0.807,
+      -2.374
+     ],
+     [
+      0.716,
+      -2.412
+     ],
+     [
+      0.633,
+      -2.465
+     ],
+     [
+      0.56,
+      -2.53
+     ],
+     [
+      0.498,
+      -2.606
+     ],
+     [
+      0.449,
+      -2.691
+     ],
+     [
+      0.414,
+      -2.783
+     ],
+     [
+      0.394,
+      -2.879
+     ],
+     [
+      0.39,
+      -2.977
+     ],
+     [
+      0.402,
+      -3.075
+     ],
+     [
+      0.429,
+      -3.169
+     ]
+    ],
+    "fill": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.95,
+    "text": "A",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -0.95,
+    "text": "C",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.95,
+    "text": "B",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Ausgang A",
+    "func_en": "Output A",
+    "note": "Pull-up nötig",
+    "note_en": "pull-up required"
+   },
+   {
+    "name": "C",
+    "func": "Gemeinsamer Anschluss",
+    "func_en": "Common",
+    "note": "an Masse",
+    "note_en": "to ground"
+   },
+   {
+    "name": "B",
+    "func": "Ausgang B",
+    "func_en": "Output B",
+    "note": "Pull-up nötig",
+    "note_en": "pull-up required"
+   },
+   {
+    "name": "H1",
+    "func": "Haltelasche",
+    "func_en": "Mounting lug"
+   },
+   {
+    "name": "H2",
+    "func": "Haltelasche",
+    "func_en": "Mounting lug"
+   }
+  ],
+  "pinout_note": "Rechtsdrehung: A schaltet vor B, bei Linksdrehung umgekehrt. Pull-ups von A und B nach 5 V (Messschaltung Alps: 10 kΩ). Die Kontakte prellen, bitte in Software oder mit RC-Glied entprellen. Die Haltelaschen haben keine elektrische Funktion, sind aber aus Metall.",
+  "pinout_note_en": "Clockwise: A switches before B, counter-clockwise the other way round. Pull-ups from A and B to 5 V (Alps test circuit: 10 kΩ). The contacts bounce, debounce in software or with an RC network. The mounting lugs have no electrical function but are made of metal.",
+  "specs": [
+   {
+    "name": "Impulse je Umdrehung",
+    "name_en": "Pulses per revolution",
+    "typ": "12 / 24",
+    "cond": "je nach Bestellnummer",
+    "cond_en": "depending on order number"
+   },
+   {
+    "name": "Rastmoment",
+    "name_en": "Detent torque",
+    "unit": "mN·m",
+    "min": "3",
+    "max": "20",
+    "cond": "Standard",
+    "cond_en": "standard"
+   },
+   {
+    "name": "Rastmoment",
+    "name_en": "Detent torque",
+    "unit": "mN·m",
+    "typ": "3 ±2",
+    "cond": "leichtgängig",
+    "cond_en": "lightest jog"
+   },
+   {
+    "name": "Strom je Kontakt",
+    "name_en": "Contact current",
+    "unit": "mA",
+    "max": "5",
+    "cond": "ohmsche Last",
+    "cond_en": "resistive load"
+   },
+   {
+    "name": "Nennwert",
+    "name_en": "Rating",
+    "unit": "mA",
+    "typ": "0.5",
+    "cond": "5 V DC",
+    "cond_en": "5 V DC"
+   },
+   {
+    "name": "Prellen beim Drehen (chattering)",
+    "name_en": "Chattering",
+    "unit": "ms",
+    "max": "3",
+    "cond": "R = 10 kΩ",
+    "cond_en": "R = 10 kΩ"
+   },
+   {
+    "name": "Prellen (bounce)",
+    "name_en": "Bounce",
+    "unit": "ms",
+    "max": "2",
+    "cond": "R = 10 kΩ",
+    "cond_en": "R = 10 kΩ"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10",
+    "cond": "50 V DC",
+    "cond_en": "50 V DC"
+   },
+   {
+    "name": "Lebensdauer",
+    "name_en": "Rotational life",
+    "typ": "30000",
+    "cond": "Umdrehungszyklen, mit Rastung",
+    "cond_en": "cycles, with detent"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-10",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Quelle: Alps, EC12 Series, Seite 196–199.",
+  "specs_note_en": "Source: Alps, EC12 Series, pages 196–199.",
+  "orders": [
+   {
+    "no": "EC12E1220301",
+    "info": "8,5 mm, 12 Rasten, 12 Impulse",
+    "info_en": "8.5 mm, 12 detents, 12 pulses"
+   },
+   {
+    "no": "EC12E1240301",
+    "info": "8,5 mm, 12 Rasten, 12 Impulse, leichtgängig",
+    "info_en": "8.5 mm, 12 detents, 12 pulses, light"
+   },
+   {
+    "no": "EC12E2420301",
+    "info": "8,5 mm, 24 Rasten, 24 Impulse",
+    "info_en": "8.5 mm, 24 detents, 24 pulses"
+   },
+   {
+    "no": "EC12E2440301",
+    "info": "8,5 mm, 24 Rasten, 24 Impulse, leichtgängig",
+    "info_en": "8.5 mm, 24 detents, 24 pulses, light"
+   }
+  ]
+ },
+ {
+  "id": "encoder_ec12d",
+  "name": "EC12D, mit Drucktaster",
+  "name_en": "EC12D, with push switch",
+  "prefix": "ENC",
+  "category": "Rotary encoders",
+  "value": "EC12D",
+  "info": "Inkrementaler Drehgeber Alps EC12D mit Drucktaster auf der Achse, 15 Impulse und 30 Rasten, Achse Ø 6 mm, 17,5 mm lang. Draufsicht, Aufdruck ALPS und Anschluss E oben. Die Anschlüsse passen nicht genau ins 2,54-mm-Raster: Die gelben Ringe zeigen die Sollposition, die Beinchen 0,5 bis 0,9 mm biegen (D am meisten). Die Haltelaschen sitzen zwischen zwei Löchern: H1/H2 und H3/H4 zu je einem Schlitz auffeilen, etwas nach außen (Alps: 2 × 2,1 mm), oder die Laschen abschneiden. Die Bestellnummer lässt sich in den Eigenschaften auswählen.",
+  "info_en": "Incremental rotary encoder Alps EC12D with push switch on the shaft, 15 pulses and 30 detents, shaft Ø 6 mm, 17.5 mm long. Top view, ALPS marking and terminal E at the top. The terminals do not match the 2.54 mm grid exactly: the yellow rings show the true position, bend the leads by 0.5 to 0.9 mm (D the most). The mounting lugs sit between two holes: file H1/H2 and H3/H4 into one slot each, slightly outwards (Alps: 2 × 2.1 mm), or cut the lugs off. The order number can be selected in the properties.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "name": "C"
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "name": "D"
+   },
+   {
+    "x": 2,
+    "y": -1,
+    "name": "E"
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "name": "H1"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "H2"
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "name": "H3"
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "name": "H4"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.776,
+    "y": 1.106,
+    "w": 1.102,
+    "h": 0.787,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "rect",
+    "x": 3.673,
+    "y": 1.106,
+    "w": 1.102,
+    "h": 0.787,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.075,
+      0.193
+     ],
+     [
+      0.429,
+      0.193
+     ],
+     [
+      -0.008,
+      -0.134
+     ],
+     [
+      -0.362,
+      -0.134
+     ]
+    ],
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      3.571,
+      0.193
+     ],
+     [
+      3.925,
+      0.193
+     ],
+     [
+      4.362,
+      -0.134
+     ],
+     [
+      4.008,
+      -0.134
+     ]
+    ],
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.075,
+      2.807
+     ],
+     [
+      0.429,
+      2.807
+     ],
+     [
+      -0.008,
+      3.134
+     ],
+     [
+      -0.362,
+      3.134
+     ]
+    ],
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      3.697,
+      2.587
+     ],
+     [
+      4.051,
+      2.587
+     ],
+     [
+      4.52,
+      2.858
+     ],
+     [
+      4.165,
+      2.858
+     ]
+    ],
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.823,
+      -0.657
+     ],
+     [
+      2.177,
+      -0.657
+     ],
+     [
+      2.177,
+      -1.197
+     ],
+     [
+      1.823,
+      -1.197
+     ]
+    ],
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.461,
+      0.555
+     ],
+     [
+      0.819,
+      -0.803
+     ],
+     [
+      3.181,
+      -0.803
+     ],
+     [
+      4.461,
+      0.555
+     ],
+     [
+      4.461,
+      2.445
+     ],
+     [
+      3.181,
+      3.803
+     ],
+     [
+      0.819,
+      3.803
+     ],
+     [
+      -0.461,
+      2.445
+     ]
+    ],
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.303,
+      0.555
+     ],
+     [
+      0.819,
+      -0.646
+     ],
+     [
+      3.181,
+      -0.646
+     ],
+     [
+      4.303,
+      0.555
+     ],
+     [
+      4.303,
+      2.445
+     ],
+     [
+      3.181,
+      3.646
+     ],
+     [
+      0.819,
+      3.646
+     ],
+     [
+      -0.303,
+      2.445
+     ]
+    ],
+    "fill": "#c3c8ce"
+   },
+   {
+    "shape": "circ",
+    "cx": 2.0,
+    "cy": 1.5,
+    "r": 1.339,
+    "fill": "#6f7780"
+   },
+   {
+    "shape": "circ",
+    "cx": 2.0,
+    "cy": 1.5,
+    "r": 1.181,
+    "fill": "#7d848c"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      3.023,
+      0.909
+     ],
+     [
+      3.11,
+      1.096
+     ],
+     [
+      3.163,
+      1.295
+     ],
+     [
+      3.181,
+      1.5
+     ],
+     [
+      3.163,
+      1.705
+     ],
+     [
+      3.11,
+      1.904
+     ],
+     [
+      3.023,
+      2.091
+     ],
+     [
+      2.905,
+      2.259
+     ],
+     [
+      2.759,
+      2.405
+     ],
+     [
+      2.591,
+      2.523
+     ],
+     [
+      2.404,
+      2.61
+     ],
+     [
+      2.205,
+      2.663
+     ],
+     [
+      2.0,
+      2.681
+     ],
+     [
+      1.795,
+      2.663
+     ],
+     [
+      1.596,
+      2.61
+     ],
+     [
+      1.409,
+      2.523
+     ],
+     [
+      1.241,
+      2.405
+     ],
+     [
+      1.095,
+      2.259
+     ],
+     [
+      0.977,
+      2.091
+     ],
+     [
+      0.89,
+      1.904
+     ],
+     [
+      0.837,
+      1.705
+     ],
+     [
+      0.819,
+      1.5
+     ],
+     [
+      0.837,
+      1.295
+     ],
+     [
+      0.89,
+      1.096
+     ],
+     [
+      0.977,
+      0.909
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": -0.185,
+    "cy": -0.134,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 4.185,
+    "cy": -0.134,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -0.185,
+    "cy": 3.134,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 4.343,
+    "cy": 2.858,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 2.0,
+    "cy": -1.197,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 0.75,
+    "y": 0.25,
+    "text": "A",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.25,
+    "y": 0.25,
+    "text": "B",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0.75,
+    "y": 2.75,
+    "text": "C",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.25,
+    "y": 2.75,
+    "text": "D",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.35,
+    "text": "E",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Ausgang A",
+    "func_en": "Output A",
+    "note": "Pull-up nötig",
+    "note_en": "pull-up required"
+   },
+   {
+    "name": "B",
+    "func": "Ausgang B",
+    "func_en": "Output B",
+    "note": "Pull-up nötig",
+    "note_en": "pull-up required"
+   },
+   {
+    "name": "C",
+    "func": "Gemeinsamer Anschluss",
+    "func_en": "Common",
+    "note": "an Masse",
+    "note_en": "to ground"
+   },
+   {
+    "name": "D",
+    "func": "Drucktaster",
+    "func_en": "Push switch",
+    "note": "abgeleitet",
+    "note_en": "deduced"
+   },
+   {
+    "name": "E",
+    "func": "Drucktaster",
+    "func_en": "Push switch",
+    "note": "abgeleitet",
+    "note_en": "deduced"
+   },
+   {
+    "name": "H1",
+    "func": "Haltelasche",
+    "func_en": "Mounting lug"
+   },
+   {
+    "name": "H2",
+    "func": "Haltelasche",
+    "func_en": "Mounting lug"
+   },
+   {
+    "name": "H3",
+    "func": "Haltelasche",
+    "func_en": "Mounting lug"
+   },
+   {
+    "name": "H4",
+    "func": "Haltelasche",
+    "func_en": "Mounting lug"
+   }
+  ],
+  "pinout_note": "Zuordnung D/E = Taster ist abgeleitet: Das Datenblatt zeichnet A, B und C als Drehgeber und nennt D und E nicht ausdrücklich. Vor dem Löten kurz durchmessen. Rechtsdrehung: A schaltet vor B, bei Linksdrehung umgekehrt. Pull-ups von A und B nach 5 V (Messschaltung Alps: 5 kΩ). Die Kontakte prellen, bitte in Software oder mit RC-Glied entprellen. Die Haltelaschen haben keine elektrische Funktion, sind aber aus Metall.",
+  "pinout_note_en": "D/E = push switch is deduced: the datasheet draws A, B and C as the encoder and does not name D and E explicitly. Check with a multimeter before soldering. Clockwise: A switches before B, counter-clockwise the other way round. Pull-ups from A and B to 5 V (Alps test circuit: 5 kΩ). The contacts bounce, debounce in software or with an RC network. The mounting lugs have no electrical function but are made of metal.",
+  "specs": [
+   {
+    "name": "Impulse je Umdrehung",
+    "name_en": "Pulses per revolution",
+    "typ": "15"
+   },
+   {
+    "name": "Rasten je Umdrehung",
+    "name_en": "Detents per revolution",
+    "typ": "30"
+   },
+   {
+    "name": "Rastmoment",
+    "name_en": "Detent torque",
+    "unit": "mN·m",
+    "typ": "5 ±3",
+    "cond": "EC12D1524403",
+    "cond_en": "EC12D1524403"
+   },
+   {
+    "name": "Rastmoment",
+    "name_en": "Detent torque",
+    "unit": "mN·m",
+    "typ": "10 ±5",
+    "cond": "EC12D1564402",
+    "cond_en": "EC12D1564402"
+   },
+   {
+    "name": "Taster: Betätigungskraft",
+    "name_en": "Switch: operating force",
+    "unit": "N",
+    "min": "2",
+    "typ": "3",
+    "max": "4.5"
+   },
+   {
+    "name": "Taster: Hub",
+    "name_en": "Switch: travel",
+    "unit": "mm",
+    "typ": "0.5"
+   },
+   {
+    "name": "Taster: Kontaktwiderstand",
+    "name_en": "Switch: contact resistance",
+    "unit": "mΩ",
+    "max": "100"
+   },
+   {
+    "name": "Taster: Lebensdauer",
+    "name_en": "Switch: operating life",
+    "min": "30000",
+    "cond": "Betätigungen",
+    "cond_en": "operations"
+   },
+   {
+    "name": "Strom je Kontakt",
+    "name_en": "Contact current",
+    "unit": "mA",
+    "max": "10",
+    "cond": "ohmsche Last",
+    "cond_en": "resistive load"
+   },
+   {
+    "name": "Nennwert",
+    "name_en": "Rating",
+    "unit": "mA",
+    "typ": "1",
+    "cond": "5 V DC",
+    "cond_en": "5 V DC"
+   },
+   {
+    "name": "Prellen beim Drehen (chattering)",
+    "name_en": "Chattering",
+    "unit": "ms",
+    "max": "3",
+    "cond": "R = 5 kΩ",
+    "cond_en": "R = 5 kΩ"
+   },
+   {
+    "name": "Prellen (bounce)",
+    "name_en": "Bounce",
+    "unit": "ms",
+    "max": "2",
+    "cond": "R = 5 kΩ",
+    "cond_en": "R = 5 kΩ"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "100",
+    "cond": "250 V DC",
+    "cond_en": "250 V DC"
+   },
+   {
+    "name": "Lebensdauer",
+    "name_en": "Rotational life",
+    "typ": "30000",
+    "cond": "Umdrehungszyklen, mit Rastung",
+    "cond_en": "cycles, with detent"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "85"
+   }
+  ],
+  "specs_note": "Eine Raste ist ein halber Impuls, die Software muss also zwei Rasten je A/B-Periode zählen. Quelle: Alps, EC12 Series, Seite 196–199.",
+  "specs_note_en": "One detent is half a pulse, so the software has to count two detents per A/B period. Source: Alps, EC12 Series, pages 196–199.",
+  "orders": [
+   {
+    "no": "EC12D1524403",
+    "info": "17,5 mm, 30 Rasten, 15 Impulse, leichtgängig",
+    "info_en": "17.5 mm, 30 detents, 15 pulses, light"
+   },
+   {
+    "no": "EC12D1564402",
+    "info": "17,5 mm, 30 Rasten, 15 Impulse, straffer",
+    "info_en": "17.5 mm, 30 detents, 15 pulses, firmer"
+   }
+  ]
+ }
+]

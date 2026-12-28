@@ -1,0 +1,1268 @@
+[
+ {
+  "name": "LED 3 mm rot",
+  "name_en": "LED 3 mm red",
+  "prefix": "D",
+  "category": "Diodes",
+  "info": "Leuchtdiode 3 mm, rot, Draufsicht. Kragen Ø 3,8 mm mit Abflachung auf der Kathodenseite, Anschlüsse 2,54 mm. Pin 1 = Anode (langes Bein), Pin 2 = Kathode (Abflachung, kurzes Bein).",
+  "info_en": "Light-emitting diode 3 mm, red, top view. Flange Ø 3.8 mm with a flat on the cathode side, leads 2.54 mm. Pin 1 = anode (long lead), pin 2 = cathode (flat, short lead).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.113,
+      0.0
+     ],
+     [
+      1.113,
+      0.13
+     ],
+     [
+      1.113,
+      0.256
+     ],
+     [
+      1.113,
+      0.374
+     ],
+     [
+      1.073,
+      0.481
+     ],
+     [
+      0.981,
+      0.573
+     ],
+     [
+      0.874,
+      0.648
+     ],
+     [
+      0.756,
+      0.703
+     ],
+     [
+      0.63,
+      0.737
+     ],
+     [
+      0.5,
+      0.748
+     ],
+     [
+      0.37,
+      0.737
+     ],
+     [
+      0.244,
+      0.703
+     ],
+     [
+      0.126,
+      0.648
+     ],
+     [
+      0.019,
+      0.573
+     ],
+     [
+      -0.073,
+      0.481
+     ],
+     [
+      -0.148,
+      0.374
+     ],
+     [
+      -0.203,
+      0.256
+     ],
+     [
+      -0.237,
+      0.13
+     ],
+     [
+      -0.248,
+      0.0
+     ],
+     [
+      -0.237,
+      -0.13
+     ],
+     [
+      -0.203,
+      -0.256
+     ],
+     [
+      -0.148,
+      -0.374
+     ],
+     [
+      -0.073,
+      -0.481
+     ],
+     [
+      0.019,
+      -0.573
+     ],
+     [
+      0.126,
+      -0.648
+     ],
+     [
+      0.244,
+      -0.703
+     ],
+     [
+      0.37,
+      -0.737
+     ],
+     [
+      0.5,
+      -0.748
+     ],
+     [
+      0.63,
+      -0.737
+     ],
+     [
+      0.756,
+      -0.703
+     ],
+     [
+      0.874,
+      -0.648
+     ],
+     [
+      0.981,
+      -0.573
+     ],
+     [
+      1.073,
+      -0.481
+     ],
+     [
+      1.113,
+      -0.374
+     ],
+     [
+      1.113,
+      -0.256
+     ],
+     [
+      1.113,
+      -0.13
+     ],
+     [
+      1.113,
+      -0.0
+     ]
+    ],
+    "fill": "#e53935"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.5,
+    "cy": 0,
+    "r": 0.591,
+    "fill": "#e53935"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.358,
+    "cy": -0.142,
+    "r": 0.142,
+    "fill": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.55,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "LED 3 mm grün",
+  "name_en": "LED 3 mm green",
+  "prefix": "D",
+  "category": "Diodes",
+  "info": "Leuchtdiode 3 mm, grün, Draufsicht. Kragen Ø 3,8 mm mit Abflachung auf der Kathodenseite, Anschlüsse 2,54 mm. Pin 1 = Anode (langes Bein), Pin 2 = Kathode (Abflachung, kurzes Bein).",
+  "info_en": "Light-emitting diode 3 mm, green, top view. Flange Ø 3.8 mm with a flat on the cathode side, leads 2.54 mm. Pin 1 = anode (long lead), pin 2 = cathode (flat, short lead).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.113,
+      0.0
+     ],
+     [
+      1.113,
+      0.13
+     ],
+     [
+      1.113,
+      0.256
+     ],
+     [
+      1.113,
+      0.374
+     ],
+     [
+      1.073,
+      0.481
+     ],
+     [
+      0.981,
+      0.573
+     ],
+     [
+      0.874,
+      0.648
+     ],
+     [
+      0.756,
+      0.703
+     ],
+     [
+      0.63,
+      0.737
+     ],
+     [
+      0.5,
+      0.748
+     ],
+     [
+      0.37,
+      0.737
+     ],
+     [
+      0.244,
+      0.703
+     ],
+     [
+      0.126,
+      0.648
+     ],
+     [
+      0.019,
+      0.573
+     ],
+     [
+      -0.073,
+      0.481
+     ],
+     [
+      -0.148,
+      0.374
+     ],
+     [
+      -0.203,
+      0.256
+     ],
+     [
+      -0.237,
+      0.13
+     ],
+     [
+      -0.248,
+      0.0
+     ],
+     [
+      -0.237,
+      -0.13
+     ],
+     [
+      -0.203,
+      -0.256
+     ],
+     [
+      -0.148,
+      -0.374
+     ],
+     [
+      -0.073,
+      -0.481
+     ],
+     [
+      0.019,
+      -0.573
+     ],
+     [
+      0.126,
+      -0.648
+     ],
+     [
+      0.244,
+      -0.703
+     ],
+     [
+      0.37,
+      -0.737
+     ],
+     [
+      0.5,
+      -0.748
+     ],
+     [
+      0.63,
+      -0.737
+     ],
+     [
+      0.756,
+      -0.703
+     ],
+     [
+      0.874,
+      -0.648
+     ],
+     [
+      0.981,
+      -0.573
+     ],
+     [
+      1.073,
+      -0.481
+     ],
+     [
+      1.113,
+      -0.374
+     ],
+     [
+      1.113,
+      -0.256
+     ],
+     [
+      1.113,
+      -0.13
+     ],
+     [
+      1.113,
+      -0.0
+     ]
+    ],
+    "fill": "#43a047"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.5,
+    "cy": 0,
+    "r": 0.591,
+    "fill": "#43a047"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.358,
+    "cy": -0.142,
+    "r": 0.142,
+    "fill": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.55,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "LED 3 mm gelb",
+  "name_en": "LED 3 mm yellow",
+  "prefix": "D",
+  "category": "Diodes",
+  "info": "Leuchtdiode 3 mm, gelb, Draufsicht. Kragen Ø 3,8 mm mit Abflachung auf der Kathodenseite, Anschlüsse 2,54 mm. Pin 1 = Anode (langes Bein), Pin 2 = Kathode (Abflachung, kurzes Bein).",
+  "info_en": "Light-emitting diode 3 mm, yellow, top view. Flange Ø 3.8 mm with a flat on the cathode side, leads 2.54 mm. Pin 1 = anode (long lead), pin 2 = cathode (flat, short lead).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.113,
+      0.0
+     ],
+     [
+      1.113,
+      0.13
+     ],
+     [
+      1.113,
+      0.256
+     ],
+     [
+      1.113,
+      0.374
+     ],
+     [
+      1.073,
+      0.481
+     ],
+     [
+      0.981,
+      0.573
+     ],
+     [
+      0.874,
+      0.648
+     ],
+     [
+      0.756,
+      0.703
+     ],
+     [
+      0.63,
+      0.737
+     ],
+     [
+      0.5,
+      0.748
+     ],
+     [
+      0.37,
+      0.737
+     ],
+     [
+      0.244,
+      0.703
+     ],
+     [
+      0.126,
+      0.648
+     ],
+     [
+      0.019,
+      0.573
+     ],
+     [
+      -0.073,
+      0.481
+     ],
+     [
+      -0.148,
+      0.374
+     ],
+     [
+      -0.203,
+      0.256
+     ],
+     [
+      -0.237,
+      0.13
+     ],
+     [
+      -0.248,
+      0.0
+     ],
+     [
+      -0.237,
+      -0.13
+     ],
+     [
+      -0.203,
+      -0.256
+     ],
+     [
+      -0.148,
+      -0.374
+     ],
+     [
+      -0.073,
+      -0.481
+     ],
+     [
+      0.019,
+      -0.573
+     ],
+     [
+      0.126,
+      -0.648
+     ],
+     [
+      0.244,
+      -0.703
+     ],
+     [
+      0.37,
+      -0.737
+     ],
+     [
+      0.5,
+      -0.748
+     ],
+     [
+      0.63,
+      -0.737
+     ],
+     [
+      0.756,
+      -0.703
+     ],
+     [
+      0.874,
+      -0.648
+     ],
+     [
+      0.981,
+      -0.573
+     ],
+     [
+      1.073,
+      -0.481
+     ],
+     [
+      1.113,
+      -0.374
+     ],
+     [
+      1.113,
+      -0.256
+     ],
+     [
+      1.113,
+      -0.13
+     ],
+     [
+      1.113,
+      -0.0
+     ]
+    ],
+    "fill": "#fdd835"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.5,
+    "cy": 0,
+    "r": 0.591,
+    "fill": "#fdd835"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.358,
+    "cy": -0.142,
+    "r": 0.142,
+    "fill": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.55,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "LED 5 mm rot",
+  "name_en": "LED 5 mm red",
+  "prefix": "D",
+  "category": "Diodes",
+  "info": "Leuchtdiode 5 mm, rot, Draufsicht. Kragen Ø 5,8 mm mit Abflachung auf der Kathodenseite, Anschlüsse 2,54 mm. Pin 1 = Anode (langes Bein), Pin 2 = Kathode (Abflachung, kurzes Bein).",
+  "info_en": "Light-emitting diode 5 mm, red, top view. Flange Ø 5.8 mm with a flat on the cathode side, leads 2.54 mm. Pin 1 = anode (long lead), pin 2 = cathode (flat, short lead).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.436,
+      0.0
+     ],
+     [
+      1.436,
+      0.198
+     ],
+     [
+      1.436,
+      0.39
+     ],
+     [
+      1.436,
+      0.571
+     ],
+     [
+      1.375,
+      0.734
+     ],
+     [
+      1.234,
+      0.875
+     ],
+     [
+      1.071,
+      0.989
+     ],
+     [
+      0.89,
+      1.073
+     ],
+     [
+      0.698,
+      1.124
+     ],
+     [
+      0.5,
+      1.142
+     ],
+     [
+      0.302,
+      1.124
+     ],
+     [
+      0.11,
+      1.073
+     ],
+     [
+      -0.071,
+      0.989
+     ],
+     [
+      -0.234,
+      0.875
+     ],
+     [
+      -0.375,
+      0.734
+     ],
+     [
+      -0.489,
+      0.571
+     ],
+     [
+      -0.573,
+      0.39
+     ],
+     [
+      -0.624,
+      0.198
+     ],
+     [
+      -0.642,
+      0.0
+     ],
+     [
+      -0.624,
+      -0.198
+     ],
+     [
+      -0.573,
+      -0.39
+     ],
+     [
+      -0.489,
+      -0.571
+     ],
+     [
+      -0.375,
+      -0.734
+     ],
+     [
+      -0.234,
+      -0.875
+     ],
+     [
+      -0.071,
+      -0.989
+     ],
+     [
+      0.11,
+      -1.073
+     ],
+     [
+      0.302,
+      -1.124
+     ],
+     [
+      0.5,
+      -1.142
+     ],
+     [
+      0.698,
+      -1.124
+     ],
+     [
+      0.89,
+      -1.073
+     ],
+     [
+      1.071,
+      -0.989
+     ],
+     [
+      1.234,
+      -0.875
+     ],
+     [
+      1.375,
+      -0.734
+     ],
+     [
+      1.436,
+      -0.571
+     ],
+     [
+      1.436,
+      -0.39
+     ],
+     [
+      1.436,
+      -0.198
+     ],
+     [
+      1.436,
+      -0.0
+     ]
+    ],
+    "fill": "#e53935"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.5,
+    "cy": 0,
+    "r": 0.984,
+    "fill": "#e53935"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.264,
+    "cy": -0.236,
+    "r": 0.236,
+    "fill": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.55,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "LED 5 mm grün",
+  "name_en": "LED 5 mm green",
+  "prefix": "D",
+  "category": "Diodes",
+  "info": "Leuchtdiode 5 mm, grün, Draufsicht. Kragen Ø 5,8 mm mit Abflachung auf der Kathodenseite, Anschlüsse 2,54 mm. Pin 1 = Anode (langes Bein), Pin 2 = Kathode (Abflachung, kurzes Bein).",
+  "info_en": "Light-emitting diode 5 mm, green, top view. Flange Ø 5.8 mm with a flat on the cathode side, leads 2.54 mm. Pin 1 = anode (long lead), pin 2 = cathode (flat, short lead).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.436,
+      0.0
+     ],
+     [
+      1.436,
+      0.198
+     ],
+     [
+      1.436,
+      0.39
+     ],
+     [
+      1.436,
+      0.571
+     ],
+     [
+      1.375,
+      0.734
+     ],
+     [
+      1.234,
+      0.875
+     ],
+     [
+      1.071,
+      0.989
+     ],
+     [
+      0.89,
+      1.073
+     ],
+     [
+      0.698,
+      1.124
+     ],
+     [
+      0.5,
+      1.142
+     ],
+     [
+      0.302,
+      1.124
+     ],
+     [
+      0.11,
+      1.073
+     ],
+     [
+      -0.071,
+      0.989
+     ],
+     [
+      -0.234,
+      0.875
+     ],
+     [
+      -0.375,
+      0.734
+     ],
+     [
+      -0.489,
+      0.571
+     ],
+     [
+      -0.573,
+      0.39
+     ],
+     [
+      -0.624,
+      0.198
+     ],
+     [
+      -0.642,
+      0.0
+     ],
+     [
+      -0.624,
+      -0.198
+     ],
+     [
+      -0.573,
+      -0.39
+     ],
+     [
+      -0.489,
+      -0.571
+     ],
+     [
+      -0.375,
+      -0.734
+     ],
+     [
+      -0.234,
+      -0.875
+     ],
+     [
+      -0.071,
+      -0.989
+     ],
+     [
+      0.11,
+      -1.073
+     ],
+     [
+      0.302,
+      -1.124
+     ],
+     [
+      0.5,
+      -1.142
+     ],
+     [
+      0.698,
+      -1.124
+     ],
+     [
+      0.89,
+      -1.073
+     ],
+     [
+      1.071,
+      -0.989
+     ],
+     [
+      1.234,
+      -0.875
+     ],
+     [
+      1.375,
+      -0.734
+     ],
+     [
+      1.436,
+      -0.571
+     ],
+     [
+      1.436,
+      -0.39
+     ],
+     [
+      1.436,
+      -0.198
+     ],
+     [
+      1.436,
+      -0.0
+     ]
+    ],
+    "fill": "#43a047"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.5,
+    "cy": 0,
+    "r": 0.984,
+    "fill": "#43a047"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.264,
+    "cy": -0.236,
+    "r": 0.236,
+    "fill": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.55,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "LED 5 mm gelb",
+  "name_en": "LED 5 mm yellow",
+  "prefix": "D",
+  "category": "Diodes",
+  "info": "Leuchtdiode 5 mm, gelb, Draufsicht. Kragen Ø 5,8 mm mit Abflachung auf der Kathodenseite, Anschlüsse 2,54 mm. Pin 1 = Anode (langes Bein), Pin 2 = Kathode (Abflachung, kurzes Bein).",
+  "info_en": "Light-emitting diode 5 mm, yellow, top view. Flange Ø 5.8 mm with a flat on the cathode side, leads 2.54 mm. Pin 1 = anode (long lead), pin 2 = cathode (flat, short lead).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.436,
+      0.0
+     ],
+     [
+      1.436,
+      0.198
+     ],
+     [
+      1.436,
+      0.39
+     ],
+     [
+      1.436,
+      0.571
+     ],
+     [
+      1.375,
+      0.734
+     ],
+     [
+      1.234,
+      0.875
+     ],
+     [
+      1.071,
+      0.989
+     ],
+     [
+      0.89,
+      1.073
+     ],
+     [
+      0.698,
+      1.124
+     ],
+     [
+      0.5,
+      1.142
+     ],
+     [
+      0.302,
+      1.124
+     ],
+     [
+      0.11,
+      1.073
+     ],
+     [
+      -0.071,
+      0.989
+     ],
+     [
+      -0.234,
+      0.875
+     ],
+     [
+      -0.375,
+      0.734
+     ],
+     [
+      -0.489,
+      0.571
+     ],
+     [
+      -0.573,
+      0.39
+     ],
+     [
+      -0.624,
+      0.198
+     ],
+     [
+      -0.642,
+      0.0
+     ],
+     [
+      -0.624,
+      -0.198
+     ],
+     [
+      -0.573,
+      -0.39
+     ],
+     [
+      -0.489,
+      -0.571
+     ],
+     [
+      -0.375,
+      -0.734
+     ],
+     [
+      -0.234,
+      -0.875
+     ],
+     [
+      -0.071,
+      -0.989
+     ],
+     [
+      0.11,
+      -1.073
+     ],
+     [
+      0.302,
+      -1.124
+     ],
+     [
+      0.5,
+      -1.142
+     ],
+     [
+      0.698,
+      -1.124
+     ],
+     [
+      0.89,
+      -1.073
+     ],
+     [
+      1.071,
+      -0.989
+     ],
+     [
+      1.234,
+      -0.875
+     ],
+     [
+      1.375,
+      -0.734
+     ],
+     [
+      1.436,
+      -0.571
+     ],
+     [
+      1.436,
+      -0.39
+     ],
+     [
+      1.436,
+      -0.198
+     ],
+     [
+      1.436,
+      -0.0
+     ]
+    ],
+    "fill": "#fdd835"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.5,
+    "cy": 0,
+    "r": 0.984,
+    "fill": "#fdd835"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.264,
+    "cy": -0.236,
+    "r": 0.236,
+    "fill": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.55,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ }
+]

@@ -1,0 +1,32 @@
+{
+ "name": "SIL-Widerstandsnetzwerk",
+ "name_en": "SIL resistor network",
+ "prefix": "RN",
+ "category": "Resistors",
+ "info": "Beispiel mit Parameter n und Pin-Generator 'row'",
+ "info_en": "Example with parameter n and pin generator 'row'",
+ "params": {
+  "n": {
+   "label": "Pins",
+   "label_en": "Pins",
+   "default": 6,
+   "min": 3,
+   "max": 12
+  }
+ },
+ "pins": {
+  "gen": "row",
+  "count": "n"
+ },
+ "shapes": [
+  {
+   "shape": "rect",
+   "x": -0.5,
+   "y": -0.7,
+   "w": "n",
+   "h": 1.4,
+   "fill": "#e3cfa0"
+  }
+ ],
+ "generic": true
+}

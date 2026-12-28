@@ -1,0 +1,8919 @@
+[
+ {
+  "id": "mcu_esp32_devkitc_v4",
+  "name": "ESP32-DevKitC V4 (Espressif, 2 × 19 Stifte)",
+  "name_en": "ESP32-DevKitC V4 (Espressif, 2 × 19 pins)",
+  "prefix": "U",
+  "category": "Microcontroller boards",
+  "info": "Entwicklungsboard ESP32-DevKitC V4 von Espressif, Draufsicht mit Antenne oben. Linke Leiste J2, rechte J3 (Pin 1 jeweils oben). Pinbelegung: Rechtsklick > Pinbelegung oder Knopf in den Eigenschaften. Maße nach Espressif: Platine 48,2 × 27,9 mm, mit Modul 54,4 mm lang. Reihenabstand 10 Löcher (25,4 mm) aus der Breite abgeleitet, in den Eigenschaften änderbar. 3,3-V-Logik, nicht 5-V-fest.",
+  "info_en": "Espressif ESP32-DevKitC V4 development board, top view with antenna at the top. Left header J2, right J3 (pin 1 at the top). Pinout: right click > Pinout or the button in the properties. Dimensions per Espressif: board 48.2 × 27.9 mm, 54.4 mm long including the module. Row spacing 10 holes (25.4 mm) derived from the width, adjustable. 3.3 V logic, not 5 V tolerant.",
+  "pinout_note": "Logikpegel 3,3 V – kein Pin ist 5-V-fest. Nur EINE Versorgung gleichzeitig anschließen: USB, 5V-Pin oder 3V3-Pin (Espressif). Eingänge höchstens VDD + 0,3 V (ESP32-Datenblatt). Quelle: Espressif, ESP32-DevKitC V4 Getting Started Guide.",
+  "pinout_note_en": "Logic level 3.3 V – no pin is 5 V tolerant. Connect only ONE supply at a time: USB, 5V pin or 3V3 pin (Espressif). Inputs at most VDD + 0.3 V (ESP32 datasheet). Source: Espressif, ESP32-DevKitC V4 Getting Started Guide.",
+  "params": {
+   "d": {
+    "label": "Reihenabstand (Löcher)",
+    "label_en": "Row spacing (holes)",
+    "default": 10,
+    "min": 4,
+    "max": 14
+   }
+  },
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "3V3"
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "name": "EN"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "VP"
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "name": "VN"
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "name": "IO34"
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "name": "IO35"
+   },
+   {
+    "x": 0,
+    "y": 6,
+    "name": "IO32"
+   },
+   {
+    "x": 0,
+    "y": 7,
+    "name": "IO33"
+   },
+   {
+    "x": 0,
+    "y": 8,
+    "name": "IO25"
+   },
+   {
+    "x": 0,
+    "y": 9,
+    "name": "IO26"
+   },
+   {
+    "x": 0,
+    "y": 10,
+    "name": "IO27"
+   },
+   {
+    "x": 0,
+    "y": 11,
+    "name": "IO14"
+   },
+   {
+    "x": 0,
+    "y": 12,
+    "name": "IO12"
+   },
+   {
+    "x": 0,
+    "y": 13,
+    "name": "GND"
+   },
+   {
+    "x": 0,
+    "y": 14,
+    "name": "IO13"
+   },
+   {
+    "x": 0,
+    "y": 15,
+    "name": "D2"
+   },
+   {
+    "x": 0,
+    "y": 16,
+    "name": "D3"
+   },
+   {
+    "x": 0,
+    "y": 17,
+    "name": "CMD"
+   },
+   {
+    "x": 0,
+    "y": 18,
+    "name": "5V"
+   },
+   {
+    "x": "d",
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": "d",
+    "y": 1,
+    "name": "IO23"
+   },
+   {
+    "x": "d",
+    "y": 2,
+    "name": "IO22"
+   },
+   {
+    "x": "d",
+    "y": 3,
+    "name": "TX"
+   },
+   {
+    "x": "d",
+    "y": 4,
+    "name": "RX"
+   },
+   {
+    "x": "d",
+    "y": 5,
+    "name": "IO21"
+   },
+   {
+    "x": "d",
+    "y": 6,
+    "name": "GND"
+   },
+   {
+    "x": "d",
+    "y": 7,
+    "name": "IO19"
+   },
+   {
+    "x": "d",
+    "y": 8,
+    "name": "IO18"
+   },
+   {
+    "x": "d",
+    "y": 9,
+    "name": "IO5"
+   },
+   {
+    "x": "d",
+    "y": 10,
+    "name": "IO17"
+   },
+   {
+    "x": "d",
+    "y": 11,
+    "name": "IO16"
+   },
+   {
+    "x": "d",
+    "y": 12,
+    "name": "IO4"
+   },
+   {
+    "x": "d",
+    "y": 13,
+    "name": "IO0"
+   },
+   {
+    "x": "d",
+    "y": 14,
+    "name": "IO2"
+   },
+   {
+    "x": "d",
+    "y": 15,
+    "name": "IO15"
+   },
+   {
+    "x": "d",
+    "y": 16,
+    "name": "D1"
+   },
+   {
+    "x": "d",
+    "y": 17,
+    "name": "D0"
+   },
+   {
+    "x": "d",
+    "y": 18,
+    "name": "CLK"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": "d/2-5.492",
+    "y": -0.488,
+    "w": 10.984,
+    "h": 18.976,
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 1,
+    "h": 19,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d-0.5",
+    "y": -0.5,
+    "w": 1,
+    "h": 19,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-3.543",
+    "y": -2.929,
+    "w": 7.087,
+    "h": 10.039,
+    "fill": "#3a3a3a"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-3.243",
+    "y": -0.37,
+    "w": 6.487,
+    "h": 7.18,
+    "fill": "#a7adb3"
+   },
+   {
+    "shape": "line",
+    "x1": "d/2-2",
+    "y1": -2.329,
+    "x2": "d/2+2",
+    "y2": -2.329,
+    "color": "#d4b25a",
+    "width": 0.15
+   },
+   {
+    "shape": "text",
+    "x": "d/2",
+    "y": 3.37,
+    "text": "ESP32",
+    "size": 0.8,
+    "color": "#202020"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-1.575",
+    "y": 16.888,
+    "w": 3.15,
+    "h": 2.0,
+    "fill": "#bdbdbd"
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 0,
+    "text": "3V3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 1,
+    "text": "EN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 2,
+    "text": "VP",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 3,
+    "text": "VN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 4,
+    "text": "IO34",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 5,
+    "text": "IO35",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 6,
+    "text": "IO32",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 7,
+    "text": "IO33",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 8,
+    "text": "IO25",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 9,
+    "text": "IO26",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 10,
+    "text": "IO27",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 11,
+    "text": "IO14",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 12,
+    "text": "IO12",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 13,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 14,
+    "text": "IO13",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 15,
+    "text": "D2",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 16,
+    "text": "D3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 17,
+    "text": "CMD",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 18,
+    "text": "5V",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 0,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 1,
+    "text": "IO23",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 2,
+    "text": "IO22",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 3,
+    "text": "TX",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 4,
+    "text": "RX",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 5,
+    "text": "IO21",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 6,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 7,
+    "text": "IO19",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 8,
+    "text": "IO18",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 9,
+    "text": "IO5",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 10,
+    "text": "IO17",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 11,
+    "text": "IO16",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 12,
+    "text": "IO4",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 13,
+    "text": "IO0",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 14,
+    "text": "IO2",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 15,
+    "text": "IO15",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 16,
+    "text": "D1",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 17,
+    "text": "D0",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 18,
+    "text": "CLK",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "J2-1",
+    "name": "3V3",
+    "func": "3,3-V-Versorgung",
+    "func_en": "3.3 V power supply",
+    "note": "nur EINE Versorgung anschließen (USB, 5V oder 3V3)",
+    "note_en": "connect only ONE supply (USB, 5V or 3V3)"
+   },
+   {
+    "pin": "J2-2",
+    "name": "EN",
+    "func": "CHIP_PU, Reset",
+    "func_en": "CHIP_PU, Reset",
+    "note": "Reset (Taste EN)",
+    "note_en": "reset (EN button)"
+   },
+   {
+    "pin": "J2-3",
+    "name": "VP",
+    "func": "GPIO36, ADC1_CH0, S_VP",
+    "func_en": "GPIO36, ADC1_CH0, S_VP",
+    "note": "nur Eingang, kein Pull-up/-down",
+    "note_en": "input only, no pull-up/down"
+   },
+   {
+    "pin": "J2-4",
+    "name": "VN",
+    "func": "GPIO39, ADC1_CH3, S_VN",
+    "func_en": "GPIO39, ADC1_CH3, S_VN",
+    "note": "nur Eingang, kein Pull-up/-down",
+    "note_en": "input only, no pull-up/down"
+   },
+   {
+    "pin": "J2-5",
+    "name": "IO34",
+    "func": "GPIO34, ADC1_CH6, VDET_1",
+    "func_en": "GPIO34, ADC1_CH6, VDET_1",
+    "note": "nur Eingang, kein Pull-up/-down",
+    "note_en": "input only, no pull-up/down"
+   },
+   {
+    "pin": "J2-6",
+    "name": "IO35",
+    "func": "GPIO35, ADC1_CH7, VDET_2",
+    "func_en": "GPIO35, ADC1_CH7, VDET_2",
+    "note": "nur Eingang, kein Pull-up/-down",
+    "note_en": "input only, no pull-up/down"
+   },
+   {
+    "pin": "J2-7",
+    "name": "IO32",
+    "func": "GPIO32, ADC1_CH4, TOUCH_CH9, XTAL_32K_P",
+    "func_en": "GPIO32, ADC1_CH4, TOUCH_CH9, XTAL_32K_P",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J2-8",
+    "name": "IO33",
+    "func": "GPIO33, ADC1_CH5, TOUCH_CH8, XTAL_32K_N",
+    "func_en": "GPIO33, ADC1_CH5, TOUCH_CH8, XTAL_32K_N",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J2-9",
+    "name": "IO25",
+    "func": "GPIO25, ADC2_CH8, DAC_1",
+    "func_en": "GPIO25, ADC2_CH8, DAC_1",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J2-10",
+    "name": "IO26",
+    "func": "GPIO26, ADC2_CH9, DAC_2",
+    "func_en": "GPIO26, ADC2_CH9, DAC_2",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J2-11",
+    "name": "IO27",
+    "func": "GPIO27, ADC2_CH7, TOUCH_CH7",
+    "func_en": "GPIO27, ADC2_CH7, TOUCH_CH7",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J2-12",
+    "name": "IO14",
+    "func": "GPIO14, ADC2_CH6, TOUCH_CH6, MTMS, HSPICLK",
+    "func_en": "GPIO14, ADC2_CH6, TOUCH_CH6, MTMS, HSPICLK",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J2-13",
+    "name": "IO12",
+    "func": "GPIO12, ADC2_CH5, TOUCH_CH5, MTDI, HSPIQ (MISO)",
+    "func_en": "GPIO12, ADC2_CH5, TOUCH_CH5, MTDI, HSPIQ (MISO)",
+    "note": "Strapping-Pin (MTDI): beim Reset High -> Flash-Spannung 1,8 V, Modul startet evtl. nicht",
+    "note_en": "strapping pin (MTDI): high at reset -> 1.8 V flash supply, module may not boot"
+   },
+   {
+    "pin": "J2-14",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J2-15",
+    "name": "IO13",
+    "func": "GPIO13, ADC2_CH4, TOUCH_CH4, MTCK, HSPID (MOSI)",
+    "func_en": "GPIO13, ADC2_CH4, TOUCH_CH4, MTCK, HSPID (MOSI)",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J2-16",
+    "name": "D2",
+    "func": "GPIO9, D2",
+    "func_en": "GPIO9, D2",
+    "note": "intern für SPI-Flash – nicht benutzen",
+    "note_en": "used internally for SPI flash – do not use"
+   },
+   {
+    "pin": "J2-17",
+    "name": "D3",
+    "func": "GPIO10, D3",
+    "func_en": "GPIO10, D3",
+    "note": "intern für SPI-Flash – nicht benutzen",
+    "note_en": "used internally for SPI flash – do not use"
+   },
+   {
+    "pin": "J2-18",
+    "name": "CMD",
+    "func": "GPIO11, CMD",
+    "func_en": "GPIO11, CMD",
+    "note": "intern für SPI-Flash – nicht benutzen",
+    "note_en": "used internally for SPI flash – do not use"
+   },
+   {
+    "pin": "J2-19",
+    "name": "5V",
+    "func": "5-V-Versorgung",
+    "func_en": "5 V power supply",
+    "note": "nur EINE Versorgung anschließen (USB, 5V oder 3V3)",
+    "note_en": "connect only ONE supply (USB, 5V or 3V3)"
+   },
+   {
+    "pin": "J3-1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-2",
+    "name": "IO23",
+    "func": "GPIO23, VSPID (MOSI)",
+    "func_en": "GPIO23, VSPID (MOSI)",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-3",
+    "name": "IO22",
+    "func": "GPIO22, I²C SCL (Arduino-Standard)",
+    "func_en": "GPIO22, I²C SCL (Arduino default)",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-4",
+    "name": "TX",
+    "func": "GPIO1, U0TXD",
+    "func_en": "GPIO1, U0TXD",
+    "note": "serielle Schnittstelle zum USB-Wandler (Programmieren)",
+    "note_en": "serial port to the USB bridge (programming)"
+   },
+   {
+    "pin": "J3-5",
+    "name": "RX",
+    "func": "GPIO3, U0RXD",
+    "func_en": "GPIO3, U0RXD",
+    "note": "serielle Schnittstelle zum USB-Wandler (Programmieren)",
+    "note_en": "serial port to the USB bridge (programming)"
+   },
+   {
+    "pin": "J3-6",
+    "name": "IO21",
+    "func": "GPIO21, I²C SDA (Arduino-Standard)",
+    "func_en": "GPIO21, I²C SDA (Arduino default)",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-7",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-8",
+    "name": "IO19",
+    "func": "GPIO19, VSPIQ (MISO)",
+    "func_en": "GPIO19, VSPIQ (MISO)",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-9",
+    "name": "IO18",
+    "func": "GPIO18, VSPICLK",
+    "func_en": "GPIO18, VSPICLK",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-10",
+    "name": "IO5",
+    "func": "GPIO5, VSPICS0",
+    "func_en": "GPIO5, VSPICS0",
+    "note": "Strapping-Pin (SDIO-Timing, intern Pull-up)",
+    "note_en": "strapping pin (SDIO timing, internal pull-up)"
+   },
+   {
+    "pin": "J3-11",
+    "name": "IO17",
+    "func": "GPIO17",
+    "func_en": "GPIO17",
+    "note": "nur bei ESP32-WROOM/SOLO-1 frei, bei WROVER intern belegt",
+    "note_en": "free only with ESP32-WROOM/SOLO-1, used internally on WROVER"
+   },
+   {
+    "pin": "J3-12",
+    "name": "IO16",
+    "func": "GPIO16",
+    "func_en": "GPIO16",
+    "note": "nur bei ESP32-WROOM/SOLO-1 frei, bei WROVER intern belegt",
+    "note_en": "free only with ESP32-WROOM/SOLO-1, used internally on WROVER"
+   },
+   {
+    "pin": "J3-13",
+    "name": "IO4",
+    "func": "GPIO4, ADC2_CH0, TOUCH_CH0",
+    "func_en": "GPIO4, ADC2_CH0, TOUCH_CH0",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-14",
+    "name": "IO0",
+    "func": "GPIO0, ADC2_CH1, TOUCH_CH1, Boot",
+    "func_en": "GPIO0, ADC2_CH1, TOUCH_CH1, Boot",
+    "note": "Strapping-Pin: Low beim Reset = Download-Modus (Taste Boot)",
+    "note_en": "strapping pin: low at reset = download mode (Boot button)"
+   },
+   {
+    "pin": "J3-15",
+    "name": "IO2",
+    "func": "GPIO2, ADC2_CH2, TOUCH_CH2",
+    "func_en": "GPIO2, ADC2_CH2, TOUCH_CH2",
+    "note": "Strapping-Pin (Boot-Modus)",
+    "note_en": "strapping pin (boot mode)"
+   },
+   {
+    "pin": "J3-16",
+    "name": "IO15",
+    "func": "GPIO15, ADC2_CH3, TOUCH_CH3, MTDO, HSPICS0",
+    "func_en": "GPIO15, ADC2_CH3, TOUCH_CH3, MTDO, HSPICS0",
+    "note": "Strapping-Pin (MTDO)",
+    "note_en": "strapping pin (MTDO)"
+   },
+   {
+    "pin": "J3-17",
+    "name": "D1",
+    "func": "GPIO8, D1",
+    "func_en": "GPIO8, D1",
+    "note": "intern für SPI-Flash – nicht benutzen",
+    "note_en": "used internally for SPI flash – do not use"
+   },
+   {
+    "pin": "J3-18",
+    "name": "D0",
+    "func": "GPIO7, D0",
+    "func_en": "GPIO7, D0",
+    "note": "intern für SPI-Flash – nicht benutzen",
+    "note_en": "used internally for SPI flash – do not use"
+   },
+   {
+    "pin": "J3-19",
+    "name": "CLK",
+    "func": "GPIO6, CLK",
+    "func_en": "GPIO6, CLK",
+    "note": "intern für SPI-Flash – nicht benutzen",
+    "note_en": "used internally for SPI flash – do not use"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "min": "3.0",
+    "typ": "3.3",
+    "max": "3.6",
+    "cond": "Chip",
+    "cond_en": "chip"
+   },
+   {
+    "name": "Takt",
+    "name_en": "Clock",
+    "unit": "MHz",
+    "max": "240",
+    "cond": "2 Kerne",
+    "cond_en": "2 cores"
+   },
+   {
+    "name": "RAM",
+    "name_en": "RAM",
+    "unit": "KB",
+    "typ": "520"
+   },
+   {
+    "name": "Flash",
+    "name_en": "Flash",
+    "unit": "MB",
+    "typ": "4",
+    "cond": "WROOM",
+    "cond_en": "WROOM"
+   },
+   {
+    "name": "Flash",
+    "name_en": "Flash",
+    "unit": "MB",
+    "typ": "8",
+    "cond": "WROVER",
+    "cond_en": "WROVER"
+   },
+   {
+    "name": "Analogeingänge",
+    "name_en": "Analog inputs",
+    "max": "18",
+    "cond": "12 Bit, Chip",
+    "cond_en": "12 bit, chip"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Current consumption",
+    "unit": "mA",
+    "typ": "240",
+    "cond": "Senden, Spitze",
+    "cond_en": "transmitting, peak"
+   },
+   {
+    "name": "Strom im Tiefschlaf",
+    "name_en": "Deep-sleep current",
+    "unit": "µA",
+    "typ": "10"
+   },
+   {
+    "name": "Strom je Pin",
+    "name_en": "Current per pin",
+    "unit": "mA",
+    "typ": "40",
+    "cond": "liefernd",
+    "cond_en": "source"
+   },
+   {
+    "name": "Strom je Pin",
+    "name_en": "Current per pin",
+    "unit": "mA",
+    "typ": "28",
+    "cond": "aufnehmend",
+    "cond_en": "sink"
+   }
+  ],
+  "specs_note": "Tiefschlafstrom nur für den Chip, das Board mit Regler, USB-Wandler und LED braucht deutlich mehr. Strom je Pin bei höchster Treiberstärke. Quelle: Espressif ESP32.",
+  "specs_note_en": "Deep-sleep current for the chip only, the board with regulator, USB bridge and LED needs much more. Current per pin at maximum drive strength. Source: Espressif ESP32."
+ },
+ {
+  "id": "mcu_esp32_doit_devkit_v1_30",
+  "name": "ESP32 DevKit V1 (DOIT, 30 Stifte)",
+  "name_en": "ESP32 DevKit V1 (DOIT, 30 pins)",
+  "prefix": "U",
+  "category": "Microcontroller boards",
+  "info": "ESP32 DevKit V1 von DOIT, Variante mit 30 Stiften, Draufsicht mit Antenne oben, USB unten. Die Belegung stammt aus Drittquellen (kein Herstellerdokument): vor dem Verdrahten mit dem Aufdruck auf dem Board vergleichen! Maße 51,45 × 28,33 mm, Reihenabstand 10 Löcher (25,4 mm) geschätzt, in den Eigenschaften änderbar. Funktionen und Einschränkungen der Pins nach dem ESP32-Datenblatt von Espressif. Die Variante mit 36 Stiften ist anders belegt.",
+  "info_en": "DOIT ESP32 DevKit V1, 30-pin version, top view with antenna at the top, USB at the bottom. The pinout comes from third-party sources (no manufacturer document): compare with the board print before wiring! Size 51.45 × 28.33 mm, row spacing 10 holes (25.4 mm) estimated, adjustable. Pin functions and limits per Espressif's ESP32 datasheet. The 36-pin version is different.",
+  "pinout_note": "BELEGUNG AUS DRITTQUELLEN – vor dem Verdrahten mit dem Aufdruck vergleichen. Logikpegel 3,3 V – kein Pin ist 5-V-fest (ESP32-Datenblatt: Eingang max. VDD + 0,3 V). Anschluss L/R = linke/rechte Stiftreihe, von oben (Antenne) gezählt. Quellen: makersdeck.com, schematik.io, tinkered.ai (Belegung), espboards.dev (Maße), Uwes Pinbild (Belegung, LED0 an D2), Espressif ESP32-Datenblatt (Funktionen; I²C ist frei wählbar, 21/22 = Arduino-Standard).",
+  "pinout_note_en": "PINOUT FROM THIRD-PARTY SOURCES – compare with the board print before wiring. Logic level 3.3 V – no pin is 5 V tolerant (ESP32 datasheet: input max. VDD + 0.3 V). Pin L/R = left/right row, counted from the top (antenna). Sources: makersdeck.com, schematik.io, tinkered.ai (pinout), espboards.dev (size), Espressif ESP32 datasheet (functions; I²C can use any GPIO, 21/22 = Arduino default), Uwe's pinout image (LED0 on D2).",
+  "params": {
+   "d": {
+    "label": "Reihenabstand (Löcher)",
+    "label_en": "Row spacing (holes)",
+    "default": 10,
+    "min": 4,
+    "max": 14
+   }
+  },
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "EN"
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "name": "VP"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "VN"
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "name": "D34"
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "name": "D35"
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "name": "D32"
+   },
+   {
+    "x": 0,
+    "y": 6,
+    "name": "D33"
+   },
+   {
+    "x": 0,
+    "y": 7,
+    "name": "D25"
+   },
+   {
+    "x": 0,
+    "y": 8,
+    "name": "D26"
+   },
+   {
+    "x": 0,
+    "y": 9,
+    "name": "D27"
+   },
+   {
+    "x": 0,
+    "y": 10,
+    "name": "D14"
+   },
+   {
+    "x": 0,
+    "y": 11,
+    "name": "D12"
+   },
+   {
+    "x": 0,
+    "y": 12,
+    "name": "D13"
+   },
+   {
+    "x": 0,
+    "y": 13,
+    "name": "GND"
+   },
+   {
+    "x": 0,
+    "y": 14,
+    "name": "VIN"
+   },
+   {
+    "x": "d",
+    "y": 0,
+    "name": "D23"
+   },
+   {
+    "x": "d",
+    "y": 1,
+    "name": "D22"
+   },
+   {
+    "x": "d",
+    "y": 2,
+    "name": "TX0"
+   },
+   {
+    "x": "d",
+    "y": 3,
+    "name": "RX0"
+   },
+   {
+    "x": "d",
+    "y": 4,
+    "name": "D21"
+   },
+   {
+    "x": "d",
+    "y": 5,
+    "name": "D19"
+   },
+   {
+    "x": "d",
+    "y": 6,
+    "name": "D18"
+   },
+   {
+    "x": "d",
+    "y": 7,
+    "name": "D5"
+   },
+   {
+    "x": "d",
+    "y": 8,
+    "name": "TX2"
+   },
+   {
+    "x": "d",
+    "y": 9,
+    "name": "RX2"
+   },
+   {
+    "x": "d",
+    "y": 10,
+    "name": "D4"
+   },
+   {
+    "x": "d",
+    "y": 11,
+    "name": "D2"
+   },
+   {
+    "x": "d",
+    "y": 12,
+    "name": "D15"
+   },
+   {
+    "x": "d",
+    "y": 13,
+    "name": "GND"
+   },
+   {
+    "x": "d",
+    "y": 14,
+    "name": "3V3"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": "d/2-5.577",
+    "y": -5.272,
+    "w": 11.154,
+    "h": 20.256,
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 1,
+    "h": 15,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d-0.5",
+    "y": -0.5,
+    "w": 1,
+    "h": 15,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-3.543",
+    "y": -5.272,
+    "w": 7.087,
+    "h": 10.039,
+    "fill": "#3a3a3a"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-3.243",
+    "y": -2.713,
+    "w": 6.487,
+    "h": 7.18,
+    "fill": "#a7adb3"
+   },
+   {
+    "shape": "line",
+    "x1": "d/2-2",
+    "y1": -4.672,
+    "x2": "d/2+2",
+    "y2": -4.672,
+    "color": "#d4b25a",
+    "width": 0.15
+   },
+   {
+    "shape": "text",
+    "x": "d/2",
+    "y": 1.028,
+    "text": "ESP32",
+    "size": 0.8,
+    "color": "#202020"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-1.575",
+    "y": 13.384,
+    "w": 3.15,
+    "h": 2.0,
+    "fill": "#bdbdbd"
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 0,
+    "text": "EN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 1,
+    "text": "VP",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 2,
+    "text": "VN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 3,
+    "text": "D34",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 4,
+    "text": "D35",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 5,
+    "text": "D32",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 6,
+    "text": "D33",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 7,
+    "text": "D25",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 8,
+    "text": "D26",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 9,
+    "text": "D27",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 10,
+    "text": "D14",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 11,
+    "text": "D12",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 12,
+    "text": "D13",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 13,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 14,
+    "text": "VIN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 0,
+    "text": "D23",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 1,
+    "text": "D22",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 2,
+    "text": "TX0",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 3,
+    "text": "RX0",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 4,
+    "text": "D21",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 5,
+    "text": "D19",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 6,
+    "text": "D18",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 7,
+    "text": "D5",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 8,
+    "text": "TX2",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 9,
+    "text": "RX2",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 10,
+    "text": "D4",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 11,
+    "text": "D2",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 12,
+    "text": "D15",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 13,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 14,
+    "text": "3V3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "L1",
+    "name": "EN",
+    "func": "CHIP_PU, Reset",
+    "func_en": "CHIP_PU, Reset",
+    "note": "Reset (Taste EN)",
+    "note_en": "reset (EN button)"
+   },
+   {
+    "pin": "L2",
+    "name": "VP",
+    "func": "GPIO36, ADC1_CH0, S_VP",
+    "func_en": "GPIO36, ADC1_CH0, S_VP",
+    "note": "nur Eingang, kein Pull-up/-down",
+    "note_en": "input only, no pull-up/down"
+   },
+   {
+    "pin": "L3",
+    "name": "VN",
+    "func": "GPIO39, ADC1_CH3, S_VN",
+    "func_en": "GPIO39, ADC1_CH3, S_VN",
+    "note": "nur Eingang, kein Pull-up/-down",
+    "note_en": "input only, no pull-up/down"
+   },
+   {
+    "pin": "L4",
+    "name": "D34",
+    "func": "GPIO34, ADC1_CH6, VDET_1",
+    "func_en": "GPIO34, ADC1_CH6, VDET_1",
+    "note": "nur Eingang, kein Pull-up/-down",
+    "note_en": "input only, no pull-up/down"
+   },
+   {
+    "pin": "L5",
+    "name": "D35",
+    "func": "GPIO35, ADC1_CH7, VDET_2",
+    "func_en": "GPIO35, ADC1_CH7, VDET_2",
+    "note": "nur Eingang, kein Pull-up/-down",
+    "note_en": "input only, no pull-up/down"
+   },
+   {
+    "pin": "L6",
+    "name": "D32",
+    "func": "GPIO32, ADC1_CH4, TOUCH_CH9, XTAL_32K_P",
+    "func_en": "GPIO32, ADC1_CH4, TOUCH_CH9, XTAL_32K_P",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L7",
+    "name": "D33",
+    "func": "GPIO33, ADC1_CH5, TOUCH_CH8, XTAL_32K_N",
+    "func_en": "GPIO33, ADC1_CH5, TOUCH_CH8, XTAL_32K_N",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L8",
+    "name": "D25",
+    "func": "GPIO25, ADC2_CH8, DAC_1",
+    "func_en": "GPIO25, ADC2_CH8, DAC_1",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L9",
+    "name": "D26",
+    "func": "GPIO26, ADC2_CH9, DAC_2",
+    "func_en": "GPIO26, ADC2_CH9, DAC_2",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L10",
+    "name": "D27",
+    "func": "GPIO27, ADC2_CH7, TOUCH_CH7",
+    "func_en": "GPIO27, ADC2_CH7, TOUCH_CH7",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L11",
+    "name": "D14",
+    "func": "GPIO14, ADC2_CH6, TOUCH_CH6, MTMS, HSPICLK",
+    "func_en": "GPIO14, ADC2_CH6, TOUCH_CH6, MTMS, HSPICLK",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L12",
+    "name": "D12",
+    "func": "GPIO12, ADC2_CH5, TOUCH_CH5, MTDI, HSPIQ (MISO)",
+    "func_en": "GPIO12, ADC2_CH5, TOUCH_CH5, MTDI, HSPIQ (MISO)",
+    "note": "Strapping-Pin (MTDI): beim Reset High -> Flash-Spannung 1,8 V, Modul startet evtl. nicht",
+    "note_en": "strapping pin (MTDI): high at reset -> 1.8 V flash supply, module may not boot"
+   },
+   {
+    "pin": "L13",
+    "name": "D13",
+    "func": "GPIO13, ADC2_CH4, TOUCH_CH4, MTCK, HSPID (MOSI)",
+    "func_en": "GPIO13, ADC2_CH4, TOUCH_CH4, MTCK, HSPID (MOSI)",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L14",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L15",
+    "name": "VIN",
+    "func": "Versorgung 5 V",
+    "func_en": "5 V supply",
+    "note": "nur EINE Versorgung anschließen (USB, VIN oder 3V3)",
+    "note_en": "connect only ONE supply (USB, VIN or 3V3)"
+   },
+   {
+    "pin": "R1",
+    "name": "D23",
+    "func": "GPIO23, VSPID (MOSI)",
+    "func_en": "GPIO23, VSPID (MOSI)",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R2",
+    "name": "D22",
+    "func": "GPIO22, I²C SCL (Arduino-Standard)",
+    "func_en": "GPIO22, I²C SCL (Arduino default)",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R3",
+    "name": "TX0",
+    "func": "GPIO1, U0TXD",
+    "func_en": "GPIO1, U0TXD",
+    "note": "serielle Schnittstelle zum USB-Wandler (Programmieren)",
+    "note_en": "serial port to the USB bridge (programming)"
+   },
+   {
+    "pin": "R4",
+    "name": "RX0",
+    "func": "GPIO3, U0RXD",
+    "func_en": "GPIO3, U0RXD",
+    "note": "serielle Schnittstelle zum USB-Wandler (Programmieren)",
+    "note_en": "serial port to the USB bridge (programming)"
+   },
+   {
+    "pin": "R5",
+    "name": "D21",
+    "func": "GPIO21, I²C SDA (Arduino-Standard)",
+    "func_en": "GPIO21, I²C SDA (Arduino default)",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R6",
+    "name": "D19",
+    "func": "GPIO19, VSPIQ (MISO)",
+    "func_en": "GPIO19, VSPIQ (MISO)",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R7",
+    "name": "D18",
+    "func": "GPIO18, VSPICLK",
+    "func_en": "GPIO18, VSPICLK",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R8",
+    "name": "D5",
+    "func": "GPIO5, VSPICS0",
+    "func_en": "GPIO5, VSPICS0",
+    "note": "Strapping-Pin (SDIO-Timing, intern Pull-up)",
+    "note_en": "strapping pin (SDIO timing, internal pull-up)"
+   },
+   {
+    "pin": "R9",
+    "name": "TX2",
+    "func": "GPIO17, U2TXD",
+    "func_en": "GPIO17, U2TXD",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R10",
+    "name": "RX2",
+    "func": "GPIO16, U2RXD",
+    "func_en": "GPIO16, U2RXD",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R11",
+    "name": "D4",
+    "func": "GPIO4, ADC2_CH0, TOUCH_CH0",
+    "func_en": "GPIO4, ADC2_CH0, TOUCH_CH0",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R12",
+    "name": "D2",
+    "func": "GPIO2, ADC2_CH2, TOUCH_CH2",
+    "func_en": "GPIO2, ADC2_CH2, TOUCH_CH2",
+    "note": "Strapping-Pin (Boot-Modus); LED0 auf dem Board (laut Pinbild)",
+    "note_en": "strapping pin (boot mode); on-board LED0 (per pinout image)"
+   },
+   {
+    "pin": "R13",
+    "name": "D15",
+    "func": "GPIO15, ADC2_CH3, TOUCH_CH3, MTDO, HSPICS0",
+    "func_en": "GPIO15, ADC2_CH3, TOUCH_CH3, MTDO, HSPICS0",
+    "note": "Strapping-Pin (MTDO)",
+    "note_en": "strapping pin (MTDO)"
+   },
+   {
+    "pin": "R14",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R15",
+    "name": "3V3",
+    "func": "3,3-V-Versorgung",
+    "func_en": "3.3 V power supply",
+    "note": "nur EINE Versorgung anschließen (USB, VIN oder 3V3)",
+    "note_en": "connect only ONE supply (USB, VIN or 3V3)"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "min": "3.0",
+    "typ": "3.3",
+    "max": "3.6",
+    "cond": "Chip",
+    "cond_en": "chip"
+   },
+   {
+    "name": "Takt",
+    "name_en": "Clock",
+    "unit": "MHz",
+    "max": "240",
+    "cond": "2 Kerne",
+    "cond_en": "2 cores"
+   },
+   {
+    "name": "RAM",
+    "name_en": "RAM",
+    "unit": "KB",
+    "typ": "520"
+   },
+   {
+    "name": "Analogeingänge",
+    "name_en": "Analog inputs",
+    "max": "18",
+    "cond": "12 Bit, Chip",
+    "cond_en": "12 bit, chip"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Current consumption",
+    "unit": "mA",
+    "typ": "240",
+    "cond": "Senden, Spitze",
+    "cond_en": "transmitting, peak"
+   },
+   {
+    "name": "Strom im Tiefschlaf",
+    "name_en": "Deep-sleep current",
+    "unit": "µA",
+    "typ": "10"
+   },
+   {
+    "name": "Strom je Pin",
+    "name_en": "Current per pin",
+    "unit": "mA",
+    "typ": "40",
+    "cond": "liefernd",
+    "cond_en": "source"
+   },
+   {
+    "name": "Strom je Pin",
+    "name_en": "Current per pin",
+    "unit": "mA",
+    "typ": "28",
+    "cond": "aufnehmend",
+    "cond_en": "sink"
+   }
+  ],
+  "specs_note": "Tiefschlafstrom nur für den Chip, das Board mit Regler, USB-Wandler und LED braucht deutlich mehr. Strom je Pin bei höchster Treiberstärke. Quelle: Espressif ESP32.",
+  "specs_note_en": "Deep-sleep current for the chip only, the board with regulator, USB bridge and LED needs much more. Current per pin at maximum drive strength. Source: Espressif ESP32."
+ },
+ {
+  "id": "mcu_esp32s3_devkitc_1",
+  "name": "ESP32-S3-DevKitC-1 (Espressif, 2 × 22 Stifte)",
+  "name_en": "ESP32-S3-DevKitC-1 (Espressif, 2 × 22 pins)",
+  "prefix": "U",
+  "category": "Microcontroller boards",
+  "info": "Entwicklungsboard ESP32-S3-DevKitC-1 (v1.1) von Espressif, Draufsicht mit Antenne oben, unten zwei USB-Buchsen (UART, USB). Linke Leiste J1, rechte J3 (Pin 1 jeweils oben). Pinbelegung: Rechtsklick > Pinbelegung oder Knopf in den Eigenschaften. Maße aus der Espressif-Maßzeichnung: 62,74 mm lang (mit Modul), Reihenabstand 25,4 mm (10 Löcher), Breite 27,94 mm abgeleitet. 3,3-V-Logik, nicht 5-V-fest.",
+  "info_en": "Espressif ESP32-S3-DevKitC-1 (v1.1) development board, top view with antenna at the top, two USB connectors at the bottom (UART, USB). Left header J1, right J3 (pin 1 at the top). Pinout: right click > Pinout or the button in the properties. Dimensions from the Espressif drawing: 62.74 mm long (with module), row spacing 25.4 mm (10 holes), width 27.94 mm derived. 3.3 V logic, not 5 V tolerant.",
+  "pinout_note": "Logikpegel 3,3 V – kein Pin ist 5-V-fest. Nur EINE Versorgung gleichzeitig anschließen: USB, 5V-Pin oder 3V3-Pin (Espressif). Strapping-Pins: GPIO0, GPIO3, GPIO45, GPIO46. Quelle: Espressif, ESP32-S3-DevKitC-1 v1.1 User Guide.",
+  "pinout_note_en": "Logic level 3.3 V – no pin is 5 V tolerant. Connect only ONE supply at a time: USB, 5V pin or 3V3 pin (Espressif). Strapping pins: GPIO0, GPIO3, GPIO45, GPIO46. Source: Espressif, ESP32-S3-DevKitC-1 v1.1 User Guide.",
+  "params": {
+   "d": {
+    "label": "Reihenabstand (Löcher)",
+    "label_en": "Row spacing (holes)",
+    "default": 10,
+    "min": 4,
+    "max": 14
+   }
+  },
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "3V3"
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "name": "3V3"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "RST"
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "name": "4"
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "name": "5"
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "name": "6"
+   },
+   {
+    "x": 0,
+    "y": 6,
+    "name": "7"
+   },
+   {
+    "x": 0,
+    "y": 7,
+    "name": "15"
+   },
+   {
+    "x": 0,
+    "y": 8,
+    "name": "16"
+   },
+   {
+    "x": 0,
+    "y": 9,
+    "name": "17"
+   },
+   {
+    "x": 0,
+    "y": 10,
+    "name": "18"
+   },
+   {
+    "x": 0,
+    "y": 11,
+    "name": "8"
+   },
+   {
+    "x": 0,
+    "y": 12,
+    "name": "3"
+   },
+   {
+    "x": 0,
+    "y": 13,
+    "name": "46"
+   },
+   {
+    "x": 0,
+    "y": 14,
+    "name": "9"
+   },
+   {
+    "x": 0,
+    "y": 15,
+    "name": "10"
+   },
+   {
+    "x": 0,
+    "y": 16,
+    "name": "11"
+   },
+   {
+    "x": 0,
+    "y": 17,
+    "name": "12"
+   },
+   {
+    "x": 0,
+    "y": 18,
+    "name": "13"
+   },
+   {
+    "x": 0,
+    "y": 19,
+    "name": "14"
+   },
+   {
+    "x": 0,
+    "y": 20,
+    "name": "5V"
+   },
+   {
+    "x": 0,
+    "y": 21,
+    "name": "G"
+   },
+   {
+    "x": "d",
+    "y": 0,
+    "name": "G"
+   },
+   {
+    "x": "d",
+    "y": 1,
+    "name": "TX"
+   },
+   {
+    "x": "d",
+    "y": 2,
+    "name": "RX"
+   },
+   {
+    "x": "d",
+    "y": 3,
+    "name": "1"
+   },
+   {
+    "x": "d",
+    "y": 4,
+    "name": "2"
+   },
+   {
+    "x": "d",
+    "y": 5,
+    "name": "42"
+   },
+   {
+    "x": "d",
+    "y": 6,
+    "name": "41"
+   },
+   {
+    "x": "d",
+    "y": 7,
+    "name": "40"
+   },
+   {
+    "x": "d",
+    "y": 8,
+    "name": "39"
+   },
+   {
+    "x": "d",
+    "y": 9,
+    "name": "38"
+   },
+   {
+    "x": "d",
+    "y": 10,
+    "name": "37"
+   },
+   {
+    "x": "d",
+    "y": 11,
+    "name": "36"
+   },
+   {
+    "x": "d",
+    "y": 12,
+    "name": "35"
+   },
+   {
+    "x": "d",
+    "y": 13,
+    "name": "0"
+   },
+   {
+    "x": "d",
+    "y": 14,
+    "name": "45"
+   },
+   {
+    "x": "d",
+    "y": 15,
+    "name": "48"
+   },
+   {
+    "x": "d",
+    "y": 16,
+    "name": "47"
+   },
+   {
+    "x": "d",
+    "y": 17,
+    "name": "21"
+   },
+   {
+    "x": "d",
+    "y": 18,
+    "name": "20"
+   },
+   {
+    "x": "d",
+    "y": 19,
+    "name": "19"
+   },
+   {
+    "x": "d",
+    "y": 20,
+    "name": "G"
+   },
+   {
+    "x": "d",
+    "y": 21,
+    "name": "G"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": "d/2-5.5",
+    "y": -0.5,
+    "w": 11.0,
+    "h": 22.0,
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 1,
+    "h": 22,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d-0.5",
+    "y": -0.5,
+    "w": 1,
+    "h": 22,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-3.543",
+    "y": -3.201,
+    "w": 7.087,
+    "h": 10.039,
+    "fill": "#3a3a3a"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-3.243",
+    "y": -0.642,
+    "w": 6.487,
+    "h": 7.18,
+    "fill": "#a7adb3"
+   },
+   {
+    "shape": "line",
+    "x1": "d/2-2",
+    "y1": -2.601,
+    "x2": "d/2+2",
+    "y2": -2.601,
+    "color": "#d4b25a",
+    "width": 0.15
+   },
+   {
+    "shape": "text",
+    "x": "d/2",
+    "y": 3.098,
+    "text": "ESP32-S3",
+    "size": 0.8,
+    "color": "#202020"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-3.9",
+    "y": 19.9,
+    "w": 3.15,
+    "h": 2.0,
+    "fill": "#bdbdbd"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2--0.75",
+    "y": 19.9,
+    "w": 3.15,
+    "h": 2.0,
+    "fill": "#bdbdbd"
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 0,
+    "text": "3V3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 1,
+    "text": "3V3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 2,
+    "text": "RST",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 3,
+    "text": "4",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 4,
+    "text": "5",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 5,
+    "text": "6",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 6,
+    "text": "7",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 7,
+    "text": "15",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 8,
+    "text": "16",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 9,
+    "text": "17",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 10,
+    "text": "18",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 11,
+    "text": "8",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 12,
+    "text": "3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 13,
+    "text": "46",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 14,
+    "text": "9",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 15,
+    "text": "10",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 16,
+    "text": "11",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 17,
+    "text": "12",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 18,
+    "text": "13",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 19,
+    "text": "14",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 20,
+    "text": "5V",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 21,
+    "text": "G",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 0,
+    "text": "G",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 1,
+    "text": "TX",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 2,
+    "text": "RX",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 3,
+    "text": "1",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 4,
+    "text": "2",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 5,
+    "text": "42",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 6,
+    "text": "41",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 7,
+    "text": "40",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 8,
+    "text": "39",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 9,
+    "text": "38",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 10,
+    "text": "37",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 11,
+    "text": "36",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 12,
+    "text": "35",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 13,
+    "text": "0",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 14,
+    "text": "45",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 15,
+    "text": "48",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 16,
+    "text": "47",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 17,
+    "text": "21",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 18,
+    "text": "20",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 19,
+    "text": "19",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 20,
+    "text": "G",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 21,
+    "text": "G",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "J1-1",
+    "name": "3V3",
+    "func": "3,3-V-Versorgung",
+    "func_en": "3.3 V power supply",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-2",
+    "name": "3V3",
+    "func": "3,3-V-Versorgung",
+    "func_en": "3.3 V power supply",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-3",
+    "name": "RST",
+    "func": "EN",
+    "func_en": "EN",
+    "note": "Reset (Taste RESET)",
+    "note_en": "reset (RESET button)"
+   },
+   {
+    "pin": "J1-4",
+    "name": "4",
+    "func": "RTC_GPIO4, GPIO4, TOUCH4, ADC1_CH3",
+    "func_en": "RTC_GPIO4, GPIO4, TOUCH4, ADC1_CH3",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-5",
+    "name": "5",
+    "func": "RTC_GPIO5, GPIO5, TOUCH5, ADC1_CH4",
+    "func_en": "RTC_GPIO5, GPIO5, TOUCH5, ADC1_CH4",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-6",
+    "name": "6",
+    "func": "RTC_GPIO6, GPIO6, TOUCH6, ADC1_CH5",
+    "func_en": "RTC_GPIO6, GPIO6, TOUCH6, ADC1_CH5",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-7",
+    "name": "7",
+    "func": "RTC_GPIO7, GPIO7, TOUCH7, ADC1_CH6",
+    "func_en": "RTC_GPIO7, GPIO7, TOUCH7, ADC1_CH6",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-8",
+    "name": "15",
+    "func": "RTC_GPIO15, GPIO15, U0RTS, ADC2_CH4, XTAL_32K_P",
+    "func_en": "RTC_GPIO15, GPIO15, U0RTS, ADC2_CH4, XTAL_32K_P",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-9",
+    "name": "16",
+    "func": "RTC_GPIO16, GPIO16, U0CTS, ADC2_CH5, XTAL_32K_N",
+    "func_en": "RTC_GPIO16, GPIO16, U0CTS, ADC2_CH5, XTAL_32K_N",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-10",
+    "name": "17",
+    "func": "RTC_GPIO17, GPIO17, U1TXD, ADC2_CH6",
+    "func_en": "RTC_GPIO17, GPIO17, U1TXD, ADC2_CH6",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-11",
+    "name": "18",
+    "func": "RTC_GPIO18, GPIO18, U1RXD, ADC2_CH7, CLK_OUT3",
+    "func_en": "RTC_GPIO18, GPIO18, U1RXD, ADC2_CH7, CLK_OUT3",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-12",
+    "name": "8",
+    "func": "RTC_GPIO8, GPIO8, TOUCH8, ADC1_CH7, SUBSPICS1",
+    "func_en": "RTC_GPIO8, GPIO8, TOUCH8, ADC1_CH7, SUBSPICS1",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-13",
+    "name": "3",
+    "func": "RTC_GPIO3, GPIO3, TOUCH3, ADC1_CH2",
+    "func_en": "RTC_GPIO3, GPIO3, TOUCH3, ADC1_CH2",
+    "note": "Strapping-Pin (JTAG)",
+    "note_en": "strapping pin (JTAG)"
+   },
+   {
+    "pin": "J1-14",
+    "name": "46",
+    "func": "GPIO46",
+    "func_en": "GPIO46",
+    "note": "Strapping-Pin (LOG)",
+    "note_en": "strapping pin (LOG)"
+   },
+   {
+    "pin": "J1-15",
+    "name": "9",
+    "func": "RTC_GPIO9, GPIO9, TOUCH9, ADC1_CH8, FSPIHD, SUBSPIHD",
+    "func_en": "RTC_GPIO9, GPIO9, TOUCH9, ADC1_CH8, FSPIHD, SUBSPIHD",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-16",
+    "name": "10",
+    "func": "RTC_GPIO10, GPIO10, TOUCH10, ADC1_CH9, FSPICS0, FSPIIO4, SUBSPICS0",
+    "func_en": "RTC_GPIO10, GPIO10, TOUCH10, ADC1_CH9, FSPICS0, FSPIIO4, SUBSPICS0",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-17",
+    "name": "11",
+    "func": "RTC_GPIO11, GPIO11, TOUCH11, ADC2_CH0, FSPID, FSPIIO5, SUBSPID",
+    "func_en": "RTC_GPIO11, GPIO11, TOUCH11, ADC2_CH0, FSPID, FSPIIO5, SUBSPID",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-18",
+    "name": "12",
+    "func": "RTC_GPIO12, GPIO12, TOUCH12, ADC2_CH1, FSPICLK, FSPIIO6, SUBSPICLK",
+    "func_en": "RTC_GPIO12, GPIO12, TOUCH12, ADC2_CH1, FSPICLK, FSPIIO6, SUBSPICLK",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-19",
+    "name": "13",
+    "func": "RTC_GPIO13, GPIO13, TOUCH13, ADC2_CH2, FSPIQ, FSPIIO7, SUBSPIQ",
+    "func_en": "RTC_GPIO13, GPIO13, TOUCH13, ADC2_CH2, FSPIQ, FSPIIO7, SUBSPIQ",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-20",
+    "name": "14",
+    "func": "RTC_GPIO14, GPIO14, TOUCH14, ADC2_CH3, FSPIWP, FSPIDQS, SUBSPIWP",
+    "func_en": "RTC_GPIO14, GPIO14, TOUCH14, ADC2_CH3, FSPIWP, FSPIDQS, SUBSPIWP",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-21",
+    "name": "5V",
+    "func": "5-V-Versorgung",
+    "func_en": "5 V power supply",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-22",
+    "name": "G",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-1",
+    "name": "G",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-2",
+    "name": "TX",
+    "func": "U0TXD, GPIO43, CLK_OUT1",
+    "func_en": "U0TXD, GPIO43, CLK_OUT1",
+    "note": "serielle Schnittstelle zum USB-UART-Wandler",
+    "note_en": "serial port to the USB-UART bridge"
+   },
+   {
+    "pin": "J3-3",
+    "name": "RX",
+    "func": "U0RXD, GPIO44, CLK_OUT2",
+    "func_en": "U0RXD, GPIO44, CLK_OUT2",
+    "note": "serielle Schnittstelle zum USB-UART-Wandler",
+    "note_en": "serial port to the USB-UART bridge"
+   },
+   {
+    "pin": "J3-4",
+    "name": "1",
+    "func": "RTC_GPIO1, GPIO1, TOUCH1, ADC1_CH0",
+    "func_en": "RTC_GPIO1, GPIO1, TOUCH1, ADC1_CH0",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-5",
+    "name": "2",
+    "func": "RTC_GPIO2, GPIO2, TOUCH2, ADC1_CH1",
+    "func_en": "RTC_GPIO2, GPIO2, TOUCH2, ADC1_CH1",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-6",
+    "name": "42",
+    "func": "MTMS, GPIO42",
+    "func_en": "MTMS, GPIO42",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-7",
+    "name": "41",
+    "func": "MTDI, GPIO41, CLK_OUT1",
+    "func_en": "MTDI, GPIO41, CLK_OUT1",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-8",
+    "name": "40",
+    "func": "MTDO, GPIO40, CLK_OUT2",
+    "func_en": "MTDO, GPIO40, CLK_OUT2",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-9",
+    "name": "39",
+    "func": "MTCK, GPIO39, CLK_OUT3, SUBSPICS1",
+    "func_en": "MTCK, GPIO39, CLK_OUT3, SUBSPICS1",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-10",
+    "name": "38",
+    "func": "GPIO38, FSPIWP, SUBSPIWP, RGB LED",
+    "func_en": "GPIO38, FSPIWP, SUBSPIWP, RGB LED",
+    "note": "RGB-LED auf dem Board (v1.1)",
+    "note_en": "on-board RGB LED (v1.1)"
+   },
+   {
+    "pin": "J3-11",
+    "name": "37",
+    "func": "SPIDQS, GPIO37, FSPIQ, SUBSPIQ",
+    "func_en": "SPIDQS, GPIO37, FSPIQ, SUBSPIQ",
+    "note": "bei Modulen mit Octal-Flash/-PSRAM (z. B. N8R8, N16R8) und WROOM-2 intern belegt",
+    "note_en": "used internally on modules with octal flash/PSRAM (e.g. N8R8, N16R8) and WROOM-2"
+   },
+   {
+    "pin": "J3-12",
+    "name": "36",
+    "func": "SPIIO7, GPIO36, FSPICLK, SUBSPICLK",
+    "func_en": "SPIIO7, GPIO36, FSPICLK, SUBSPICLK",
+    "note": "bei Modulen mit Octal-Flash/-PSRAM (z. B. N8R8, N16R8) und WROOM-2 intern belegt",
+    "note_en": "used internally on modules with octal flash/PSRAM (e.g. N8R8, N16R8) and WROOM-2"
+   },
+   {
+    "pin": "J3-13",
+    "name": "35",
+    "func": "SPIIO6, GPIO35, FSPID, SUBSPID",
+    "func_en": "SPIIO6, GPIO35, FSPID, SUBSPID",
+    "note": "bei Modulen mit Octal-Flash/-PSRAM (z. B. N8R8, N16R8) und WROOM-2 intern belegt",
+    "note_en": "used internally on modules with octal flash/PSRAM (e.g. N8R8, N16R8) and WROOM-2"
+   },
+   {
+    "pin": "J3-14",
+    "name": "0",
+    "func": "RTC_GPIO0, GPIO0",
+    "func_en": "RTC_GPIO0, GPIO0",
+    "note": "Strapping-Pin: Taste BOOT",
+    "note_en": "strapping pin: BOOT button"
+   },
+   {
+    "pin": "J3-15",
+    "name": "45",
+    "func": "GPIO45",
+    "func_en": "GPIO45",
+    "note": "Strapping-Pin (VSPI)",
+    "note_en": "strapping pin (VSPI)"
+   },
+   {
+    "pin": "J3-16",
+    "name": "48",
+    "func": "GPIO48, SPICLK_N, SUBSPICLK_N_DIFF",
+    "func_en": "GPIO48, SPICLK_N, SUBSPICLK_N_DIFF",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-17",
+    "name": "47",
+    "func": "GPIO47, SPICLK_P, SUBSPICLK_P_DIFF",
+    "func_en": "GPIO47, SPICLK_P, SUBSPICLK_P_DIFF",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-18",
+    "name": "21",
+    "func": "RTC_GPIO21, GPIO21",
+    "func_en": "RTC_GPIO21, GPIO21",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-19",
+    "name": "20",
+    "func": "RTC_GPIO20, GPIO20, U1CTS, ADC2_CH9, CLK_OUT1, USB_D+",
+    "func_en": "RTC_GPIO20, GPIO20, U1CTS, ADC2_CH9, CLK_OUT1, USB_D+",
+    "note": "USB D+ (Buchse USB)",
+    "note_en": "USB D+ (USB connector)"
+   },
+   {
+    "pin": "J3-20",
+    "name": "19",
+    "func": "RTC_GPIO19, GPIO19, U1RTS, ADC2_CH8, CLK_OUT2, USB_D-",
+    "func_en": "RTC_GPIO19, GPIO19, U1RTS, ADC2_CH8, CLK_OUT2, USB_D-",
+    "note": "USB D− (Buchse USB)",
+    "note_en": "USB D− (USB connector)"
+   },
+   {
+    "pin": "J3-21",
+    "name": "G",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-22",
+    "name": "G",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "min": "3.0",
+    "typ": "3.3",
+    "max": "3.6",
+    "cond": "Chip",
+    "cond_en": "chip"
+   },
+   {
+    "name": "Takt",
+    "name_en": "Clock",
+    "unit": "MHz",
+    "max": "240",
+    "cond": "2 Kerne",
+    "cond_en": "2 cores"
+   },
+   {
+    "name": "RAM",
+    "name_en": "RAM",
+    "unit": "KB",
+    "typ": "512"
+   },
+   {
+    "name": "Flash",
+    "name_en": "Flash",
+    "unit": "MB",
+    "min": "8",
+    "max": "32",
+    "cond": "je nach Ausführung",
+    "cond_en": "depending on version"
+   },
+   {
+    "name": "PSRAM",
+    "name_en": "PSRAM",
+    "unit": "MB",
+    "min": "0",
+    "max": "8",
+    "cond": "je nach Ausführung",
+    "cond_en": "depending on version"
+   },
+   {
+    "name": "Analogeingänge",
+    "name_en": "Analog inputs",
+    "max": "20",
+    "cond": "12 Bit, Chip",
+    "cond_en": "12 bit, chip"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Current consumption",
+    "unit": "mA",
+    "typ": "340",
+    "cond": "Senden, Spitze",
+    "cond_en": "transmitting, peak"
+   },
+   {
+    "name": "Strom im Tiefschlaf",
+    "name_en": "Deep-sleep current",
+    "unit": "µA",
+    "typ": "7"
+   },
+   {
+    "name": "Strom je Pin",
+    "name_en": "Current per pin",
+    "unit": "mA",
+    "typ": "40",
+    "cond": "liefernd",
+    "cond_en": "source"
+   },
+   {
+    "name": "Strom je Pin",
+    "name_en": "Current per pin",
+    "unit": "mA",
+    "typ": "28",
+    "cond": "aufnehmend",
+    "cond_en": "sink"
+   }
+  ],
+  "specs_note": "Tiefschlafstrom nur für den Chip, das Board mit Regler, USB-Wandler und LED braucht deutlich mehr. Strom je Pin bei höchster Treiberstärke. Quelle: Espressif ESP32-S3.",
+  "specs_note_en": "Deep-sleep current for the chip only, the board with regulator, USB bridge and LED needs much more. Current per pin at maximum drive strength. Source: Espressif ESP32-S3."
+ },
+ {
+  "id": "mcu_esp32c3_devkitm_1",
+  "name": "ESP32-C3-DevKitM-1 (Espressif, 2 × 15 Stifte)",
+  "name_en": "ESP32-C3-DevKitM-1 (Espressif, 2 × 15 pins)",
+  "prefix": "U",
+  "category": "Microcontroller boards",
+  "info": "Entwicklungsboard ESP32-C3-DevKitM-1 von Espressif, Draufsicht mit Antenne oben. Linke Leiste J1, rechte J3 (Pin 1 jeweils oben). Pinbelegung: Rechtsklick > Pinbelegung oder Knopf in den Eigenschaften. Maße aus der Espressif-Maßzeichnung: 38,91 × 25,4 mm, Reihenabstand 22,86 mm (9 Löcher). 3,3-V-Logik, nicht 5-V-fest.",
+  "info_en": "Espressif ESP32-C3-DevKitM-1 development board, top view with antenna at the top. Left header J1, right J3 (pin 1 at the top). Pinout: right click > Pinout or the button in the properties. Dimensions from the Espressif drawing: 38.91 × 25.4 mm, row spacing 22.86 mm (9 holes). 3.3 V logic, not 5 V tolerant.",
+  "pinout_note": "Logikpegel 3,3 V – kein Pin ist 5-V-fest. Nur EINE Versorgung gleichzeitig anschließen: USB, 5V-Pin oder 3V3-Pin (Espressif). Strapping-Pins: GPIO2, GPIO8, GPIO9. Quelle: Espressif, ESP32-C3-DevKitM-1 User Guide.",
+  "pinout_note_en": "Logic level 3.3 V – no pin is 5 V tolerant. Connect only ONE supply at a time: USB, 5V pin or 3V3 pin (Espressif). Strapping pins: GPIO2, GPIO8, GPIO9. Source: Espressif, ESP32-C3-DevKitM-1 User Guide.",
+  "params": {
+   "d": {
+    "label": "Reihenabstand (Löcher)",
+    "label_en": "Row spacing (holes)",
+    "default": 9,
+    "min": 4,
+    "max": 14
+   }
+  },
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "name": "3V3"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "3V3"
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "name": "IO2"
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "name": "IO3"
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "name": "GND"
+   },
+   {
+    "x": 0,
+    "y": 6,
+    "name": "RST"
+   },
+   {
+    "x": 0,
+    "y": 7,
+    "name": "GND"
+   },
+   {
+    "x": 0,
+    "y": 8,
+    "name": "IO0"
+   },
+   {
+    "x": 0,
+    "y": 9,
+    "name": "IO1"
+   },
+   {
+    "x": 0,
+    "y": 10,
+    "name": "IO10"
+   },
+   {
+    "x": 0,
+    "y": 11,
+    "name": "GND"
+   },
+   {
+    "x": 0,
+    "y": 12,
+    "name": "5V"
+   },
+   {
+    "x": 0,
+    "y": 13,
+    "name": "5V"
+   },
+   {
+    "x": 0,
+    "y": 14,
+    "name": "GND"
+   },
+   {
+    "x": "d",
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": "d",
+    "y": 1,
+    "name": "TX"
+   },
+   {
+    "x": "d",
+    "y": 2,
+    "name": "RX"
+   },
+   {
+    "x": "d",
+    "y": 3,
+    "name": "GND"
+   },
+   {
+    "x": "d",
+    "y": 4,
+    "name": "IO9"
+   },
+   {
+    "x": "d",
+    "y": 5,
+    "name": "IO8"
+   },
+   {
+    "x": "d",
+    "y": 6,
+    "name": "GND"
+   },
+   {
+    "x": "d",
+    "y": 7,
+    "name": "IO7"
+   },
+   {
+    "x": "d",
+    "y": 8,
+    "name": "IO6"
+   },
+   {
+    "x": "d",
+    "y": 9,
+    "name": "IO5"
+   },
+   {
+    "x": "d",
+    "y": 10,
+    "name": "IO4"
+   },
+   {
+    "x": "d",
+    "y": 11,
+    "name": "GND"
+   },
+   {
+    "x": "d",
+    "y": 12,
+    "name": "IO18"
+   },
+   {
+    "x": "d",
+    "y": 13,
+    "name": "IO19"
+   },
+   {
+    "x": "d",
+    "y": 14,
+    "name": "GND"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": "d/2-5.0",
+    "y": -0.5,
+    "w": 10.0,
+    "h": 15.0,
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 1,
+    "h": 15,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d-0.5",
+    "y": -0.5,
+    "w": 1,
+    "h": 15,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-2.598",
+    "y": -0.819,
+    "w": 5.197,
+    "h": 6.535,
+    "fill": "#3a3a3a"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-2.298",
+    "y": 0.756,
+    "w": 4.597,
+    "h": 4.661,
+    "fill": "#a7adb3"
+   },
+   {
+    "shape": "line",
+    "x1": "d/2-2",
+    "y1": -0.219,
+    "x2": "d/2+2",
+    "y2": -0.219,
+    "color": "#d4b25a",
+    "width": 0.15
+   },
+   {
+    "shape": "text",
+    "x": "d/2",
+    "y": 3.236,
+    "text": "C3",
+    "size": 0.8,
+    "color": "#202020"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-1.575",
+    "y": 12.9,
+    "w": 3.15,
+    "h": 2.0,
+    "fill": "#bdbdbd"
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 0,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 1,
+    "text": "3V3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 2,
+    "text": "3V3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 3,
+    "text": "IO2",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 4,
+    "text": "IO3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 5,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 6,
+    "text": "RST",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 7,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 8,
+    "text": "IO0",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 9,
+    "text": "IO1",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 10,
+    "text": "IO10",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 11,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 12,
+    "text": "5V",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 13,
+    "text": "5V",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 14,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 0,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 1,
+    "text": "TX",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 2,
+    "text": "RX",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 3,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 4,
+    "text": "IO9",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 5,
+    "text": "IO8",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 6,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 7,
+    "text": "IO7",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 8,
+    "text": "IO6",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 9,
+    "text": "IO5",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 10,
+    "text": "IO4",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 11,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 12,
+    "text": "IO18",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 13,
+    "text": "IO19",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 14,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "J1-1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-2",
+    "name": "3V3",
+    "func": "3,3-V-Versorgung",
+    "func_en": "3.3 V power supply",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-3",
+    "name": "3V3",
+    "func": "3,3-V-Versorgung",
+    "func_en": "3.3 V power supply",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-4",
+    "name": "IO2",
+    "func": "GPIO2, ADC1_CH2, FSPIQ",
+    "func_en": "GPIO2, ADC1_CH2, FSPIQ",
+    "note": "Strapping-Pin",
+    "note_en": "strapping pin"
+   },
+   {
+    "pin": "J1-5",
+    "name": "IO3",
+    "func": "GPIO3, ADC1_CH3",
+    "func_en": "GPIO3, ADC1_CH3",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-6",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-7",
+    "name": "RST",
+    "func": "CHIP_PU",
+    "func_en": "CHIP_PU",
+    "note": "Reset (Taste RST)",
+    "note_en": "reset (RST button)"
+   },
+   {
+    "pin": "J1-8",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-9",
+    "name": "IO0",
+    "func": "GPIO0, ADC1_CH0, XTAL_32K_P",
+    "func_en": "GPIO0, ADC1_CH0, XTAL_32K_P",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-10",
+    "name": "IO1",
+    "func": "GPIO1, ADC1_CH1, XTAL_32K_N",
+    "func_en": "GPIO1, ADC1_CH1, XTAL_32K_N",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-11",
+    "name": "IO10",
+    "func": "GPIO10, FSPICS0",
+    "func_en": "GPIO10, FSPICS0",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-12",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-13",
+    "name": "5V",
+    "func": "5-V-Versorgung",
+    "func_en": "5 V power supply",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-14",
+    "name": "5V",
+    "func": "5-V-Versorgung",
+    "func_en": "5 V power supply",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J1-15",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-2",
+    "name": "TX",
+    "func": "GPIO21, U0TXD",
+    "func_en": "GPIO21, U0TXD",
+    "note": "serielle Schnittstelle zum USB-UART-Wandler",
+    "note_en": "serial port to the USB-UART bridge"
+   },
+   {
+    "pin": "J3-3",
+    "name": "RX",
+    "func": "GPIO20, U0RXD",
+    "func_en": "GPIO20, U0RXD",
+    "note": "serielle Schnittstelle zum USB-UART-Wandler",
+    "note_en": "serial port to the USB-UART bridge"
+   },
+   {
+    "pin": "J3-4",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-5",
+    "name": "IO9",
+    "func": "GPIO9",
+    "func_en": "GPIO9",
+    "note": "Strapping-Pin: Taste BOOT",
+    "note_en": "strapping pin: BOOT button"
+   },
+   {
+    "pin": "J3-6",
+    "name": "IO8",
+    "func": "GPIO8, RGB LED",
+    "func_en": "GPIO8, RGB LED",
+    "note": "Strapping-Pin, RGB-LED auf dem Board",
+    "note_en": "strapping pin, on-board RGB LED"
+   },
+   {
+    "pin": "J3-7",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-8",
+    "name": "IO7",
+    "func": "GPIO7, FSPID, MTDO",
+    "func_en": "GPIO7, FSPID, MTDO",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-9",
+    "name": "IO6",
+    "func": "GPIO6, FSPICLK, MTCK",
+    "func_en": "GPIO6, FSPICLK, MTCK",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-10",
+    "name": "IO5",
+    "func": "GPIO5, ADC2_CH0, FSPIWP, MTDI",
+    "func_en": "GPIO5, ADC2_CH0, FSPIWP, MTDI",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-11",
+    "name": "IO4",
+    "func": "GPIO4, ADC1_CH4, FSPIHD, MTMS",
+    "func_en": "GPIO4, ADC1_CH4, FSPIHD, MTMS",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-12",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-13",
+    "name": "IO18",
+    "func": "GPIO18, USB_D-",
+    "func_en": "GPIO18, USB_D-",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-14",
+    "name": "IO19",
+    "func": "GPIO19, USB_D+",
+    "func_en": "GPIO19, USB_D+",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "J3-15",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "min": "3.0",
+    "typ": "3.3",
+    "max": "3.6",
+    "cond": "Chip",
+    "cond_en": "chip"
+   },
+   {
+    "name": "Takt",
+    "name_en": "Clock",
+    "unit": "MHz",
+    "max": "160",
+    "cond": "1 Kern",
+    "cond_en": "1 core"
+   },
+   {
+    "name": "RAM",
+    "name_en": "RAM",
+    "unit": "KB",
+    "typ": "400"
+   },
+   {
+    "name": "Flash",
+    "name_en": "Flash",
+    "unit": "MB",
+    "typ": "4"
+   },
+   {
+    "name": "Analogeingänge",
+    "name_en": "Analog inputs",
+    "max": "6",
+    "cond": "12 Bit, Chip",
+    "cond_en": "12 bit, chip"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Current consumption",
+    "unit": "mA",
+    "typ": "335",
+    "cond": "Senden, Spitze",
+    "cond_en": "transmitting, peak"
+   },
+   {
+    "name": "Strom im Tiefschlaf",
+    "name_en": "Deep-sleep current",
+    "unit": "µA",
+    "typ": "5"
+   },
+   {
+    "name": "Strom je Pin",
+    "name_en": "Current per pin",
+    "unit": "mA",
+    "typ": "40",
+    "cond": "liefernd",
+    "cond_en": "source"
+   },
+   {
+    "name": "Strom je Pin",
+    "name_en": "Current per pin",
+    "unit": "mA",
+    "typ": "28",
+    "cond": "aufnehmend",
+    "cond_en": "sink"
+   }
+  ],
+  "specs_note": "Tiefschlafstrom nur für den Chip, das Board mit Regler, USB-Wandler und LED braucht deutlich mehr. Strom je Pin bei höchster Treiberstärke. Quelle: Espressif ESP32-C3.",
+  "specs_note_en": "Deep-sleep current for the chip only, the board with regulator, USB bridge and LED needs much more. Current per pin at maximum drive strength. Source: Espressif ESP32-C3."
+ },
+ {
+  "id": "mcu_lolin_c3_mini",
+  "name": "LOLIN C3 Mini v2.1 (WEMOS, 2 × 8 Stifte)",
+  "name_en": "LOLIN C3 Mini v2.1 (WEMOS, 2 × 8 pins)",
+  "prefix": "U",
+  "category": "Microcontroller boards",
+  "info": "LOLIN (WEMOS) C3 Mini v2.1.0 mit ESP32-C3, Draufsicht mit USB-C unten. Pinbelegung: Rechtsklick > Pinbelegung oder Knopf in den Eigenschaften. Maße 34,3 × 25,4 mm (WEMOS), Reihenabstand 9 Löcher (22,86 mm) aus der Breite abgeleitet, in den Eigenschaften änderbar. 3,3-V-Logik, nicht 5-V-fest. Ältere Version 1.0.0 kann anders belegt sein.",
+  "info_en": "LOLIN (WEMOS) C3 Mini v2.1.0 with ESP32-C3, top view with USB-C at the bottom. Pinout: right click > Pinout or the button in the properties. Size 34.3 × 25.4 mm (WEMOS), row spacing 9 holes (22.86 mm) derived from the width, adjustable. 3.3 V logic, not 5 V tolerant. The older version 1.0.0 may differ.",
+  "pinout_note": "Logikpegel 3,3 V – kein Pin ist 5-V-fest. Taste „9“ = GPIO9 (BOOT, Strapping-Pin, nicht auf der Leiste). Anschluss L/R = linke/rechte Stiftreihe, von oben gezählt (USB unten). Quelle: WEMOS-Pinout v2.1.0 und wemos.cc; Strapping-Pins laut Espressif (ESP32-C3).",
+  "pinout_note_en": "Logic level 3.3 V – no pin is 5 V tolerant. Button “9” = GPIO9 (BOOT, strapping pin, not on the header). Pin L/R = left/right row, counted from the top (USB at the bottom). Source: WEMOS pinout v2.1.0 and wemos.cc; strapping pins per Espressif (ESP32-C3).",
+  "params": {
+   "d": {
+    "label": "Reihenabstand (Löcher)",
+    "label_en": "Row spacing (holes)",
+    "default": 9,
+    "min": 4,
+    "max": 14
+   }
+  },
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "EN"
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "name": "3"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "2"
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "name": "1"
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "name": "0"
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "name": "4"
+   },
+   {
+    "x": 0,
+    "y": 6,
+    "name": "5"
+   },
+   {
+    "x": 0,
+    "y": 7,
+    "name": "3V3"
+   },
+   {
+    "x": "d",
+    "y": 0,
+    "name": "21"
+   },
+   {
+    "x": "d",
+    "y": 1,
+    "name": "20"
+   },
+   {
+    "x": "d",
+    "y": 2,
+    "name": "10"
+   },
+   {
+    "x": "d",
+    "y": 3,
+    "name": "8"
+   },
+   {
+    "x": "d",
+    "y": 4,
+    "name": "7"
+   },
+   {
+    "x": "d",
+    "y": 5,
+    "name": "6"
+   },
+   {
+    "x": "d",
+    "y": 6,
+    "name": "GND"
+   },
+   {
+    "x": "d",
+    "y": 7,
+    "name": "VBUS"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": "d/2-5.0",
+    "y": -5.104,
+    "w": 10.0,
+    "h": 13.004,
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 1,
+    "h": 8,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d-0.5",
+    "y": -0.5,
+    "w": 1,
+    "h": 8,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-1.6",
+    "y": -4.604,
+    "w": 3.2,
+    "h": 0.8,
+    "fill": "#b03a3a"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-1.0",
+    "y": 1.0,
+    "w": 2.0,
+    "h": 2.0,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-1.8",
+    "y": 6.6,
+    "w": 3.6,
+    "h": 1.9,
+    "fill": "#bdbdbd"
+   },
+   {
+    "shape": "text",
+    "x": "d/2",
+    "y": 4.6,
+    "text": "C3 Mini",
+    "size": 0.6,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 0,
+    "text": "EN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 1,
+    "text": "3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 2,
+    "text": "2",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 3,
+    "text": "1",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 4,
+    "text": "0",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 5,
+    "text": "4",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 6,
+    "text": "5",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 7,
+    "text": "3V3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 0,
+    "text": "TX",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 1,
+    "text": "RX",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 2,
+    "text": "10",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 3,
+    "text": "8",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 4,
+    "text": "7",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 5,
+    "text": "6",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 6,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 7,
+    "text": "VBUS",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "L1",
+    "name": "EN",
+    "func": "Reset (CHIP_PU)",
+    "func_en": "reset (CHIP_PU)",
+    "note": "Reset (Taste RST)",
+    "note_en": "reset (RST button)"
+   },
+   {
+    "pin": "L2",
+    "name": "3",
+    "func": "GPIO3, A3",
+    "func_en": "GPIO3, A3",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L3",
+    "name": "2",
+    "func": "GPIO2, A2",
+    "func_en": "GPIO2, A2",
+    "note": "Strapping-Pin (ESP32-C3)",
+    "note_en": "strapping pin (ESP32-C3)"
+   },
+   {
+    "pin": "L4",
+    "name": "1",
+    "func": "GPIO1, A1",
+    "func_en": "GPIO1, A1",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L5",
+    "name": "0",
+    "func": "GPIO0, A0",
+    "func_en": "GPIO0, A0",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L6",
+    "name": "4",
+    "func": "GPIO4, A4",
+    "func_en": "GPIO4, A4",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L7",
+    "name": "5",
+    "func": "GPIO5, A5",
+    "func_en": "GPIO5, A5",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L8",
+    "name": "3V3",
+    "func": "3,3-V-Versorgung",
+    "func_en": "3.3 V power supply",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R1",
+    "name": "21",
+    "func": "GPIO21, TX",
+    "func_en": "GPIO21, TX",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R2",
+    "name": "20",
+    "func": "GPIO20, RX",
+    "func_en": "GPIO20, RX",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R3",
+    "name": "10",
+    "func": "GPIO10",
+    "func_en": "GPIO10",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R4",
+    "name": "8",
+    "func": "GPIO8",
+    "func_en": "GPIO8",
+    "note": "Strapping-Pin (ESP32-C3)",
+    "note_en": "strapping pin (ESP32-C3)"
+   },
+   {
+    "pin": "R5",
+    "name": "7",
+    "func": "GPIO7, RGB-LED (WS2812B)",
+    "func_en": "GPIO7, RGB LED (WS2812B)",
+    "note": "RGB-LED auf dem Board (v2.1.0)",
+    "note_en": "on-board RGB LED (v2.1.0)"
+   },
+   {
+    "pin": "R6",
+    "name": "6",
+    "func": "GPIO6",
+    "func_en": "GPIO6",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R7",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R8",
+    "name": "VBUS",
+    "func": "5 V vom USB-Anschluss",
+    "func_en": "5 V from the USB connector",
+    "note": "5 V – nicht mit 3,3-V-Pins verbinden",
+    "note_en": "5 V – do not connect to 3.3 V pins"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "min": "3.0",
+    "typ": "3.3",
+    "max": "3.6",
+    "cond": "Chip",
+    "cond_en": "chip"
+   },
+   {
+    "name": "Takt",
+    "name_en": "Clock",
+    "unit": "MHz",
+    "max": "160",
+    "cond": "1 Kern",
+    "cond_en": "1 core"
+   },
+   {
+    "name": "RAM",
+    "name_en": "RAM",
+    "unit": "KB",
+    "typ": "400"
+   },
+   {
+    "name": "Flash",
+    "name_en": "Flash",
+    "unit": "MB",
+    "typ": "4"
+   },
+   {
+    "name": "Ein- und Ausgänge",
+    "name_en": "Inputs and outputs",
+    "typ": "12"
+   },
+   {
+    "name": "Analogeingänge",
+    "name_en": "Analog inputs",
+    "max": "6",
+    "cond": "12 Bit, Chip",
+    "cond_en": "12 bit, chip"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Current consumption",
+    "unit": "mA",
+    "typ": "335",
+    "cond": "Senden, Spitze",
+    "cond_en": "transmitting, peak"
+   },
+   {
+    "name": "Strom im Tiefschlaf",
+    "name_en": "Deep-sleep current",
+    "unit": "µA",
+    "typ": "5"
+   },
+   {
+    "name": "Strom je Pin",
+    "name_en": "Current per pin",
+    "unit": "mA",
+    "typ": "40",
+    "cond": "liefernd",
+    "cond_en": "source"
+   },
+   {
+    "name": "Strom je Pin",
+    "name_en": "Current per pin",
+    "unit": "mA",
+    "typ": "28",
+    "cond": "aufnehmend",
+    "cond_en": "sink"
+   },
+   {
+    "name": "Gewicht",
+    "name_en": "Weight",
+    "unit": "g",
+    "typ": "2.6"
+   }
+  ],
+  "specs_note": "Tiefschlafstrom nur für den Chip, das Board mit Regler, USB-Wandler und LED braucht deutlich mehr. Strom je Pin bei höchster Treiberstärke. Quelle: WEMOS, Espressif ESP32-C3.",
+  "specs_note_en": "Deep-sleep current for the chip only, the board with regulator, USB bridge and LED needs much more. Current per pin at maximum drive strength. Source: WEMOS, Espressif ESP32-C3."
+ },
+ {
+  "id": "mcu_arduino_nano",
+  "name": "Arduino Nano (ATmega328P, 2 × 15 Stifte)",
+  "name_en": "Arduino Nano (ATmega328P, 2 × 15 pins)",
+  "prefix": "U",
+  "category": "Microcontroller boards",
+  "info": "Klassischer Arduino Nano (A000005) mit ATmega328P, Draufsicht mit USB oben. Pinbelegung: Rechtsklick > Pinbelegung oder Knopf in den Eigenschaften. 5-V-Logik. Maße 45 × 18 mm (Arduino), Reihenabstand 6 Löcher (15,24 mm) aus der Breite abgeleitet, in den Eigenschaften änderbar.",
+  "info_en": "Classic Arduino Nano (A000005) with ATmega328P, top view with USB at the top. Pinout: right click > Pinout or the button in the properties. 5 V logic. Size 45 × 18 mm (Arduino), row spacing 6 holes (15.24 mm) derived from the width, adjustable.",
+  "pinout_note": "5-V-Logik. I/O-Pins höchstens 20 mA, 3V3-Pin höchstens 50 mA, VIN 7–12 V (Arduino-Pinout A000005). Anschluss L/R = linke/rechte Stiftreihe, von oben (USB) gezählt. Quelle: Arduino, A000005 Full Pinout.",
+  "pinout_note_en": "5 V logic. I/O pins max. 20 mA, 3V3 pin max. 50 mA, VIN 7–12 V (Arduino pinout A000005). Pin L/R = left/right row, counted from the top (USB). Source: Arduino, A000005 full pinout.",
+  "params": {
+   "d": {
+    "label": "Reihenabstand (Löcher)",
+    "label_en": "Row spacing (holes)",
+    "default": 6,
+    "min": 4,
+    "max": 14
+   }
+  },
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "D13"
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "name": "+3V3"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "AREF"
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "name": "A0"
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "name": "A1"
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "name": "A2"
+   },
+   {
+    "x": 0,
+    "y": 6,
+    "name": "A3"
+   },
+   {
+    "x": 0,
+    "y": 7,
+    "name": "A4"
+   },
+   {
+    "x": 0,
+    "y": 8,
+    "name": "A5"
+   },
+   {
+    "x": 0,
+    "y": 9,
+    "name": "A6"
+   },
+   {
+    "x": 0,
+    "y": 10,
+    "name": "A7"
+   },
+   {
+    "x": 0,
+    "y": 11,
+    "name": "+5V"
+   },
+   {
+    "x": 0,
+    "y": 12,
+    "name": "RESET"
+   },
+   {
+    "x": 0,
+    "y": 13,
+    "name": "GND"
+   },
+   {
+    "x": 0,
+    "y": 14,
+    "name": "VIN"
+   },
+   {
+    "x": "d",
+    "y": 0,
+    "name": "D12"
+   },
+   {
+    "x": "d",
+    "y": 1,
+    "name": "D11"
+   },
+   {
+    "x": "d",
+    "y": 2,
+    "name": "D10"
+   },
+   {
+    "x": "d",
+    "y": 3,
+    "name": "D9"
+   },
+   {
+    "x": "d",
+    "y": 4,
+    "name": "D8"
+   },
+   {
+    "x": "d",
+    "y": 5,
+    "name": "D7"
+   },
+   {
+    "x": "d",
+    "y": 6,
+    "name": "D6"
+   },
+   {
+    "x": "d",
+    "y": 7,
+    "name": "D5"
+   },
+   {
+    "x": "d",
+    "y": 8,
+    "name": "D4"
+   },
+   {
+    "x": "d",
+    "y": 9,
+    "name": "D3"
+   },
+   {
+    "x": "d",
+    "y": 10,
+    "name": "D2"
+   },
+   {
+    "x": "d",
+    "y": 11,
+    "name": "GND"
+   },
+   {
+    "x": "d",
+    "y": 12,
+    "name": "RESET"
+   },
+   {
+    "x": "d",
+    "y": 13,
+    "name": "D0/RX"
+   },
+   {
+    "x": "d",
+    "y": 14,
+    "name": "D1/TX"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": "d/2-3.543",
+    "y": -1.858,
+    "w": 7.087,
+    "h": 17.717,
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 1,
+    "h": 15,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d-0.5",
+    "y": -0.5,
+    "w": 1,
+    "h": 15,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-1.4",
+    "y": -2.458,
+    "w": 2.8,
+    "h": 1.6,
+    "fill": "#bdbdbd"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-1.3",
+    "y": 6.0,
+    "w": 2.6,
+    "h": 2.6,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": "d/2",
+    "y": 10.5,
+    "text": "Nano",
+    "size": 0.55,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 0,
+    "text": "D13",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 1,
+    "text": "3V3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 2,
+    "text": "AREF",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 3,
+    "text": "A0",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 4,
+    "text": "A1",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 5,
+    "text": "A2",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 6,
+    "text": "A3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 7,
+    "text": "A4",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 8,
+    "text": "A5",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 9,
+    "text": "A6",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 10,
+    "text": "A7",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 11,
+    "text": "5V",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 12,
+    "text": "RST",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 13,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 14,
+    "text": "VIN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 0,
+    "text": "D12",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 1,
+    "text": "D11",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 2,
+    "text": "D10",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 3,
+    "text": "D9",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 4,
+    "text": "D8",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 5,
+    "text": "D7",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 6,
+    "text": "D6",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 7,
+    "text": "D5",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 8,
+    "text": "D4",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 9,
+    "text": "D3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 10,
+    "text": "D2",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 11,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 12,
+    "text": "RST",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 13,
+    "text": "RX",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 14,
+    "text": "TX",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "L1",
+    "name": "D13",
+    "func": "PB5, SCK (SPI), LED_BUILTIN",
+    "func_en": "PB5, SCK (SPI), LED_BUILTIN",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L2",
+    "name": "+3V3",
+    "func": "3,3-V-Ausgang (vom USB-Wandler)",
+    "func_en": "3.3 V output (from the USB bridge)",
+    "note": "höchstens 50 mA",
+    "note_en": "max. 50 mA"
+   },
+   {
+    "pin": "L3",
+    "name": "AREF",
+    "func": "Referenzspannung für den ADC",
+    "func_en": "ADC reference voltage",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L4",
+    "name": "A0",
+    "func": "PC0, A0 / D14",
+    "func_en": "PC0, A0 / D14",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L5",
+    "name": "A1",
+    "func": "PC1, A1 / D15",
+    "func_en": "PC1, A1 / D15",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L6",
+    "name": "A2",
+    "func": "PC2, A2 / D16",
+    "func_en": "PC2, A2 / D16",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L7",
+    "name": "A3",
+    "func": "PC3, A3 / D17",
+    "func_en": "PC3, A3 / D17",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L8",
+    "name": "A4",
+    "func": "PC4, A4 / D18, SDA (I²C)",
+    "func_en": "PC4, A4 / D18, SDA (I²C)",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L9",
+    "name": "A5",
+    "func": "PC5, A5 / D19, SCL (I²C)",
+    "func_en": "PC5, A5 / D19, SCL (I²C)",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L10",
+    "name": "A6",
+    "func": "A6, nur analog",
+    "func_en": "A6, analog only",
+    "note": "kein Digitalpin",
+    "note_en": "no digital function"
+   },
+   {
+    "pin": "L11",
+    "name": "A7",
+    "func": "A7, nur analog",
+    "func_en": "A7, analog only",
+    "note": "kein Digitalpin",
+    "note_en": "no digital function"
+   },
+   {
+    "pin": "L12",
+    "name": "+5V",
+    "func": "5 V",
+    "func_en": "5 V",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L13",
+    "name": "RESET",
+    "func": "Reset",
+    "func_en": "reset",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L14",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L15",
+    "name": "VIN",
+    "func": "Versorgung 7–12 V",
+    "func_en": "supply 7–12 V",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R1",
+    "name": "D12",
+    "func": "PB4, CIPO (MISO)",
+    "func_en": "PB4, CIPO (MISO)",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R2",
+    "name": "D11",
+    "func": "PB3, COPI (MOSI), PWM",
+    "func_en": "PB3, COPI (MOSI), PWM",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R3",
+    "name": "D10",
+    "func": "PB2, SS, PWM",
+    "func_en": "PB2, SS, PWM",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R4",
+    "name": "D9",
+    "func": "PB1, PWM",
+    "func_en": "PB1, PWM",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R5",
+    "name": "D8",
+    "func": "PB0",
+    "func_en": "PB0",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R6",
+    "name": "D7",
+    "func": "PD7",
+    "func_en": "PD7",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R7",
+    "name": "D6",
+    "func": "PD6, PWM",
+    "func_en": "PD6, PWM",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R8",
+    "name": "D5",
+    "func": "PD5, PWM",
+    "func_en": "PD5, PWM",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R9",
+    "name": "D4",
+    "func": "PD4",
+    "func_en": "PD4",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R10",
+    "name": "D3",
+    "func": "PD3, INT1, PWM",
+    "func_en": "PD3, INT1, PWM",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R11",
+    "name": "D2",
+    "func": "PD2, INT0",
+    "func_en": "PD2, INT0",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R12",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R13",
+    "name": "RESET",
+    "func": "Reset",
+    "func_en": "reset",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R14",
+    "name": "D0/RX",
+    "func": "PD0, RX",
+    "func_en": "PD0, RX",
+    "note": "serielle Schnittstelle zum USB-Wandler",
+    "note_en": "serial port to the USB bridge"
+   },
+   {
+    "pin": "R15",
+    "name": "D1/TX",
+    "func": "PD1, TX",
+    "func_en": "PD1, TX",
+    "note": "serielle Schnittstelle zum USB-Wandler",
+    "note_en": "serial port to the USB bridge"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "min": "7",
+    "max": "12",
+    "cond": "VIN",
+    "cond_en": "VIN"
+   },
+   {
+    "name": "Takt",
+    "name_en": "Clock",
+    "unit": "MHz",
+    "typ": "16"
+   },
+   {
+    "name": "Flash",
+    "name_en": "Flash",
+    "unit": "KB",
+    "typ": "32",
+    "cond": "davon 2 KB Bootloader",
+    "cond_en": "2 KB used by the bootloader"
+   },
+   {
+    "name": "RAM",
+    "name_en": "RAM",
+    "unit": "KB",
+    "typ": "2"
+   },
+   {
+    "name": "EEPROM",
+    "name_en": "EEPROM",
+    "unit": "Byte",
+    "typ": "1024"
+   },
+   {
+    "name": "Analogeingänge",
+    "name_en": "Analog inputs",
+    "typ": "8",
+    "cond": "10 Bit",
+    "cond_en": "10 bit"
+   },
+   {
+    "name": "PWM-Ausgänge",
+    "name_en": "PWM outputs",
+    "typ": "6"
+   },
+   {
+    "name": "Strom je Pin",
+    "name_en": "Current per pin",
+    "unit": "mA",
+    "max": "20"
+   },
+   {
+    "name": "Strom am 3,3-V-Ausgang",
+    "name_en": "Current of the 3.3 V output",
+    "unit": "mA",
+    "max": "50"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "85"
+   }
+  ],
+  "specs_note": "Quelle: Arduino.",
+  "specs_note_en": "Source: Arduino."
+ },
+ {
+  "id": "mcu_arduino_nano_r4",
+  "name": "Arduino Nano R4 (RA4M1, 2 × 15 Stifte)",
+  "name_en": "Arduino Nano R4 (RA4M1, 2 × 15 pins)",
+  "prefix": "U",
+  "category": "Microcontroller boards",
+  "info": "Arduino Nano R4 (ABX00142) mit Renesas RA4M1, Draufsicht mit USB-C oben. Pinbelegung: Rechtsklick > Pinbelegung oder Knopf in den Eigenschaften. 5-V-Logik (Qwiic-Buchse 3,3 V). Maße 43,18 × 17,78 mm (Arduino-Datenblatt), Reihenabstand 6 Löcher (15,24 mm) aus der Breite abgeleitet. Die Lötpunkte I2C0 SDA/SCL und VBATT (1,6–3,6 V) auf der Platine sind nicht dargestellt.",
+  "info_en": "Arduino Nano R4 (ABX00142) with Renesas RA4M1, top view with USB-C at the top. Pinout: right click > Pinout or the button in the properties. 5 V logic (Qwiic connector 3.3 V). Size 43.18 × 17.78 mm (Arduino datasheet), row spacing 6 holes (15.24 mm) derived from the width. The I2C0 SDA/SCL and VBATT (1.6–3.6 V) pads on the board are not shown.",
+  "pinout_note": "5-V-Logik an allen Pins (Qwiic-Buchse 3,3 V). Höchstens 8 mA je GPIO. VIN 6–21 V, USB-C 4,8–5,5 V. Anschluss L/R = linke/rechte Stiftreihe, von oben (USB) gezählt; L = JP1 Pin 1–15, R = JP2 Pin 15–1. Quelle: Arduino, Datenblatt ABX00142 (Nano R4).",
+  "pinout_note_en": "5 V logic on all pins (Qwiic connector 3.3 V). Max. 8 mA per GPIO. VIN 6–21 V, USB-C 4.8–5.5 V. Pin L/R = left/right row, counted from the top (USB); L = JP1 pins 1–15, R = JP2 pins 15–1. Source: Arduino, datasheet ABX00142 (Nano R4).",
+  "params": {
+   "d": {
+    "label": "Reihenabstand (Löcher)",
+    "label_en": "Row spacing (holes)",
+    "default": 6,
+    "min": 4,
+    "max": 14
+   }
+  },
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "D13"
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "name": "+3V3"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "AREF"
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "name": "A0"
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "name": "A1"
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "name": "A2"
+   },
+   {
+    "x": 0,
+    "y": 6,
+    "name": "A3"
+   },
+   {
+    "x": 0,
+    "y": 7,
+    "name": "A4"
+   },
+   {
+    "x": 0,
+    "y": 8,
+    "name": "A5"
+   },
+   {
+    "x": 0,
+    "y": 9,
+    "name": "A6"
+   },
+   {
+    "x": 0,
+    "y": 10,
+    "name": "A7"
+   },
+   {
+    "x": 0,
+    "y": 11,
+    "name": "+5V"
+   },
+   {
+    "x": 0,
+    "y": 12,
+    "name": "BOOT"
+   },
+   {
+    "x": 0,
+    "y": 13,
+    "name": "GND"
+   },
+   {
+    "x": 0,
+    "y": 14,
+    "name": "VIN"
+   },
+   {
+    "x": "d",
+    "y": 0,
+    "name": "D12"
+   },
+   {
+    "x": "d",
+    "y": 1,
+    "name": "D11"
+   },
+   {
+    "x": "d",
+    "y": 2,
+    "name": "D10"
+   },
+   {
+    "x": "d",
+    "y": 3,
+    "name": "D9"
+   },
+   {
+    "x": "d",
+    "y": 4,
+    "name": "D8"
+   },
+   {
+    "x": "d",
+    "y": 5,
+    "name": "D7"
+   },
+   {
+    "x": "d",
+    "y": 6,
+    "name": "D6"
+   },
+   {
+    "x": "d",
+    "y": 7,
+    "name": "D5"
+   },
+   {
+    "x": "d",
+    "y": 8,
+    "name": "D4"
+   },
+   {
+    "x": "d",
+    "y": 9,
+    "name": "D3"
+   },
+   {
+    "x": "d",
+    "y": 10,
+    "name": "D2"
+   },
+   {
+    "x": "d",
+    "y": 11,
+    "name": "GND"
+   },
+   {
+    "x": "d",
+    "y": 12,
+    "name": "RST"
+   },
+   {
+    "x": "d",
+    "y": 13,
+    "name": "D0/RX"
+   },
+   {
+    "x": "d",
+    "y": 14,
+    "name": "D1/TX"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": "d/2-3.5",
+    "y": -1.5,
+    "w": 7.0,
+    "h": 17.0,
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 1,
+    "h": 15,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d-0.5",
+    "y": -0.5,
+    "w": 1,
+    "h": 15,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-1.4",
+    "y": -2.0,
+    "w": 2.8,
+    "h": 1.6,
+    "fill": "#bdbdbd"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-1.3",
+    "y": 6.0,
+    "w": 2.6,
+    "h": 2.6,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": "d/2",
+    "y": 10.5,
+    "text": "Nano R4",
+    "size": 0.55,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 0,
+    "text": "D13",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 1,
+    "text": "3V3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 2,
+    "text": "AREF",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 3,
+    "text": "A0",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 4,
+    "text": "A1",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 5,
+    "text": "A2",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 6,
+    "text": "A3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 7,
+    "text": "A4",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 8,
+    "text": "A5",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 9,
+    "text": "A6",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 10,
+    "text": "A7",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 11,
+    "text": "5V",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 12,
+    "text": "BOOT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 13,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 14,
+    "text": "VIN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 0,
+    "text": "D12",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 1,
+    "text": "D11",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 2,
+    "text": "D10",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 3,
+    "text": "D9",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 4,
+    "text": "D8",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 5,
+    "text": "D7",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 6,
+    "text": "D6",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 7,
+    "text": "D5",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 8,
+    "text": "D4",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 9,
+    "text": "D3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 10,
+    "text": "D2",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 11,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 12,
+    "text": "RST",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 13,
+    "text": "RX",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 14,
+    "text": "TX",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "L1",
+    "name": "D13",
+    "func": "D13, SCK (SPI), LED_BUILTIN",
+    "func_en": "D13, SCK (SPI), LED_BUILTIN",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L2",
+    "name": "+3V3",
+    "func": "3,3-V-Ausgang",
+    "func_en": "3.3 V output",
+    "note": "ab 150 mA kann das Board sehr heiß werden",
+    "note_en": "board may get very hot above 150 mA"
+   },
+   {
+    "pin": "L3",
+    "name": "AREF",
+    "func": "Referenzspannung für den ADC",
+    "func_en": "ADC reference voltage",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L4",
+    "name": "A0",
+    "func": "A0 / D14, DAC",
+    "func_en": "A0 / D14, DAC",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L5",
+    "name": "A1",
+    "func": "A1 / D15, OPAMP +",
+    "func_en": "A1 / D15, OPAMP +",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L6",
+    "name": "A2",
+    "func": "A2 / D16, OPAMP −",
+    "func_en": "A2 / D16, OPAMP −",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L7",
+    "name": "A3",
+    "func": "A3 / D17, OPAMP Ausgang",
+    "func_en": "A3 / D17, OPAMP output",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L8",
+    "name": "A4",
+    "func": "A4 / D18, SDA (I2C1)",
+    "func_en": "A4 / D18, SDA (I2C1)",
+    "note": "nicht als ADC nutzen, solange I²C läuft",
+    "note_en": "do not use as ADC while I²C is in use"
+   },
+   {
+    "pin": "L9",
+    "name": "A5",
+    "func": "A5 / D19, SCL (I2C1)",
+    "func_en": "A5 / D19, SCL (I2C1)",
+    "note": "nicht als ADC nutzen, solange I²C läuft",
+    "note_en": "do not use as ADC while I²C is in use"
+   },
+   {
+    "pin": "L10",
+    "name": "A6",
+    "func": "A6 / D20",
+    "func_en": "A6 / D20",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L11",
+    "name": "A7",
+    "func": "A7 / D21",
+    "func_en": "A7 / D21",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L12",
+    "name": "+5V",
+    "func": "5 V (USB)",
+    "func_en": "5 V (USB)",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L13",
+    "name": "BOOT",
+    "func": "Moduswahl (Boot)",
+    "func_en": "mode selection (boot)",
+    "note": "anders als beim klassischen Nano (dort RESET)",
+    "note_en": "differs from the classic Nano (RESET there)"
+   },
+   {
+    "pin": "L14",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L15",
+    "name": "VIN",
+    "func": "Versorgung 6–21 V",
+    "func_en": "supply 6–21 V",
+    "note": "höchstens 21 V",
+    "note_en": "max. 21 V"
+   },
+   {
+    "pin": "R1",
+    "name": "D12",
+    "func": "D12, CIPO (MISO)",
+    "func_en": "D12, CIPO (MISO)",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R2",
+    "name": "D11",
+    "func": "D11, COPI (MOSI), PWM",
+    "func_en": "D11, COPI (MOSI), PWM",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R3",
+    "name": "D10",
+    "func": "D10, CS, PWM",
+    "func_en": "D10, CS, PWM",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R4",
+    "name": "D9",
+    "func": "D9, PWM",
+    "func_en": "D9, PWM",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R5",
+    "name": "D8",
+    "func": "D8",
+    "func_en": "D8",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R6",
+    "name": "D7",
+    "func": "D7",
+    "func_en": "D7",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R7",
+    "name": "D6",
+    "func": "D6, PWM",
+    "func_en": "D6, PWM",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R8",
+    "name": "D5",
+    "func": "D5, PWM, CAN RX",
+    "func_en": "D5, PWM, CAN RX",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R9",
+    "name": "D4",
+    "func": "D4, CAN TX",
+    "func_en": "D4, CAN TX",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R10",
+    "name": "D3",
+    "func": "D3, PWM",
+    "func_en": "D3, PWM",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R11",
+    "name": "D2",
+    "func": "D2",
+    "func_en": "D2",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R12",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R13",
+    "name": "RST",
+    "func": "Reset (mit Taste)",
+    "func_en": "reset (with button)",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R14",
+    "name": "D0/RX",
+    "func": "D0, RX (Serial1)",
+    "func_en": "D0, RX (Serial1)",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R15",
+    "name": "D1/TX",
+    "func": "D1, TX (Serial1)",
+    "func_en": "D1, TX (Serial1)",
+    "note": "",
+    "note_en": ""
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "min": "6",
+    "typ": "7",
+    "max": "21",
+    "cond": "VIN",
+    "cond_en": "VIN"
+   },
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "min": "4.8",
+    "typ": "5",
+    "max": "5.5",
+    "cond": "USB",
+    "cond_en": "USB"
+   },
+   {
+    "name": "Takt",
+    "name_en": "Clock",
+    "unit": "MHz",
+    "typ": "48"
+   },
+   {
+    "name": "Flash",
+    "name_en": "Flash",
+    "unit": "KB",
+    "typ": "256"
+   },
+   {
+    "name": "RAM",
+    "name_en": "RAM",
+    "unit": "KB",
+    "typ": "32"
+   },
+   {
+    "name": "EEPROM",
+    "name_en": "EEPROM",
+    "unit": "Byte",
+    "typ": "8192",
+    "cond": "Daten-Flash",
+    "cond_en": "data flash"
+   },
+   {
+    "name": "Analogeingänge",
+    "name_en": "Analog inputs",
+    "typ": "8",
+    "cond": "bis 14 Bit",
+    "cond_en": "up to 14 bit"
+   },
+   {
+    "name": "Strom je Pin",
+    "name_en": "Current per pin",
+    "unit": "mA",
+    "max": "8"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "85"
+   }
+  ],
+  "specs_note": "Quelle: Arduino.",
+  "specs_note_en": "Source: Arduino."
+ },
+ {
+  "id": "mcu_raspberry_pi_pico",
+  "name": "Raspberry Pi Pico (RP2040, 2 × 20 Stifte)",
+  "name_en": "Raspberry Pi Pico (RP2040, 2 × 20 pins)",
+  "prefix": "U",
+  "category": "Microcontroller boards",
+  "info": "Raspberry Pi Pico mit RP2040, Draufsicht mit Micro-USB oben, Pin 1 oben links. Pinbelegung: Rechtsklick > Pinbelegung oder Knopf in den Eigenschaften. Maße 51 × 21 mm, Reihenabstand 17,78 mm (7 Löcher, laut Datenblatt eine Teilung breiter als ein 40-poliges DIP). 3,3-V-Logik. Nur für den Pico (RP2040) erfasst, Pico W und Pico 2 nicht geprüft.",
+  "info_en": "Raspberry Pi Pico with RP2040, top view with micro USB at the top, pin 1 top left. Pinout: right click > Pinout or the button in the properties. Size 51 × 21 mm, row spacing 17.78 mm (7 holes, per datasheet one pitch wider than a 40-pin DIP). 3.3 V logic. Captured for the Pico (RP2040) only, Pico W and Pico 2 not checked.",
+  "pinout_note": "GPIO mit festen 3,3 V; an GP26–28 (ADC) höchstens IOVDD + ca. 0,3 V. VSYS 1,8–5,5 V, 3V3-Ausgang unter 300 mA. GPIO23/24/25/29 sind intern belegt (u. a. LED an GPIO25) und nicht herausgeführt. Anschluss = Pinnummer 1–40. Quelle: Raspberry Pi Pico Datasheet.",
+  "pinout_note_en": "GPIO fixed at 3.3 V; on GP26–28 (ADC) at most IOVDD + approx. 0.3 V. VSYS 1.8–5.5 V, 3V3 output below 300 mA. GPIO23/24/25/29 are used internally (LED on GPIO25 among others) and not brought out. Pin = pin number 1–40. Source: Raspberry Pi Pico Datasheet.",
+  "params": {
+   "d": {
+    "label": "Reihenabstand (Löcher)",
+    "label_en": "Row spacing (holes)",
+    "default": 7,
+    "min": 4,
+    "max": 14
+   }
+  },
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "GP0"
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "name": "GP1"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "GND"
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "name": "GP2"
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "name": "GP3"
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "name": "GP4"
+   },
+   {
+    "x": 0,
+    "y": 6,
+    "name": "GP5"
+   },
+   {
+    "x": 0,
+    "y": 7,
+    "name": "GND"
+   },
+   {
+    "x": 0,
+    "y": 8,
+    "name": "GP6"
+   },
+   {
+    "x": 0,
+    "y": 9,
+    "name": "GP7"
+   },
+   {
+    "x": 0,
+    "y": 10,
+    "name": "GP8"
+   },
+   {
+    "x": 0,
+    "y": 11,
+    "name": "GP9"
+   },
+   {
+    "x": 0,
+    "y": 12,
+    "name": "GND"
+   },
+   {
+    "x": 0,
+    "y": 13,
+    "name": "GP10"
+   },
+   {
+    "x": 0,
+    "y": 14,
+    "name": "GP11"
+   },
+   {
+    "x": 0,
+    "y": 15,
+    "name": "GP12"
+   },
+   {
+    "x": 0,
+    "y": 16,
+    "name": "GP13"
+   },
+   {
+    "x": 0,
+    "y": 17,
+    "name": "GND"
+   },
+   {
+    "x": 0,
+    "y": 18,
+    "name": "GP14"
+   },
+   {
+    "x": 0,
+    "y": 19,
+    "name": "GP15"
+   },
+   {
+    "x": "d",
+    "y": 0,
+    "name": "VBUS"
+   },
+   {
+    "x": "d",
+    "y": 1,
+    "name": "VSYS"
+   },
+   {
+    "x": "d",
+    "y": 2,
+    "name": "GND"
+   },
+   {
+    "x": "d",
+    "y": 3,
+    "name": "3V3_EN"
+   },
+   {
+    "x": "d",
+    "y": 4,
+    "name": "3V3(OUT)"
+   },
+   {
+    "x": "d",
+    "y": 5,
+    "name": "ADC_VREF"
+   },
+   {
+    "x": "d",
+    "y": 6,
+    "name": "GP28"
+   },
+   {
+    "x": "d",
+    "y": 7,
+    "name": "AGND"
+   },
+   {
+    "x": "d",
+    "y": 8,
+    "name": "GP27"
+   },
+   {
+    "x": "d",
+    "y": 9,
+    "name": "GP26"
+   },
+   {
+    "x": "d",
+    "y": 10,
+    "name": "RUN"
+   },
+   {
+    "x": "d",
+    "y": 11,
+    "name": "GP22"
+   },
+   {
+    "x": "d",
+    "y": 12,
+    "name": "GND"
+   },
+   {
+    "x": "d",
+    "y": 13,
+    "name": "GP21"
+   },
+   {
+    "x": "d",
+    "y": 14,
+    "name": "GP20"
+   },
+   {
+    "x": "d",
+    "y": 15,
+    "name": "GP19"
+   },
+   {
+    "x": "d",
+    "y": 16,
+    "name": "GP18"
+   },
+   {
+    "x": "d",
+    "y": 17,
+    "name": "GND"
+   },
+   {
+    "x": "d",
+    "y": 18,
+    "name": "GP17"
+   },
+   {
+    "x": "d",
+    "y": 19,
+    "name": "GP16"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": "d/2-4.134",
+    "y": -0.539,
+    "w": 8.268,
+    "h": 20.079,
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 1,
+    "h": 20,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d-0.5",
+    "y": -0.5,
+    "w": 1,
+    "h": 20,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-1.5",
+    "y": -1.139,
+    "w": 3.0,
+    "h": 1.7,
+    "fill": "#bdbdbd"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-1.4",
+    "y": 7.5,
+    "w": 2.8,
+    "h": 2.8,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": "d/2",
+    "y": 12.5,
+    "text": "Pico",
+    "size": 0.6,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 0,
+    "text": "GP0",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 1,
+    "text": "GP1",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 2,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 3,
+    "text": "GP2",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 4,
+    "text": "GP3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 5,
+    "text": "GP4",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 6,
+    "text": "GP5",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 7,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 8,
+    "text": "GP6",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 9,
+    "text": "GP7",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 10,
+    "text": "GP8",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 11,
+    "text": "GP9",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 12,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 13,
+    "text": "GP10",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 14,
+    "text": "GP11",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 15,
+    "text": "GP12",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 16,
+    "text": "GP13",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 17,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 18,
+    "text": "GP14",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 19,
+    "text": "GP15",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 0,
+    "text": "VBUS",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 1,
+    "text": "VSYS",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 2,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 3,
+    "text": "3V3_EN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 4,
+    "text": "3V3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 5,
+    "text": "VREF",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 6,
+    "text": "GP28",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 7,
+    "text": "AGND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 8,
+    "text": "GP27",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 9,
+    "text": "GP26",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 10,
+    "text": "RUN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 11,
+    "text": "GP22",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 12,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 13,
+    "text": "GP21",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 14,
+    "text": "GP20",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 15,
+    "text": "GP19",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 16,
+    "text": "GP18",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 17,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 18,
+    "text": "GP17",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 19,
+    "text": "GP16",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "GP0",
+    "func": "GPIO0",
+    "func_en": "GPIO0",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "2",
+    "name": "GP1",
+    "func": "GPIO1",
+    "func_en": "GPIO1",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "3",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "4",
+    "name": "GP2",
+    "func": "GPIO2",
+    "func_en": "GPIO2",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "5",
+    "name": "GP3",
+    "func": "GPIO3",
+    "func_en": "GPIO3",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "6",
+    "name": "GP4",
+    "func": "GPIO4",
+    "func_en": "GPIO4",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "7",
+    "name": "GP5",
+    "func": "GPIO5",
+    "func_en": "GPIO5",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "8",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "9",
+    "name": "GP6",
+    "func": "GPIO6",
+    "func_en": "GPIO6",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "10",
+    "name": "GP7",
+    "func": "GPIO7",
+    "func_en": "GPIO7",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "11",
+    "name": "GP8",
+    "func": "GPIO8",
+    "func_en": "GPIO8",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "12",
+    "name": "GP9",
+    "func": "GPIO9",
+    "func_en": "GPIO9",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "13",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "14",
+    "name": "GP10",
+    "func": "GPIO10",
+    "func_en": "GPIO10",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "15",
+    "name": "GP11",
+    "func": "GPIO11",
+    "func_en": "GPIO11",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "16",
+    "name": "GP12",
+    "func": "GPIO12",
+    "func_en": "GPIO12",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "17",
+    "name": "GP13",
+    "func": "GPIO13",
+    "func_en": "GPIO13",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "18",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "19",
+    "name": "GP14",
+    "func": "GPIO14",
+    "func_en": "GPIO14",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "20",
+    "name": "GP15",
+    "func": "GPIO15",
+    "func_en": "GPIO15",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "21",
+    "name": "GP16",
+    "func": "GPIO16",
+    "func_en": "GPIO16",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "22",
+    "name": "GP17",
+    "func": "GPIO17",
+    "func_en": "GPIO17",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "23",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "24",
+    "name": "GP18",
+    "func": "GPIO18",
+    "func_en": "GPIO18",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "25",
+    "name": "GP19",
+    "func": "GPIO19",
+    "func_en": "GPIO19",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "26",
+    "name": "GP20",
+    "func": "GPIO20",
+    "func_en": "GPIO20",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "27",
+    "name": "GP21",
+    "func": "GPIO21",
+    "func_en": "GPIO21",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "28",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "29",
+    "name": "GP22",
+    "func": "GPIO22",
+    "func_en": "GPIO22",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "30",
+    "name": "RUN",
+    "func": "RP2040-Freigabe (Pull-up ca. 50 kΩ)",
+    "func_en": "RP2040 enable (pull-up approx. 50 kΩ)",
+    "note": "auf Low = Reset",
+    "note_en": "low = reset"
+   },
+   {
+    "pin": "31",
+    "name": "GP26",
+    "func": "GPIO26, ADC0",
+    "func_en": "GPIO26, ADC0",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "32",
+    "name": "GP27",
+    "func": "GPIO27, ADC1",
+    "func_en": "GPIO27, ADC1",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "33",
+    "name": "AGND",
+    "func": "Analog-Masse",
+    "func_en": "analog ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "34",
+    "name": "GP28",
+    "func": "GPIO28, ADC2",
+    "func_en": "GPIO28, ADC2",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "35",
+    "name": "ADC_VREF",
+    "func": "ADC-Referenz (gefilterte 3,3 V)",
+    "func_en": "ADC reference (filtered 3.3 V)",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "36",
+    "name": "3V3(OUT)",
+    "func": "3,3-V-Ausgang",
+    "func_en": "3.3 V output",
+    "note": "Last unter 300 mA halten",
+    "note_en": "keep load below 300 mA"
+   },
+   {
+    "pin": "37",
+    "name": "3V3_EN",
+    "func": "Freigabe 3,3-V-Regler (100 kΩ nach VSYS)",
+    "func_en": "3.3 V regulator enable (100 kΩ to VSYS)",
+    "note": "auf Low schaltet 3,3 V und den RP2040 ab",
+    "note_en": "low disables 3.3 V and the RP2040"
+   },
+   {
+    "pin": "38",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "39",
+    "name": "VSYS",
+    "func": "Hauptversorgung 1,8–5,5 V",
+    "func_en": "main supply 1.8–5.5 V",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "40",
+    "name": "VBUS",
+    "func": "5 V vom Micro-USB",
+    "func_en": "5 V from micro USB",
+    "note": "",
+    "note_en": ""
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "min": "1.8",
+    "max": "5.5",
+    "cond": "VSYS",
+    "cond_en": "VSYS"
+   },
+   {
+    "name": "Takt",
+    "name_en": "Clock",
+    "unit": "MHz",
+    "max": "133",
+    "cond": "2 Kerne",
+    "cond_en": "2 cores"
+   },
+   {
+    "name": "Flash",
+    "name_en": "Flash",
+    "unit": "MB",
+    "typ": "2"
+   },
+   {
+    "name": "RAM",
+    "name_en": "RAM",
+    "unit": "KB",
+    "typ": "264"
+   },
+   {
+    "name": "Ein- und Ausgänge",
+    "name_en": "Inputs and outputs",
+    "typ": "26"
+   },
+   {
+    "name": "Analogeingänge",
+    "name_en": "Analog inputs",
+    "typ": "3",
+    "cond": "12 Bit",
+    "cond_en": "12 bit"
+   },
+   {
+    "name": "PWM-Ausgänge",
+    "name_en": "PWM outputs",
+    "typ": "16"
+   },
+   {
+    "name": "Strom am 3,3-V-Ausgang",
+    "name_en": "Current of the 3.3 V output",
+    "unit": "mA",
+    "max": "300",
+    "cond": "empfohlen",
+    "cond_en": "recommended"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-20",
+    "max": "85"
+   }
+  ],
+  "specs_note": "Quelle: Raspberry Pi.",
+  "specs_note_en": "Source: Raspberry Pi."
+ },
+ {
+  "id": "mcu_teensy_40",
+  "name": "Teensy 4.0 (PJRC, 2 × 14 Stifte)",
+  "name_en": "Teensy 4.0 (PJRC, 2 × 14 pins)",
+  "prefix": "U",
+  "category": "Microcontroller boards",
+  "info": "Teensy 4.0 von PJRC, Draufsicht mit USB oben, Raster 2,54 mm, Reihenabstand 15,24 mm (0,6\"). Nur die Randstifte; Lötpads auf der Unterseite und die Stifte an der Schmalseite (VBat, Program, On/Off) sind nicht dargestellt. Pinbelegung: Rechtsklick > Pinbelegung oder Knopf in den Eigenschaften. 3,3-V-Logik, nicht 5-V-fest (PJRC).",
+  "info_en": "PJRC Teensy 4.0, top view with USB at the top, 2.54 mm grid, row spacing 15.24 mm (0.6\"). Edge pins only; bottom pads and the pins on the short edge (VBat, Program, On/Off) are not shown. Pinout: right click > Pinout or the button in the properties. 3.3 V logic, not 5 V tolerant (PJRC).",
+  "pinout_note": "Teensy 4.x: Pins nehmen nur 0–3,3 V an und sind NICHT 5-V-fest; Ausgang High = 3,3 V, empfohlen höchstens 4 mA je Pin. Vin: 3,6–5,5 V (ohne USB-Versorgung). 3,3-V-Ausgang höchstens 250 mA. Funktionen gekürzt, vollständig auf der PJRC-Pinkarte. Anschluss L/R = linke/rechte Stiftreihe, von oben (USB) gezählt. Quelle: PJRC (pjrc.com/teensy).",
+  "pinout_note_en": "Teensy 4.x: pins accept 0–3.3 V only and are NOT 5 V tolerant; output high = 3.3 V, recommended max. 4 mA per pin. Vin: 3.6–5.5 V (without USB power). 3.3 V output max. 250 mA. Functions abbreviated, complete on the PJRC pinout card. Pin L/R = left/right row, counted from the top (USB). Source: PJRC (pjrc.com/teensy).",
+  "params": {
+   "d": {
+    "label": "Reihenabstand (Löcher)",
+    "label_en": "Row spacing (holes)",
+    "default": 6,
+    "min": 4,
+    "max": 14
+   }
+  },
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "name": "0"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "1"
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "name": "2"
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "name": "3"
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "name": "4"
+   },
+   {
+    "x": 0,
+    "y": 6,
+    "name": "5"
+   },
+   {
+    "x": 0,
+    "y": 7,
+    "name": "6"
+   },
+   {
+    "x": 0,
+    "y": 8,
+    "name": "7"
+   },
+   {
+    "x": 0,
+    "y": 9,
+    "name": "8"
+   },
+   {
+    "x": 0,
+    "y": 10,
+    "name": "9"
+   },
+   {
+    "x": 0,
+    "y": 11,
+    "name": "10"
+   },
+   {
+    "x": 0,
+    "y": 12,
+    "name": "11"
+   },
+   {
+    "x": 0,
+    "y": 13,
+    "name": "12"
+   },
+   {
+    "x": "d",
+    "y": 0,
+    "name": "VIN"
+   },
+   {
+    "x": "d",
+    "y": 1,
+    "name": "GND"
+   },
+   {
+    "x": "d",
+    "y": 2,
+    "name": "3.3V"
+   },
+   {
+    "x": "d",
+    "y": 3,
+    "name": "23"
+   },
+   {
+    "x": "d",
+    "y": 4,
+    "name": "22"
+   },
+   {
+    "x": "d",
+    "y": 5,
+    "name": "21"
+   },
+   {
+    "x": "d",
+    "y": 6,
+    "name": "20"
+   },
+   {
+    "x": "d",
+    "y": 7,
+    "name": "19"
+   },
+   {
+    "x": "d",
+    "y": 8,
+    "name": "18"
+   },
+   {
+    "x": "d",
+    "y": 9,
+    "name": "17"
+   },
+   {
+    "x": "d",
+    "y": 10,
+    "name": "16"
+   },
+   {
+    "x": "d",
+    "y": 11,
+    "name": "15"
+   },
+   {
+    "x": "d",
+    "y": 12,
+    "name": "14"
+   },
+   {
+    "x": "d",
+    "y": 13,
+    "name": "13"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": "d+1",
+    "h": 14,
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 1,
+    "h": 14,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d-0.5",
+    "y": -0.5,
+    "w": 1,
+    "h": 14,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-1.5",
+    "y": -1.1,
+    "w": 3,
+    "h": 1.35,
+    "fill": "#bdbdbd"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-1.9",
+    "y": 4.2,
+    "w": 3.8,
+    "h": 3.8,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": "d/2",
+    "y": 2.6,
+    "text": "Teensy 4.0",
+    "size": 0.55,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 0,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 1,
+    "text": "0",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 2,
+    "text": "1",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 3,
+    "text": "2",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 4,
+    "text": "3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 5,
+    "text": "4",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 6,
+    "text": "5",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 7,
+    "text": "6",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 8,
+    "text": "7",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 9,
+    "text": "8",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 10,
+    "text": "9",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 11,
+    "text": "10",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 12,
+    "text": "11",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 13,
+    "text": "12",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 0,
+    "text": "VIN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 1,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 2,
+    "text": "3V3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 3,
+    "text": "23",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 4,
+    "text": "22",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 5,
+    "text": "21",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 6,
+    "text": "20",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 7,
+    "text": "19",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 8,
+    "text": "18",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 9,
+    "text": "17",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 10,
+    "text": "16",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 11,
+    "text": "15",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 12,
+    "text": "14",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 13,
+    "text": "13",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "L1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L2",
+    "name": "0",
+    "func": "Pin 0, RX1",
+    "func_en": "pin 0, RX1",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L3",
+    "name": "1",
+    "func": "Pin 1, TX1",
+    "func_en": "pin 1, TX1",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L4",
+    "name": "2",
+    "func": "Pin 2",
+    "func_en": "pin 2",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L5",
+    "name": "3",
+    "func": "Pin 3",
+    "func_en": "pin 3",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L6",
+    "name": "4",
+    "func": "Pin 4",
+    "func_en": "pin 4",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L7",
+    "name": "5",
+    "func": "Pin 5",
+    "func_en": "pin 5",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L8",
+    "name": "6",
+    "func": "Pin 6",
+    "func_en": "pin 6",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L9",
+    "name": "7",
+    "func": "Pin 7, RX2",
+    "func_en": "pin 7, RX2",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L10",
+    "name": "8",
+    "func": "Pin 8, TX2",
+    "func_en": "pin 8, TX2",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L11",
+    "name": "9",
+    "func": "Pin 9",
+    "func_en": "pin 9",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L12",
+    "name": "10",
+    "func": "Pin 10, CS (SPI)",
+    "func_en": "pin 10, CS (SPI)",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L13",
+    "name": "11",
+    "func": "Pin 11, MOSI (SPI)",
+    "func_en": "pin 11, MOSI (SPI)",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L14",
+    "name": "12",
+    "func": "Pin 12, MISO (SPI)",
+    "func_en": "pin 12, MISO (SPI)",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R1",
+    "name": "VIN",
+    "func": "Versorgung 3,6–5,5 V",
+    "func_en": "supply 3.6–5.5 V",
+    "note": "nicht gleichzeitig mit USB versorgen (VUSB–VIN-Brücke, siehe PJRC)",
+    "note_en": "do not supply together with USB (VUSB–VIN pads, see PJRC)"
+   },
+   {
+    "pin": "R2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R3",
+    "name": "3.3V",
+    "func": "3,3-V-Ausgang, max. 250 mA",
+    "func_en": "3.3 V output, max. 250 mA",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R4",
+    "name": "23",
+    "func": "Pin 23, A9",
+    "func_en": "pin 23, A9",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R5",
+    "name": "22",
+    "func": "Pin 22, A8",
+    "func_en": "pin 22, A8",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R6",
+    "name": "21",
+    "func": "Pin 21, A7",
+    "func_en": "pin 21, A7",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R7",
+    "name": "20",
+    "func": "Pin 20, A6",
+    "func_en": "pin 20, A6",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R8",
+    "name": "19",
+    "func": "Pin 19, A5, SCL (I²C)",
+    "func_en": "pin 19, A5, SCL (I²C)",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R9",
+    "name": "18",
+    "func": "Pin 18, A4, SDA (I²C)",
+    "func_en": "pin 18, A4, SDA (I²C)",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R10",
+    "name": "17",
+    "func": "Pin 17, A3",
+    "func_en": "pin 17, A3",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R11",
+    "name": "16",
+    "func": "Pin 16, A2",
+    "func_en": "pin 16, A2",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R12",
+    "name": "15",
+    "func": "Pin 15, A1",
+    "func_en": "pin 15, A1",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R13",
+    "name": "14",
+    "func": "Pin 14, A0",
+    "func_en": "pin 14, A0",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R14",
+    "name": "13",
+    "func": "Pin 13, SCK (SPI), LED",
+    "func_en": "pin 13, SCK (SPI), LED",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "min": "3.6",
+    "typ": "5",
+    "max": "5.5",
+    "cond": "VIN",
+    "cond_en": "VIN"
+   },
+   {
+    "name": "Takt",
+    "name_en": "Clock",
+    "unit": "MHz",
+    "typ": "600"
+   },
+   {
+    "name": "Flash",
+    "name_en": "Flash",
+    "unit": "MB",
+    "typ": "2"
+   },
+   {
+    "name": "RAM",
+    "name_en": "RAM",
+    "unit": "KB",
+    "typ": "1024"
+   },
+   {
+    "name": "EEPROM",
+    "name_en": "EEPROM",
+    "unit": "Byte",
+    "typ": "1080"
+   },
+   {
+    "name": "Ein- und Ausgänge",
+    "name_en": "Inputs and outputs",
+    "typ": "40"
+   },
+   {
+    "name": "Analogeingänge",
+    "name_en": "Analog inputs",
+    "typ": "14"
+   },
+   {
+    "name": "PWM-Ausgänge",
+    "name_en": "PWM outputs",
+    "typ": "31"
+   },
+   {
+    "name": "Strom je Pin",
+    "name_en": "Current per pin",
+    "unit": "mA",
+    "max": "4",
+    "cond": "empfohlen",
+    "cond_en": "recommended"
+   },
+   {
+    "name": "Strom am 3,3-V-Ausgang",
+    "name_en": "Current of the 3.3 V output",
+    "unit": "mA",
+    "max": "250"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Current consumption",
+    "unit": "mA",
+    "typ": "100",
+    "cond": "600 MHz",
+    "cond_en": "600 MHz"
+   }
+  ],
+  "specs_note": "Quelle: PJRC.",
+  "specs_note_en": "Source: PJRC."
+ },
+ {
+  "id": "mcu_teensy_41",
+  "name": "Teensy 4.1 (PJRC, 2 × 24 Stifte)",
+  "name_en": "Teensy 4.1 (PJRC, 2 × 24 pins)",
+  "prefix": "U",
+  "category": "Microcontroller boards",
+  "info": "Teensy 4.1 von PJRC, Draufsicht mit USB oben, Raster 2,54 mm, Reihenabstand 15,24 mm (0,6\"). Nur die Randstifte; Lötpads auf der Unterseite und die Stifte an der Schmalseite (VBat, Program, On/Off) sind nicht dargestellt. Pinbelegung: Rechtsklick > Pinbelegung oder Knopf in den Eigenschaften. 3,3-V-Logik, nicht 5-V-fest (PJRC).",
+  "info_en": "PJRC Teensy 4.1, top view with USB at the top, 2.54 mm grid, row spacing 15.24 mm (0.6\"). Edge pins only; bottom pads and the pins on the short edge (VBat, Program, On/Off) are not shown. Pinout: right click > Pinout or the button in the properties. 3.3 V logic, not 5 V tolerant (PJRC).",
+  "pinout_note": "Teensy 4.x: Pins nehmen nur 0–3,3 V an und sind NICHT 5-V-fest; Ausgang High = 3,3 V, empfohlen höchstens 4 mA je Pin. Vin: 3,6–5,5 V (ohne USB-Versorgung). 3,3-V-Ausgang höchstens 250 mA. Funktionen gekürzt, vollständig auf der PJRC-Pinkarte. Anschluss L/R = linke/rechte Stiftreihe, von oben (USB) gezählt. Quelle: PJRC (pjrc.com/teensy).",
+  "pinout_note_en": "Teensy 4.x: pins accept 0–3.3 V only and are NOT 5 V tolerant; output high = 3.3 V, recommended max. 4 mA per pin. Vin: 3.6–5.5 V (without USB power). 3.3 V output max. 250 mA. Functions abbreviated, complete on the PJRC pinout card. Pin L/R = left/right row, counted from the top (USB). Source: PJRC (pjrc.com/teensy).",
+  "params": {
+   "d": {
+    "label": "Reihenabstand (Löcher)",
+    "label_en": "Row spacing (holes)",
+    "default": 6,
+    "min": 4,
+    "max": 14
+   }
+  },
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 0,
+    "y": 1,
+    "name": "0"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "1"
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "name": "2"
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "name": "3"
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "name": "4"
+   },
+   {
+    "x": 0,
+    "y": 6,
+    "name": "5"
+   },
+   {
+    "x": 0,
+    "y": 7,
+    "name": "6"
+   },
+   {
+    "x": 0,
+    "y": 8,
+    "name": "7"
+   },
+   {
+    "x": 0,
+    "y": 9,
+    "name": "8"
+   },
+   {
+    "x": 0,
+    "y": 10,
+    "name": "9"
+   },
+   {
+    "x": 0,
+    "y": 11,
+    "name": "10"
+   },
+   {
+    "x": 0,
+    "y": 12,
+    "name": "11"
+   },
+   {
+    "x": 0,
+    "y": 13,
+    "name": "12"
+   },
+   {
+    "x": 0,
+    "y": 14,
+    "name": "3.3V"
+   },
+   {
+    "x": 0,
+    "y": 15,
+    "name": "24"
+   },
+   {
+    "x": 0,
+    "y": 16,
+    "name": "25"
+   },
+   {
+    "x": 0,
+    "y": 17,
+    "name": "26"
+   },
+   {
+    "x": 0,
+    "y": 18,
+    "name": "27"
+   },
+   {
+    "x": 0,
+    "y": 19,
+    "name": "28"
+   },
+   {
+    "x": 0,
+    "y": 20,
+    "name": "29"
+   },
+   {
+    "x": 0,
+    "y": 21,
+    "name": "30"
+   },
+   {
+    "x": 0,
+    "y": 22,
+    "name": "31"
+   },
+   {
+    "x": 0,
+    "y": 23,
+    "name": "32"
+   },
+   {
+    "x": "d",
+    "y": 0,
+    "name": "VIN"
+   },
+   {
+    "x": "d",
+    "y": 1,
+    "name": "GND"
+   },
+   {
+    "x": "d",
+    "y": 2,
+    "name": "3.3V"
+   },
+   {
+    "x": "d",
+    "y": 3,
+    "name": "23"
+   },
+   {
+    "x": "d",
+    "y": 4,
+    "name": "22"
+   },
+   {
+    "x": "d",
+    "y": 5,
+    "name": "21"
+   },
+   {
+    "x": "d",
+    "y": 6,
+    "name": "20"
+   },
+   {
+    "x": "d",
+    "y": 7,
+    "name": "19"
+   },
+   {
+    "x": "d",
+    "y": 8,
+    "name": "18"
+   },
+   {
+    "x": "d",
+    "y": 9,
+    "name": "17"
+   },
+   {
+    "x": "d",
+    "y": 10,
+    "name": "16"
+   },
+   {
+    "x": "d",
+    "y": 11,
+    "name": "15"
+   },
+   {
+    "x": "d",
+    "y": 12,
+    "name": "14"
+   },
+   {
+    "x": "d",
+    "y": 13,
+    "name": "13"
+   },
+   {
+    "x": "d",
+    "y": 14,
+    "name": "GND"
+   },
+   {
+    "x": "d",
+    "y": 15,
+    "name": "41"
+   },
+   {
+    "x": "d",
+    "y": 16,
+    "name": "40"
+   },
+   {
+    "x": "d",
+    "y": 17,
+    "name": "39"
+   },
+   {
+    "x": "d",
+    "y": 18,
+    "name": "38"
+   },
+   {
+    "x": "d",
+    "y": 19,
+    "name": "37"
+   },
+   {
+    "x": "d",
+    "y": 20,
+    "name": "36"
+   },
+   {
+    "x": "d",
+    "y": 21,
+    "name": "35"
+   },
+   {
+    "x": "d",
+    "y": 22,
+    "name": "34"
+   },
+   {
+    "x": "d",
+    "y": 23,
+    "name": "33"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": "d+1",
+    "h": 24,
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 1,
+    "h": 24,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d-0.5",
+    "y": -0.5,
+    "w": 1,
+    "h": 24,
+    "fill": "#151515"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-1.5",
+    "y": -1.1,
+    "w": 3,
+    "h": 1.35,
+    "fill": "#bdbdbd"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-1.9",
+    "y": 4.2,
+    "w": 3.8,
+    "h": 3.8,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": "d/2",
+    "y": 2.6,
+    "text": "Teensy 4.1",
+    "size": 0.55,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "rect",
+    "x": "d/2-1.7",
+    "y": 20.4,
+    "w": 3.4,
+    "h": 3.4,
+    "fill": "#a7adb3"
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 0,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 1,
+    "text": "0",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 2,
+    "text": "1",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 3,
+    "text": "2",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 4,
+    "text": "3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 5,
+    "text": "4",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 6,
+    "text": "5",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 7,
+    "text": "6",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 8,
+    "text": "7",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 9,
+    "text": "8",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 10,
+    "text": "9",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 11,
+    "text": "10",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 12,
+    "text": "11",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 13,
+    "text": "12",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 14,
+    "text": "3V3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 15,
+    "text": "24",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 16,
+    "text": "25",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 17,
+    "text": "26",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 18,
+    "text": "27",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 19,
+    "text": "28",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 20,
+    "text": "29",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 21,
+    "text": "30",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 22,
+    "text": "31",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.25,
+    "y": 23,
+    "text": "32",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 0,
+    "text": "VIN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 1,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 2,
+    "text": "3V3",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 3,
+    "text": "23",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 4,
+    "text": "22",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 5,
+    "text": "21",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 6,
+    "text": "20",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 7,
+    "text": "19",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 8,
+    "text": "18",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 9,
+    "text": "17",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 10,
+    "text": "16",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 11,
+    "text": "15",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 12,
+    "text": "14",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 13,
+    "text": "13",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 14,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 15,
+    "text": "41",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 16,
+    "text": "40",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 17,
+    "text": "39",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 18,
+    "text": "38",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 19,
+    "text": "37",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 20,
+    "text": "36",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 21,
+    "text": "35",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 22,
+    "text": "34",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "d-1.25",
+    "y": 23,
+    "text": "33",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "L1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L2",
+    "name": "0",
+    "func": "Pin 0, RX1",
+    "func_en": "pin 0, RX1",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L3",
+    "name": "1",
+    "func": "Pin 1, TX1",
+    "func_en": "pin 1, TX1",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L4",
+    "name": "2",
+    "func": "Pin 2",
+    "func_en": "pin 2",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L5",
+    "name": "3",
+    "func": "Pin 3",
+    "func_en": "pin 3",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L6",
+    "name": "4",
+    "func": "Pin 4",
+    "func_en": "pin 4",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L7",
+    "name": "5",
+    "func": "Pin 5",
+    "func_en": "pin 5",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L8",
+    "name": "6",
+    "func": "Pin 6",
+    "func_en": "pin 6",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L9",
+    "name": "7",
+    "func": "Pin 7, RX2",
+    "func_en": "pin 7, RX2",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L10",
+    "name": "8",
+    "func": "Pin 8, TX2",
+    "func_en": "pin 8, TX2",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L11",
+    "name": "9",
+    "func": "Pin 9",
+    "func_en": "pin 9",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L12",
+    "name": "10",
+    "func": "Pin 10, CS (SPI)",
+    "func_en": "pin 10, CS (SPI)",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L13",
+    "name": "11",
+    "func": "Pin 11, MOSI (SPI)",
+    "func_en": "pin 11, MOSI (SPI)",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L14",
+    "name": "12",
+    "func": "Pin 12, MISO (SPI)",
+    "func_en": "pin 12, MISO (SPI)",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L15",
+    "name": "3.3V",
+    "func": "3,3-V-Ausgang, max. 250 mA",
+    "func_en": "3.3 V output, max. 250 mA",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "L16",
+    "name": "24",
+    "func": "Pin 24, A10",
+    "func_en": "pin 24, A10",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L17",
+    "name": "25",
+    "func": "Pin 25, A11",
+    "func_en": "pin 25, A11",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L18",
+    "name": "26",
+    "func": "Pin 26, A12",
+    "func_en": "pin 26, A12",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L19",
+    "name": "27",
+    "func": "Pin 27, A13",
+    "func_en": "pin 27, A13",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L20",
+    "name": "28",
+    "func": "Pin 28",
+    "func_en": "pin 28",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L21",
+    "name": "29",
+    "func": "Pin 29",
+    "func_en": "pin 29",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L22",
+    "name": "30",
+    "func": "Pin 30",
+    "func_en": "pin 30",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L23",
+    "name": "31",
+    "func": "Pin 31",
+    "func_en": "pin 31",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "L24",
+    "name": "32",
+    "func": "Pin 32",
+    "func_en": "pin 32",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R1",
+    "name": "VIN",
+    "func": "Versorgung 3,6–5,5 V",
+    "func_en": "supply 3.6–5.5 V",
+    "note": "nicht gleichzeitig mit USB versorgen (VUSB–VIN-Brücke, siehe PJRC)",
+    "note_en": "do not supply together with USB (VUSB–VIN pads, see PJRC)"
+   },
+   {
+    "pin": "R2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R3",
+    "name": "3.3V",
+    "func": "3,3-V-Ausgang, max. 250 mA",
+    "func_en": "3.3 V output, max. 250 mA",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R4",
+    "name": "23",
+    "func": "Pin 23, A9",
+    "func_en": "pin 23, A9",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R5",
+    "name": "22",
+    "func": "Pin 22, A8",
+    "func_en": "pin 22, A8",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R6",
+    "name": "21",
+    "func": "Pin 21, A7",
+    "func_en": "pin 21, A7",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R7",
+    "name": "20",
+    "func": "Pin 20, A6",
+    "func_en": "pin 20, A6",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R8",
+    "name": "19",
+    "func": "Pin 19, A5, SCL (I²C)",
+    "func_en": "pin 19, A5, SCL (I²C)",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R9",
+    "name": "18",
+    "func": "Pin 18, A4, SDA (I²C)",
+    "func_en": "pin 18, A4, SDA (I²C)",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R10",
+    "name": "17",
+    "func": "Pin 17, A3",
+    "func_en": "pin 17, A3",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R11",
+    "name": "16",
+    "func": "Pin 16, A2",
+    "func_en": "pin 16, A2",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R12",
+    "name": "15",
+    "func": "Pin 15, A1",
+    "func_en": "pin 15, A1",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R13",
+    "name": "14",
+    "func": "Pin 14, A0",
+    "func_en": "pin 14, A0",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R14",
+    "name": "13",
+    "func": "Pin 13, SCK (SPI), LED",
+    "func_en": "pin 13, SCK (SPI), LED",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R15",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "ground",
+    "note": "",
+    "note_en": ""
+   },
+   {
+    "pin": "R16",
+    "name": "41",
+    "func": "Pin 41, A17",
+    "func_en": "pin 41, A17",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R17",
+    "name": "40",
+    "func": "Pin 40, A16",
+    "func_en": "pin 40, A16",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R18",
+    "name": "39",
+    "func": "Pin 39, A15",
+    "func_en": "pin 39, A15",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R19",
+    "name": "38",
+    "func": "Pin 38, A14",
+    "func_en": "pin 38, A14",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R20",
+    "name": "37",
+    "func": "Pin 37",
+    "func_en": "pin 37",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R21",
+    "name": "36",
+    "func": "Pin 36",
+    "func_en": "pin 36",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R22",
+    "name": "35",
+    "func": "Pin 35",
+    "func_en": "pin 35",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R23",
+    "name": "34",
+    "func": "Pin 34",
+    "func_en": "pin 34",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   },
+   {
+    "pin": "R24",
+    "name": "33",
+    "func": "Pin 33",
+    "func_en": "pin 33",
+    "note": "3,3 V, nicht 5-V-fest",
+    "note_en": "3.3 V, not 5 V tolerant"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "min": "3.6",
+    "typ": "5",
+    "max": "5.5",
+    "cond": "VIN",
+    "cond_en": "VIN"
+   },
+   {
+    "name": "Takt",
+    "name_en": "Clock",
+    "unit": "MHz",
+    "typ": "600"
+   },
+   {
+    "name": "Flash",
+    "name_en": "Flash",
+    "unit": "MB",
+    "typ": "8"
+   },
+   {
+    "name": "RAM",
+    "name_en": "RAM",
+    "unit": "KB",
+    "typ": "1024"
+   },
+   {
+    "name": "EEPROM",
+    "name_en": "EEPROM",
+    "unit": "Byte",
+    "typ": "4284"
+   },
+   {
+    "name": "Ein- und Ausgänge",
+    "name_en": "Inputs and outputs",
+    "typ": "55"
+   },
+   {
+    "name": "Analogeingänge",
+    "name_en": "Analog inputs",
+    "typ": "18"
+   },
+   {
+    "name": "PWM-Ausgänge",
+    "name_en": "PWM outputs",
+    "typ": "35"
+   },
+   {
+    "name": "Strom je Pin",
+    "name_en": "Current per pin",
+    "unit": "mA",
+    "max": "4",
+    "cond": "empfohlen",
+    "cond_en": "recommended"
+   },
+   {
+    "name": "Strom am 3,3-V-Ausgang",
+    "name_en": "Current of the 3.3 V output",
+    "unit": "mA",
+    "max": "250"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Current consumption",
+    "unit": "mA",
+    "typ": "100",
+    "cond": "600 MHz",
+    "cond_en": "600 MHz"
+   }
+  ],
+  "specs_note": "Stromaufnahme laut PJRC für Teensy 4.0 angegeben. Quelle: PJRC.",
+  "specs_note_en": "Current consumption stated by PJRC for the Teensy 4.0. Source: PJRC."
+ }
+]

@@ -1,0 +1,12 @@
+# Textdateien überall mit LF, damit SolderCraft.sh unter Linux läuft
+* text=auto eol=lf
+*.sh text eol=lf
+
+# Windows-Startdatei braucht CRLF (Codepage 850, nicht in UTF-8 umwandeln)
+*.bat text eol=crlf
+
+# Binärdateien nie verändern
+*.pdf binary
+*.png binary
+*.ico binary
+*.zip binary

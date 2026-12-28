@@ -1,0 +1,1194 @@
+[
+ {
+  "id": "smd_led_red_0805",
+  "name": "SMD-LED 0805 rot",
+  "name_en": "SMD LED 0805 red",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Leuchtdioden (LED)",
+  "group_en": "SMD: light-emitting diodes (LED)",
+  "generic": true,
+  "smd": true,
+  "symbol": "led",
+  "info": "Leuchtdiode 0805, rot, 2 × 1,25 mm, Der farbige Punkt oder Strich am echten Teil kennzeichnet meist die Kathode (K), prüfe es vor dem Löten mit dem Durchgangsprüfer, Braucht einen Vorwiderstand, Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt, auf Loch- und Streifenraster sitzt es auf der Lötseite.",
+  "info_en": "Light-emitting diode 0805, red, 2 × 1.25 mm. The coloured dot or line on the real part usually marks the cathode (K), check it with a continuity tester before soldering. Needs a series resistor. Sits between two adjacent grid points, on a pad board across the isolation gap, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": 0.106,
+    "y": -0.246,
+    "w": 0.787,
+    "h": 0.492,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": 0.224,
+    "y": -0.246,
+    "w": 0.551,
+    "h": 0.492,
+    "fill": "#e53935"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.6,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.6,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "specs": [
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "typ": "2",
+    "max": "2.4",
+    "cond": "20 mA",
+    "cond_en": "20 mA"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "30"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "100",
+    "cond": "Impuls 1/10, 1 kHz",
+    "cond_en": "pulse 1/10, 1 kHz"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "72"
+   },
+   {
+    "name": "Lichtstärke",
+    "name_en": "Luminous intensity",
+    "unit": "mcd",
+    "min": "120",
+    "typ": "150",
+    "cond": "20 mA",
+    "cond_en": "20 mA"
+   },
+   {
+    "name": "Wellenlänge",
+    "name_en": "Wavelength",
+    "unit": "nm",
+    "typ": "625"
+   },
+   {
+    "name": "Abstrahlwinkel",
+    "name_en": "Viewing angle",
+    "unit": "°",
+    "typ": "140"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "µA",
+    "max": "10",
+    "cond": "5 V",
+    "cond_en": "5 V"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−40",
+    "max": "85"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "2"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "1.25"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "0.7"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Beispiel einer üblichen LED, andere Hersteller weichen vor allem bei Lichtstärke und Spannung ab. Quelle: Würth Elektronik 150080RS75000, Ausgabe 003.000.",
+  "specs_note_en": "At 25 °C. Example of a common LED, other manufacturers differ mainly in luminous intensity and voltage. Source: Würth Elektronik 150080RS75000, issue 003.000."
+ },
+ {
+  "id": "smd_led_yellow_0805",
+  "name": "SMD-LED 0805 gelb",
+  "name_en": "SMD LED 0805 yellow",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Leuchtdioden (LED)",
+  "group_en": "SMD: light-emitting diodes (LED)",
+  "generic": true,
+  "smd": true,
+  "symbol": "led",
+  "info": "Leuchtdiode 0805, gelb, 2 × 1,25 mm, Der farbige Punkt oder Strich am echten Teil kennzeichnet meist die Kathode (K), prüfe es vor dem Löten mit dem Durchgangsprüfer, Braucht einen Vorwiderstand, Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt, auf Loch- und Streifenraster sitzt es auf der Lötseite.",
+  "info_en": "Light-emitting diode 0805, yellow, 2 × 1.25 mm. The coloured dot or line on the real part usually marks the cathode (K), check it with a continuity tester before soldering. Needs a series resistor. Sits between two adjacent grid points, on a pad board across the isolation gap, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": 0.106,
+    "y": -0.246,
+    "w": 0.787,
+    "h": 0.492,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": 0.224,
+    "y": -0.246,
+    "w": 0.551,
+    "h": 0.492,
+    "fill": "#fdd835"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.6,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.6,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "specs": [
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "typ": "2",
+    "max": "2.4",
+    "cond": "20 mA",
+    "cond_en": "20 mA"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "30"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "100",
+    "cond": "Impuls 1/10, 1 kHz",
+    "cond_en": "pulse 1/10, 1 kHz"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "72"
+   },
+   {
+    "name": "Lichtstärke",
+    "name_en": "Luminous intensity",
+    "unit": "mcd",
+    "min": "90",
+    "typ": "120",
+    "cond": "20 mA",
+    "cond_en": "20 mA"
+   },
+   {
+    "name": "Wellenlänge",
+    "name_en": "Wavelength",
+    "unit": "nm",
+    "typ": "590"
+   },
+   {
+    "name": "Abstrahlwinkel",
+    "name_en": "Viewing angle",
+    "unit": "°",
+    "typ": "140"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "µA",
+    "max": "10",
+    "cond": "5 V",
+    "cond_en": "5 V"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−40",
+    "max": "85"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "2"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "1.25"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "0.7"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Beispiel einer üblichen LED, andere Hersteller weichen vor allem bei Lichtstärke und Spannung ab. Quelle: Würth Elektronik 150080YS75000, Ausgabe 003.000.",
+  "specs_note_en": "At 25 °C. Example of a common LED, other manufacturers differ mainly in luminous intensity and voltage. Source: Würth Elektronik 150080YS75000, issue 003.000."
+ },
+ {
+  "id": "smd_led_green_0805",
+  "name": "SMD-LED 0805 grün",
+  "name_en": "SMD LED 0805 green",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Leuchtdioden (LED)",
+  "group_en": "SMD: light-emitting diodes (LED)",
+  "generic": true,
+  "smd": true,
+  "symbol": "led",
+  "info": "Leuchtdiode 0805, grün, 2 × 1,25 mm, Der farbige Punkt oder Strich am echten Teil kennzeichnet meist die Kathode (K), prüfe es vor dem Löten mit dem Durchgangsprüfer, Braucht einen Vorwiderstand, Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt, auf Loch- und Streifenraster sitzt es auf der Lötseite.",
+  "info_en": "Light-emitting diode 0805, green, 2 × 1.25 mm. The coloured dot or line on the real part usually marks the cathode (K), check it with a continuity tester before soldering. Needs a series resistor. Sits between two adjacent grid points, on a pad board across the isolation gap, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": 0.106,
+    "y": -0.246,
+    "w": 0.787,
+    "h": 0.492,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": 0.224,
+    "y": -0.246,
+    "w": 0.551,
+    "h": 0.492,
+    "fill": "#43a047"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.6,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.6,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "specs": [
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "typ": "2",
+    "max": "2.4",
+    "cond": "20 mA",
+    "cond_en": "20 mA"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "30"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "100",
+    "cond": "Impuls 1/10, 1 kHz",
+    "cond_en": "pulse 1/10, 1 kHz"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "72"
+   },
+   {
+    "name": "Lichtstärke",
+    "name_en": "Luminous intensity",
+    "unit": "mcd",
+    "min": "12",
+    "typ": "40",
+    "cond": "20 mA",
+    "cond_en": "20 mA"
+   },
+   {
+    "name": "Wellenlänge",
+    "name_en": "Wavelength",
+    "unit": "nm",
+    "typ": "570"
+   },
+   {
+    "name": "Abstrahlwinkel",
+    "name_en": "Viewing angle",
+    "unit": "°",
+    "typ": "140"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "µA",
+    "max": "10",
+    "cond": "5 V",
+    "cond_en": "5 V"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−40",
+    "max": "85"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "2"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "1.25"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "0.7"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Beispiel einer üblichen LED, andere Hersteller weichen vor allem bei Lichtstärke und Spannung ab. Quelle: Würth Elektronik 150080VS75000, Ausgabe 003.000.",
+  "specs_note_en": "At 25 °C. Example of a common LED, other manufacturers differ mainly in luminous intensity and voltage. Source: Würth Elektronik 150080VS75000, issue 003.000."
+ },
+ {
+  "id": "smd_led_blue_0805",
+  "name": "SMD-LED 0805 blau",
+  "name_en": "SMD LED 0805 blue",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Leuchtdioden (LED)",
+  "group_en": "SMD: light-emitting diodes (LED)",
+  "generic": true,
+  "smd": true,
+  "symbol": "led",
+  "info": "Leuchtdiode 0805, blau, 2 × 1,25 mm, Der farbige Punkt oder Strich am echten Teil kennzeichnet meist die Kathode (K), prüfe es vor dem Löten mit dem Durchgangsprüfer, Braucht einen Vorwiderstand, Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt, auf Loch- und Streifenraster sitzt es auf der Lötseite.",
+  "info_en": "Light-emitting diode 0805, blue, 2 × 1.25 mm. The coloured dot or line on the real part usually marks the cathode (K), check it with a continuity tester before soldering. Needs a series resistor. Sits between two adjacent grid points, on a pad board across the isolation gap, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": 0.106,
+    "y": -0.246,
+    "w": 0.787,
+    "h": 0.492,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": 0.224,
+    "y": -0.246,
+    "w": 0.551,
+    "h": 0.492,
+    "fill": "#1e88e5"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.6,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.6,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "specs": [
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "typ": "3.2",
+    "max": "3.5",
+    "cond": "20 mA",
+    "cond_en": "20 mA"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "30"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "100",
+    "cond": "Impuls 1/10, 1 kHz",
+    "cond_en": "pulse 1/10, 1 kHz"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "105"
+   },
+   {
+    "name": "Lichtstärke",
+    "name_en": "Luminous intensity",
+    "unit": "mcd",
+    "min": "90",
+    "typ": "145",
+    "cond": "20 mA",
+    "cond_en": "20 mA"
+   },
+   {
+    "name": "Wellenlänge",
+    "name_en": "Wavelength",
+    "unit": "nm",
+    "typ": "470"
+   },
+   {
+    "name": "Abstrahlwinkel",
+    "name_en": "Viewing angle",
+    "unit": "°",
+    "typ": "140"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "µA",
+    "max": "10",
+    "cond": "5 V",
+    "cond_en": "5 V"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−40",
+    "max": "85"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "2"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "1.25"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "0.7"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Beispiel einer üblichen LED, andere Hersteller weichen vor allem bei Lichtstärke und Spannung ab. Quelle: Würth Elektronik 150080BS75000, Ausgabe 003.000.",
+  "specs_note_en": "At 25 °C. Example of a common LED, other manufacturers differ mainly in luminous intensity and voltage. Source: Würth Elektronik 150080BS75000, issue 003.000."
+ },
+ {
+  "id": "smd_led_red_1206",
+  "name": "SMD-LED 1206 rot",
+  "name_en": "SMD LED 1206 red",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Leuchtdioden (LED)",
+  "group_en": "SMD: light-emitting diodes (LED)",
+  "generic": true,
+  "smd": true,
+  "symbol": "led",
+  "info": "Leuchtdiode 1206, rot, 3,2 × 1,6 mm, Der farbige Punkt oder Strich am echten Teil kennzeichnet meist die Kathode (K), prüfe es vor dem Löten mit dem Durchgangsprüfer, Braucht einen Vorwiderstand, Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt, auf Loch- und Streifenraster sitzt es auf der Lötseite.",
+  "info_en": "Light-emitting diode 1206, red, 3.2 × 1.6 mm. The coloured dot or line on the real part usually marks the cathode (K), check it with a continuity tester before soldering. Needs a series resistor. Sits between two adjacent grid points, on a pad board across the isolation gap, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.13,
+    "y": -0.315,
+    "w": 1.26,
+    "h": 0.63,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": 0.067,
+    "y": -0.315,
+    "w": 0.866,
+    "h": 0.63,
+    "fill": "#e53935"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.66,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.66,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "specs": [
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "typ": "2",
+    "max": "2.4",
+    "cond": "20 mA",
+    "cond_en": "20 mA"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "30"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "100",
+    "cond": "Impuls 1/10, 1 kHz",
+    "cond_en": "pulse 1/10, 1 kHz"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "72"
+   },
+   {
+    "name": "Lichtstärke",
+    "name_en": "Luminous intensity",
+    "unit": "mcd",
+    "min": "120",
+    "typ": "150",
+    "cond": "20 mA",
+    "cond_en": "20 mA"
+   },
+   {
+    "name": "Wellenlänge",
+    "name_en": "Wavelength",
+    "unit": "nm",
+    "typ": "625"
+   },
+   {
+    "name": "Abstrahlwinkel",
+    "name_en": "Viewing angle",
+    "unit": "°",
+    "typ": "140"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "µA",
+    "max": "10",
+    "cond": "5 V",
+    "cond_en": "5 V"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−40",
+    "max": "85"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "3.2"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "1.6"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "1.1"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Beispiel einer üblichen LED, andere Hersteller weichen vor allem bei Lichtstärke und Spannung ab. Quelle: Würth Elektronik 150120RS75000, Ausgabe 003.000.",
+  "specs_note_en": "At 25 °C. Example of a common LED, other manufacturers differ mainly in luminous intensity and voltage. Source: Würth Elektronik 150120RS75000, issue 003.000."
+ },
+ {
+  "id": "smd_led_yellow_1206",
+  "name": "SMD-LED 1206 gelb",
+  "name_en": "SMD LED 1206 yellow",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Leuchtdioden (LED)",
+  "group_en": "SMD: light-emitting diodes (LED)",
+  "generic": true,
+  "smd": true,
+  "symbol": "led",
+  "info": "Leuchtdiode 1206, gelb, 3,2 × 1,6 mm, Der farbige Punkt oder Strich am echten Teil kennzeichnet meist die Kathode (K), prüfe es vor dem Löten mit dem Durchgangsprüfer, Braucht einen Vorwiderstand, Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt, auf Loch- und Streifenraster sitzt es auf der Lötseite.",
+  "info_en": "Light-emitting diode 1206, yellow, 3.2 × 1.6 mm. The coloured dot or line on the real part usually marks the cathode (K), check it with a continuity tester before soldering. Needs a series resistor. Sits between two adjacent grid points, on a pad board across the isolation gap, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.13,
+    "y": -0.315,
+    "w": 1.26,
+    "h": 0.63,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": 0.067,
+    "y": -0.315,
+    "w": 0.866,
+    "h": 0.63,
+    "fill": "#fdd835"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.66,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.66,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "specs": [
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "typ": "2",
+    "max": "2.4",
+    "cond": "20 mA",
+    "cond_en": "20 mA"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "30"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "100",
+    "cond": "Impuls 1/10, 1 kHz",
+    "cond_en": "pulse 1/10, 1 kHz"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "72"
+   },
+   {
+    "name": "Lichtstärke",
+    "name_en": "Luminous intensity",
+    "unit": "mcd",
+    "min": "90",
+    "typ": "120",
+    "cond": "20 mA",
+    "cond_en": "20 mA"
+   },
+   {
+    "name": "Wellenlänge",
+    "name_en": "Wavelength",
+    "unit": "nm",
+    "typ": "590"
+   },
+   {
+    "name": "Abstrahlwinkel",
+    "name_en": "Viewing angle",
+    "unit": "°",
+    "typ": "140"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "µA",
+    "max": "10",
+    "cond": "5 V",
+    "cond_en": "5 V"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−40",
+    "max": "85"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "3.2"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "1.6"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "1.1"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Beispiel einer üblichen LED, andere Hersteller weichen vor allem bei Lichtstärke und Spannung ab. Quelle: Würth Elektronik 150120YS75000, Ausgabe 003.000.",
+  "specs_note_en": "At 25 °C. Example of a common LED, other manufacturers differ mainly in luminous intensity and voltage. Source: Würth Elektronik 150120YS75000, issue 003.000."
+ },
+ {
+  "id": "smd_led_green_1206",
+  "name": "SMD-LED 1206 grün",
+  "name_en": "SMD LED 1206 green",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Leuchtdioden (LED)",
+  "group_en": "SMD: light-emitting diodes (LED)",
+  "generic": true,
+  "smd": true,
+  "symbol": "led",
+  "info": "Leuchtdiode 1206, grün, 3,2 × 1,6 mm, Der farbige Punkt oder Strich am echten Teil kennzeichnet meist die Kathode (K), prüfe es vor dem Löten mit dem Durchgangsprüfer, Braucht einen Vorwiderstand, Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt, auf Loch- und Streifenraster sitzt es auf der Lötseite.",
+  "info_en": "Light-emitting diode 1206, green, 3.2 × 1.6 mm. The coloured dot or line on the real part usually marks the cathode (K), check it with a continuity tester before soldering. Needs a series resistor. Sits between two adjacent grid points, on a pad board across the isolation gap, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.13,
+    "y": -0.315,
+    "w": 1.26,
+    "h": 0.63,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": 0.067,
+    "y": -0.315,
+    "w": 0.866,
+    "h": 0.63,
+    "fill": "#43a047"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.66,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.66,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "specs": [
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "typ": "2",
+    "max": "2.4",
+    "cond": "20 mA",
+    "cond_en": "20 mA"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "30"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "100",
+    "cond": "Impuls 1/10, 1 kHz",
+    "cond_en": "pulse 1/10, 1 kHz"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "72"
+   },
+   {
+    "name": "Lichtstärke",
+    "name_en": "Luminous intensity",
+    "unit": "mcd",
+    "min": "12",
+    "typ": "40",
+    "cond": "20 mA",
+    "cond_en": "20 mA"
+   },
+   {
+    "name": "Wellenlänge",
+    "name_en": "Wavelength",
+    "unit": "nm",
+    "typ": "570"
+   },
+   {
+    "name": "Abstrahlwinkel",
+    "name_en": "Viewing angle",
+    "unit": "°",
+    "typ": "140"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "µA",
+    "max": "10",
+    "cond": "5 V",
+    "cond_en": "5 V"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−40",
+    "max": "85"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "3.2"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "1.6"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "1.1"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Beispiel einer üblichen LED, andere Hersteller weichen vor allem bei Lichtstärke und Spannung ab. Quelle: Würth Elektronik 150120VS75000, Ausgabe 003.000.",
+  "specs_note_en": "At 25 °C. Example of a common LED, other manufacturers differ mainly in luminous intensity and voltage. Source: Würth Elektronik 150120VS75000, issue 003.000."
+ },
+ {
+  "id": "smd_led_blue_1206",
+  "name": "SMD-LED 1206 blau",
+  "name_en": "SMD LED 1206 blue",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Leuchtdioden (LED)",
+  "group_en": "SMD: light-emitting diodes (LED)",
+  "generic": true,
+  "smd": true,
+  "symbol": "led",
+  "info": "Leuchtdiode 1206, blau, 3,2 × 1,6 mm, Der farbige Punkt oder Strich am echten Teil kennzeichnet meist die Kathode (K), prüfe es vor dem Löten mit dem Durchgangsprüfer, Braucht einen Vorwiderstand, Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt, auf Loch- und Streifenraster sitzt es auf der Lötseite.",
+  "info_en": "Light-emitting diode 1206, blue, 3.2 × 1.6 mm. The coloured dot or line on the real part usually marks the cathode (K), check it with a continuity tester before soldering. Needs a series resistor. Sits between two adjacent grid points, on a pad board across the isolation gap, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.13,
+    "y": -0.315,
+    "w": 1.26,
+    "h": 0.63,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": 0.067,
+    "y": -0.315,
+    "w": 0.866,
+    "h": 0.63,
+    "fill": "#1e88e5"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.66,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.66,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "specs": [
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "typ": "3.2",
+    "max": "3.5",
+    "cond": "20 mA",
+    "cond_en": "20 mA"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "30"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "100",
+    "cond": "Impuls 1/10, 1 kHz",
+    "cond_en": "pulse 1/10, 1 kHz"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "105"
+   },
+   {
+    "name": "Lichtstärke",
+    "name_en": "Luminous intensity",
+    "unit": "mcd",
+    "min": "90",
+    "typ": "145",
+    "cond": "20 mA",
+    "cond_en": "20 mA"
+   },
+   {
+    "name": "Wellenlänge",
+    "name_en": "Wavelength",
+    "unit": "nm",
+    "typ": "470"
+   },
+   {
+    "name": "Abstrahlwinkel",
+    "name_en": "Viewing angle",
+    "unit": "°",
+    "typ": "140"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "µA",
+    "max": "10",
+    "cond": "5 V",
+    "cond_en": "5 V"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−40",
+    "max": "85"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "3.2"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "1.6"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "1.1"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Beispiel einer üblichen LED, andere Hersteller weichen vor allem bei Lichtstärke und Spannung ab. Quelle: Würth Elektronik 150120BS75000, Ausgabe 003.000.",
+  "specs_note_en": "At 25 °C. Example of a common LED, other manufacturers differ mainly in luminous intensity and voltage. Source: Würth Elektronik 150120BS75000, issue 003.000."
+ }
+]

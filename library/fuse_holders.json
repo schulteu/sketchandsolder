@@ -1,0 +1,294 @@
+[
+ {
+  "id": "eska_503_400",
+  "name": "Sicherungshalter ESKA 503.400 (5×20 mm, offen)",
+  "name_en": "Fuse holder ESKA 503.400 (5×20 mm, open)",
+  "prefix": "F",
+  "category": "Fuse holders",
+  "info": "Offener Sicherungshalter für Feinsicherungen 5 × 20 mm, Sockel 22 × 9 mm, 13,5 mm hoch, gelb. 250 V, 6,3 A (VDE), 18 A (UL), max. 1,6 W. Abdeckkappe 503.310 als Zubehör. Mit eingesetzter Sicherung gezeichnet. Lochabstand 22,6 mm, im Raster 9 Löcher = 22,86 mm (0,13 mm Abweichung je Seite). Das Datenblatt verlangt Bohrungen von 1,5 mm (Stifte 0,4 × 1,2 mm): die beiden Löcher der Lochrasterplatine aufbohren. Bei Netzspannung benachbarte Lötaugen und Bahnen entfernen und Kriech- und Luftstrecken einhalten. Sicherungswert als Wert eintragen, z. B. T 1 A.",
+  "info_en": "Open fuse holder for 5 × 20 mm fuses, base 22 × 9 mm, 13.5 mm high, yellow. 250 V, 6.3 A (VDE), 18 A (UL), max. 1.6 W. Cover cap 503.310 available. Drawn with a fuse inserted. Hole spacing 22.6 mm, on the grid 9 holes = 22.86 mm (0.13 mm deviation per side). The datasheet asks for 1.5 mm holes (pins 0.4 × 1.2 mm): enlarge the two perfboard holes. For mains voltage remove neighbouring pads and tracks and keep the creepage and clearance distances. Enter the fuse rating as value, e.g. T 1 A.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 9,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": 0.169,
+    "y": -1.772,
+    "w": 8.661,
+    "h": 3.543,
+    "fill": "#ffd25e"
+   },
+   {
+    "shape": "rect",
+    "x": 3.043,
+    "y": -1.496,
+    "w": 2.913,
+    "h": 2.992,
+    "fill": "#a8842f"
+   },
+   {
+    "shape": "rect",
+    "x": 0.563,
+    "y": -0.984,
+    "w": 7.874,
+    "h": 1.969,
+    "fill": "#dcebf2"
+   },
+   {
+    "shape": "rect",
+    "x": 2.531,
+    "y": -0.079,
+    "w": 3.937,
+    "h": 0.157,
+    "fill": "#6b6b6b"
+   },
+   {
+    "shape": "rect",
+    "x": 0.563,
+    "y": -0.984,
+    "w": 1.969,
+    "h": 1.969,
+    "fill": "#c9ccd0"
+   },
+   {
+    "shape": "rect",
+    "x": 6.469,
+    "y": -0.984,
+    "w": 1.969,
+    "h": 1.969,
+    "fill": "#c9ccd0"
+   },
+   {
+    "shape": "rect",
+    "x": -0.264,
+    "y": -1.299,
+    "w": 2.717,
+    "h": 0.433,
+    "fill": "#8f959b"
+   },
+   {
+    "shape": "rect",
+    "x": -0.264,
+    "y": 0.866,
+    "w": 2.717,
+    "h": 0.433,
+    "fill": "#8f959b"
+   },
+   {
+    "shape": "rect",
+    "x": 6.547,
+    "y": -1.299,
+    "w": 2.717,
+    "h": 0.433,
+    "fill": "#8f959b"
+   },
+   {
+    "shape": "rect",
+    "x": 6.547,
+    "y": 0.866,
+    "w": 2.717,
+    "h": 0.433,
+    "fill": "#8f959b"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "250",
+    "cond": "Wechselspannung",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Strom",
+    "name_en": "Current",
+    "unit": "A",
+    "max": "6.3",
+    "cond": "VDE",
+    "cond_en": "VDE"
+   },
+   {
+    "name": "Strom",
+    "name_en": "Current",
+    "unit": "A",
+    "max": "18",
+    "cond": "UL",
+    "cond_en": "UL"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "1.6"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "5"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10"
+   },
+   {
+    "name": "Spannungsfestigkeit",
+    "name_en": "Dielectric strength",
+    "unit": "kV",
+    "min": "1.5"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-30",
+    "max": "85"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Quelle: ESKA 503.400/503.500, 01/2021.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Source: ESKA 503.400/503.500, 01/2021."
+ },
+ {
+  "id": "eska_506_000",
+  "name": "Sicherungshalter ESKA 506.000 (5×20 mm, mit Kappe)",
+  "name_en": "Fuse holder ESKA 506.000 (5×20 mm, with cap)",
+  "prefix": "F",
+  "category": "Fuse holders",
+  "info": "Sicherungshalter für Feinsicherungen 5 × 20 mm mit Abdeckkappe BS232VE, 24,4 × 9,4 mm, grün. 250 V, 6,3 A (VDE), 20 A (UL), max. 1,6 W. Ohne Kappe heißt er 506.100 (gleiches Lochbild). Lochabstand 22,6 mm, im Raster 9 Löcher = 22,86 mm (0,13 mm Abweichung je Seite). Das Datenblatt verlangt Bohrungen von 1,5 mm (Stifte 0,5 × 1,2 mm): die beiden Löcher der Lochrasterplatine aufbohren. Bei Netzspannung benachbarte Lötaugen und Bahnen entfernen und Kriech- und Luftstrecken einhalten. Sicherungswert als Wert eintragen, z. B. T 1 A.",
+  "info_en": "Fuse holder for 5 × 20 mm fuses with cover cap BS232VE, 24.4 × 9.4 mm, green. 250 V, 6.3 A (VDE), 20 A (UL), max. 1.6 W. Without cap it is sold as 506.100 (same footprint). Hole spacing 22.6 mm, on the grid 9 holes = 22.86 mm (0.13 mm deviation per side). The datasheet asks for 1.5 mm holes (pins 0.5 × 1.2 mm): enlarge the two perfboard holes. For mains voltage remove neighbouring pads and tracks and keep the creepage and clearance distances. Enter the fuse rating as value, e.g. T 1 A.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 9,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.303,
+    "y": -1.85,
+    "w": 9.606,
+    "h": 3.701,
+    "fill": "#8df08a"
+   },
+   {
+    "shape": "rect",
+    "x": 2.728,
+    "y": -1.378,
+    "w": 3.543,
+    "h": 2.756,
+    "fill": "#1c5a30"
+   },
+   {
+    "shape": "rect",
+    "x": 2.728,
+    "y": -0.984,
+    "w": 3.543,
+    "h": 1.969,
+    "fill": "#dcebf2"
+   },
+   {
+    "shape": "rect",
+    "x": 2.728,
+    "y": -0.079,
+    "w": 3.543,
+    "h": 0.157,
+    "fill": "#6b6b6b"
+   },
+   {
+    "shape": "text",
+    "x": 1.232,
+    "y": 0,
+    "text": "FUSE",
+    "size": 0.62,
+    "color": "#0b2a14"
+   },
+   {
+    "shape": "text",
+    "x": 7.768,
+    "y": 0,
+    "text": "5×20",
+    "size": 0.62,
+    "color": "#0b2a14"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "250",
+    "cond": "Wechselspannung",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Strom",
+    "name_en": "Current",
+    "unit": "A",
+    "max": "6.3",
+    "cond": "VDE",
+    "cond_en": "VDE"
+   },
+   {
+    "name": "Strom",
+    "name_en": "Current",
+    "unit": "A",
+    "max": "20",
+    "cond": "UL",
+    "cond_en": "UL"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "1.6"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "5"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10"
+   },
+   {
+    "name": "Spannungsfestigkeit",
+    "name_en": "Dielectric strength",
+    "unit": "kV",
+    "min": "1.5"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-30",
+    "max": "85"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Quelle: ESKA 506.000/506.100, 11/2019.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Source: ESKA 506.000/506.100, 11/2019."
+ }
+]

@@ -1,0 +1,125 @@
+{
+ "id": "folienkondensator_wima",
+ "name": "Folienkondensator (WIMA MKP, rot)",
+ "name_en": "Film capacitor (WIMA MKP, red)",
+ "prefix": "C",
+ "category": "Capacitors",
+ "info": "Folienkondensator im Kasten, Draufsicht (Länge x Breite). Maße nach WIMA MKP 4 / MKP 10 (rotes Gehäuse). 2 mm und 12,5 mm Anschlussabstand sind geschätzt (keine WIMA-Baureihe). Der Anschlussabstand wird auf das nächste 2,54-mm-Raster gelegt. Die Höhe wird nicht dargestellt.",
+ "info_en": "Box-type film capacitor, top view (length x width). Dimensions per WIMA MKP 4 / MKP 10 (red case). 2 mm and 12.5 mm lead spacing are estimated (no WIMA series). The lead spacing is placed on the nearest 2.54 mm grid. Height is not shown.",
+ "params": {
+  "f": {
+   "label": "Anschlussabstand (0,1 mm)",
+   "label_en": "Lead spacing (0.1 mm)",
+   "default": 50,
+   "min": 20,
+   "max": 300,
+   "step": 5
+  },
+  "l": {
+   "label": "Gehäuselänge (0,1 mm)",
+   "label_en": "Case length (0.1 mm)",
+   "default": 72,
+   "min": 20,
+   "max": 400,
+   "step": 5
+  },
+  "w": {
+   "label": "Gehäusebreite (0,1 mm)",
+   "label_en": "Case width (0.1 mm)",
+   "default": 40,
+   "min": 15,
+   "max": 300,
+   "step": 5
+  }
+ },
+ "vars": {
+  "n": "max(round(f/25.4),1)",
+  "L": "l/25.4",
+  "W": "w/25.4"
+ },
+ "pins": [
+  [
+   0,
+   0
+  ],
+  [
+   "n",
+   0
+  ]
+ ],
+ "shapes": [
+  {
+   "shape": "rect",
+   "x": "n/2-L/2",
+   "y": "-W/2",
+   "w": "L",
+   "h": "W",
+   "fill": "#c1272d"
+  }
+ ],
+ "presets": [
+  {
+   "name": "Folienkondensator, Anschlussabstand 2 mm",
+   "name_en": "Film capacitor, lead spacing 2 mm",
+   "p": {
+    "f": 20,
+    "l": 40,
+    "w": 25
+   }
+  },
+  {
+   "name": "Folienkondensator, Anschlussabstand 2,5 mm",
+   "name_en": "Film capacitor, lead spacing 2.5 mm",
+   "p": {
+    "f": 25,
+    "l": 46,
+    "w": 30
+   }
+  },
+  {
+   "name": "Folienkondensator, Anschlussabstand 5 mm",
+   "name_en": "Film capacitor, lead spacing 5 mm",
+   "p": {
+    "f": 50,
+    "l": 72,
+    "w": 40
+   }
+  },
+  {
+   "name": "Folienkondensator, Anschlussabstand 7,5 mm",
+   "name_en": "Film capacitor, lead spacing 7.5 mm",
+   "p": {
+    "f": 75,
+    "l": 103,
+    "w": 45
+   }
+  },
+  {
+   "name": "Folienkondensator, Anschlussabstand 10 mm",
+   "name_en": "Film capacitor, lead spacing 10 mm",
+   "p": {
+    "f": 100,
+    "l": 130,
+    "w": 50
+   }
+  },
+  {
+   "name": "Folienkondensator, Anschlussabstand 12,5 mm",
+   "name_en": "Film capacitor, lead spacing 12.5 mm",
+   "p": {
+    "f": 125,
+    "l": 155,
+    "w": 55
+   }
+  },
+  {
+   "name": "Folienkondensator, Anschlussabstand 15 mm",
+   "name_en": "Film capacitor, lead spacing 15 mm",
+   "p": {
+    "f": 150,
+    "l": 180,
+    "w": 60
+   }
+  }
+ ]
+}

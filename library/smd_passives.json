@@ -1,0 +1,854 @@
+[
+ {
+  "id": "smd_resistor_0805",
+  "name": "SMD-Widerstand 0805",
+  "name_en": "SMD resistor 0805",
+  "prefix": "R",
+  "category": "Resistors",
+  "group": "SMD",
+  "group_en": "SMD",
+  "generic": true,
+  "smd": true,
+  "info": "Baugröße 0805: 2 × 1,25 mm, üblich 0,125 W. Trage den Wert ein, z. B. 4k7, dann steht der Zahlencode wie beim echten Teil auf dem Körper. Sitzt zwischen zwei benachbarten Rasterpunkten. Auf der Pad-Platine über den Trennspalt setzen, auf Loch- und Streifenraster sitzt es auf der Lötseite.",
+  "info_en": "Size 0805: 2 × 1.25 mm, typically 0.125 W. Enter the value, e.g. 4k7, and the number code appears on the body like on the real part. Sits between two adjacent grid points. On a pad board place it across the isolation gap, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0.185,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.2
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 0.815,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.2
+   },
+   {
+    "shape": "rect",
+    "x": 0.106,
+    "y": -0.246,
+    "w": 0.787,
+    "h": 0.492,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": 0.264,
+    "y": -0.246,
+    "w": 0.472,
+    "h": 0.492,
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "text",
+    "x": 0.5,
+    "y": 0,
+    "text": "",
+    "code": [
+     0.394,
+     0.271
+    ],
+    "color": "#ffffff"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.125",
+    "cond": "bis 70 °C",
+    "cond_en": "up to 70 °C"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "150"
+   },
+   {
+    "name": "Überlastspannung",
+    "name_en": "Overload voltage",
+    "unit": "V",
+    "max": "300",
+    "cond": "kurzzeitig",
+    "cond_en": "short time"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "300"
+   },
+   {
+    "name": "Strom",
+    "name_en": "Current",
+    "unit": "A",
+    "max": "2",
+    "cond": "0-Ω-Brücke",
+    "cond_en": "0 Ω jumper"
+   },
+   {
+    "name": "Kleinster Widerstandswert",
+    "name_en": "Lowest resistance",
+    "unit": "Ω",
+    "min": "1"
+   },
+   {
+    "name": "Größter Widerstandswert",
+    "name_en": "Highest resistance",
+    "unit": "MΩ",
+    "max": "100",
+    "cond": "±5 %",
+    "cond_en": "±5 %"
+   },
+   {
+    "name": "Größter Widerstandswert",
+    "name_en": "Highest resistance",
+    "unit": "MΩ",
+    "max": "10",
+    "cond": "±1 %",
+    "cond_en": "±1 %"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−55",
+    "max": "155"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "2"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "1.25"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "0.5"
+   }
+  ],
+  "specs_note": "Dickschichtwiderstand, Werte der Reihe Yageo RC_L, andere Hersteller liegen meist gleich. Es gibt auch Ausführungen mit doppelter Leistung. Bei großen Werten begrenzt die Spannung, bei kleinen die Leistung. Quelle: Yageo RC_L, Version 11.",
+  "specs_note_en": "Thick film resistor, values of the Yageo RC_L series, other manufacturers are usually the same. Versions with twice the power rating exist. Large values are limited by voltage, small ones by power. Source: Yageo RC_L, version 11."
+ },
+ {
+  "id": "smd_resistor_1206",
+  "name": "SMD-Widerstand 1206",
+  "name_en": "SMD resistor 1206",
+  "prefix": "R",
+  "category": "Resistors",
+  "group": "SMD",
+  "group_en": "SMD",
+  "generic": true,
+  "smd": true,
+  "info": "Baugröße 1206: 3,2 × 1,6 mm, üblich 0,25 W. Trage den Wert ein, z. B. 4k7, dann steht der Zahlencode wie beim echten Teil auf dem Körper. Sitzt zwischen zwei benachbarten Rasterpunkten. Auf der Pad-Platine über den Trennspalt setzen, auf Loch- und Streifenraster sitzt es auf der Lötseite.",
+  "info_en": "Size 1206: 3.2 × 1.6 mm, typically 0.25 W. Enter the value, e.g. 4k7, and the number code appears on the body like on the real part. Sits between two adjacent grid points. On a pad board place it across the isolation gap, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": -0.031,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.2
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1.031,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.2
+   },
+   {
+    "shape": "rect",
+    "x": -0.13,
+    "y": -0.315,
+    "w": 1.26,
+    "h": 0.63,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": 0.067,
+    "y": -0.315,
+    "w": 0.866,
+    "h": 0.63,
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "text",
+    "x": 0.5,
+    "y": 0,
+    "text": "",
+    "code": [
+     0.63,
+     0.346
+    ],
+    "color": "#ffffff"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.25",
+    "cond": "bis 70 °C",
+    "cond_en": "up to 70 °C"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "200"
+   },
+   {
+    "name": "Überlastspannung",
+    "name_en": "Overload voltage",
+    "unit": "V",
+    "max": "400",
+    "cond": "kurzzeitig",
+    "cond_en": "short time"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "500"
+   },
+   {
+    "name": "Strom",
+    "name_en": "Current",
+    "unit": "A",
+    "max": "2",
+    "cond": "0-Ω-Brücke",
+    "cond_en": "0 Ω jumper"
+   },
+   {
+    "name": "Kleinster Widerstandswert",
+    "name_en": "Lowest resistance",
+    "unit": "Ω",
+    "min": "1"
+   },
+   {
+    "name": "Größter Widerstandswert",
+    "name_en": "Highest resistance",
+    "unit": "MΩ",
+    "max": "100",
+    "cond": "±5 %",
+    "cond_en": "±5 %"
+   },
+   {
+    "name": "Größter Widerstandswert",
+    "name_en": "Highest resistance",
+    "unit": "MΩ",
+    "max": "10",
+    "cond": "±1 %",
+    "cond_en": "±1 %"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−55",
+    "max": "155"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "3.2"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "1.6"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "0.55"
+   }
+  ],
+  "specs_note": "Dickschichtwiderstand, Werte der Reihe Yageo RC_L, andere Hersteller liegen meist gleich. Es gibt auch Ausführungen mit doppelter Leistung. Bei großen Werten begrenzt die Spannung, bei kleinen die Leistung. Quelle: Yageo RC_L, Version 11.",
+  "specs_note_en": "Thick film resistor, values of the Yageo RC_L series, other manufacturers are usually the same. Versions with twice the power rating exist. Large values are limited by voltage, small ones by power. Source: Yageo RC_L, version 11."
+ },
+ {
+  "id": "smd_capacitor_0805",
+  "name": "SMD-Keramikkondensator 0805",
+  "name_en": "SMD ceramic capacitor 0805",
+  "prefix": "C",
+  "category": "Capacitors",
+  "group": "SMD",
+  "group_en": "SMD",
+  "generic": true,
+  "smd": true,
+  "info": "Baugröße 0805: 2 × 1,25 mm, ungepolt. C0G (NP0) für Schwingkreise und Filter, X7R zum Entkoppeln. Schreibst du die Art zum Wert, z. B. 100 nF X7R, zeigen die Eigenschaften nur ihre Kennwerte. Sitzt zwischen zwei benachbarten Rasterpunkten. Auf der Pad-Platine über den Trennspalt setzen, auf Loch- und Streifenraster sitzt es auf der Lötseite.",
+  "info_en": "Size 0805: 2 × 1.25 mm, not polarised. C0G (NP0) for tuned circuits and filters, X7R for decoupling. Add the type to the value, e.g. 100 nF X7R, and the properties show only its key data. Sits between two adjacent grid points. On a pad board place it across the isolation gap, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0.185,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.2
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 0.815,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.2
+   },
+   {
+    "shape": "rect",
+    "x": 0.106,
+    "y": -0.246,
+    "w": 0.787,
+    "h": 0.492,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": 0.264,
+    "y": -0.246,
+    "w": 0.472,
+    "h": 0.492,
+    "fill": "#c9a36b"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "4.7",
+    "cond": "C0G, 50 V",
+    "cond_en": "C0G, 50 V"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "1.5",
+    "cond": "C0G, 100 V",
+    "cond_en": "C0G, 100 V"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "1",
+    "cond": "C0G, 200 V",
+    "cond_en": "C0G, 200 V"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "0.47",
+    "cond": "C0G, 500 V",
+    "cond_en": "C0G, 500 V"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "min": "±1",
+    "max": "±10",
+    "cond": "C0G, ab 10 pF",
+    "cond_en": "C0G, from 10 pF"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/°C",
+    "max": "±30",
+    "cond": "C0G",
+    "cond_en": "C0G"
+   },
+   {
+    "name": "Verlustfaktor",
+    "name_en": "Dissipation factor",
+    "unit": "%",
+    "max": "0.1",
+    "cond": "C0G",
+    "cond_en": "C0G"
+   },
+   {
+    "name": "Alterung je Zeitdekade",
+    "name_en": "Aging per decade of time",
+    "unit": "%",
+    "max": "0",
+    "cond": "C0G",
+    "cond_en": "C0G"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "470",
+    "cond": "X7R, 16 V",
+    "cond_en": "X7R, 16 V"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "330",
+    "cond": "X7R, 25 V",
+    "cond_en": "X7R, 25 V"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "150",
+    "cond": "X7R, 50 V",
+    "cond_en": "X7R, 50 V"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "100",
+    "cond": "X7R, 100 V",
+    "cond_en": "X7R, 100 V"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "27",
+    "cond": "X7R, 200 V",
+    "cond_en": "X7R, 200 V"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "22",
+    "cond": "X7R, 250 V",
+    "cond_en": "X7R, 250 V"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "min": "±5",
+    "max": "±20",
+    "cond": "X7R",
+    "cond_en": "X7R"
+   },
+   {
+    "name": "Änderung mit der Temperatur",
+    "name_en": "Change with temperature",
+    "unit": "%",
+    "max": "±15",
+    "cond": "X7R, −55 bis 125 °C",
+    "cond_en": "X7R, −55 to 125 °C"
+   },
+   {
+    "name": "Verlustfaktor",
+    "name_en": "Dissipation factor",
+    "unit": "%",
+    "max": "3.5",
+    "cond": "X7R, 16 V und 25 V",
+    "cond_en": "X7R, 16 V and 25 V"
+   },
+   {
+    "name": "Verlustfaktor",
+    "name_en": "Dissipation factor",
+    "unit": "%",
+    "max": "2.5",
+    "cond": "X7R, über 25 V",
+    "cond_en": "X7R, above 25 V"
+   },
+   {
+    "name": "Alterung je Zeitdekade",
+    "name_en": "Aging per decade of time",
+    "unit": "%",
+    "max": "1",
+    "cond": "X7R",
+    "cond_en": "X7R"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−55",
+    "max": "125"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "2"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "1.25"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "max": "1.45"
+   }
+  ],
+  "specs_classes": {
+   "C0G": [
+    "C0G",
+    "COG",
+    "NP0",
+    "NPO"
+   ],
+   "X7R": [
+    "X7R"
+   ]
+  },
+  "specs_note": "Bei 25 °C. C0G (auch NP0) hält seine Kapazität fast unabhängig von Temperatur und Spannung: für Schwingkreise, Filter und Oszillatoren. X7R bietet viel mehr Kapazität, ändert sie aber mit der Temperatur und verliert sie bei Gleichspannung und mit dem Alter: zum Entkoppeln. Andere Reihen bieten bei X7R deutlich größere Werte. Quelle: Vishay VJ Commercial Series, Dokument 45199, 08.05.2026.",
+  "specs_note_en": "At 25 °C. C0G (also NP0) keeps its capacitance almost independent of temperature and voltage: for tuned circuits, filters and oscillators. X7R offers much more capacitance, but it changes with temperature and drops with DC voltage and age: for decoupling. Other series offer considerably larger X7R values. Source: Vishay VJ Commercial Series, document 45199, 2026-05-08."
+ },
+ {
+  "id": "smd_capacitor_1206",
+  "name": "SMD-Keramikkondensator 1206",
+  "name_en": "SMD ceramic capacitor 1206",
+  "prefix": "C",
+  "category": "Capacitors",
+  "group": "SMD",
+  "group_en": "SMD",
+  "generic": true,
+  "smd": true,
+  "info": "Baugröße 1206: 3,2 × 1,6 mm, ungepolt. C0G (NP0) für Schwingkreise und Filter, X7R zum Entkoppeln. Schreibst du die Art zum Wert, z. B. 100 nF X7R, zeigen die Eigenschaften nur ihre Kennwerte. Sitzt zwischen zwei benachbarten Rasterpunkten. Auf der Pad-Platine über den Trennspalt setzen, auf Loch- und Streifenraster sitzt es auf der Lötseite.",
+  "info_en": "Size 1206: 3.2 × 1.6 mm, not polarised. C0G (NP0) for tuned circuits and filters, X7R for decoupling. Add the type to the value, e.g. 100 nF X7R, and the properties show only its key data. Sits between two adjacent grid points. On a pad board place it across the isolation gap, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": -0.031,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.2
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1.031,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.2
+   },
+   {
+    "shape": "rect",
+    "x": -0.13,
+    "y": -0.315,
+    "w": 1.26,
+    "h": 0.63,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": 0.067,
+    "y": -0.315,
+    "w": 0.866,
+    "h": 0.63,
+    "fill": "#c9a36b"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "10",
+    "cond": "C0G, 50 V",
+    "cond_en": "C0G, 50 V"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "10",
+    "cond": "C0G, 100 V",
+    "cond_en": "C0G, 100 V"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "3.3",
+    "cond": "C0G, 200 V",
+    "cond_en": "C0G, 200 V"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "1",
+    "cond": "C0G, 500 V",
+    "cond_en": "C0G, 500 V"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "1",
+    "cond": "C0G, 630 V",
+    "cond_en": "C0G, 630 V"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "min": "±1",
+    "max": "±10",
+    "cond": "C0G, ab 10 pF",
+    "cond_en": "C0G, from 10 pF"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/°C",
+    "max": "±30",
+    "cond": "C0G",
+    "cond_en": "C0G"
+   },
+   {
+    "name": "Verlustfaktor",
+    "name_en": "Dissipation factor",
+    "unit": "%",
+    "max": "0.1",
+    "cond": "C0G",
+    "cond_en": "C0G"
+   },
+   {
+    "name": "Alterung je Zeitdekade",
+    "name_en": "Aging per decade of time",
+    "unit": "%",
+    "max": "0",
+    "cond": "C0G",
+    "cond_en": "C0G"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "1000",
+    "cond": "X7R, 16 V",
+    "cond_en": "X7R, 16 V"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "1000",
+    "cond": "X7R, 25 V",
+    "cond_en": "X7R, 25 V"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "470",
+    "cond": "X7R, 50 V",
+    "cond_en": "X7R, 50 V"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "270",
+    "cond": "X7R, 100 V",
+    "cond_en": "X7R, 100 V"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "100",
+    "cond": "X7R, 200 V",
+    "cond_en": "X7R, 200 V"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "100",
+    "cond": "X7R, 250 V",
+    "cond_en": "X7R, 250 V"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "18",
+    "cond": "X7R, 500 V",
+    "cond_en": "X7R, 500 V"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Highest capacitance",
+    "unit": "nF",
+    "max": "18",
+    "cond": "X7R, 630 V",
+    "cond_en": "X7R, 630 V"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "min": "±5",
+    "max": "±20",
+    "cond": "X7R",
+    "cond_en": "X7R"
+   },
+   {
+    "name": "Änderung mit der Temperatur",
+    "name_en": "Change with temperature",
+    "unit": "%",
+    "max": "±15",
+    "cond": "X7R, −55 bis 125 °C",
+    "cond_en": "X7R, −55 to 125 °C"
+   },
+   {
+    "name": "Verlustfaktor",
+    "name_en": "Dissipation factor",
+    "unit": "%",
+    "max": "3.5",
+    "cond": "X7R, 16 V und 25 V",
+    "cond_en": "X7R, 16 V and 25 V"
+   },
+   {
+    "name": "Verlustfaktor",
+    "name_en": "Dissipation factor",
+    "unit": "%",
+    "max": "2.5",
+    "cond": "X7R, über 25 V",
+    "cond_en": "X7R, above 25 V"
+   },
+   {
+    "name": "Alterung je Zeitdekade",
+    "name_en": "Aging per decade of time",
+    "unit": "%",
+    "max": "1",
+    "cond": "X7R",
+    "cond_en": "X7R"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−55",
+    "max": "125"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "3.2"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "1.6"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "max": "1.7"
+   }
+  ],
+  "specs_classes": {
+   "C0G": [
+    "C0G",
+    "COG",
+    "NP0",
+    "NPO"
+   ],
+   "X7R": [
+    "X7R"
+   ]
+  },
+  "specs_note": "Bei 25 °C. C0G (auch NP0) hält seine Kapazität fast unabhängig von Temperatur und Spannung: für Schwingkreise, Filter und Oszillatoren. X7R bietet viel mehr Kapazität, ändert sie aber mit der Temperatur und verliert sie bei Gleichspannung und mit dem Alter: zum Entkoppeln. Andere Reihen bieten bei X7R deutlich größere Werte. Quelle: Vishay VJ Commercial Series, Dokument 45199, 08.05.2026.",
+  "specs_note_en": "At 25 °C. C0G (also NP0) keeps its capacitance almost independent of temperature and voltage: for tuned circuits, filters and oscillators. X7R offers much more capacitance, but it changes with temperature and drops with DC voltage and age: for decoupling. Other series offer considerably larger X7R values. Source: Vishay VJ Commercial Series, document 45199, 2026-05-08."
+ }
+]

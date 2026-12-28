@@ -1,0 +1,52 @@
+{
+  "format": "lochraster-projektdaten",
+  "format_version": 1,
+  "name": "Example 40m Band Receiver with N612",
+  "author": "Uwe Schultes",
+  "started": "2026-12-27",
+  "description": "Example 40m Band Receiver with N612",
+  "history": [
+    {
+      "rev": "1",
+      "date": "2026-12-27",
+      "author": "Uwe Schultes",
+      "text": "Projekt angelegt"
+    },
+    {
+      "rev": "2",
+      "date": "2026-12-27",
+      "author": "Uwe Schultes",
+      "text": "Vervollständigt"
+    },
+    {
+      "rev": "3",
+      "date": "2026-12-27",
+      "author": "Uwe Schultes",
+      "text": "Nicht angeschlossene Pins markiert."
+    },
+    {
+      "rev": "4",
+      "date": "2026-12-27",
+      "author": "Uwe Schultes",
+      "text": "Titel hinzugefügt."
+    },
+    {
+      "rev": "5",
+      "date": "2026-12-27",
+      "author": "Uwe Schultes",
+      "text": "NF Ausgang Elko hinzugefügt."
+    }
+  ],
+  "file": "Example 40m Band Receiver with N612.lrp",
+  "board": {
+    "kind": "perfboard",
+    "width_mm": 100.0,
+    "height_mm": 40.0,
+    "columns": 39,
+    "rows": 15
+  },
+  "components": 37,
+  "wires": 80,
+  "last_saved": "2026-12-27T15:15:24",
+  "program_version": "2026-12-27i"
+}

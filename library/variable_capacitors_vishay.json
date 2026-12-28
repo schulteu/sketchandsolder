@@ -1,0 +1,4659 @@
+[
+ {
+  "name": "Trimmkondensator Ø 5 mm 1,5–5 pF (Grau)",
+  "name_en": "Trimmer capacitor Ø 5 mm 1.5–5 pF (grey)",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 5 mm stehend",
+  "group_en": "Ø 5 mm vertical",
+  "info": "Vishay BCcomponents BFC2 808 20508, Folien-Trimmkondensator Ø 5 mm (Gehäuse max. 7,3 × 5,5 mm, max. 7,0 mm hoch), 1,5/5 pF, 150 V, Dielektrikum PP, Sockelfarbe grau. Raster 5,08 mm (2 Löcher), passt genau ins Raster: S = Stator (eckige Seite), R = Rotor (runde Seite). Nur Einstellung von oben. Löcher mind. 1,25 mm. Nur 180° drehen, höchstens 10 Zyklen (Datenblatt).",
+  "info_en": "Vishay BCcomponents BFC2 808 20508, film trimmer capacitor Ø 5 mm (case max. 7.3 × 5.5 mm, max. 7.0 mm high), 1.5/5 pF, 150 V, dielectric PP, base colour grey. Pitch 5.08 mm (2 holes), fits the grid exactly: S = stator (square side), R = rotor (round side). Top adjustment only. Holes at least 1.25 mm. Turn 180° only, at most 10 cycles (datasheet).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "R"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.106,
+      -1.083
+     ],
+     [
+      1.37,
+      -1.083
+     ],
+     [
+      1.558,
+      -1.066
+     ],
+     [
+      1.74,
+      -1.017
+     ],
+     [
+      1.911,
+      -0.938
+     ],
+     [
+      2.066,
+      -0.829
+     ],
+     [
+      2.199,
+      -0.696
+     ],
+     [
+      2.308,
+      -0.541
+     ],
+     [
+      2.387,
+      -0.37
+     ],
+     [
+      2.436,
+      -0.188
+     ],
+     [
+      2.453,
+      0.0
+     ],
+     [
+      2.436,
+      0.188
+     ],
+     [
+      2.387,
+      0.37
+     ],
+     [
+      2.308,
+      0.541
+     ],
+     [
+      2.199,
+      0.696
+     ],
+     [
+      2.066,
+      0.829
+     ],
+     [
+      1.911,
+      0.938
+     ],
+     [
+      1.74,
+      1.017
+     ],
+     [
+      1.558,
+      1.066
+     ],
+     [
+      1.37,
+      1.083
+     ],
+     [
+      -0.106,
+      1.083
+     ],
+     [
+      -0.106,
+      0.689
+     ],
+     [
+      -0.421,
+      0.689
+     ],
+     [
+      -0.421,
+      -0.689
+     ],
+     [
+      -0.106,
+      -0.689
+     ]
+    ],
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.37,
+    "cy": 0,
+    "r": 0.886,
+    "r_inner": 0.689,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.37,
+    "cy": 0,
+    "r": 0.433,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "line",
+    "x1": 1.37,
+    "y1": -0.354,
+    "x2": 1.37,
+    "y2": 0.354,
+    "color": "#444444",
+    "width": 0.1
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.5,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.5,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   },
+   {
+    "name": "R",
+    "func": "Rotor",
+    "func_en": "Rotor"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "1.5"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "5"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "150",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "300",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "25",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−750",
+    "typ": "−200",
+    "max": "350"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "min": "700"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "1",
+    "max": "15"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "70",
+    "cond": "PP",
+    "cond_en": "PP"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Quelle: Vishay 28526, 02/2007.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Source: Vishay 28526, 02/2007."
+ },
+ {
+  "name": "Trimmkondensator Ø 5 mm 3–10 pF (Gelb)",
+  "name_en": "Trimmer capacitor Ø 5 mm 3–10 pF (yellow)",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 5 mm stehend",
+  "group_en": "Ø 5 mm vertical",
+  "info": "Vishay BCcomponents BFC2 808 20109, Folien-Trimmkondensator Ø 5 mm (Gehäuse max. 7,3 × 5,5 mm, max. 7,0 mm hoch), 3/10 pF, 150 V, Dielektrikum PP, Sockelfarbe gelb. Raster 5,08 mm (2 Löcher), passt genau ins Raster: S = Stator (eckige Seite), R = Rotor (runde Seite). Nur Einstellung von oben. Löcher mind. 1,25 mm. Nur 180° drehen, höchstens 10 Zyklen (Datenblatt).",
+  "info_en": "Vishay BCcomponents BFC2 808 20109, film trimmer capacitor Ø 5 mm (case max. 7.3 × 5.5 mm, max. 7.0 mm high), 3/10 pF, 150 V, dielectric PP, base colour yellow. Pitch 5.08 mm (2 holes), fits the grid exactly: S = stator (square side), R = rotor (round side). Top adjustment only. Holes at least 1.25 mm. Turn 180° only, at most 10 cycles (datasheet).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "R"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.106,
+      -1.083
+     ],
+     [
+      1.37,
+      -1.083
+     ],
+     [
+      1.558,
+      -1.066
+     ],
+     [
+      1.74,
+      -1.017
+     ],
+     [
+      1.911,
+      -0.938
+     ],
+     [
+      2.066,
+      -0.829
+     ],
+     [
+      2.199,
+      -0.696
+     ],
+     [
+      2.308,
+      -0.541
+     ],
+     [
+      2.387,
+      -0.37
+     ],
+     [
+      2.436,
+      -0.188
+     ],
+     [
+      2.453,
+      0.0
+     ],
+     [
+      2.436,
+      0.188
+     ],
+     [
+      2.387,
+      0.37
+     ],
+     [
+      2.308,
+      0.541
+     ],
+     [
+      2.199,
+      0.696
+     ],
+     [
+      2.066,
+      0.829
+     ],
+     [
+      1.911,
+      0.938
+     ],
+     [
+      1.74,
+      1.017
+     ],
+     [
+      1.558,
+      1.066
+     ],
+     [
+      1.37,
+      1.083
+     ],
+     [
+      -0.106,
+      1.083
+     ],
+     [
+      -0.106,
+      0.689
+     ],
+     [
+      -0.421,
+      0.689
+     ],
+     [
+      -0.421,
+      -0.689
+     ],
+     [
+      -0.106,
+      -0.689
+     ]
+    ],
+    "fill": "#e6c619"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.37,
+    "cy": 0,
+    "r": 0.886,
+    "r_inner": 0.689,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.37,
+    "cy": 0,
+    "r": 0.433,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "line",
+    "x1": 1.37,
+    "y1": -0.354,
+    "x2": 1.37,
+    "y2": 0.354,
+    "color": "#444444",
+    "width": 0.1
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.5,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.5,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   },
+   {
+    "name": "R",
+    "func": "Rotor",
+    "func_en": "Rotor"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "3"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "10"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "150",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "300",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "25",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−800",
+    "typ": "−250",
+    "max": "300"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "min": "500"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "1",
+    "max": "15"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "70",
+    "cond": "PP",
+    "cond_en": "PP"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Quelle: Vishay 28526, 02/2007.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Source: Vishay 28526, 02/2007."
+ },
+ {
+  "name": "Trimmkondensator Ø 5 mm 3–15 pF (Blau)",
+  "name_en": "Trimmer capacitor Ø 5 mm 3–15 pF (blue)",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 5 mm stehend",
+  "group_en": "Ø 5 mm vertical",
+  "info": "Vishay BCcomponents BFC2 808 20159, Folien-Trimmkondensator Ø 5 mm (Gehäuse max. 7,3 × 5,5 mm, max. 8,8 mm hoch), 3/15 pF, 150 V, Dielektrikum PP, Sockelfarbe blau. Raster 5,08 mm (2 Löcher), passt genau ins Raster: S = Stator (eckige Seite), R = Rotor (runde Seite). Nur Einstellung von oben. Löcher mind. 1,25 mm. Nur 180° drehen, höchstens 10 Zyklen (Datenblatt).",
+  "info_en": "Vishay BCcomponents BFC2 808 20159, film trimmer capacitor Ø 5 mm (case max. 7.3 × 5.5 mm, max. 8.8 mm high), 3/15 pF, 150 V, dielectric PP, base colour blue. Pitch 5.08 mm (2 holes), fits the grid exactly: S = stator (square side), R = rotor (round side). Top adjustment only. Holes at least 1.25 mm. Turn 180° only, at most 10 cycles (datasheet).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "R"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.106,
+      -1.083
+     ],
+     [
+      1.37,
+      -1.083
+     ],
+     [
+      1.558,
+      -1.066
+     ],
+     [
+      1.74,
+      -1.017
+     ],
+     [
+      1.911,
+      -0.938
+     ],
+     [
+      2.066,
+      -0.829
+     ],
+     [
+      2.199,
+      -0.696
+     ],
+     [
+      2.308,
+      -0.541
+     ],
+     [
+      2.387,
+      -0.37
+     ],
+     [
+      2.436,
+      -0.188
+     ],
+     [
+      2.453,
+      0.0
+     ],
+     [
+      2.436,
+      0.188
+     ],
+     [
+      2.387,
+      0.37
+     ],
+     [
+      2.308,
+      0.541
+     ],
+     [
+      2.199,
+      0.696
+     ],
+     [
+      2.066,
+      0.829
+     ],
+     [
+      1.911,
+      0.938
+     ],
+     [
+      1.74,
+      1.017
+     ],
+     [
+      1.558,
+      1.066
+     ],
+     [
+      1.37,
+      1.083
+     ],
+     [
+      -0.106,
+      1.083
+     ],
+     [
+      -0.106,
+      0.689
+     ],
+     [
+      -0.421,
+      0.689
+     ],
+     [
+      -0.421,
+      -0.689
+     ],
+     [
+      -0.106,
+      -0.689
+     ]
+    ],
+    "fill": "#2f6fd0"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.37,
+    "cy": 0,
+    "r": 0.886,
+    "r_inner": 0.689,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.37,
+    "cy": 0,
+    "r": 0.433,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "line",
+    "x1": 1.37,
+    "y1": -0.354,
+    "x2": 1.37,
+    "y2": 0.354,
+    "color": "#444444",
+    "width": 0.1
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.5,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.5,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   },
+   {
+    "name": "R",
+    "func": "Rotor",
+    "func_en": "Rotor"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "3"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "15"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "150",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "300",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "25",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−800",
+    "typ": "−250",
+    "max": "300"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "min": "400"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "1",
+    "max": "15"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "70",
+    "cond": "PP",
+    "cond_en": "PP"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Quelle: Vishay 28526, 02/2007.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Source: Vishay 28526, 02/2007."
+ },
+ {
+  "name": "Trimmkondensator Ø 5 mm 4–20 pF (Grün)",
+  "name_en": "Trimmer capacitor Ø 5 mm 4–20 pF (green)",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 5 mm stehend",
+  "group_en": "Ø 5 mm vertical",
+  "info": "Vishay BCcomponents BFC2 808 20209, Folien-Trimmkondensator Ø 5 mm (Gehäuse max. 7,3 × 5,5 mm, max. 8,8 mm hoch), 4/20 pF, 150 V, Dielektrikum PP, Sockelfarbe grün. Raster 5,08 mm (2 Löcher), passt genau ins Raster: S = Stator (eckige Seite), R = Rotor (runde Seite). Nur Einstellung von oben. Löcher mind. 1,25 mm. Nur 180° drehen, höchstens 10 Zyklen (Datenblatt).",
+  "info_en": "Vishay BCcomponents BFC2 808 20209, film trimmer capacitor Ø 5 mm (case max. 7.3 × 5.5 mm, max. 8.8 mm high), 4/20 pF, 150 V, dielectric PP, base colour green. Pitch 5.08 mm (2 holes), fits the grid exactly: S = stator (square side), R = rotor (round side). Top adjustment only. Holes at least 1.25 mm. Turn 180° only, at most 10 cycles (datasheet).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "R"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.106,
+      -1.083
+     ],
+     [
+      1.37,
+      -1.083
+     ],
+     [
+      1.558,
+      -1.066
+     ],
+     [
+      1.74,
+      -1.017
+     ],
+     [
+      1.911,
+      -0.938
+     ],
+     [
+      2.066,
+      -0.829
+     ],
+     [
+      2.199,
+      -0.696
+     ],
+     [
+      2.308,
+      -0.541
+     ],
+     [
+      2.387,
+      -0.37
+     ],
+     [
+      2.436,
+      -0.188
+     ],
+     [
+      2.453,
+      0.0
+     ],
+     [
+      2.436,
+      0.188
+     ],
+     [
+      2.387,
+      0.37
+     ],
+     [
+      2.308,
+      0.541
+     ],
+     [
+      2.199,
+      0.696
+     ],
+     [
+      2.066,
+      0.829
+     ],
+     [
+      1.911,
+      0.938
+     ],
+     [
+      1.74,
+      1.017
+     ],
+     [
+      1.558,
+      1.066
+     ],
+     [
+      1.37,
+      1.083
+     ],
+     [
+      -0.106,
+      1.083
+     ],
+     [
+      -0.106,
+      0.689
+     ],
+     [
+      -0.421,
+      0.689
+     ],
+     [
+      -0.421,
+      -0.689
+     ],
+     [
+      -0.106,
+      -0.689
+     ]
+    ],
+    "fill": "#2e9a48"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.37,
+    "cy": 0,
+    "r": 0.886,
+    "r_inner": 0.689,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.37,
+    "cy": 0,
+    "r": 0.433,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "line",
+    "x1": 1.37,
+    "y1": -0.354,
+    "x2": 1.37,
+    "y2": 0.354,
+    "color": "#444444",
+    "width": 0.1
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.5,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.5,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   },
+   {
+    "name": "R",
+    "func": "Rotor",
+    "func_en": "Rotor"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "4"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "20"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "150",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "300",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "25",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−650",
+    "typ": "−250",
+    "max": "150"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "min": "300"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "1",
+    "max": "25"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "70",
+    "cond": "PP",
+    "cond_en": "PP"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Quelle: Vishay 28526, 02/2007.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Source: Vishay 28526, 02/2007."
+ },
+ {
+  "name": "Trimmkondensator Ø 5 mm 4–27 pF (Rot)",
+  "name_en": "Trimmer capacitor Ø 5 mm 4–27 pF (red)",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 5 mm stehend",
+  "group_en": "Ø 5 mm vertical",
+  "info": "Vishay BCcomponents BFC2 808 20279, Folien-Trimmkondensator Ø 5 mm (Gehäuse max. 7,8 × 6,2 mm, max. 9,0 mm hoch), 4/27 pF, 150 V, Dielektrikum PP, Sockelfarbe rot. Raster 5,08 mm (2 Löcher), passt genau ins Raster: S = Stator (eckige Seite), R = Rotor (runde Seite). Nur Einstellung von oben. Löcher mind. 1,25 mm. Nur 180° drehen, höchstens 10 Zyklen (Datenblatt).",
+  "info_en": "Vishay BCcomponents BFC2 808 20279, film trimmer capacitor Ø 5 mm (case max. 7.8 × 6.2 mm, max. 9.0 mm high), 4/27 pF, 150 V, dielectric PP, base colour red. Pitch 5.08 mm (2 holes), fits the grid exactly: S = stator (square side), R = rotor (round side). Top adjustment only. Holes at least 1.25 mm. Turn 180° only, at most 10 cycles (datasheet).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "R"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.165,
+      -1.22
+     ],
+     [
+      1.37,
+      -1.22
+     ],
+     [
+      1.582,
+      -1.202
+     ],
+     [
+      1.788,
+      -1.147
+     ],
+     [
+      1.98,
+      -1.057
+     ],
+     [
+      2.155,
+      -0.935
+     ],
+     [
+      2.305,
+      -0.785
+     ],
+     [
+      2.427,
+      -0.61
+     ],
+     [
+      2.517,
+      -0.417
+     ],
+     [
+      2.572,
+      -0.212
+     ],
+     [
+      2.591,
+      0.0
+     ],
+     [
+      2.572,
+      0.212
+     ],
+     [
+      2.517,
+      0.417
+     ],
+     [
+      2.427,
+      0.61
+     ],
+     [
+      2.305,
+      0.785
+     ],
+     [
+      2.155,
+      0.935
+     ],
+     [
+      1.98,
+      1.057
+     ],
+     [
+      1.788,
+      1.147
+     ],
+     [
+      1.582,
+      1.202
+     ],
+     [
+      1.37,
+      1.22
+     ],
+     [
+      -0.165,
+      1.22
+     ],
+     [
+      -0.165,
+      0.689
+     ],
+     [
+      -0.48,
+      0.689
+     ],
+     [
+      -0.48,
+      -0.689
+     ],
+     [
+      -0.165,
+      -0.689
+     ]
+    ],
+    "fill": "#cc3a30"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.37,
+    "cy": 0,
+    "r": 1.024,
+    "r_inner": 0.827,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.37,
+    "cy": 0,
+    "r": 0.433,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "line",
+    "x1": 1.37,
+    "y1": -0.354,
+    "x2": 1.37,
+    "y2": 0.354,
+    "color": "#444444",
+    "width": 0.1
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.5,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.5,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   },
+   {
+    "name": "R",
+    "func": "Rotor",
+    "func_en": "Rotor"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "4"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "27"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "150",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "300",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "25",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−650",
+    "typ": "−250",
+    "max": "150"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "min": "300"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "1",
+    "max": "25"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "70",
+    "cond": "PP",
+    "cond_en": "PP"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Quelle: Vishay 28526, 02/2007.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Source: Vishay 28526, 02/2007."
+ },
+ {
+  "name": "Trimmkondensator Ø 5 mm 3–10 pF (Gelb), Sechskantkopf",
+  "name_en": "Trimmer capacitor Ø 5 mm 3–10 pF (yellow), hexagonal head",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 5 mm stehend",
+  "group_en": "Ø 5 mm vertical",
+  "info": "Vishay BCcomponents BFC2 808 25109, Folien-Trimmkondensator Ø 5 mm (Gehäuse max. 7,3 × 5,5 mm, max. 9,7 mm hoch), 3/10 pF, 150 V, Dielektrikum laut Bestelltabelle PC (Verlustfaktor ≤ 10 × 10⁻⁴ spricht für PP), Sockelfarbe gelb. Raster 5,08 mm (2 Löcher), passt genau ins Raster: S = Stator (eckige Seite), R = Rotor (runde Seite). Nur Einstellung von oben. Löcher mind. 1,25 mm. Nur 180° drehen, höchstens 10 Zyklen (Datenblatt).",
+  "info_en": "Vishay BCcomponents BFC2 808 25109, film trimmer capacitor Ø 5 mm (case max. 7.3 × 5.5 mm, max. 9.7 mm high), 3/10 pF, 150 V, dielectric PC according to the ordering table (tan δ ≤ 10 × 10⁻⁴ suggests PP), base colour yellow. Pitch 5.08 mm (2 holes), fits the grid exactly: S = stator (square side), R = rotor (round side). Top adjustment only. Holes at least 1.25 mm. Turn 180° only, at most 10 cycles (datasheet).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "R"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.106,
+      -1.083
+     ],
+     [
+      1.37,
+      -1.083
+     ],
+     [
+      1.558,
+      -1.066
+     ],
+     [
+      1.74,
+      -1.017
+     ],
+     [
+      1.911,
+      -0.938
+     ],
+     [
+      2.066,
+      -0.829
+     ],
+     [
+      2.199,
+      -0.696
+     ],
+     [
+      2.308,
+      -0.541
+     ],
+     [
+      2.387,
+      -0.37
+     ],
+     [
+      2.436,
+      -0.188
+     ],
+     [
+      2.453,
+      0.0
+     ],
+     [
+      2.436,
+      0.188
+     ],
+     [
+      2.387,
+      0.37
+     ],
+     [
+      2.308,
+      0.541
+     ],
+     [
+      2.199,
+      0.696
+     ],
+     [
+      2.066,
+      0.829
+     ],
+     [
+      1.911,
+      0.938
+     ],
+     [
+      1.74,
+      1.017
+     ],
+     [
+      1.558,
+      1.066
+     ],
+     [
+      1.37,
+      1.083
+     ],
+     [
+      -0.106,
+      1.083
+     ],
+     [
+      -0.106,
+      0.689
+     ],
+     [
+      -0.421,
+      0.689
+     ],
+     [
+      -0.421,
+      -0.689
+     ],
+     [
+      -0.106,
+      -0.689
+     ]
+    ],
+    "fill": "#e6c619"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.37,
+    "cy": 0,
+    "r": 0.886,
+    "r_inner": 0.689,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.37,
+      -0.434
+     ],
+     [
+      1.746,
+      -0.217
+     ],
+     [
+      1.746,
+      0.217
+     ],
+     [
+      1.37,
+      0.434
+     ],
+     [
+      0.994,
+      0.217
+     ],
+     [
+      0.994,
+      -0.217
+     ]
+    ],
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "line",
+    "x1": 1.37,
+    "y1": -0.335,
+    "x2": 1.37,
+    "y2": 0.335,
+    "color": "#444444",
+    "width": 0.1
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.5,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.5,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   },
+   {
+    "name": "R",
+    "func": "Rotor",
+    "func_en": "Rotor"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "3"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "10"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "150",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "300",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−800",
+    "typ": "−250",
+    "max": "300"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "1",
+    "max": "15"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Temperaturbereich weggelassen, weil das Datenblatt beim Werkstoff widersprüchlich ist. Quelle: Vishay 28526, 02/2007.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Temperature range omitted because the datasheet contradicts itself on the material. Source: Vishay 28526, 02/2007."
+ },
+ {
+  "name": "Trimmkondensator Ø 7,5 mm stehend 1,4–5,5 pF (Grau)",
+  "name_en": "Trimmer capacitor Ø 7.5 mm vertical 1.4–5.5 pF (grey)",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 7,5 mm stehend",
+  "group_en": "Ø 7.5 mm vertical",
+  "info": "Vishay BCcomponents BFC2 808, Folien-Trimmkondensator Ø 7,5 mm (Gehäuse Ø 7,6 mm, max. 10 mm hoch), stehend, 1,4/5,5 pF, Dielektrikum PE, Sockelfarbe grau. Lochbild 5,08 × 5,08 mm, passt genau ins Raster: R = Rotor (2×), S = Stator. Mitte des Quadrats = Loch für Einstellung von unten. Löcher mind. 1,25 mm. Nur 180° drehen, höchstens 10 Zyklen (Datenblatt).",
+  "info_en": "Vishay BCcomponents BFC2 808, film trimmer capacitor Ø 7.5 mm (case Ø 7.6 mm, max. 10 mm high), vertical, 1.4/5.5 pF, dielectric PE, base colour grey. Hole pattern 5.08 × 5.08 mm, fits the grid exactly: R = rotor (2×), S = stator. Centre of the square = hole for adjustment from below. Holes at least 1.25 mm. Turn 180° only, at most 10 cycles (datasheet).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "name": "R"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "fill": "#b0b0b0",
+    "pts": [
+     [
+      0.624,
+      2.629
+     ],
+     [
+      0.29,
+      2.963
+     ],
+     [
+      -0.963,
+      1.71
+     ],
+     [
+      -0.629,
+      1.376
+     ]
+    ]
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.496,
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "ring",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.142,
+    "r_inner": 0.906,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 0.492,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "line",
+    "x1": 0.606,
+    "y1": 1,
+    "x2": 1.394,
+    "y2": 1,
+    "color": "#444444",
+    "width": 0.1
+   },
+   {
+    "shape": "text",
+    "x": -0.29,
+    "y": -0.467,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -0.6,
+    "y": 2.6,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.467,
+    "y": 2.29,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "R",
+    "func": "Rotor, 2 Anschlüsse",
+    "func_en": "Rotor, 2 leads"
+   },
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "1.4"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "5.5"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "250",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "500",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "25",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−600",
+    "typ": "−250",
+    "max": "100"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "min": "850"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "1",
+    "max": "15"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "85",
+    "cond": "PE",
+    "cond_en": "PE"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Quelle: Vishay 28527, 06/2013.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Source: Vishay 28527, 06/2013."
+ },
+ {
+  "name": "Trimmkondensator Ø 7,5 mm stehend 2–10 pF (Gelb)",
+  "name_en": "Trimmer capacitor Ø 7.5 mm vertical 2–10 pF (yellow)",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 7,5 mm stehend",
+  "group_en": "Ø 7.5 mm vertical",
+  "info": "Vishay BCcomponents BFC2 808, Folien-Trimmkondensator Ø 7,5 mm (Gehäuse Ø 7,6 mm, max. 10 mm hoch), stehend, 2/10 pF, Dielektrikum PP, Sockelfarbe gelb. Lochbild 5,08 × 5,08 mm, passt genau ins Raster: R = Rotor (2×), S = Stator. Mitte des Quadrats = Loch für Einstellung von unten. Löcher mind. 1,25 mm. Nur 180° drehen, höchstens 10 Zyklen (Datenblatt).",
+  "info_en": "Vishay BCcomponents BFC2 808, film trimmer capacitor Ø 7.5 mm (case Ø 7.6 mm, max. 10 mm high), vertical, 2/10 pF, dielectric PP, base colour yellow. Hole pattern 5.08 × 5.08 mm, fits the grid exactly: R = rotor (2×), S = stator. Centre of the square = hole for adjustment from below. Holes at least 1.25 mm. Turn 180° only, at most 10 cycles (datasheet).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "name": "R"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "fill": "#b0b0b0",
+    "pts": [
+     [
+      0.624,
+      2.629
+     ],
+     [
+      0.29,
+      2.963
+     ],
+     [
+      -0.963,
+      1.71
+     ],
+     [
+      -0.629,
+      1.376
+     ]
+    ]
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.496,
+    "fill": "#e6c619"
+   },
+   {
+    "shape": "ring",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.142,
+    "r_inner": 0.906,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 0.492,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "line",
+    "x1": 0.606,
+    "y1": 1,
+    "x2": 1.394,
+    "y2": 1,
+    "color": "#444444",
+    "width": 0.1
+   },
+   {
+    "shape": "text",
+    "x": -0.29,
+    "y": -0.467,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -0.6,
+    "y": 2.6,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.467,
+    "y": 2.29,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "R",
+    "func": "Rotor, 2 Anschlüsse",
+    "func_en": "Rotor, 2 leads"
+   },
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "2"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "10"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "250",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "500",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "25",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−1050",
+    "typ": "−250",
+    "max": "550"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "min": "480"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "1",
+    "max": "15"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "70",
+    "cond": "PP",
+    "cond_en": "PP"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Quelle: Vishay 28527, 06/2013.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Source: Vishay 28527, 06/2013."
+ },
+ {
+  "name": "Trimmkondensator Ø 7,5 mm stehend 2–15 pF (Blau)",
+  "name_en": "Trimmer capacitor Ø 7.5 mm vertical 2–15 pF (blue)",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 7,5 mm stehend",
+  "group_en": "Ø 7.5 mm vertical",
+  "info": "Vishay BCcomponents BFC2 808, Folien-Trimmkondensator Ø 7,5 mm (Gehäuse Ø 7,6 mm, max. 10 mm hoch), stehend, 2/15 pF, Dielektrikum PP, Sockelfarbe blau. Lochbild 5,08 × 5,08 mm, passt genau ins Raster: R = Rotor (2×), S = Stator. Mitte des Quadrats = Loch für Einstellung von unten. Löcher mind. 1,25 mm. Nur 180° drehen, höchstens 10 Zyklen (Datenblatt).",
+  "info_en": "Vishay BCcomponents BFC2 808, film trimmer capacitor Ø 7.5 mm (case Ø 7.6 mm, max. 10 mm high), vertical, 2/15 pF, dielectric PP, base colour blue. Hole pattern 5.08 × 5.08 mm, fits the grid exactly: R = rotor (2×), S = stator. Centre of the square = hole for adjustment from below. Holes at least 1.25 mm. Turn 180° only, at most 10 cycles (datasheet).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "name": "R"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "fill": "#b0b0b0",
+    "pts": [
+     [
+      0.624,
+      2.629
+     ],
+     [
+      0.29,
+      2.963
+     ],
+     [
+      -0.963,
+      1.71
+     ],
+     [
+      -0.629,
+      1.376
+     ]
+    ]
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.496,
+    "fill": "#2f6fd0"
+   },
+   {
+    "shape": "ring",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.142,
+    "r_inner": 0.906,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 0.492,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "line",
+    "x1": 0.606,
+    "y1": 1,
+    "x2": 1.394,
+    "y2": 1,
+    "color": "#444444",
+    "width": 0.1
+   },
+   {
+    "shape": "text",
+    "x": -0.29,
+    "y": -0.467,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -0.6,
+    "y": 2.6,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.467,
+    "y": 2.29,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "R",
+    "func": "Rotor, 2 Anschlüsse",
+    "func_en": "Rotor, 2 leads"
+   },
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "2"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "15"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "250",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "500",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "25",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−850",
+    "typ": "−250",
+    "max": "350"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "min": "450"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "1",
+    "max": "15"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "70",
+    "cond": "PP",
+    "cond_en": "PP"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Quelle: Vishay 28527, 06/2013.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Source: Vishay 28527, 06/2013."
+ },
+ {
+  "name": "Trimmkondensator Ø 7,5 mm stehend 2,5–22 pF (Grün)",
+  "name_en": "Trimmer capacitor Ø 7.5 mm vertical 2.5–22 pF (green)",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 7,5 mm stehend",
+  "group_en": "Ø 7.5 mm vertical",
+  "info": "Vishay BCcomponents BFC2 808, Folien-Trimmkondensator Ø 7,5 mm (Gehäuse Ø 7,6 mm, max. 10 mm hoch), stehend, 2,5/22 pF, Dielektrikum PP, Sockelfarbe grün. Lochbild 5,08 × 5,08 mm, passt genau ins Raster: R = Rotor (2×), S = Stator. Mitte des Quadrats = Loch für Einstellung von unten. Löcher mind. 1,25 mm. Nur 180° drehen, höchstens 10 Zyklen (Datenblatt).",
+  "info_en": "Vishay BCcomponents BFC2 808, film trimmer capacitor Ø 7.5 mm (case Ø 7.6 mm, max. 10 mm high), vertical, 2.5/22 pF, dielectric PP, base colour green. Hole pattern 5.08 × 5.08 mm, fits the grid exactly: R = rotor (2×), S = stator. Centre of the square = hole for adjustment from below. Holes at least 1.25 mm. Turn 180° only, at most 10 cycles (datasheet).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "name": "R"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "fill": "#b0b0b0",
+    "pts": [
+     [
+      0.624,
+      2.629
+     ],
+     [
+      0.29,
+      2.963
+     ],
+     [
+      -0.963,
+      1.71
+     ],
+     [
+      -0.629,
+      1.376
+     ]
+    ]
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.496,
+    "fill": "#2e9a48"
+   },
+   {
+    "shape": "ring",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.142,
+    "r_inner": 0.906,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 0.492,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "line",
+    "x1": 0.606,
+    "y1": 1,
+    "x2": 1.394,
+    "y2": 1,
+    "color": "#444444",
+    "width": 0.1
+   },
+   {
+    "shape": "text",
+    "x": -0.29,
+    "y": -0.467,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -0.6,
+    "y": 2.6,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.467,
+    "y": 2.29,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "R",
+    "func": "Rotor, 2 Anschlüsse",
+    "func_en": "Rotor, 2 leads"
+   },
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "2.5"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "22"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "250",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "500",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "25",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−700",
+    "typ": "−200",
+    "max": "300"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "min": "350"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "1",
+    "max": "15"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "70",
+    "cond": "PP",
+    "cond_en": "PP"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Quelle: Vishay 28527, 06/2013.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Source: Vishay 28527, 06/2013."
+ },
+ {
+  "name": "Trimmkondensator Ø 7,5 mm stehend 3–33 pF (Braun)",
+  "name_en": "Trimmer capacitor Ø 7.5 mm vertical 3–33 pF (brown)",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 7,5 mm stehend",
+  "group_en": "Ø 7.5 mm vertical",
+  "info": "Vishay BCcomponents BFC2 808, Folien-Trimmkondensator Ø 7,5 mm (Gehäuse Ø 7,6 mm, max. 10 mm hoch), stehend, 3/33 pF, Dielektrikum PP, Sockelfarbe braun. Lochbild 5,08 × 5,08 mm, passt genau ins Raster: R = Rotor (2×), S = Stator. Mitte des Quadrats = Loch für Einstellung von unten. Löcher mind. 1,25 mm. Nur 180° drehen, höchstens 10 Zyklen (Datenblatt).",
+  "info_en": "Vishay BCcomponents BFC2 808, film trimmer capacitor Ø 7.5 mm (case Ø 7.6 mm, max. 10 mm high), vertical, 3/33 pF, dielectric PP, base colour brown. Hole pattern 5.08 × 5.08 mm, fits the grid exactly: R = rotor (2×), S = stator. Centre of the square = hole for adjustment from below. Holes at least 1.25 mm. Turn 180° only, at most 10 cycles (datasheet).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "name": "R"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "fill": "#b0b0b0",
+    "pts": [
+     [
+      0.624,
+      2.629
+     ],
+     [
+      0.29,
+      2.963
+     ],
+     [
+      -0.963,
+      1.71
+     ],
+     [
+      -0.629,
+      1.376
+     ]
+    ]
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.496,
+    "fill": "#8a5a2b"
+   },
+   {
+    "shape": "ring",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.142,
+    "r_inner": 0.906,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 0.492,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "line",
+    "x1": 0.606,
+    "y1": 1,
+    "x2": 1.394,
+    "y2": 1,
+    "color": "#444444",
+    "width": 0.1
+   },
+   {
+    "shape": "text",
+    "x": -0.29,
+    "y": -0.467,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -0.6,
+    "y": 2.6,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.467,
+    "y": 2.29,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "R",
+    "func": "Rotor, 2 Anschlüsse",
+    "func_en": "Rotor, 2 leads"
+   },
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "3"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "33"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "250",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "500",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−600",
+    "typ": "−250",
+    "max": "100"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "min": "300"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "1",
+    "max": "25"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "70",
+    "cond": "PP",
+    "cond_en": "PP"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Quelle: Vishay 28527, 06/2013.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Source: Vishay 28527, 06/2013."
+ },
+ {
+  "name": "Trimmkondensator Ø 7,5 mm liegend 1,4–5,5 pF (Grau)",
+  "name_en": "Trimmer capacitor Ø 7.5 mm horizontal 1.4–5.5 pF (grey)",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 7,5 mm liegend",
+  "group_en": "Ø 7.5 mm horizontal",
+  "info": "Vishay BCcomponents BFC2 808, Folien-Trimmkondensator Ø 7,5 mm, liegende Ausführung (Achse parallel zur Platine, Kopf zeigt in der Draufsicht nach oben), 1,4/5,5 pF, Dielektrikum PE, Sockelfarbe grau. Lochbild: Rotoren 7,5 mm auseinander (hier 3 Löcher, 0,12 mm daneben), Stator mittig 2,5 mm dahinter. Der Stator liegt zwischen zwei Rasterlöchern: hier auf das linke gesetzt, ca. 1,2 mm neben der Sollposition (gelber Ring) – Statorfahne leicht biegen. Körpertiefe in der Draufsicht geschätzt.",
+  "info_en": "Vishay BCcomponents BFC2 808, film trimmer capacitor Ø 7.5 mm, horizontal version (axis parallel to the board, head pointing up in the top view), 1.4/5.5 pF, dielectric PE, base colour grey. Hole pattern: rotors 7.5 mm apart (here 3 holes, 0.12 mm off), stator centred 2.5 mm behind. The stator falls between two grid holes: set to the left one here, about 1.2 mm off the true position (yellow ring) – bend the stator tag slightly. Body depth in the top view estimated.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "name": "S"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.193,
+    "y": -0.394,
+    "w": 3.386,
+    "h": 1.772,
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "rect",
+    "x": 0.004,
+    "y": -1.024,
+    "w": 2.992,
+    "h": 0.63,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "rect",
+    "x": 1.008,
+    "y": -1.575,
+    "w": 0.984,
+    "h": 0.551,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.476,
+    "cy": 0.984251968503937,
+    "r": 0.374,
+    "r_inner": 0.256,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": -0.549,
+    "y": 0.036,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.549,
+    "y": 0.036,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.7,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "R",
+    "func": "Rotor, 2 Anschlüsse",
+    "func_en": "Rotor, 2 leads"
+   },
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "1.4"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "5.5"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "250",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "500",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "25",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−600",
+    "typ": "−250",
+    "max": "100"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "min": "850"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "1",
+    "max": "15"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "85",
+    "cond": "PE",
+    "cond_en": "PE"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Quelle: Vishay 28527, 06/2013.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Source: Vishay 28527, 06/2013."
+ },
+ {
+  "name": "Trimmkondensator Ø 7,5 mm liegend 2–10 pF (Gelb)",
+  "name_en": "Trimmer capacitor Ø 7.5 mm horizontal 2–10 pF (yellow)",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 7,5 mm liegend",
+  "group_en": "Ø 7.5 mm horizontal",
+  "info": "Vishay BCcomponents BFC2 808, Folien-Trimmkondensator Ø 7,5 mm, liegende Ausführung (Achse parallel zur Platine, Kopf zeigt in der Draufsicht nach oben), 2/10 pF, Dielektrikum PP, Sockelfarbe gelb. Lochbild: Rotoren 7,5 mm auseinander (hier 3 Löcher, 0,12 mm daneben), Stator mittig 2,5 mm dahinter. Der Stator liegt zwischen zwei Rasterlöchern: hier auf das linke gesetzt, ca. 1,2 mm neben der Sollposition (gelber Ring) – Statorfahne leicht biegen. Körpertiefe in der Draufsicht geschätzt.",
+  "info_en": "Vishay BCcomponents BFC2 808, film trimmer capacitor Ø 7.5 mm, horizontal version (axis parallel to the board, head pointing up in the top view), 2/10 pF, dielectric PP, base colour yellow. Hole pattern: rotors 7.5 mm apart (here 3 holes, 0.12 mm off), stator centred 2.5 mm behind. The stator falls between two grid holes: set to the left one here, about 1.2 mm off the true position (yellow ring) – bend the stator tag slightly. Body depth in the top view estimated.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "name": "S"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.193,
+    "y": -0.394,
+    "w": 3.386,
+    "h": 1.772,
+    "fill": "#e6c619"
+   },
+   {
+    "shape": "rect",
+    "x": 0.004,
+    "y": -1.024,
+    "w": 2.992,
+    "h": 0.63,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "rect",
+    "x": 1.008,
+    "y": -1.575,
+    "w": 0.984,
+    "h": 0.551,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.476,
+    "cy": 0.984251968503937,
+    "r": 0.374,
+    "r_inner": 0.256,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": -0.549,
+    "y": 0.036,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.549,
+    "y": 0.036,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.7,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "R",
+    "func": "Rotor, 2 Anschlüsse",
+    "func_en": "Rotor, 2 leads"
+   },
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "2"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "10"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "250",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "500",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "25",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−1050",
+    "typ": "−250",
+    "max": "550"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "min": "480"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "1",
+    "max": "15"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "70",
+    "cond": "PP",
+    "cond_en": "PP"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Quelle: Vishay 28527, 06/2013.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Source: Vishay 28527, 06/2013."
+ },
+ {
+  "name": "Trimmkondensator Ø 7,5 mm liegend 2,5–22 pF (Grün)",
+  "name_en": "Trimmer capacitor Ø 7.5 mm horizontal 2.5–22 pF (green)",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 7,5 mm liegend",
+  "group_en": "Ø 7.5 mm horizontal",
+  "info": "Vishay BCcomponents BFC2 808, Folien-Trimmkondensator Ø 7,5 mm, liegende Ausführung (Achse parallel zur Platine, Kopf zeigt in der Draufsicht nach oben), 2,5/22 pF, Dielektrikum PP, Sockelfarbe grün. Lochbild: Rotoren 7,5 mm auseinander (hier 3 Löcher, 0,12 mm daneben), Stator mittig 2,5 mm dahinter. Der Stator liegt zwischen zwei Rasterlöchern: hier auf das linke gesetzt, ca. 1,2 mm neben der Sollposition (gelber Ring) – Statorfahne leicht biegen. Körpertiefe in der Draufsicht geschätzt.",
+  "info_en": "Vishay BCcomponents BFC2 808, film trimmer capacitor Ø 7.5 mm, horizontal version (axis parallel to the board, head pointing up in the top view), 2.5/22 pF, dielectric PP, base colour green. Hole pattern: rotors 7.5 mm apart (here 3 holes, 0.12 mm off), stator centred 2.5 mm behind. The stator falls between two grid holes: set to the left one here, about 1.2 mm off the true position (yellow ring) – bend the stator tag slightly. Body depth in the top view estimated.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "name": "S"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.193,
+    "y": -0.394,
+    "w": 3.386,
+    "h": 1.772,
+    "fill": "#2e9a48"
+   },
+   {
+    "shape": "rect",
+    "x": 0.004,
+    "y": -1.024,
+    "w": 2.992,
+    "h": 0.63,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "rect",
+    "x": 1.008,
+    "y": -1.575,
+    "w": 0.984,
+    "h": 0.551,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.476,
+    "cy": 0.984251968503937,
+    "r": 0.374,
+    "r_inner": 0.256,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": -0.549,
+    "y": 0.036,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.549,
+    "y": 0.036,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.7,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "R",
+    "func": "Rotor, 2 Anschlüsse",
+    "func_en": "Rotor, 2 leads"
+   },
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "2.5"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "22"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "250",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "500",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "25",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−700",
+    "typ": "−200",
+    "max": "300"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "min": "350"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "1",
+    "max": "15"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "70",
+    "cond": "PP",
+    "cond_en": "PP"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Quelle: Vishay 28527, 06/2013.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Source: Vishay 28527, 06/2013."
+ },
+ {
+  "name": "Trimmkondensator Ø 10 mm 2,5–15 pF (Blau)",
+  "name_en": "Trimmer capacitor Ø 10 mm 2.5–15 pF (blue)",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 10 mm stehend",
+  "group_en": "Ø 10 mm vertical",
+  "info": "Vishay BCcomponents BFC2 808, Folien-Trimmkondensator Ø 10 mm (max. 11 mm hoch), 2,5/15 pF, Dielektrikum PP, Sockelfarbe blau. Lochbild 5 × 10 mm: Rotoren 10 mm auseinander (hier 4 Löcher, 0,16 mm daneben), Stator 5 mm dahinter (2 Löcher). R = Rotor, S = Stator. Mitte zwischen den Rotoren = Loch für Einstellung von unten. Löcher mind. 1,25 mm. Nur 180° drehen, höchstens 10 Zyklen (Datenblatt).",
+  "info_en": "Vishay BCcomponents BFC2 808, film trimmer capacitor Ø 10 mm (max. 11 mm high), 2.5/15 pF, dielectric PP, base colour blue. Hole pattern 5 × 10 mm: rotors 10 mm apart (here 4 holes, 0.16 mm off), stator 5 mm behind (2 holes). R = rotor, S = stator. Centre between the rotors = hole for adjustment from below. Holes at least 1.25 mm. Turn 180° only, at most 10 cycles (datasheet).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "name": "S"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "fill": "#b0b0b0",
+    "pts": [
+     [
+      2.984,
+      1.85
+     ],
+     [
+      2.984,
+      2.303
+     ],
+     [
+      1.016,
+      2.303
+     ],
+     [
+      1.016,
+      1.85
+     ]
+    ]
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 0,
+    "r": 1.969,
+    "fill": "#2f6fd0"
+   },
+   {
+    "shape": "ring",
+    "cx": 2,
+    "cy": 0,
+    "r": 1.614,
+    "r_inner": 1.378,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 0,
+    "r": 0.492,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "line",
+    "x1": 1.606,
+    "y1": 0,
+    "x2": 2.394,
+    "y2": 0,
+    "color": "#444444",
+    "width": 0.1
+   },
+   {
+    "shape": "text",
+    "x": -0.548,
+    "y": -0.046,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4.548,
+    "y": -0.046,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 2.75,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "R",
+    "func": "Rotor, 2 Anschlüsse",
+    "func_en": "Rotor, 2 leads"
+   },
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "2.5"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "15"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "150",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "15",
+    "cond": "Wechselspannung",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "300",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "25",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−900",
+    "typ": "−200",
+    "max": "500"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "min": "420"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "2",
+    "max": "25"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "70",
+    "cond": "PP",
+    "cond_en": "PP"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Quelle: Vishay 28528, 09/2024.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Source: Vishay 28528, 09/2024."
+ },
+ {
+  "name": "Trimmkondensator Ø 10 mm 3–22,5 pF (Grün)",
+  "name_en": "Trimmer capacitor Ø 10 mm 3–22.5 pF (green)",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 10 mm stehend",
+  "group_en": "Ø 10 mm vertical",
+  "info": "Vishay BCcomponents BFC2 808, Folien-Trimmkondensator Ø 10 mm (max. 11 mm hoch), 3/22,5 pF, Dielektrikum PP, Sockelfarbe grün. Lochbild 5 × 10 mm: Rotoren 10 mm auseinander (hier 4 Löcher, 0,16 mm daneben), Stator 5 mm dahinter (2 Löcher). R = Rotor, S = Stator. Mitte zwischen den Rotoren = Loch für Einstellung von unten. Löcher mind. 1,25 mm. Nur 180° drehen, höchstens 10 Zyklen (Datenblatt).",
+  "info_en": "Vishay BCcomponents BFC2 808, film trimmer capacitor Ø 10 mm (max. 11 mm high), 3/22.5 pF, dielectric PP, base colour green. Hole pattern 5 × 10 mm: rotors 10 mm apart (here 4 holes, 0.16 mm off), stator 5 mm behind (2 holes). R = rotor, S = stator. Centre between the rotors = hole for adjustment from below. Holes at least 1.25 mm. Turn 180° only, at most 10 cycles (datasheet).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "name": "S"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "fill": "#b0b0b0",
+    "pts": [
+     [
+      2.984,
+      1.85
+     ],
+     [
+      2.984,
+      2.303
+     ],
+     [
+      1.016,
+      2.303
+     ],
+     [
+      1.016,
+      1.85
+     ]
+    ]
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 0,
+    "r": 1.969,
+    "fill": "#2e9a48"
+   },
+   {
+    "shape": "ring",
+    "cx": 2,
+    "cy": 0,
+    "r": 1.614,
+    "r_inner": 1.378,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 0,
+    "r": 0.492,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "line",
+    "x1": 1.606,
+    "y1": 0,
+    "x2": 2.394,
+    "y2": 0,
+    "color": "#444444",
+    "width": 0.1
+   },
+   {
+    "shape": "text",
+    "x": -0.548,
+    "y": -0.046,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4.548,
+    "y": -0.046,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 2.75,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "R",
+    "func": "Rotor, 2 Anschlüsse",
+    "func_en": "Rotor, 2 leads"
+   },
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "3"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "22.5"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "150",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "15",
+    "cond": "Wechselspannung",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "300",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "25",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−900",
+    "typ": "−200",
+    "max": "500"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "min": "200"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "2",
+    "max": "25"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "70",
+    "cond": "PP",
+    "cond_en": "PP"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Quelle: Vishay 28528, 09/2024.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Source: Vishay 28528, 09/2024."
+ },
+ {
+  "name": "Trimmkondensator Ø 10 mm 5,5–40 pF (Grau)",
+  "name_en": "Trimmer capacitor Ø 10 mm 5.5–40 pF (grey)",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 10 mm stehend",
+  "group_en": "Ø 10 mm vertical",
+  "info": "Vishay BCcomponents BFC2 808, Folien-Trimmkondensator Ø 10 mm (max. 11 mm hoch), 5,5/40 pF, Dielektrikum PP, Sockelfarbe grau. Lochbild 5 × 10 mm: Rotoren 10 mm auseinander (hier 4 Löcher, 0,16 mm daneben), Stator 5 mm dahinter (2 Löcher). R = Rotor, S = Stator. Mitte zwischen den Rotoren = Loch für Einstellung von unten. Löcher mind. 1,25 mm. Nur 180° drehen, höchstens 10 Zyklen (Datenblatt).",
+  "info_en": "Vishay BCcomponents BFC2 808, film trimmer capacitor Ø 10 mm (max. 11 mm high), 5.5/40 pF, dielectric PP, base colour grey. Hole pattern 5 × 10 mm: rotors 10 mm apart (here 4 holes, 0.16 mm off), stator 5 mm behind (2 holes). R = rotor, S = stator. Centre between the rotors = hole for adjustment from below. Holes at least 1.25 mm. Turn 180° only, at most 10 cycles (datasheet).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "name": "S"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "fill": "#b0b0b0",
+    "pts": [
+     [
+      2.984,
+      1.85
+     ],
+     [
+      2.984,
+      2.303
+     ],
+     [
+      1.016,
+      2.303
+     ],
+     [
+      1.016,
+      1.85
+     ]
+    ]
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 0,
+    "r": 1.969,
+    "fill": "#9a9a9a"
+   },
+   {
+    "shape": "ring",
+    "cx": 2,
+    "cy": 0,
+    "r": 1.614,
+    "r_inner": 1.378,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 0,
+    "r": 0.492,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "line",
+    "x1": 1.606,
+    "y1": 0,
+    "x2": 2.394,
+    "y2": 0,
+    "color": "#444444",
+    "width": 0.1
+   },
+   {
+    "shape": "text",
+    "x": -0.548,
+    "y": -0.046,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4.548,
+    "y": -0.046,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 2.75,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "R",
+    "func": "Rotor, 2 Anschlüsse",
+    "func_en": "Rotor, 2 leads"
+   },
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "5.5"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "40"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "150",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "15",
+    "cond": "Wechselspannung",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "300",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "25",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−600",
+    "typ": "−200",
+    "max": "200"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "min": "200"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "2",
+    "max": "25"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "70",
+    "cond": "PP",
+    "cond_en": "PP"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Quelle: Vishay 28528, 09/2024.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Source: Vishay 28528, 09/2024."
+ },
+ {
+  "name": "Trimmkondensator Ø 10 mm 5,5–50 pF (Gelb)",
+  "name_en": "Trimmer capacitor Ø 10 mm 5.5–50 pF (yellow)",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 10 mm stehend",
+  "group_en": "Ø 10 mm vertical",
+  "info": "Vishay BCcomponents BFC2 808, Folien-Trimmkondensator Ø 10 mm (max. 11 mm hoch), 5,5/50 pF, Dielektrikum PTFE, Sockelfarbe gelb. Lochbild 5 × 10 mm: Rotoren 10 mm auseinander (hier 4 Löcher, 0,16 mm daneben), Stator 5 mm dahinter (2 Löcher). R = Rotor, S = Stator. Mitte zwischen den Rotoren = Loch für Einstellung von unten. Löcher mind. 1,25 mm. Nur 180° drehen, höchstens 10 Zyklen (Datenblatt).",
+  "info_en": "Vishay BCcomponents BFC2 808, film trimmer capacitor Ø 10 mm (max. 11 mm high), 5.5/50 pF, dielectric PTFE, base colour yellow. Hole pattern 5 × 10 mm: rotors 10 mm apart (here 4 holes, 0.16 mm off), stator 5 mm behind (2 holes). R = rotor, S = stator. Centre between the rotors = hole for adjustment from below. Holes at least 1.25 mm. Turn 180° only, at most 10 cycles (datasheet).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "name": "S"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "fill": "#b0b0b0",
+    "pts": [
+     [
+      2.984,
+      1.85
+     ],
+     [
+      2.984,
+      2.303
+     ],
+     [
+      1.016,
+      2.303
+     ],
+     [
+      1.016,
+      1.85
+     ]
+    ]
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 0,
+    "r": 1.969,
+    "fill": "#e6c619"
+   },
+   {
+    "shape": "ring",
+    "cx": 2,
+    "cy": 0,
+    "r": 1.614,
+    "r_inner": 1.378,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 0,
+    "r": 0.492,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "line",
+    "x1": 1.606,
+    "y1": 0,
+    "x2": 2.394,
+    "y2": 0,
+    "color": "#444444",
+    "width": 0.1
+   },
+   {
+    "shape": "text",
+    "x": -0.548,
+    "y": -0.046,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4.548,
+    "y": -0.046,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 2.75,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "R",
+    "func": "Rotor, 2 Anschlüsse",
+    "func_en": "Rotor, 2 leads"
+   },
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "5.5"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "50"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "150",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "15",
+    "cond": "Wechselspannung",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "300",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "25",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−600",
+    "typ": "−200",
+    "max": "200"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "min": "170"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "2",
+    "max": "25"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "85",
+    "cond": "PTFE",
+    "cond_en": "PTFE"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Quelle: Vishay 28528, 09/2024.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Source: Vishay 28528, 09/2024."
+ },
+ {
+  "name": "Trimmkondensator Ø 10 mm 5,5–65 pF (Gelb)",
+  "name_en": "Trimmer capacitor Ø 10 mm 5.5–65 pF (yellow)",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 10 mm stehend",
+  "group_en": "Ø 10 mm vertical",
+  "info": "Vishay BCcomponents BFC2 808, Folien-Trimmkondensator Ø 10 mm (max. 11 mm hoch), 5,5/65 pF, Dielektrikum PP, Sockelfarbe gelb. Lochbild 5 × 10 mm: Rotoren 10 mm auseinander (hier 4 Löcher, 0,16 mm daneben), Stator 5 mm dahinter (2 Löcher). R = Rotor, S = Stator. Mitte zwischen den Rotoren = Loch für Einstellung von unten. Löcher mind. 1,25 mm. Nur 180° drehen, höchstens 10 Zyklen (Datenblatt).",
+  "info_en": "Vishay BCcomponents BFC2 808, film trimmer capacitor Ø 10 mm (max. 11 mm high), 5.5/65 pF, dielectric PP, base colour yellow. Hole pattern 5 × 10 mm: rotors 10 mm apart (here 4 holes, 0.16 mm off), stator 5 mm behind (2 holes). R = rotor, S = stator. Centre between the rotors = hole for adjustment from below. Holes at least 1.25 mm. Turn 180° only, at most 10 cycles (datasheet).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "name": "S"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "fill": "#b0b0b0",
+    "pts": [
+     [
+      2.984,
+      1.85
+     ],
+     [
+      2.984,
+      2.303
+     ],
+     [
+      1.016,
+      2.303
+     ],
+     [
+      1.016,
+      1.85
+     ]
+    ]
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 0,
+    "r": 1.969,
+    "fill": "#e6c619"
+   },
+   {
+    "shape": "ring",
+    "cx": 2,
+    "cy": 0,
+    "r": 1.614,
+    "r_inner": 1.378,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 0,
+    "r": 0.492,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "line",
+    "x1": 1.606,
+    "y1": 0,
+    "x2": 2.394,
+    "y2": 0,
+    "color": "#444444",
+    "width": 0.1
+   },
+   {
+    "shape": "text",
+    "x": -0.548,
+    "y": -0.046,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4.548,
+    "y": -0.046,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 2.75,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "R",
+    "func": "Rotor, 2 Anschlüsse",
+    "func_en": "Rotor, 2 leads"
+   },
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "5.5"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "65"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "150",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "15",
+    "cond": "Wechselspannung",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "300",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "25",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−700",
+    "typ": "−200",
+    "max": "300"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "min": "170"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "2",
+    "max": "25"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "70",
+    "cond": "PP",
+    "cond_en": "PP"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Quelle: Vishay 28528, 09/2024.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Source: Vishay 28528, 09/2024."
+ },
+ {
+  "name": "Trimmkondensator Ø 10 mm 5,5–65 pF (Gelb), Lochbild 7,5 × 5 mm",
+  "name_en": "Trimmer capacitor Ø 10 mm 5.5–65 pF (yellow), hole pattern 7.5 × 5 mm",
+  "prefix": "C",
+  "category": "Variable capacitors",
+  "group": "Ø 10 mm stehend",
+  "group_en": "Ø 10 mm vertical",
+  "info": "Vishay BCcomponents BFC2 808 01001, Folien-Trimmkondensator Ø 10 mm, 5,5/65 pF, PP, Sockelfarbe gelb, nur Einstellung von oben. Lochbild 7,5 × 5 mm: Rotoren 5 mm auseinander (2 Löcher, 0,08 mm daneben), Stator 7,5 mm dahinter (3 Löcher, 0,12 mm daneben).",
+  "info_en": "Vishay BCcomponents BFC2 808 01001, film trimmer capacitor Ø 10 mm, 5.5/65 pF, PP, base colour yellow, top adjustment only. Hole pattern 7.5 × 5 mm: rotors 5 mm apart (2 holes, 0.08 mm off), stator 7.5 mm behind (3 holes, 0.12 mm off).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "R"
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "name": "S"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "fill": "#b0b0b0",
+    "pts": [
+     [
+      1.984,
+      2.85
+     ],
+     [
+      1.984,
+      3.303
+     ],
+     [
+      0.016,
+      3.303
+     ],
+     [
+      0.016,
+      2.85
+     ]
+    ]
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.969,
+    "fill": "#e6c619"
+   },
+   {
+    "shape": "ring",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.614,
+    "r_inner": 1.378,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 0.492,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "line",
+    "x1": 0.606,
+    "y1": 1,
+    "x2": 1.394,
+    "y2": 1,
+    "color": "#444444",
+    "width": 0.1
+   },
+   {
+    "shape": "text",
+    "x": -0.66,
+    "y": -0.66,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.66,
+    "y": -0.66,
+    "text": "R",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 3.75,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "R",
+    "func": "Rotor, 2 Anschlüsse",
+    "func_en": "Rotor, 2 leads"
+   },
+   {
+    "name": "S",
+    "func": "Stator",
+    "func_en": "Stator"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Kleinste Kapazität",
+    "name_en": "Minimum capacitance",
+    "unit": "pF",
+    "max": "5.5"
+   },
+   {
+    "name": "Größte Kapazität",
+    "name_en": "Maximum capacitance",
+    "unit": "pF",
+    "min": "65"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "150",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "15",
+    "cond": "Wechselspannung",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "300",
+    "cond": "Gleichspannung",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "10",
+    "cond": "1 MHz",
+    "cond_en": "1 MHz"
+   },
+   {
+    "name": "Verlustfaktor × 10⁻⁴",
+    "name_en": "Dissipation factor × 10⁻⁴",
+    "max": "25",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "min": "−700",
+    "typ": "−200",
+    "max": "300"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "min": "170"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "10000"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "10"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "mNm",
+    "min": "2",
+    "max": "25"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "180"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "70",
+    "cond": "PP",
+    "cond_en": "PP"
+   }
+  ],
+  "specs_note": "Höchstens 10 Drehzyklen. Kapazität bei 200 kHz. Quelle: Vishay 28528, 09/2024.",
+  "specs_note_en": "At most 10 rotation cycles. Capacitance at 200 kHz. Source: Vishay 28528, 09/2024."
+ }
+]

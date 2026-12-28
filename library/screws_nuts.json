@@ -1,0 +1,206 @@
+[
+ {
+  "id": "mutter_sechskant",
+  "name": "Mutter",
+  "name_en": "Nut",
+  "prefix": "N",
+  "category": "Screws",
+  "info": "Sechskantmutter M2–M5 (Draufsicht), Mittelpunkt auf dem Anschlussloch. Schlüsselweite und Gewinde einstellbar.",
+  "info_en": "Hex nut M2–M5 (top view), centred on the mounting hole. Width across flats and thread adjustable.",
+  "params": {
+   "af": {
+    "label": "Schlüsselweite (0,1 mm)",
+    "label_en": "Width across flats (0.1 mm)",
+    "default": 55,
+    "min": 30,
+    "max": 200,
+    "step": 5
+   },
+   "d": {
+    "label": "Gewinde (0,1 mm)",
+    "label_en": "Thread (0.1 mm)",
+    "default": 30,
+    "min": 10,
+    "max": 120,
+    "step": 5
+   }
+  },
+  "vars": {
+   "ar": "af/25.4",
+   "R": "ar/1.7320508",
+   "rh": "d/50.8"
+  },
+  "pins": [
+   [
+    0,
+    0
+   ]
+  ],
+  "pin_names": [
+   "Mitte"
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      "R*cos(radians(0))",
+      "R*sin(radians(0))"
+     ],
+     [
+      "R*cos(radians(60))",
+      "R*sin(radians(60))"
+     ],
+     [
+      "R*cos(radians(120))",
+      "R*sin(radians(120))"
+     ],
+     [
+      "R*cos(radians(180))",
+      "R*sin(radians(180))"
+     ],
+     [
+      "R*cos(radians(240))",
+      "R*sin(radians(240))"
+     ],
+     [
+      "R*cos(radians(300))",
+      "R*sin(radians(300))"
+     ]
+    ],
+    "fill": "#b9bec4"
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": "rh",
+    "fill": "#555555"
+   }
+  ],
+  "presets": [
+   {
+    "name": "Mutter M2",
+    "name_en": "Nut M2",
+    "p": {
+     "af": 40,
+     "d": 20
+    }
+   },
+   {
+    "name": "Mutter M3",
+    "name_en": "Nut M3",
+    "p": {
+     "af": 55,
+     "d": 30
+    }
+   },
+   {
+    "name": "Mutter M4",
+    "name_en": "Nut M4",
+    "p": {
+     "af": 70,
+     "d": 40
+    }
+   },
+   {
+    "name": "Mutter M5",
+    "name_en": "Nut M5",
+    "p": {
+     "af": 80,
+     "d": 50
+    }
+   }
+  ],
+  "generic": true
+ },
+ {
+  "id": "schraube_kreuzschlitz",
+  "name": "Kreuzschlitzschraube (Kopf)",
+  "name_en": "Cross-head screw (head)",
+  "prefix": "S",
+  "category": "Screws",
+  "info": "Kreuzschlitz-Rundkopf M2–M5 (Draufsicht, Kopfdurchmesser nach DIN 7985), Mittelpunkt auf dem Anschlussloch.",
+  "info_en": "Cross-head pan head M2–M5 (top view, head diameter per DIN 7985), centred on the mounting hole.",
+  "params": {
+   "dk": {
+    "label": "Kopfdurchmesser (0,1 mm)",
+    "label_en": "Head diameter (0.1 mm)",
+    "default": 56,
+    "min": 30,
+    "max": 200,
+    "step": 5
+   }
+  },
+  "vars": {
+   "r": "dk/50.8",
+   "sl": "dk/25.4*0.7",
+   "sw": "dk/25.4*0.14"
+  },
+  "pins": [
+   [
+    0,
+    0
+   ]
+  ],
+  "pin_names": [
+   "Mitte"
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": "r",
+    "fill": "#c9ccd0"
+   },
+   {
+    "shape": "rect",
+    "x": "-sl/2",
+    "y": "-sw/2",
+    "w": "sl",
+    "h": "sw",
+    "fill": "#4a4a4a"
+   },
+   {
+    "shape": "rect",
+    "x": "-sw/2",
+    "y": "-sl/2",
+    "w": "sw",
+    "h": "sl",
+    "fill": "#4a4a4a"
+   }
+  ],
+  "presets": [
+   {
+    "name": "Kreuzschlitzschraube M2 (Kopf)",
+    "name_en": "Cross-head screw M2 (head)",
+    "p": {
+     "dk": 40
+    }
+   },
+   {
+    "name": "Kreuzschlitzschraube M3 (Kopf)",
+    "name_en": "Cross-head screw M3 (head)",
+    "p": {
+     "dk": 56
+    }
+   },
+   {
+    "name": "Kreuzschlitzschraube M4 (Kopf)",
+    "name_en": "Cross-head screw M4 (head)",
+    "p": {
+     "dk": 80
+    }
+   },
+   {
+    "name": "Kreuzschlitzschraube M5 (Kopf)",
+    "name_en": "Cross-head screw M5 (head)",
+    "p": {
+     "dk": 95
+    }
+   }
+  ],
+  "generic": true
+ }
+]

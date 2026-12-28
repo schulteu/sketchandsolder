@@ -1,0 +1,23 @@
+{
+  "format": "lochraster-projektdaten",
+  "format_version": 1,
+  "name": "SMD-Verstärkerstufe / SMD amplifier stage",
+  "author": "SolderCraft",
+  "started": "2026-12-27",
+  "description": "Beispielprojekt für SMD-Bauteile auf der Pad-Platine: Emitterstufe mit BC847B an 12 V, etwa 7 mA. Rechnerisch rund 20-fache Verstärkung (26 dB) ohne Last, ab etwa 300 Hz. Ferritperle, Tantal und Keramikkondensator entkoppeln die Versorgung, die grüne LED zeigt den Betrieb. Achtung: Der Strich am Tantalkondensator ist Plus. Berechnet, nicht aufgebaut.\nExample project for SMD parts on a pad board: common-emitter stage with a BC847B at 12 V, about 7 mA. Calculated gain about 20 (26 dB) without load, from about 300 Hz. A ferrite bead, a tantalum and a ceramic capacitor decouple the supply, the green LED shows power. Caution: the bar on the tantalum capacitor is plus. Calculated, not built.",
+  "history": [],
+  "file": "smd_amplifier_bc847.lrp",
+  "board": {
+    "kind": "padboard",
+    "width_mm": 55,
+    "height_mm": 50,
+    "columns": 20,
+    "rows": 18,
+    "pad_n": 2,
+    "pad_gap": 0.8
+  },
+  "components": 20,
+  "wires": 44,
+  "last_saved": "2026-12-27T14:33:12",
+  "program_version": "2026-12-27k"
+}

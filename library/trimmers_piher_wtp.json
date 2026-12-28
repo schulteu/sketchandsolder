@@ -1,0 +1,2635 @@
+[
+ {
+  "name": "Piher PT6 liegend (V)",
+  "name_en": "Piher PT6 horizontal mount (V)",
+  "prefix": "RV",
+  "category": "Potentiometers and trimmers",
+  "info": "Piher PT6, Ausführung V: liegend montiert, von oben einstellbar. Ø ca. 6.3 mm. Anschlüsse laut Datenblatt: A und E 5 mm auseinander, S 5 mm davor. Auf dem Raster bis 0.08 mm Abweichung.  A = Anfang, S = Schleifer, E = Ende.",
+  "info_en": "Piher PT6, version V: horizontal mount, adjusted from the top. Approx. Ø 6.3 mm. Terminals per datasheet: A and E 5 mm apart, S 5 mm in front. Up to 0.08 mm deviation on the grid.  A = initial, S = wiper, E = final.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 2,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.24,
+    "y": 0.984,
+    "w": 2.48,
+    "h": 1.366,
+    "fill": "#d6d0bf"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 0.984,
+    "r": 1.24,
+    "fill": "#d6d0bf"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 0.984,
+    "r": 0.682,
+    "fill": "#f4f4f4"
+   },
+   {
+    "shape": "line",
+    "x1": 0.504,
+    "y1": 0.984,
+    "x2": 1.496,
+    "y2": 0.984,
+    "color": "#555555",
+    "width": 0.1
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0.488,
+    "x2": 1,
+    "y2": 1.48,
+    "color": "#555555",
+    "width": 0.1
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Anfang der Widerstandsbahn",
+    "func_en": "Start of the track"
+   },
+   {
+    "name": "S",
+    "func": "Schleifer",
+    "func_en": "Wiper"
+   },
+   {
+    "name": "E",
+    "func": "Ende der Widerstandsbahn",
+    "func_en": "End of the track"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "0.22",
+    "max": "5000",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "5000",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±20",
+    "cond": "bis 1 MΩ",
+    "cond_en": "up to 1 MΩ"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±30",
+    "cond": "über 1 MΩ",
+    "cond_en": "above 1 MΩ"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "100",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "50",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.1",
+    "cond": "50 °C, linear",
+    "cond_en": "50 °C, linear"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.05",
+    "cond": "50 °C, logarithmisch",
+    "cond_en": "50 °C, logarithmic"
+   },
+   {
+    "name": "Restwiderstand",
+    "name_en": "Residual resistance",
+    "unit": "%",
+    "max": "0.5",
+    "cond": "mindestens 2 Ω",
+    "cond_en": "at least 2 Ω"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "235",
+    "cond": "mechanisch",
+    "cond_en": "mechanical"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "200",
+    "cond": "elektrisch",
+    "cond_en": "electrical"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "Ncm",
+    "min": "0.2",
+    "max": "2"
+   },
+   {
+    "name": "Anschlagfestigkeit",
+    "name_en": "Stop torque",
+    "unit": "Ncm",
+    "min": "4"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "500",
+    "cond": "Standard",
+    "cond_en": "standard"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "10000",
+    "cond": "Ausführung E",
+    "cond_en": "version E"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-25",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Je nach Anwendung bis 85 °C. Quelle: Piher PT-6.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Up to 85 °C depending on the application. Source: Piher PT-6."
+ },
+ {
+  "name": "Piher PT6 stehend (H)",
+  "name_en": "Piher PT6 vertical mount (H)",
+  "prefix": "RV",
+  "category": "Potentiometers and trimmers",
+  "info": "Piher PT6, Ausführung H: stehend montiert, seitlich einstellbar. Gehäuse ca. 6.3 x 3.3 mm (Draufsicht). A und E 5 mm auseinander, S 2.5 mm versetzt. Auf dem Raster bis 0.08 mm Abweichung.  Einstellseite unten (Richtung S). A = Anfang, S = Schleifer, E = Ende.",
+  "info_en": "Piher PT6, version H: vertical mount, adjusted from the side. Case approx. 6.3 x 3.3 mm (top view). A and E 5 mm apart, S offset by 2.5 mm. Up to 0.08 mm deviation on the grid.  Adjusting side at the bottom (towards S). A = initial, S = wiper, E = final.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.24,
+    "y": -0.15,
+    "w": 2.48,
+    "h": 1.299,
+    "fill": "#d6d0bf"
+   },
+   {
+    "shape": "rect",
+    "x": 0.442,
+    "y": 1.03,
+    "w": 1.116,
+    "h": 0.3,
+    "fill": "#f4f4f4"
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Anfang der Widerstandsbahn",
+    "func_en": "Start of the track"
+   },
+   {
+    "name": "S",
+    "func": "Schleifer",
+    "func_en": "Wiper"
+   },
+   {
+    "name": "E",
+    "func": "Ende der Widerstandsbahn",
+    "func_en": "End of the track"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "0.22",
+    "max": "5000",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "5000",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±20",
+    "cond": "bis 1 MΩ",
+    "cond_en": "up to 1 MΩ"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±30",
+    "cond": "über 1 MΩ",
+    "cond_en": "above 1 MΩ"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "100",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "50",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.1",
+    "cond": "50 °C, linear",
+    "cond_en": "50 °C, linear"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.05",
+    "cond": "50 °C, logarithmisch",
+    "cond_en": "50 °C, logarithmic"
+   },
+   {
+    "name": "Restwiderstand",
+    "name_en": "Residual resistance",
+    "unit": "%",
+    "max": "0.5",
+    "cond": "mindestens 2 Ω",
+    "cond_en": "at least 2 Ω"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "235",
+    "cond": "mechanisch",
+    "cond_en": "mechanical"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "200",
+    "cond": "elektrisch",
+    "cond_en": "electrical"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "Ncm",
+    "min": "0.2",
+    "max": "2"
+   },
+   {
+    "name": "Anschlagfestigkeit",
+    "name_en": "Stop torque",
+    "unit": "Ncm",
+    "min": "4"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "500",
+    "cond": "Standard",
+    "cond_en": "standard"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "10000",
+    "cond": "Ausführung E",
+    "cond_en": "version E"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-25",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Je nach Anwendung bis 85 °C. Quelle: Piher PT-6.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Up to 85 °C depending on the application. Source: Piher PT-6."
+ },
+ {
+  "name": "Piher PT10 liegend (V05)",
+  "name_en": "Piher PT10 horizontal mount (V05)",
+  "prefix": "RV",
+  "category": "Potentiometers and trimmers",
+  "info": "Piher PT10, Ausführung V05: liegend montiert, von oben einstellbar. Ø ca. 10.3 mm. Anschlüsse laut Datenblatt: A und E 5 mm auseinander, S 5 mm davor. Auf dem Raster bis 0.08 mm Abweichung.  A = Anfang, S = Schleifer, E = Ende.",
+  "info_en": "Piher PT10, version V05: horizontal mount, adjusted from the top. Approx. Ø 10.3 mm. Terminals per datasheet: A and E 5 mm apart, S 5 mm in front. Up to 0.08 mm deviation on the grid.  A = initial, S = wiper, E = final.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 2,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.028,
+    "y": 0.984,
+    "w": 4.055,
+    "h": 1.366,
+    "fill": "#d6d0bf"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 0.984,
+    "r": 2.028,
+    "fill": "#d6d0bf"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 0.984,
+    "r": 1.115,
+    "fill": "#f4f4f4"
+   },
+   {
+    "shape": "line",
+    "x1": 0.189,
+    "y1": 0.984,
+    "x2": 1.811,
+    "y2": 0.984,
+    "color": "#555555",
+    "width": 0.1
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0.173,
+    "x2": 1,
+    "y2": 1.795,
+    "color": "#555555",
+    "width": 0.1
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Anfang der Widerstandsbahn",
+    "func_en": "Start of the track"
+   },
+   {
+    "name": "S",
+    "func": "Schleifer",
+    "func_en": "Wiper"
+   },
+   {
+    "name": "E",
+    "func": "Ende der Widerstandsbahn",
+    "func_en": "End of the track"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "0.1",
+    "max": "5000",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "5000",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±20",
+    "cond": "bis 1 MΩ",
+    "cond_en": "up to 1 MΩ"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±30",
+    "cond": "über 1 MΩ",
+    "cond_en": "above 1 MΩ"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "200",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "100",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.15",
+    "cond": "50 °C, linear",
+    "cond_en": "50 °C, linear"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.07",
+    "cond": "50 °C, logarithmisch",
+    "cond_en": "50 °C, logarithmic"
+   },
+   {
+    "name": "Restwiderstand",
+    "name_en": "Residual resistance",
+    "unit": "%",
+    "max": "0.5",
+    "cond": "mindestens 5 Ω",
+    "cond_en": "at least 5 Ω"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "235",
+    "cond": "mechanisch",
+    "cond_en": "mechanical"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "220",
+    "cond": "elektrisch",
+    "cond_en": "electrical"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "Ncm",
+    "min": "0.4",
+    "max": "2"
+   },
+   {
+    "name": "Anschlagfestigkeit",
+    "name_en": "Stop torque",
+    "unit": "Ncm",
+    "min": "5"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "500",
+    "cond": "Standard",
+    "cond_en": "standard"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "10000",
+    "cond": "Ausführung E",
+    "cond_en": "version E"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-25",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Je nach Anwendung bis 85 °C. Quelle: Piher PT-10, v091014.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Up to 85 °C depending on the application. Source: Piher PT-10, v091014."
+ },
+ {
+  "name": "Piher PT10 liegend (V10)",
+  "name_en": "Piher PT10 horizontal mount (V10)",
+  "prefix": "RV",
+  "category": "Potentiometers and trimmers",
+  "info": "Piher PT10, Ausführung V10: liegend montiert, von oben einstellbar. Ø ca. 10.3 mm. Anschlüsse laut Datenblatt: A und E 5 mm auseinander, S 10 mm davor. Auf dem Raster bis 0.16 mm Abweichung.  A = Anfang, S = Schleifer, E = Ende.",
+  "info_en": "Piher PT10, version V10: horizontal mount, adjusted from the top. Approx. Ø 10.3 mm. Terminals per datasheet: A and E 5 mm apart, S 10 mm in front. Up to 0.16 mm deviation on the grid.  A = initial, S = wiper, E = final.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 4,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.028,
+    "y": 1.969,
+    "w": 4.055,
+    "h": 2.381,
+    "fill": "#d6d0bf"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1.969,
+    "r": 2.028,
+    "fill": "#d6d0bf"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1.969,
+    "r": 1.115,
+    "fill": "#f4f4f4"
+   },
+   {
+    "shape": "line",
+    "x1": 0.189,
+    "y1": 1.969,
+    "x2": 1.811,
+    "y2": 1.969,
+    "color": "#555555",
+    "width": 0.1
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 1.157,
+    "x2": 1,
+    "y2": 2.78,
+    "color": "#555555",
+    "width": 0.1
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Anfang der Widerstandsbahn",
+    "func_en": "Start of the track"
+   },
+   {
+    "name": "S",
+    "func": "Schleifer",
+    "func_en": "Wiper"
+   },
+   {
+    "name": "E",
+    "func": "Ende der Widerstandsbahn",
+    "func_en": "End of the track"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "0.1",
+    "max": "5000",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "5000",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±20",
+    "cond": "bis 1 MΩ",
+    "cond_en": "up to 1 MΩ"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±30",
+    "cond": "über 1 MΩ",
+    "cond_en": "above 1 MΩ"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "200",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "100",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.15",
+    "cond": "50 °C, linear",
+    "cond_en": "50 °C, linear"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.07",
+    "cond": "50 °C, logarithmisch",
+    "cond_en": "50 °C, logarithmic"
+   },
+   {
+    "name": "Restwiderstand",
+    "name_en": "Residual resistance",
+    "unit": "%",
+    "max": "0.5",
+    "cond": "mindestens 5 Ω",
+    "cond_en": "at least 5 Ω"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "235",
+    "cond": "mechanisch",
+    "cond_en": "mechanical"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "220",
+    "cond": "elektrisch",
+    "cond_en": "electrical"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "Ncm",
+    "min": "0.4",
+    "max": "2"
+   },
+   {
+    "name": "Anschlagfestigkeit",
+    "name_en": "Stop torque",
+    "unit": "Ncm",
+    "min": "5"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "500",
+    "cond": "Standard",
+    "cond_en": "standard"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "10000",
+    "cond": "Ausführung E",
+    "cond_en": "version E"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-25",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Je nach Anwendung bis 85 °C. Quelle: Piher PT-10, v091014.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Up to 85 °C depending on the application. Source: Piher PT-10, v091014."
+ },
+ {
+  "name": "Piher PT10 stehend (H2.5)",
+  "name_en": "Piher PT10 vertical mount (H2.5)",
+  "prefix": "RV",
+  "category": "Potentiometers and trimmers",
+  "info": "Piher PT10, Ausführung H2.5: stehend montiert, seitlich einstellbar. Gehäuse ca. 10.3 x 4.8 mm (Draufsicht). A und E 5 mm auseinander, S 2.5 mm versetzt. Auf dem Raster bis 0.08 mm Abweichung.  Einstellseite unten (Richtung S). A = Anfang, S = Schleifer, E = Ende.",
+  "info_en": "Piher PT10, version H2.5: vertical mount, adjusted from the side. Case approx. 10.3 x 4.8 mm (top view). A and E 5 mm apart, S offset by 2.5 mm. Up to 0.08 mm deviation on the grid.  Adjusting side at the bottom (towards S). A = initial, S = wiper, E = final.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.028,
+    "y": -0.445,
+    "w": 4.055,
+    "h": 1.89,
+    "fill": "#d6d0bf"
+   },
+   {
+    "shape": "rect",
+    "x": 0.088,
+    "y": 1.325,
+    "w": 1.825,
+    "h": 0.3,
+    "fill": "#f4f4f4"
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Anfang der Widerstandsbahn",
+    "func_en": "Start of the track"
+   },
+   {
+    "name": "S",
+    "func": "Schleifer",
+    "func_en": "Wiper"
+   },
+   {
+    "name": "E",
+    "func": "Ende der Widerstandsbahn",
+    "func_en": "End of the track"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "0.1",
+    "max": "5000",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "5000",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±20",
+    "cond": "bis 1 MΩ",
+    "cond_en": "up to 1 MΩ"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±30",
+    "cond": "über 1 MΩ",
+    "cond_en": "above 1 MΩ"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "200",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "100",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.15",
+    "cond": "50 °C, linear",
+    "cond_en": "50 °C, linear"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.07",
+    "cond": "50 °C, logarithmisch",
+    "cond_en": "50 °C, logarithmic"
+   },
+   {
+    "name": "Restwiderstand",
+    "name_en": "Residual resistance",
+    "unit": "%",
+    "max": "0.5",
+    "cond": "mindestens 5 Ω",
+    "cond_en": "at least 5 Ω"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "235",
+    "cond": "mechanisch",
+    "cond_en": "mechanical"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "220",
+    "cond": "elektrisch",
+    "cond_en": "electrical"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "Ncm",
+    "min": "0.4",
+    "max": "2"
+   },
+   {
+    "name": "Anschlagfestigkeit",
+    "name_en": "Stop torque",
+    "unit": "Ncm",
+    "min": "5"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "500",
+    "cond": "Standard",
+    "cond_en": "standard"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "10000",
+    "cond": "Ausführung E",
+    "cond_en": "version E"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-25",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Je nach Anwendung bis 85 °C. Quelle: Piher PT-10, v091014.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Up to 85 °C depending on the application. Source: Piher PT-10, v091014."
+ },
+ {
+  "name": "Piher PT10 stehend (H05)",
+  "name_en": "Piher PT10 vertical mount (H05)",
+  "prefix": "RV",
+  "category": "Potentiometers and trimmers",
+  "info": "Piher PT10, Ausführung H05: stehend montiert, seitlich einstellbar. Gehäuse ca. 10.3 x 4.8 mm (Draufsicht). A und E 5 mm auseinander, S 5 mm versetzt. Auf dem Raster bis 0.08 mm Abweichung.  Einstellseite unten (Richtung S). A = Anfang, S = Schleifer, E = Ende.",
+  "info_en": "Piher PT10, version H05: vertical mount, adjusted from the side. Case approx. 10.3 x 4.8 mm (top view). A and E 5 mm apart, S offset by 5 mm. Up to 0.08 mm deviation on the grid.  Adjusting side at the bottom (towards S). A = initial, S = wiper, E = final.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.028,
+    "y": 0.055,
+    "w": 4.055,
+    "h": 1.89,
+    "fill": "#d6d0bf"
+   },
+   {
+    "shape": "rect",
+    "x": 0.088,
+    "y": 1.825,
+    "w": 1.825,
+    "h": 0.3,
+    "fill": "#f4f4f4"
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Anfang der Widerstandsbahn",
+    "func_en": "Start of the track"
+   },
+   {
+    "name": "S",
+    "func": "Schleifer",
+    "func_en": "Wiper"
+   },
+   {
+    "name": "E",
+    "func": "Ende der Widerstandsbahn",
+    "func_en": "End of the track"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "0.1",
+    "max": "5000",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "5000",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±20",
+    "cond": "bis 1 MΩ",
+    "cond_en": "up to 1 MΩ"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±30",
+    "cond": "über 1 MΩ",
+    "cond_en": "above 1 MΩ"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "200",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "100",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.15",
+    "cond": "50 °C, linear",
+    "cond_en": "50 °C, linear"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.07",
+    "cond": "50 °C, logarithmisch",
+    "cond_en": "50 °C, logarithmic"
+   },
+   {
+    "name": "Restwiderstand",
+    "name_en": "Residual resistance",
+    "unit": "%",
+    "max": "0.5",
+    "cond": "mindestens 5 Ω",
+    "cond_en": "at least 5 Ω"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "235",
+    "cond": "mechanisch",
+    "cond_en": "mechanical"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "220",
+    "cond": "elektrisch",
+    "cond_en": "electrical"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "Ncm",
+    "min": "0.4",
+    "max": "2"
+   },
+   {
+    "name": "Anschlagfestigkeit",
+    "name_en": "Stop torque",
+    "unit": "Ncm",
+    "min": "5"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "500",
+    "cond": "Standard",
+    "cond_en": "standard"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "10000",
+    "cond": "Ausführung E",
+    "cond_en": "version E"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-25",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Je nach Anwendung bis 85 °C. Quelle: Piher PT-10, v091014.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Up to 85 °C depending on the application. Source: Piher PT-10, v091014."
+ },
+ {
+  "name": "Piher PT15 liegend (V12.5)",
+  "name_en": "Piher PT15 horizontal mount (V12.5)",
+  "prefix": "RV",
+  "category": "Potentiometers and trimmers",
+  "info": "Piher PT15, Ausführung V12.5: liegend montiert, von oben einstellbar. Ø ca. 15 mm. Anschlüsse laut Datenblatt: A und E 10 mm auseinander, S 12.5 mm davor. Auf dem Raster bis 0.20 mm Abweichung.  A = Anfang, S = Schleifer, E = Ende.",
+  "info_en": "Piher PT15, version V12.5: horizontal mount, adjusted from the top. Approx. Ø 15 mm. Terminals per datasheet: A and E 10 mm apart, S 12.5 mm in front. Up to 0.20 mm deviation on the grid.  A = initial, S = wiper, E = final.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 5,
+    "name": "A"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.953,
+    "y": 1.969,
+    "w": 5.906,
+    "h": 3.381,
+    "fill": "#d6d0bf"
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 1.969,
+    "r": 2.953,
+    "fill": "#d6d0bf"
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 1.969,
+    "r": 1.624,
+    "fill": "#f4f4f4"
+   },
+   {
+    "shape": "line",
+    "x1": 0.819,
+    "y1": 1.969,
+    "x2": 3.181,
+    "y2": 1.969,
+    "color": "#555555",
+    "width": 0.1
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0.787,
+    "x2": 2,
+    "y2": 3.15,
+    "color": "#555555",
+    "width": 0.1
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Anfang der Widerstandsbahn",
+    "func_en": "Start of the track"
+   },
+   {
+    "name": "S",
+    "func": "Schleifer",
+    "func_en": "Wiper"
+   },
+   {
+    "name": "E",
+    "func": "Ende der Widerstandsbahn",
+    "func_en": "End of the track"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "0.1",
+    "max": "5000",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "5000",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±20",
+    "cond": "bis 1 MΩ",
+    "cond_en": "up to 1 MΩ"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±30",
+    "cond": "über 1 MΩ",
+    "cond_en": "above 1 MΩ"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "250",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "125",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.25",
+    "cond": "50 °C, linear",
+    "cond_en": "50 °C, linear"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.12",
+    "cond": "50 °C, logarithmisch",
+    "cond_en": "50 °C, logarithmic"
+   },
+   {
+    "name": "Restwiderstand",
+    "name_en": "Residual resistance",
+    "unit": "%",
+    "max": "0.5",
+    "cond": "mindestens 5 Ω",
+    "cond_en": "at least 5 Ω"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "265",
+    "cond": "mechanisch",
+    "cond_en": "mechanical"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "240",
+    "cond": "elektrisch",
+    "cond_en": "electrical"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "Ncm",
+    "min": "0.5",
+    "max": "2.5"
+   },
+   {
+    "name": "Anschlagfestigkeit",
+    "name_en": "Stop torque",
+    "unit": "Ncm",
+    "min": "10"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "500",
+    "cond": "Standard",
+    "cond_en": "standard"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "10000",
+    "cond": "Ausführung E",
+    "cond_en": "version E"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-25",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Je nach Anwendung bis 85 °C. Quelle: Piher PT-15.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Up to 85 °C depending on the application. Source: Piher PT-15."
+ },
+ {
+  "name": "Piher PT15 liegend (V15)",
+  "name_en": "Piher PT15 horizontal mount (V15)",
+  "prefix": "RV",
+  "category": "Potentiometers and trimmers",
+  "info": "Piher PT15, Ausführung V15: liegend montiert, von oben einstellbar. Ø ca. 15 mm. Anschlüsse laut Datenblatt: A und E 10 mm auseinander, S 15 mm davor. Auf dem Raster bis 0.24 mm Abweichung.  A = Anfang, S = Schleifer, E = Ende.",
+  "info_en": "Piher PT15, version V15: horizontal mount, adjusted from the top. Approx. Ø 15 mm. Terminals per datasheet: A and E 10 mm apart, S 15 mm in front. Up to 0.24 mm deviation on the grid.  A = initial, S = wiper, E = final.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 6,
+    "name": "A"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 4,
+    "y": 6,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.953,
+    "y": 2.953,
+    "w": 5.906,
+    "h": 3.397,
+    "fill": "#d6d0bf"
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 2.953,
+    "r": 2.953,
+    "fill": "#d6d0bf"
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 2.953,
+    "r": 1.624,
+    "fill": "#f4f4f4"
+   },
+   {
+    "shape": "line",
+    "x1": 0.819,
+    "y1": 2.953,
+    "x2": 3.181,
+    "y2": 2.953,
+    "color": "#555555",
+    "width": 0.1
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 1.772,
+    "x2": 2,
+    "y2": 4.134,
+    "color": "#555555",
+    "width": 0.1
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Anfang der Widerstandsbahn",
+    "func_en": "Start of the track"
+   },
+   {
+    "name": "S",
+    "func": "Schleifer",
+    "func_en": "Wiper"
+   },
+   {
+    "name": "E",
+    "func": "Ende der Widerstandsbahn",
+    "func_en": "End of the track"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "0.1",
+    "max": "5000",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "5000",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±20",
+    "cond": "bis 1 MΩ",
+    "cond_en": "up to 1 MΩ"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±30",
+    "cond": "über 1 MΩ",
+    "cond_en": "above 1 MΩ"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "250",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "125",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.25",
+    "cond": "50 °C, linear",
+    "cond_en": "50 °C, linear"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.12",
+    "cond": "50 °C, logarithmisch",
+    "cond_en": "50 °C, logarithmic"
+   },
+   {
+    "name": "Restwiderstand",
+    "name_en": "Residual resistance",
+    "unit": "%",
+    "max": "0.5",
+    "cond": "mindestens 5 Ω",
+    "cond_en": "at least 5 Ω"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "265",
+    "cond": "mechanisch",
+    "cond_en": "mechanical"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "240",
+    "cond": "elektrisch",
+    "cond_en": "electrical"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "Ncm",
+    "min": "0.5",
+    "max": "2.5"
+   },
+   {
+    "name": "Anschlagfestigkeit",
+    "name_en": "Stop torque",
+    "unit": "Ncm",
+    "min": "10"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "500",
+    "cond": "Standard",
+    "cond_en": "standard"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "10000",
+    "cond": "Ausführung E",
+    "cond_en": "version E"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-25",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Je nach Anwendung bis 85 °C. Quelle: Piher PT-15.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Up to 85 °C depending on the application. Source: Piher PT-15."
+ },
+ {
+  "name": "Piher PT15 liegend (V17.5)",
+  "name_en": "Piher PT15 horizontal mount (V17.5)",
+  "prefix": "RV",
+  "category": "Potentiometers and trimmers",
+  "info": "Piher PT15, Ausführung V17.5: liegend montiert, von oben einstellbar. Ø ca. 15 mm. Anschlüsse laut Datenblatt: A und E 10 mm auseinander, S 17.5 mm davor. Auf dem Raster bis 0.28 mm Abweichung.  A = Anfang, S = Schleifer, E = Ende.",
+  "info_en": "Piher PT15, version V17.5: horizontal mount, adjusted from the top. Approx. Ø 15 mm. Terminals per datasheet: A and E 10 mm apart, S 17.5 mm in front. Up to 0.28 mm deviation on the grid.  A = initial, S = wiper, E = final.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 7,
+    "name": "A"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 4,
+    "y": 7,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.953,
+    "y": 2.953,
+    "w": 5.906,
+    "h": 4.397,
+    "fill": "#d6d0bf"
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 2.953,
+    "r": 2.953,
+    "fill": "#d6d0bf"
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 2.953,
+    "r": 1.624,
+    "fill": "#f4f4f4"
+   },
+   {
+    "shape": "line",
+    "x1": 0.819,
+    "y1": 2.953,
+    "x2": 3.181,
+    "y2": 2.953,
+    "color": "#555555",
+    "width": 0.1
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 1.772,
+    "x2": 2,
+    "y2": 4.134,
+    "color": "#555555",
+    "width": 0.1
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Anfang der Widerstandsbahn",
+    "func_en": "Start of the track"
+   },
+   {
+    "name": "S",
+    "func": "Schleifer",
+    "func_en": "Wiper"
+   },
+   {
+    "name": "E",
+    "func": "Ende der Widerstandsbahn",
+    "func_en": "End of the track"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "0.1",
+    "max": "5000",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "5000",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±20",
+    "cond": "bis 1 MΩ",
+    "cond_en": "up to 1 MΩ"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±30",
+    "cond": "über 1 MΩ",
+    "cond_en": "above 1 MΩ"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "250",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "125",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.25",
+    "cond": "50 °C, linear",
+    "cond_en": "50 °C, linear"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.12",
+    "cond": "50 °C, logarithmisch",
+    "cond_en": "50 °C, logarithmic"
+   },
+   {
+    "name": "Restwiderstand",
+    "name_en": "Residual resistance",
+    "unit": "%",
+    "max": "0.5",
+    "cond": "mindestens 5 Ω",
+    "cond_en": "at least 5 Ω"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "265",
+    "cond": "mechanisch",
+    "cond_en": "mechanical"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "240",
+    "cond": "elektrisch",
+    "cond_en": "electrical"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "Ncm",
+    "min": "0.5",
+    "max": "2.5"
+   },
+   {
+    "name": "Anschlagfestigkeit",
+    "name_en": "Stop torque",
+    "unit": "Ncm",
+    "min": "10"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "500",
+    "cond": "Standard",
+    "cond_en": "standard"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "10000",
+    "cond": "Ausführung E",
+    "cond_en": "version E"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-25",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Je nach Anwendung bis 85 °C. Quelle: Piher PT-15.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Up to 85 °C depending on the application. Source: Piher PT-15."
+ },
+ {
+  "name": "Piher PT15 stehend (H2.5)",
+  "name_en": "Piher PT15 vertical mount (H2.5)",
+  "prefix": "RV",
+  "category": "Potentiometers and trimmers",
+  "info": "Piher PT15, Ausführung H2.5: stehend montiert, seitlich einstellbar. Gehäuse ca. 15 x 6 mm (Draufsicht). A und E 10 mm auseinander, S 2.5 mm versetzt. Auf dem Raster bis 0.16 mm Abweichung.  Einstellseite unten (Richtung S). A = Anfang, S = Schleifer, E = Ende.",
+  "info_en": "Piher PT15, version H2.5: vertical mount, adjusted from the side. Case approx. 15 x 6 mm (top view). A and E 10 mm apart, S offset by 2.5 mm. Up to 0.16 mm deviation on the grid.  Adjusting side at the bottom (towards S). A = initial, S = wiper, E = final.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "name": "S"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.953,
+    "y": -0.681,
+    "w": 5.906,
+    "h": 2.362,
+    "fill": "#d6d0bf"
+   },
+   {
+    "shape": "rect",
+    "x": 0.671,
+    "y": 1.561,
+    "w": 2.657,
+    "h": 0.3,
+    "fill": "#f4f4f4"
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Anfang der Widerstandsbahn",
+    "func_en": "Start of the track"
+   },
+   {
+    "name": "S",
+    "func": "Schleifer",
+    "func_en": "Wiper"
+   },
+   {
+    "name": "E",
+    "func": "Ende der Widerstandsbahn",
+    "func_en": "End of the track"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "0.1",
+    "max": "5000",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "5000",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±20",
+    "cond": "bis 1 MΩ",
+    "cond_en": "up to 1 MΩ"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±30",
+    "cond": "über 1 MΩ",
+    "cond_en": "above 1 MΩ"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "250",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "125",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.25",
+    "cond": "50 °C, linear",
+    "cond_en": "50 °C, linear"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.12",
+    "cond": "50 °C, logarithmisch",
+    "cond_en": "50 °C, logarithmic"
+   },
+   {
+    "name": "Restwiderstand",
+    "name_en": "Residual resistance",
+    "unit": "%",
+    "max": "0.5",
+    "cond": "mindestens 5 Ω",
+    "cond_en": "at least 5 Ω"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "265",
+    "cond": "mechanisch",
+    "cond_en": "mechanical"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "240",
+    "cond": "elektrisch",
+    "cond_en": "electrical"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "Ncm",
+    "min": "0.5",
+    "max": "2.5"
+   },
+   {
+    "name": "Anschlagfestigkeit",
+    "name_en": "Stop torque",
+    "unit": "Ncm",
+    "min": "10"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "500",
+    "cond": "Standard",
+    "cond_en": "standard"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "10000",
+    "cond": "Ausführung E",
+    "cond_en": "version E"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-25",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Je nach Anwendung bis 85 °C. Quelle: Piher PT-15.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Up to 85 °C depending on the application. Source: Piher PT-15."
+ },
+ {
+  "name": "Piher PT15 stehend (H05)",
+  "name_en": "Piher PT15 vertical mount (H05)",
+  "prefix": "RV",
+  "category": "Potentiometers and trimmers",
+  "info": "Piher PT15, Ausführung H05: stehend montiert, seitlich einstellbar. Gehäuse ca. 15 x 6 mm (Draufsicht). A und E 10 mm auseinander, S 5 mm versetzt. Auf dem Raster bis 0.16 mm Abweichung.  Einstellseite unten (Richtung S). A = Anfang, S = Schleifer, E = Ende.",
+  "info_en": "Piher PT15, version H05: vertical mount, adjusted from the side. Case approx. 15 x 6 mm (top view). A and E 10 mm apart, S offset by 5 mm. Up to 0.16 mm deviation on the grid.  Adjusting side at the bottom (towards S). A = initial, S = wiper, E = final.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "name": "S"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.953,
+    "y": -0.181,
+    "w": 5.906,
+    "h": 2.362,
+    "fill": "#d6d0bf"
+   },
+   {
+    "shape": "rect",
+    "x": 0.671,
+    "y": 2.061,
+    "w": 2.657,
+    "h": 0.3,
+    "fill": "#f4f4f4"
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Anfang der Widerstandsbahn",
+    "func_en": "Start of the track"
+   },
+   {
+    "name": "S",
+    "func": "Schleifer",
+    "func_en": "Wiper"
+   },
+   {
+    "name": "E",
+    "func": "Ende der Widerstandsbahn",
+    "func_en": "End of the track"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "0.1",
+    "max": "5000",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "5000",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±20",
+    "cond": "bis 1 MΩ",
+    "cond_en": "up to 1 MΩ"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±30",
+    "cond": "über 1 MΩ",
+    "cond_en": "above 1 MΩ"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "250",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "125",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.25",
+    "cond": "50 °C, linear",
+    "cond_en": "50 °C, linear"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.12",
+    "cond": "50 °C, logarithmisch",
+    "cond_en": "50 °C, logarithmic"
+   },
+   {
+    "name": "Restwiderstand",
+    "name_en": "Residual resistance",
+    "unit": "%",
+    "max": "0.5",
+    "cond": "mindestens 5 Ω",
+    "cond_en": "at least 5 Ω"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "265",
+    "cond": "mechanisch",
+    "cond_en": "mechanical"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "240",
+    "cond": "elektrisch",
+    "cond_en": "electrical"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "Ncm",
+    "min": "0.5",
+    "max": "2.5"
+   },
+   {
+    "name": "Anschlagfestigkeit",
+    "name_en": "Stop torque",
+    "unit": "Ncm",
+    "min": "10"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "500",
+    "cond": "Standard",
+    "cond_en": "standard"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "10000",
+    "cond": "Ausführung E",
+    "cond_en": "version E"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-25",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Je nach Anwendung bis 85 °C. Quelle: Piher PT-15.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Up to 85 °C depending on the application. Source: Piher PT-15."
+ },
+ {
+  "name": "Spindeltrimmer WTP-3006P",
+  "name_en": "Multi-turn trimmer WTP-3006P",
+  "prefix": "RV",
+  "category": "Potentiometers and trimmers",
+  "info": "WEET WTP-3006P, Cermet, 22 Umdrehungen, 19,2 mm lang. Stehend (schmale Seite unten), Pins 1 und 3 im Abstand 12,7 mm, Pin 2 um 2,54 mm versetzt. Einstellschraube rechts. Pin 1 = CW-Anfang, 2 = Schleifer, 3 = Ende. Die Maße passen genau ins 2,54-mm-Raster. Gleiche Bauform: Bourns 3006.",
+  "info_en": "WEET WTP-3006P, cermet, 22 turns, 19.2 mm long. Upright (narrow side down), pins 1 and 3 12.7 mm apart, pin 2 offset by 2.54 mm. Adjusting screw on the right. Pin 1 = CW start, 2 = wiper, 3 = end. The dimensions fit the 2.54 mm grid exactly. Same package: Bourns 3006.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 3,
+    "y": -1,
+    "name": "2"
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "name": "3"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.26,
+    "y": -1.484,
+    "w": 7.559,
+    "h": 1.969,
+    "fill": "#2f6db5"
+   },
+   {
+    "shape": "rect",
+    "x": 6.299,
+    "y": -0.9,
+    "w": 0.551,
+    "h": 0.8,
+    "fill": "#c9a227"
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "specs": [
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "0.1",
+    "max": "5000"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±10"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±20",
+    "cond": "10 Ω, 20 Ω, 2 MΩ",
+    "cond_en": "10 Ω, 20 Ω, 2 MΩ"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.75",
+    "cond": "70 °C",
+    "cond_en": "70 °C"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "300"
+   },
+   {
+    "name": "Spannungsfestigkeit",
+    "name_en": "Dielectric strength",
+    "unit": "kV",
+    "min": "0.64",
+    "cond": "Wechselspannung",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "1000",
+    "cond": "500 V",
+    "cond_en": "500 V"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "max": "±250"
+   },
+   {
+    "name": "Umdrehungen",
+    "name_en": "Turns",
+    "min": "20",
+    "typ": "22",
+    "max": "24"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "Ncm",
+    "max": "3.5",
+    "cond": "Anlauf",
+    "cond_en": "starting"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "200"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-55",
+    "max": "125"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Bei 125 °C ist die Belastbarkeit null. Quelle: WEET WTP-3006.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. At 125 °C the power rating is zero. Source: WEET WTP-3006."
+ },
+ {
+  "name": "Spindeltrimmer WTP-3006W",
+  "name_en": "Multi-turn trimmer WTP-3006W",
+  "prefix": "RV",
+  "category": "Potentiometers and trimmers",
+  "info": "WEET WTP-3006W, Cermet, 22 Umdrehungen, 19,2 mm lang. Liegend, Pins 1 und 3 im Abstand 12,7 mm, Pin 2 um 5,08 mm versetzt. Einstellschraube rechts. Pin 1 = CW-Anfang, 2 = Schleifer, 3 = Ende. Die Maße passen genau ins 2,54-mm-Raster. Gleiche Bauform: Bourns 3006.",
+  "info_en": "WEET WTP-3006W, cermet, 22 turns, 19.2 mm long. Lying flat, pins 1 and 3 12.7 mm apart, pin 2 offset by 5.08 mm. Adjusting screw on the right. Pin 1 = CW start, 2 = wiper, 3 = end. The dimensions fit the 2.54 mm grid exactly. Same package: Bourns 3006.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 3,
+    "y": -2,
+    "name": "2"
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "name": "3"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.26,
+    "y": -2.26,
+    "w": 7.559,
+    "h": 2.52,
+    "fill": "#2f6db5"
+   },
+   {
+    "shape": "rect",
+    "x": 6.299,
+    "y": -1.4,
+    "w": 0.551,
+    "h": 0.8,
+    "fill": "#c9a227"
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "specs": [
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "0.1",
+    "max": "5000"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±10"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±20",
+    "cond": "10 Ω, 20 Ω, 2 MΩ",
+    "cond_en": "10 Ω, 20 Ω, 2 MΩ"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.75",
+    "cond": "70 °C",
+    "cond_en": "70 °C"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "300"
+   },
+   {
+    "name": "Spannungsfestigkeit",
+    "name_en": "Dielectric strength",
+    "unit": "kV",
+    "min": "0.64",
+    "cond": "Wechselspannung",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "1000",
+    "cond": "500 V",
+    "cond_en": "500 V"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "max": "±250"
+   },
+   {
+    "name": "Umdrehungen",
+    "name_en": "Turns",
+    "min": "20",
+    "typ": "22",
+    "max": "24"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "Ncm",
+    "max": "3.5",
+    "cond": "Anlauf",
+    "cond_en": "starting"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "200"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-55",
+    "max": "125"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Bei 125 °C ist die Belastbarkeit null. Quelle: WEET WTP-3006.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. At 125 °C the power rating is zero. Source: WEET WTP-3006."
+ },
+ {
+  "name": "Spindeltrimmer WTP-3006Y",
+  "name_en": "Multi-turn trimmer WTP-3006Y",
+  "prefix": "RV",
+  "category": "Potentiometers and trimmers",
+  "info": "WEET WTP-3006Y, Cermet, 22 Umdrehungen, 19,2 mm lang. Stehend, Pins 1 und 3 im Abstand 17,78 mm, Pin 2 um 2,54 mm versetzt. Einstellschraube rechts. Pin 1 = CW-Anfang, 2 = Schleifer, 3 = Ende. Die Maße passen genau ins 2,54-mm-Raster. Gleiche Bauform: Bourns 3006.",
+  "info_en": "WEET WTP-3006Y, cermet, 22 turns, 19.2 mm long. Upright, pins 1 and 3 17.78 mm apart, pin 2 offset by 2.54 mm. Adjusting screw on the right. Pin 1 = CW start, 2 = wiper, 3 = end. The dimensions fit the 2.54 mm grid exactly. Same package: Bourns 3006.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 4,
+    "y": -1,
+    "name": "2"
+   },
+   {
+    "x": 7,
+    "y": 0,
+    "name": "3"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.315,
+    "y": -1.484,
+    "w": 7.559,
+    "h": 1.969,
+    "fill": "#2f6db5"
+   },
+   {
+    "shape": "rect",
+    "x": 7.244,
+    "y": -0.9,
+    "w": 0.551,
+    "h": 0.8,
+    "fill": "#c9a227"
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "specs": [
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "0.1",
+    "max": "5000"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±10"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±20",
+    "cond": "10 Ω, 20 Ω, 2 MΩ",
+    "cond_en": "10 Ω, 20 Ω, 2 MΩ"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.75",
+    "cond": "70 °C",
+    "cond_en": "70 °C"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "300"
+   },
+   {
+    "name": "Spannungsfestigkeit",
+    "name_en": "Dielectric strength",
+    "unit": "kV",
+    "min": "0.64",
+    "cond": "Wechselspannung",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "1000",
+    "cond": "500 V",
+    "cond_en": "500 V"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "max": "±250"
+   },
+   {
+    "name": "Umdrehungen",
+    "name_en": "Turns",
+    "min": "20",
+    "typ": "22",
+    "max": "24"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "Ncm",
+    "max": "3.5",
+    "cond": "Anlauf",
+    "cond_en": "starting"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "200"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-55",
+    "max": "125"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Bei 125 °C ist die Belastbarkeit null. Quelle: WEET WTP-3006.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. At 125 °C the power rating is zero. Source: WEET WTP-3006."
+ }
+]

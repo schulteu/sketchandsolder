@@ -1,0 +1,4901 @@
+[
+ {
+  "id": "regler_lm317_to220_h",
+  "name": "LM317 liegend, TO-220 (einstellbar)",
+  "name_en": "LM317 lying, TO-220 (adjustable)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "info": "Einstellbarer Regler LM317, 1,2–37 V, bis 1,5 A, TO-220 liegend, Kühlfahne unten. Pins von links, Schrift lesbar: ADJ, OUT, IN. Kühlfahne = OUT. Das Schraubenloch liegt auf einem Rasterloch, für M3 auf 3,2 mm aufbohren. Schraube und Kupfer an der Kühlfahne liegen auf deren Potenzial, sonst mit Glimmerscheibe und Buchse isolieren. Passt auf den Kühlkörper Fischer FK 234: beide auf dasselbe Loch setzen. Der ist 15 mm hoch, die Beinchen (etwa 13 mm) dafür mit Draht verlängern.",
+  "info_en": "Adjustable regulator LM317, 1.2–37 V, up to 1.5 A, TO-220 lying flat, tab down. Pins from the left, marking readable: ADJ, OUT, IN. Tab = OUT. The screw hole is on a grid hole, drill it to 3.2 mm for M3. Screw and copper touching the tab are at its potential, otherwise insulate with a mica washer and bushing. Fits the Fischer FK 234 heat sink: put both on the same hole. It is 15 mm high, so extend the leads (about 13 mm) with wire.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "ADJ"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.161,
+    "w": 4.0,
+    "h": 5.945,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.667,
+    "w": 4.0,
+    "h": 3.451,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "ADJ",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "ADJ",
+    "func": "Einstellanschluss",
+    "func_en": "Adjust"
+   },
+   {
+    "pin": "2",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "3",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Referenzspannung",
+    "name_en": "Reference voltage",
+    "unit": "V",
+    "min": "1.20",
+    "typ": "1.25",
+    "max": "1.30",
+    "cond": "OUT gegen ADJ",
+    "cond_en": "OUT to ADJ"
+   },
+   {
+    "name": "Eingang minus Ausgang",
+    "name_en": "Input minus output",
+    "unit": "V",
+    "min": "3",
+    "max": "40"
+   },
+   {
+    "name": "Mindestlast",
+    "name_en": "Minimum load current",
+    "unit": "mA",
+    "typ": "3.5",
+    "max": "10",
+    "cond": "40 V Differenz",
+    "cond_en": "40 V difference"
+   },
+   {
+    "name": "Strombegrenzung",
+    "name_en": "Current limit",
+    "unit": "A",
+    "min": "1.5",
+    "typ": "2.2",
+    "max": "3.4",
+    "cond": "bis 15 V Differenz",
+    "cond_en": "up to 15 V difference"
+   },
+   {
+    "name": "Strombegrenzung",
+    "name_en": "Current limit",
+    "unit": "A",
+    "min": "0.15",
+    "typ": "0.4",
+    "cond": "40 V Differenz",
+    "cond_en": "40 V difference"
+   },
+   {
+    "name": "Strom am ADJ-Pin",
+    "name_en": "Adjustment pin current",
+    "unit": "µA",
+    "typ": "50",
+    "max": "100"
+   },
+   {
+    "name": "Änderung des ADJ-Stroms",
+    "name_en": "Adjustment pin current change",
+    "unit": "µA",
+    "typ": "0.2",
+    "max": "5"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "%/V",
+    "typ": "0.01",
+    "max": "0.04",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "%",
+    "typ": "0.1",
+    "max": "0.5",
+    "cond": "10 mA bis 1,5 A, 25 °C",
+    "cond_en": "10 mA to 1.5 A, 25 °C"
+   },
+   {
+    "name": "Temperaturstabilität",
+    "name_en": "Temperature stability",
+    "unit": "%",
+    "typ": "1"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "typ": "65",
+    "cond": "ohne Kondensator an ADJ",
+    "cond_en": "no capacitor at ADJ"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "66",
+    "typ": "80",
+    "cond": "10 µF an ADJ",
+    "cond_en": "10 µF at ADJ"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "typ": "4"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "typ": "50",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Bei 5 V Differenz und 10 mA, soweit nicht anders angegeben. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 2 W Verlustleistung möglich. Quelle: National LM117/LM317A/LM317, Spalte LM317.",
+  "specs_note_en": "At 5 V difference and 10 mA unless noted otherwise. Without a heat sink only about 2 W can be dissipated at 25 °C ambient (calculated). Source: National LM117/LM317A/LM317, column LM317.",
+  "value": "LM317"
+ },
+ {
+  "id": "regler_7805_to220_h",
+  "name": "7805 (+5 V, 1 A), liegend",
+  "name_en": "7805 (+5 V, 1 A), lying",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-220 liegend: 78xx, positive Festspannungsregler",
+  "group_en": "TO-220 lying: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler LM7805, +5 V, bis 1 A, TO-220 liegend, Kühlfahne unten. Pins von links, Schrift lesbar: IN, GND, OUT. Kühlfahne = GND. Das Schraubenloch liegt auf einem Rasterloch, für M3 auf 3,2 mm aufbohren. Schraube und Kupfer an der Kühlfahne liegen auf deren Potenzial, sonst mit Glimmerscheibe und Buchse isolieren. Passt auf den Kühlkörper Fischer FK 234: beide auf dasselbe Loch setzen. Der ist 15 mm hoch, die Beinchen (etwa 13 mm) dafür mit Draht verlängern.",
+  "info_en": "Positive fixed regulator LM7805, +5 V, up to 1 A, TO-220 lying flat, tab down. Pins from the left, marking readable: IN, GND, OUT. Tab = GND. The screw hole is on a grid hole, drill it to 3.2 mm for M3. Screw and copper touching the tab are at its potential, otherwise insulate with a mica washer and bushing. Fits the Fischer FK 234 heat sink: put both on the same hole. It is 15 mm high, so extend the leads (about 13 mm) with wire.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.161,
+    "w": 4.0,
+    "h": 5.945,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.667,
+    "w": 4.0,
+    "h": 3.451,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "4.80",
+    "typ": "5.00",
+    "max": "5.20",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "4.75",
+    "max": "5.25",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "7",
+    "max": "20",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "230",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "5",
+    "max": "8",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "4.0",
+    "max": "100",
+    "cond": "7–25 V",
+    "cond_en": "7–25 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "9.0",
+    "max": "100",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−0.8",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "62",
+    "typ": "73",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "42",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "65",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Gemessen bei 10 V am Eingang und 500 mA, soweit nicht anders angegeben. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 1,5 W Verlustleistung möglich. Quelle: Fairchild LM78XX, Rev. 1.3.1.",
+  "specs_note_en": "Measured at 10 V input and 500 mA unless noted otherwise. Without a heat sink only about 1.5 W can be dissipated at 25 °C ambient (calculated). Source: Fairchild LM78XX, Rev. 1.3.1.",
+  "value": "7805"
+ },
+ {
+  "id": "regler_7806_to220_h",
+  "name": "7806 (+6 V, 1 A), liegend",
+  "name_en": "7806 (+6 V, 1 A), lying",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-220 liegend: 78xx, positive Festspannungsregler",
+  "group_en": "TO-220 lying: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler LM7806, +6 V, bis 1 A, TO-220 liegend, Kühlfahne unten. Pins von links, Schrift lesbar: IN, GND, OUT. Kühlfahne = GND. Das Schraubenloch liegt auf einem Rasterloch, für M3 auf 3,2 mm aufbohren. Schraube und Kupfer an der Kühlfahne liegen auf deren Potenzial, sonst mit Glimmerscheibe und Buchse isolieren. Passt auf den Kühlkörper Fischer FK 234: beide auf dasselbe Loch setzen. Der ist 15 mm hoch, die Beinchen (etwa 13 mm) dafür mit Draht verlängern.",
+  "info_en": "Positive fixed regulator LM7806, +6 V, up to 1 A, TO-220 lying flat, tab down. Pins from the left, marking readable: IN, GND, OUT. Tab = GND. The screw hole is on a grid hole, drill it to 3.2 mm for M3. Screw and copper touching the tab are at its potential, otherwise insulate with a mica washer and bushing. Fits the Fischer FK 234 heat sink: put both on the same hole. It is 15 mm high, so extend the leads (about 13 mm) with wire.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.161,
+    "w": 4.0,
+    "h": 5.945,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.667,
+    "w": 4.0,
+    "h": 3.451,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "5.75",
+    "typ": "6.00",
+    "max": "6.25",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "5.70",
+    "max": "6.30",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "8",
+    "max": "21",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "250",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "5",
+    "max": "8",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "5.0",
+    "max": "120",
+    "cond": "8–25 V",
+    "cond_en": "8–25 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "9.0",
+    "max": "120",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−0.8",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "62",
+    "typ": "73",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "45",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "65",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Gemessen bei 11 V am Eingang und 500 mA, soweit nicht anders angegeben. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 1,5 W Verlustleistung möglich. Quelle: Fairchild LM78XX, Rev. 1.3.1.",
+  "specs_note_en": "Measured at 11 V input and 500 mA unless noted otherwise. Without a heat sink only about 1.5 W can be dissipated at 25 °C ambient (calculated). Source: Fairchild LM78XX, Rev. 1.3.1.",
+  "value": "7806"
+ },
+ {
+  "id": "regler_7808_to220_h",
+  "name": "7808 (+8 V, 1 A), liegend",
+  "name_en": "7808 (+8 V, 1 A), lying",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-220 liegend: 78xx, positive Festspannungsregler",
+  "group_en": "TO-220 lying: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler LM7808, +8 V, bis 1 A, TO-220 liegend, Kühlfahne unten. Pins von links, Schrift lesbar: IN, GND, OUT. Kühlfahne = GND. Das Schraubenloch liegt auf einem Rasterloch, für M3 auf 3,2 mm aufbohren. Schraube und Kupfer an der Kühlfahne liegen auf deren Potenzial, sonst mit Glimmerscheibe und Buchse isolieren. Passt auf den Kühlkörper Fischer FK 234: beide auf dasselbe Loch setzen. Der ist 15 mm hoch, die Beinchen (etwa 13 mm) dafür mit Draht verlängern.",
+  "info_en": "Positive fixed regulator LM7808, +8 V, up to 1 A, TO-220 lying flat, tab down. Pins from the left, marking readable: IN, GND, OUT. Tab = GND. The screw hole is on a grid hole, drill it to 3.2 mm for M3. Screw and copper touching the tab are at its potential, otherwise insulate with a mica washer and bushing. Fits the Fischer FK 234 heat sink: put both on the same hole. It is 15 mm high, so extend the leads (about 13 mm) with wire.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.161,
+    "w": 4.0,
+    "h": 5.945,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.667,
+    "w": 4.0,
+    "h": 3.451,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "7.7",
+    "typ": "8.0",
+    "max": "8.3",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "7.6",
+    "max": "8.4",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "10.5",
+    "max": "23",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "230",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "5",
+    "max": "8",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "5",
+    "max": "160",
+    "cond": "10,5–25 V",
+    "cond_en": "10.5–25 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "10",
+    "max": "160",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−0.8",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "56",
+    "typ": "73",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "52",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "65",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Gemessen bei 14 V am Eingang und 500 mA, soweit nicht anders angegeben. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 1,5 W Verlustleistung möglich. Quelle: Fairchild LM78XX, Rev. 1.3.1.",
+  "specs_note_en": "Measured at 14 V input and 500 mA unless noted otherwise. Without a heat sink only about 1.5 W can be dissipated at 25 °C ambient (calculated). Source: Fairchild LM78XX, Rev. 1.3.1.",
+  "value": "7808"
+ },
+ {
+  "id": "regler_7809_to220_h",
+  "name": "7809 (+9 V, 1 A), liegend",
+  "name_en": "7809 (+9 V, 1 A), lying",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-220 liegend: 78xx, positive Festspannungsregler",
+  "group_en": "TO-220 lying: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler LM7809, +9 V, bis 1 A, TO-220 liegend, Kühlfahne unten. Pins von links, Schrift lesbar: IN, GND, OUT. Kühlfahne = GND. Das Schraubenloch liegt auf einem Rasterloch, für M3 auf 3,2 mm aufbohren. Schraube und Kupfer an der Kühlfahne liegen auf deren Potenzial, sonst mit Glimmerscheibe und Buchse isolieren. Passt auf den Kühlkörper Fischer FK 234: beide auf dasselbe Loch setzen. Der ist 15 mm hoch, die Beinchen (etwa 13 mm) dafür mit Draht verlängern.",
+  "info_en": "Positive fixed regulator LM7809, +9 V, up to 1 A, TO-220 lying flat, tab down. Pins from the left, marking readable: IN, GND, OUT. Tab = GND. The screw hole is on a grid hole, drill it to 3.2 mm for M3. Screw and copper touching the tab are at its potential, otherwise insulate with a mica washer and bushing. Fits the Fischer FK 234 heat sink: put both on the same hole. It is 15 mm high, so extend the leads (about 13 mm) with wire.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.161,
+    "w": 4.0,
+    "h": 5.945,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.667,
+    "w": 4.0,
+    "h": 3.451,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "8.65",
+    "typ": "9.00",
+    "max": "9.35",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "8.60",
+    "max": "9.40",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "11.5",
+    "max": "24",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "250",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "5",
+    "max": "8",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "6",
+    "max": "180",
+    "cond": "11,5–25 V",
+    "cond_en": "11.5–25 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "12",
+    "max": "180",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−1",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "56",
+    "typ": "71",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "58",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "65",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Gemessen bei 15 V am Eingang und 500 mA, soweit nicht anders angegeben. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 1,5 W Verlustleistung möglich. Quelle: Fairchild LM78XX, Rev. 1.3.1.",
+  "specs_note_en": "Measured at 15 V input and 500 mA unless noted otherwise. Without a heat sink only about 1.5 W can be dissipated at 25 °C ambient (calculated). Source: Fairchild LM78XX, Rev. 1.3.1.",
+  "value": "7809"
+ },
+ {
+  "id": "regler_7810_to220_h",
+  "name": "7810 (+10 V, 1 A), liegend",
+  "name_en": "7810 (+10 V, 1 A), lying",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-220 liegend: 78xx, positive Festspannungsregler",
+  "group_en": "TO-220 lying: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler LM7810, +10 V, bis 1 A, TO-220 liegend, Kühlfahne unten. Pins von links, Schrift lesbar: IN, GND, OUT. Kühlfahne = GND. Das Schraubenloch liegt auf einem Rasterloch, für M3 auf 3,2 mm aufbohren. Schraube und Kupfer an der Kühlfahne liegen auf deren Potenzial, sonst mit Glimmerscheibe und Buchse isolieren. Passt auf den Kühlkörper Fischer FK 234: beide auf dasselbe Loch setzen. Der ist 15 mm hoch, die Beinchen (etwa 13 mm) dafür mit Draht verlängern.",
+  "info_en": "Positive fixed regulator LM7810, +10 V, up to 1 A, TO-220 lying flat, tab down. Pins from the left, marking readable: IN, GND, OUT. Tab = GND. The screw hole is on a grid hole, drill it to 3.2 mm for M3. Screw and copper touching the tab are at its potential, otherwise insulate with a mica washer and bushing. Fits the Fischer FK 234 heat sink: put both on the same hole. It is 15 mm high, so extend the leads (about 13 mm) with wire.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.161,
+    "w": 4.0,
+    "h": 5.945,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.667,
+    "w": 4.0,
+    "h": 3.451,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "9.6",
+    "typ": "10.0",
+    "max": "10.4",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "9.5",
+    "max": "10.5",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "12.5",
+    "max": "25",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "250",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "5.1",
+    "max": "8",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "10",
+    "max": "200",
+    "cond": "12,5–25 V",
+    "cond_en": "12.5–25 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "12",
+    "max": "200",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−1",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "56",
+    "typ": "71",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "58",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "65",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Gemessen bei 16 V am Eingang und 500 mA, soweit nicht anders angegeben. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 1,5 W Verlustleistung möglich. Quelle: Fairchild LM78XX, Rev. 1.3.1.",
+  "specs_note_en": "Measured at 16 V input and 500 mA unless noted otherwise. Without a heat sink only about 1.5 W can be dissipated at 25 °C ambient (calculated). Source: Fairchild LM78XX, Rev. 1.3.1.",
+  "value": "7810"
+ },
+ {
+  "id": "regler_7812_to220_h",
+  "name": "7812 (+12 V, 1 A), liegend",
+  "name_en": "7812 (+12 V, 1 A), lying",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-220 liegend: 78xx, positive Festspannungsregler",
+  "group_en": "TO-220 lying: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler LM7812, +12 V, bis 1 A, TO-220 liegend, Kühlfahne unten. Pins von links, Schrift lesbar: IN, GND, OUT. Kühlfahne = GND. Das Schraubenloch liegt auf einem Rasterloch, für M3 auf 3,2 mm aufbohren. Schraube und Kupfer an der Kühlfahne liegen auf deren Potenzial, sonst mit Glimmerscheibe und Buchse isolieren. Passt auf den Kühlkörper Fischer FK 234: beide auf dasselbe Loch setzen. Der ist 15 mm hoch, die Beinchen (etwa 13 mm) dafür mit Draht verlängern.",
+  "info_en": "Positive fixed regulator LM7812, +12 V, up to 1 A, TO-220 lying flat, tab down. Pins from the left, marking readable: IN, GND, OUT. Tab = GND. The screw hole is on a grid hole, drill it to 3.2 mm for M3. Screw and copper touching the tab are at its potential, otherwise insulate with a mica washer and bushing. Fits the Fischer FK 234 heat sink: put both on the same hole. It is 15 mm high, so extend the leads (about 13 mm) with wire.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.161,
+    "w": 4.0,
+    "h": 5.945,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.667,
+    "w": 4.0,
+    "h": 3.451,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "11.5",
+    "typ": "12.0",
+    "max": "12.5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "11.4",
+    "max": "12.6",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "14.5",
+    "max": "27",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "230",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "5.1",
+    "max": "8",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "10",
+    "max": "240",
+    "cond": "14,5–30 V",
+    "cond_en": "14.5–30 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "11",
+    "max": "240",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−1",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "55",
+    "typ": "71",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "76",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "65",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Gemessen bei 19 V am Eingang und 500 mA, soweit nicht anders angegeben. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 1,5 W Verlustleistung möglich. Quelle: Fairchild LM78XX, Rev. 1.3.1.",
+  "specs_note_en": "Measured at 19 V input and 500 mA unless noted otherwise. Without a heat sink only about 1.5 W can be dissipated at 25 °C ambient (calculated). Source: Fairchild LM78XX, Rev. 1.3.1.",
+  "value": "7812"
+ },
+ {
+  "id": "regler_7815_to220_h",
+  "name": "7815 (+15 V, 1 A), liegend",
+  "name_en": "7815 (+15 V, 1 A), lying",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-220 liegend: 78xx, positive Festspannungsregler",
+  "group_en": "TO-220 lying: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler LM7815, +15 V, bis 1 A, TO-220 liegend, Kühlfahne unten. Pins von links, Schrift lesbar: IN, GND, OUT. Kühlfahne = GND. Das Schraubenloch liegt auf einem Rasterloch, für M3 auf 3,2 mm aufbohren. Schraube und Kupfer an der Kühlfahne liegen auf deren Potenzial, sonst mit Glimmerscheibe und Buchse isolieren. Passt auf den Kühlkörper Fischer FK 234: beide auf dasselbe Loch setzen. Der ist 15 mm hoch, die Beinchen (etwa 13 mm) dafür mit Draht verlängern.",
+  "info_en": "Positive fixed regulator LM7815, +15 V, up to 1 A, TO-220 lying flat, tab down. Pins from the left, marking readable: IN, GND, OUT. Tab = GND. The screw hole is on a grid hole, drill it to 3.2 mm for M3. Screw and copper touching the tab are at its potential, otherwise insulate with a mica washer and bushing. Fits the Fischer FK 234 heat sink: put both on the same hole. It is 15 mm high, so extend the leads (about 13 mm) with wire.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.161,
+    "w": 4.0,
+    "h": 5.945,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.667,
+    "w": 4.0,
+    "h": 3.451,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "14.40",
+    "typ": "15.00",
+    "max": "15.60",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "14.25",
+    "max": "15.75",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "17.5",
+    "max": "30",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "250",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "5.2",
+    "max": "8",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "11",
+    "max": "300",
+    "cond": "17,5–30 V",
+    "cond_en": "17.5–30 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "12",
+    "max": "300",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−1",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "54",
+    "typ": "70",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "90",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "65",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Gemessen bei 23 V am Eingang und 500 mA, soweit nicht anders angegeben. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 1,5 W Verlustleistung möglich. Quelle: Fairchild LM78XX, Rev. 1.3.1.",
+  "specs_note_en": "Measured at 23 V input and 500 mA unless noted otherwise. Without a heat sink only about 1.5 W can be dissipated at 25 °C ambient (calculated). Source: Fairchild LM78XX, Rev. 1.3.1.",
+  "value": "7815"
+ },
+ {
+  "id": "regler_7818_to220_h",
+  "name": "7818 (+18 V, 1 A), liegend",
+  "name_en": "7818 (+18 V, 1 A), lying",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-220 liegend: 78xx, positive Festspannungsregler",
+  "group_en": "TO-220 lying: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler LM7818, +18 V, bis 1 A, TO-220 liegend, Kühlfahne unten. Pins von links, Schrift lesbar: IN, GND, OUT. Kühlfahne = GND. Das Schraubenloch liegt auf einem Rasterloch, für M3 auf 3,2 mm aufbohren. Schraube und Kupfer an der Kühlfahne liegen auf deren Potenzial, sonst mit Glimmerscheibe und Buchse isolieren. Passt auf den Kühlkörper Fischer FK 234: beide auf dasselbe Loch setzen. Der ist 15 mm hoch, die Beinchen (etwa 13 mm) dafür mit Draht verlängern.",
+  "info_en": "Positive fixed regulator LM7818, +18 V, up to 1 A, TO-220 lying flat, tab down. Pins from the left, marking readable: IN, GND, OUT. Tab = GND. The screw hole is on a grid hole, drill it to 3.2 mm for M3. Screw and copper touching the tab are at its potential, otherwise insulate with a mica washer and bushing. Fits the Fischer FK 234 heat sink: put both on the same hole. It is 15 mm high, so extend the leads (about 13 mm) with wire.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.161,
+    "w": 4.0,
+    "h": 5.945,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.667,
+    "w": 4.0,
+    "h": 3.451,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "17.3",
+    "typ": "18.0",
+    "max": "18.7",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "17.1",
+    "max": "18.9",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "21",
+    "max": "33",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "250",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "5.2",
+    "max": "8",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "15",
+    "max": "360",
+    "cond": "21–33 V",
+    "cond_en": "21–33 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "15",
+    "max": "360",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−1",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "53",
+    "typ": "69",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "110",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "65",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Gemessen bei 27 V am Eingang und 500 mA, soweit nicht anders angegeben. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 1,5 W Verlustleistung möglich. Quelle: Fairchild LM78XX, Rev. 1.3.1.",
+  "specs_note_en": "Measured at 27 V input and 500 mA unless noted otherwise. Without a heat sink only about 1.5 W can be dissipated at 25 °C ambient (calculated). Source: Fairchild LM78XX, Rev. 1.3.1.",
+  "value": "7818"
+ },
+ {
+  "id": "regler_7824_to220_h",
+  "name": "7824 (+24 V, 1 A), liegend",
+  "name_en": "7824 (+24 V, 1 A), lying",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-220 liegend: 78xx, positive Festspannungsregler",
+  "group_en": "TO-220 lying: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler LM7824, +24 V, bis 1 A, TO-220 liegend, Kühlfahne unten. Pins von links, Schrift lesbar: IN, GND, OUT. Kühlfahne = GND. Das Schraubenloch liegt auf einem Rasterloch, für M3 auf 3,2 mm aufbohren. Schraube und Kupfer an der Kühlfahne liegen auf deren Potenzial, sonst mit Glimmerscheibe und Buchse isolieren. Passt auf den Kühlkörper Fischer FK 234: beide auf dasselbe Loch setzen. Der ist 15 mm hoch, die Beinchen (etwa 13 mm) dafür mit Draht verlängern.",
+  "info_en": "Positive fixed regulator LM7824, +24 V, up to 1 A, TO-220 lying flat, tab down. Pins from the left, marking readable: IN, GND, OUT. Tab = GND. The screw hole is on a grid hole, drill it to 3.2 mm for M3. Screw and copper touching the tab are at its potential, otherwise insulate with a mica washer and bushing. Fits the Fischer FK 234 heat sink: put both on the same hole. It is 15 mm high, so extend the leads (about 13 mm) with wire.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.161,
+    "w": 4.0,
+    "h": 5.945,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.667,
+    "w": 4.0,
+    "h": 3.451,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "23.00",
+    "typ": "24.00",
+    "max": "25.00",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "22.80",
+    "max": "25.25",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "27",
+    "max": "38",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "40",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "230",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "5.2",
+    "max": "8",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "17",
+    "max": "480",
+    "cond": "27–38 V",
+    "cond_en": "27–38 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "15",
+    "max": "480",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−1.5",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "50",
+    "typ": "67",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "120",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "65",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Gemessen bei 33 V am Eingang und 500 mA, soweit nicht anders angegeben. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 1,5 W Verlustleistung möglich. Quelle: Fairchild LM78XX, Rev. 1.3.1.",
+  "specs_note_en": "Measured at 33 V input and 500 mA unless noted otherwise. Without a heat sink only about 1.5 W can be dissipated at 25 °C ambient (calculated). Source: Fairchild LM78XX, Rev. 1.3.1.",
+  "value": "7824"
+ },
+ {
+  "id": "regler_7905_to220_h",
+  "name": "7905 (−5 V, 1 A), liegend",
+  "name_en": "7905 (−5 V, 1 A), lying",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-220 liegend: 79xx, negative Festspannungsregler",
+  "group_en": "TO-220 lying: 79xx, negative fixed regulators",
+  "info": "Negativer Festspannungsregler LM7905, −5 V, bis 1 A, TO-220 liegend, Kühlfahne unten. Pins von links, Schrift lesbar: GND, IN, OUT. Kühlfahne = IN (negative Eingangsspannung). Das Schraubenloch liegt auf einem Rasterloch, für M3 auf 3,2 mm aufbohren. Schraube und Kupfer an der Kühlfahne liegen auf deren Potenzial, sonst mit Glimmerscheibe und Buchse isolieren. Passt auf den Kühlkörper Fischer FK 234: beide auf dasselbe Loch setzen. Der ist 15 mm hoch, die Beinchen (etwa 13 mm) dafür mit Draht verlängern.",
+  "info_en": "Negative fixed regulator LM7905, −5 V, up to 1 A, TO-220 lying flat, tab down. Pins from the left, marking readable: GND, IN, OUT. Tab = IN (negative input voltage). The screw hole is on a grid hole, drill it to 3.2 mm for M3. Screw and copper touching the tab are at its potential, otherwise insulate with a mica washer and bushing. Fits the Fischer FK 234 heat sink: put both on the same hole. It is 15 mm high, so extend the leads (about 13 mm) with wire.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.161,
+    "w": 4.0,
+    "h": 5.945,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.667,
+    "w": 4.0,
+    "h": 3.451,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "2",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−4.8",
+    "typ": "−5.0",
+    "max": "−5.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−4.75",
+    "max": "−5.25",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "−7",
+    "max": "−20",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "−35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "300",
+    "cond": "−35 V am Eingang",
+    "cond_en": "−35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3",
+    "max": "6",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "35",
+    "max": "100",
+    "cond": "−7 bis −25 V",
+    "cond_en": "−7 to −25 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "10",
+    "max": "100",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−0.4",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "54",
+    "typ": "60",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "40",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "65",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Gemessen bei −10 V am Eingang und 500 mA, soweit nicht anders angegeben. Min. und max. nach dem Betrag. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 1,5 W Verlustleistung möglich. Quelle: Fairchild LM79XX, Rev. 1.0.3.",
+  "specs_note_en": "Measured at −10 V input and 500 mA unless noted otherwise. Min. and max. refer to the magnitude. Without a heat sink only about 1.5 W can be dissipated at 25 °C ambient (calculated). Source: Fairchild LM79XX, Rev. 1.0.3.",
+  "value": "7905"
+ },
+ {
+  "id": "regler_7906_to220_h",
+  "name": "7906 (−6 V, 1 A), liegend",
+  "name_en": "7906 (−6 V, 1 A), lying",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-220 liegend: 79xx, negative Festspannungsregler",
+  "group_en": "TO-220 lying: 79xx, negative fixed regulators",
+  "info": "Negativer Festspannungsregler LM7906, −6 V, bis 1 A, TO-220 liegend, Kühlfahne unten. Pins von links, Schrift lesbar: GND, IN, OUT. Kühlfahne = IN (negative Eingangsspannung). Das Schraubenloch liegt auf einem Rasterloch, für M3 auf 3,2 mm aufbohren. Schraube und Kupfer an der Kühlfahne liegen auf deren Potenzial, sonst mit Glimmerscheibe und Buchse isolieren. Passt auf den Kühlkörper Fischer FK 234: beide auf dasselbe Loch setzen. Der ist 15 mm hoch, die Beinchen (etwa 13 mm) dafür mit Draht verlängern.",
+  "info_en": "Negative fixed regulator LM7906, −6 V, up to 1 A, TO-220 lying flat, tab down. Pins from the left, marking readable: GND, IN, OUT. Tab = IN (negative input voltage). The screw hole is on a grid hole, drill it to 3.2 mm for M3. Screw and copper touching the tab are at its potential, otherwise insulate with a mica washer and bushing. Fits the Fischer FK 234 heat sink: put both on the same hole. It is 15 mm high, so extend the leads (about 13 mm) with wire.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.161,
+    "w": 4.0,
+    "h": 5.945,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.667,
+    "w": 4.0,
+    "h": 3.451,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "2",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−5.75",
+    "typ": "−6",
+    "max": "−6.25",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−5.7",
+    "max": "−6.3",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "−9",
+    "max": "−21",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "−35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "300",
+    "cond": "−35 V am Eingang",
+    "cond_en": "−35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3",
+    "max": "6",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "10",
+    "max": "120",
+    "cond": "−8 bis −25 V",
+    "cond_en": "−8 to −25 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "10",
+    "max": "120",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−0.5",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "54",
+    "typ": "60",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "130",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "65",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Gemessen bei −11 V am Eingang und 500 mA, soweit nicht anders angegeben. Min. und max. nach dem Betrag. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 1,5 W Verlustleistung möglich. Quelle: Fairchild LM79XX, Rev. 1.0.3.",
+  "specs_note_en": "Measured at −11 V input and 500 mA unless noted otherwise. Min. and max. refer to the magnitude. Without a heat sink only about 1.5 W can be dissipated at 25 °C ambient (calculated). Source: Fairchild LM79XX, Rev. 1.0.3.",
+  "value": "7906"
+ },
+ {
+  "id": "regler_7908_to220_h",
+  "name": "7908 (−8 V, 1 A), liegend",
+  "name_en": "7908 (−8 V, 1 A), lying",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-220 liegend: 79xx, negative Festspannungsregler",
+  "group_en": "TO-220 lying: 79xx, negative fixed regulators",
+  "info": "Negativer Festspannungsregler LM7908, −8 V, bis 1 A, TO-220 liegend, Kühlfahne unten. Pins von links, Schrift lesbar: GND, IN, OUT. Kühlfahne = IN (negative Eingangsspannung). Das Schraubenloch liegt auf einem Rasterloch, für M3 auf 3,2 mm aufbohren. Schraube und Kupfer an der Kühlfahne liegen auf deren Potenzial, sonst mit Glimmerscheibe und Buchse isolieren. Passt auf den Kühlkörper Fischer FK 234: beide auf dasselbe Loch setzen. Der ist 15 mm hoch, die Beinchen (etwa 13 mm) dafür mit Draht verlängern.",
+  "info_en": "Negative fixed regulator LM7908, −8 V, up to 1 A, TO-220 lying flat, tab down. Pins from the left, marking readable: GND, IN, OUT. Tab = IN (negative input voltage). The screw hole is on a grid hole, drill it to 3.2 mm for M3. Screw and copper touching the tab are at its potential, otherwise insulate with a mica washer and bushing. Fits the Fischer FK 234 heat sink: put both on the same hole. It is 15 mm high, so extend the leads (about 13 mm) with wire.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.161,
+    "w": 4.0,
+    "h": 5.945,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.667,
+    "w": 4.0,
+    "h": 3.451,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "2",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−7.7",
+    "typ": "−8",
+    "max": "−8.3",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−7.6",
+    "max": "−8.4",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "−10",
+    "max": "−23",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "−35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "300",
+    "cond": "−35 V am Eingang",
+    "cond_en": "−35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3",
+    "max": "6",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "10",
+    "max": "160",
+    "cond": "−10,5 bis −25 V",
+    "cond_en": "−10.5 to −25 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "12",
+    "max": "160",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−0.6",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "54",
+    "typ": "60",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "175",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "65",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Gemessen bei −14 V am Eingang und 500 mA, soweit nicht anders angegeben. Min. und max. nach dem Betrag. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 1,5 W Verlustleistung möglich. Quelle: Fairchild LM79XX, Rev. 1.0.3.",
+  "specs_note_en": "Measured at −14 V input and 500 mA unless noted otherwise. Min. and max. refer to the magnitude. Without a heat sink only about 1.5 W can be dissipated at 25 °C ambient (calculated). Source: Fairchild LM79XX, Rev. 1.0.3.",
+  "value": "7908"
+ },
+ {
+  "id": "regler_7909_to220_h",
+  "name": "7909 (−9 V, 1 A), liegend",
+  "name_en": "7909 (−9 V, 1 A), lying",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-220 liegend: 79xx, negative Festspannungsregler",
+  "group_en": "TO-220 lying: 79xx, negative fixed regulators",
+  "info": "Negativer Festspannungsregler LM7909, −9 V, bis 1 A, TO-220 liegend, Kühlfahne unten. Pins von links, Schrift lesbar: GND, IN, OUT. Kühlfahne = IN (negative Eingangsspannung). Das Schraubenloch liegt auf einem Rasterloch, für M3 auf 3,2 mm aufbohren. Schraube und Kupfer an der Kühlfahne liegen auf deren Potenzial, sonst mit Glimmerscheibe und Buchse isolieren. Passt auf den Kühlkörper Fischer FK 234: beide auf dasselbe Loch setzen. Der ist 15 mm hoch, die Beinchen (etwa 13 mm) dafür mit Draht verlängern.",
+  "info_en": "Negative fixed regulator LM7909, −9 V, up to 1 A, TO-220 lying flat, tab down. Pins from the left, marking readable: GND, IN, OUT. Tab = IN (negative input voltage). The screw hole is on a grid hole, drill it to 3.2 mm for M3. Screw and copper touching the tab are at its potential, otherwise insulate with a mica washer and bushing. Fits the Fischer FK 234 heat sink: put both on the same hole. It is 15 mm high, so extend the leads (about 13 mm) with wire.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.161,
+    "w": 4.0,
+    "h": 5.945,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.667,
+    "w": 4.0,
+    "h": 3.451,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "2",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−8.7",
+    "typ": "−9.0",
+    "max": "−9.3",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−8.6",
+    "max": "−9.4",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "−11.5",
+    "max": "−23",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "−35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "300",
+    "cond": "−35 V am Eingang",
+    "cond_en": "−35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3",
+    "max": "6",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "10",
+    "max": "180",
+    "cond": "−11,5 bis −26 V",
+    "cond_en": "−11.5 to −26 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "12",
+    "max": "180",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−0.6",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "54",
+    "typ": "60",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "175",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "65",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Gemessen bei −15 V am Eingang und 500 mA, soweit nicht anders angegeben. Min. und max. nach dem Betrag. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 1,5 W Verlustleistung möglich. Quelle: Fairchild LM79XX, Rev. 1.0.3.",
+  "specs_note_en": "Measured at −15 V input and 500 mA unless noted otherwise. Min. and max. refer to the magnitude. Without a heat sink only about 1.5 W can be dissipated at 25 °C ambient (calculated). Source: Fairchild LM79XX, Rev. 1.0.3.",
+  "value": "7909"
+ },
+ {
+  "id": "regler_7910_to220_h",
+  "name": "7910 (−10 V, 1 A), liegend",
+  "name_en": "7910 (−10 V, 1 A), lying",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-220 liegend: 79xx, negative Festspannungsregler",
+  "group_en": "TO-220 lying: 79xx, negative fixed regulators",
+  "info": "Negativer Festspannungsregler LM7910, −10 V, bis 1 A, TO-220 liegend, Kühlfahne unten. Pins von links, Schrift lesbar: GND, IN, OUT. Kühlfahne = IN (negative Eingangsspannung). Das Schraubenloch liegt auf einem Rasterloch, für M3 auf 3,2 mm aufbohren. Schraube und Kupfer an der Kühlfahne liegen auf deren Potenzial, sonst mit Glimmerscheibe und Buchse isolieren. Passt auf den Kühlkörper Fischer FK 234: beide auf dasselbe Loch setzen. Der ist 15 mm hoch, die Beinchen (etwa 13 mm) dafür mit Draht verlängern.",
+  "info_en": "Negative fixed regulator LM7910, −10 V, up to 1 A, TO-220 lying flat, tab down. Pins from the left, marking readable: GND, IN, OUT. Tab = IN (negative input voltage). The screw hole is on a grid hole, drill it to 3.2 mm for M3. Screw and copper touching the tab are at its potential, otherwise insulate with a mica washer and bushing. Fits the Fischer FK 234 heat sink: put both on the same hole. It is 15 mm high, so extend the leads (about 13 mm) with wire.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.161,
+    "w": 4.0,
+    "h": 5.945,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.667,
+    "w": 4.0,
+    "h": 3.451,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "2",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−9.6",
+    "typ": "−10",
+    "max": "−10.4",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−9.5",
+    "max": "−10.5",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "−12",
+    "max": "−28",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "−35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "300",
+    "cond": "−35 V am Eingang",
+    "cond_en": "−35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3",
+    "max": "6",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "12",
+    "max": "200",
+    "cond": "−12,5 bis −28 V",
+    "cond_en": "−12.5 to −28 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "12",
+    "max": "200",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−1",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "54",
+    "typ": "60",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "280",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "65",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Gemessen bei −17 V am Eingang und 500 mA, soweit nicht anders angegeben. Min. und max. nach dem Betrag. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 1,5 W Verlustleistung möglich. Quelle: Fairchild LM79XX, Rev. 1.0.3.",
+  "specs_note_en": "Measured at −17 V input and 500 mA unless noted otherwise. Min. and max. refer to the magnitude. Without a heat sink only about 1.5 W can be dissipated at 25 °C ambient (calculated). Source: Fairchild LM79XX, Rev. 1.0.3.",
+  "value": "7910"
+ },
+ {
+  "id": "regler_7912_to220_h",
+  "name": "7912 (−12 V, 1 A), liegend",
+  "name_en": "7912 (−12 V, 1 A), lying",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-220 liegend: 79xx, negative Festspannungsregler",
+  "group_en": "TO-220 lying: 79xx, negative fixed regulators",
+  "info": "Negativer Festspannungsregler LM7912, −12 V, bis 1 A, TO-220 liegend, Kühlfahne unten. Pins von links, Schrift lesbar: GND, IN, OUT. Kühlfahne = IN (negative Eingangsspannung). Das Schraubenloch liegt auf einem Rasterloch, für M3 auf 3,2 mm aufbohren. Schraube und Kupfer an der Kühlfahne liegen auf deren Potenzial, sonst mit Glimmerscheibe und Buchse isolieren. Passt auf den Kühlkörper Fischer FK 234: beide auf dasselbe Loch setzen. Der ist 15 mm hoch, die Beinchen (etwa 13 mm) dafür mit Draht verlängern.",
+  "info_en": "Negative fixed regulator LM7912, −12 V, up to 1 A, TO-220 lying flat, tab down. Pins from the left, marking readable: GND, IN, OUT. Tab = IN (negative input voltage). The screw hole is on a grid hole, drill it to 3.2 mm for M3. Screw and copper touching the tab are at its potential, otherwise insulate with a mica washer and bushing. Fits the Fischer FK 234 heat sink: put both on the same hole. It is 15 mm high, so extend the leads (about 13 mm) with wire.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.161,
+    "w": 4.0,
+    "h": 5.945,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.667,
+    "w": 4.0,
+    "h": 3.451,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "2",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−11.5",
+    "typ": "−12",
+    "max": "−12.5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−11.4",
+    "max": "−12.6",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "−15.5",
+    "max": "−27",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "−35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "300",
+    "cond": "−35 V am Eingang",
+    "cond_en": "−35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3",
+    "max": "6",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "12",
+    "max": "240",
+    "cond": "−14,5 bis −30 V",
+    "cond_en": "−14.5 to −30 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "12",
+    "max": "240",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−0.8",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "54",
+    "typ": "60",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "200",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "65",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Gemessen bei −19 V am Eingang und 500 mA, soweit nicht anders angegeben. Min. und max. nach dem Betrag. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 1,5 W Verlustleistung möglich. Quelle: Fairchild LM79XX, Rev. 1.0.3.",
+  "specs_note_en": "Measured at −19 V input and 500 mA unless noted otherwise. Min. and max. refer to the magnitude. Without a heat sink only about 1.5 W can be dissipated at 25 °C ambient (calculated). Source: Fairchild LM79XX, Rev. 1.0.3.",
+  "value": "7912"
+ },
+ {
+  "id": "regler_7915_to220_h",
+  "name": "7915 (−15 V, 1 A), liegend",
+  "name_en": "7915 (−15 V, 1 A), lying",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-220 liegend: 79xx, negative Festspannungsregler",
+  "group_en": "TO-220 lying: 79xx, negative fixed regulators",
+  "info": "Negativer Festspannungsregler LM7915, −15 V, bis 1 A, TO-220 liegend, Kühlfahne unten. Pins von links, Schrift lesbar: GND, IN, OUT. Kühlfahne = IN (negative Eingangsspannung). Das Schraubenloch liegt auf einem Rasterloch, für M3 auf 3,2 mm aufbohren. Schraube und Kupfer an der Kühlfahne liegen auf deren Potenzial, sonst mit Glimmerscheibe und Buchse isolieren. Passt auf den Kühlkörper Fischer FK 234: beide auf dasselbe Loch setzen. Der ist 15 mm hoch, die Beinchen (etwa 13 mm) dafür mit Draht verlängern.",
+  "info_en": "Negative fixed regulator LM7915, −15 V, up to 1 A, TO-220 lying flat, tab down. Pins from the left, marking readable: GND, IN, OUT. Tab = IN (negative input voltage). The screw hole is on a grid hole, drill it to 3.2 mm for M3. Screw and copper touching the tab are at its potential, otherwise insulate with a mica washer and bushing. Fits the Fischer FK 234 heat sink: put both on the same hole. It is 15 mm high, so extend the leads (about 13 mm) with wire.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.161,
+    "w": 4.0,
+    "h": 5.945,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.667,
+    "w": 4.0,
+    "h": 3.451,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "2",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−14.4",
+    "typ": "−15",
+    "max": "−15.6",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−14.25",
+    "max": "−15.75",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "−18",
+    "max": "−30",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "−35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "300",
+    "cond": "−35 V am Eingang",
+    "cond_en": "−35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3",
+    "max": "6",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "12",
+    "max": "300",
+    "cond": "−17,5 bis −30 V",
+    "cond_en": "−17.5 to −30 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "12",
+    "max": "300",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−0.9",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "54",
+    "typ": "60",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "250",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "65",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Gemessen bei −23 V am Eingang und 500 mA, soweit nicht anders angegeben. Min. und max. nach dem Betrag. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 1,5 W Verlustleistung möglich. Quelle: Fairchild LM79XX, Rev. 1.0.3.",
+  "specs_note_en": "Measured at −23 V input and 500 mA unless noted otherwise. Min. and max. refer to the magnitude. Without a heat sink only about 1.5 W can be dissipated at 25 °C ambient (calculated). Source: Fairchild LM79XX, Rev. 1.0.3.",
+  "value": "7915"
+ },
+ {
+  "id": "regler_7918_to220_h",
+  "name": "7918 (−18 V, 1 A), liegend",
+  "name_en": "7918 (−18 V, 1 A), lying",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-220 liegend: 79xx, negative Festspannungsregler",
+  "group_en": "TO-220 lying: 79xx, negative fixed regulators",
+  "info": "Negativer Festspannungsregler LM7918, −18 V, bis 1 A, TO-220 liegend, Kühlfahne unten. Pins von links, Schrift lesbar: GND, IN, OUT. Kühlfahne = IN (negative Eingangsspannung). Das Schraubenloch liegt auf einem Rasterloch, für M3 auf 3,2 mm aufbohren. Schraube und Kupfer an der Kühlfahne liegen auf deren Potenzial, sonst mit Glimmerscheibe und Buchse isolieren. Passt auf den Kühlkörper Fischer FK 234: beide auf dasselbe Loch setzen. Der ist 15 mm hoch, die Beinchen (etwa 13 mm) dafür mit Draht verlängern.",
+  "info_en": "Negative fixed regulator LM7918, −18 V, up to 1 A, TO-220 lying flat, tab down. Pins from the left, marking readable: GND, IN, OUT. Tab = IN (negative input voltage). The screw hole is on a grid hole, drill it to 3.2 mm for M3. Screw and copper touching the tab are at its potential, otherwise insulate with a mica washer and bushing. Fits the Fischer FK 234 heat sink: put both on the same hole. It is 15 mm high, so extend the leads (about 13 mm) with wire.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.161,
+    "w": 4.0,
+    "h": 5.945,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.667,
+    "w": 4.0,
+    "h": 3.451,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "2",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−17.3",
+    "typ": "−18",
+    "max": "−18.7",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−17.1",
+    "max": "−18.9",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "−22.5",
+    "max": "−33",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "−35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "300",
+    "cond": "−35 V am Eingang",
+    "cond_en": "−35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3",
+    "max": "6",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "15",
+    "max": "360",
+    "cond": "−21 bis −33 V",
+    "cond_en": "−21 to −33 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "15",
+    "max": "360",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−1",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "54",
+    "typ": "60",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "300",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "65",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Gemessen bei −27 V am Eingang und 500 mA, soweit nicht anders angegeben. Min. und max. nach dem Betrag. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 1,5 W Verlustleistung möglich. Quelle: Fairchild LM79XX, Rev. 1.0.3.",
+  "specs_note_en": "Measured at −27 V input and 500 mA unless noted otherwise. Min. and max. refer to the magnitude. Without a heat sink only about 1.5 W can be dissipated at 25 °C ambient (calculated). Source: Fairchild LM79XX, Rev. 1.0.3.",
+  "value": "7918"
+ },
+ {
+  "id": "regler_7924_to220_h",
+  "name": "7924 (−24 V, 1 A), liegend",
+  "name_en": "7924 (−24 V, 1 A), lying",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-220 liegend: 79xx, negative Festspannungsregler",
+  "group_en": "TO-220 lying: 79xx, negative fixed regulators",
+  "info": "Negativer Festspannungsregler LM7924, −24 V, bis 1 A, TO-220 liegend, Kühlfahne unten. Pins von links, Schrift lesbar: GND, IN, OUT. Kühlfahne = IN (negative Eingangsspannung). Das Schraubenloch liegt auf einem Rasterloch, für M3 auf 3,2 mm aufbohren. Schraube und Kupfer an der Kühlfahne liegen auf deren Potenzial, sonst mit Glimmerscheibe und Buchse isolieren. Passt auf den Kühlkörper Fischer FK 234: beide auf dasselbe Loch setzen. Der ist 15 mm hoch, die Beinchen (etwa 13 mm) dafür mit Draht verlängern.",
+  "info_en": "Negative fixed regulator LM7924, −24 V, up to 1 A, TO-220 lying flat, tab down. Pins from the left, marking readable: GND, IN, OUT. Tab = IN (negative input voltage). The screw hole is on a grid hole, drill it to 3.2 mm for M3. Screw and copper touching the tab are at its potential, otherwise insulate with a mica washer and bushing. Fits the Fischer FK 234 heat sink: put both on the same hole. It is 15 mm high, so extend the leads (about 13 mm) with wire.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.161,
+    "w": 4.0,
+    "h": 5.945,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.667,
+    "w": 4.0,
+    "h": 3.451,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.217,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "2",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−23",
+    "typ": "−24",
+    "max": "−25",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−22.8",
+    "max": "−25.2",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "−27",
+    "max": "−38",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "300",
+    "cond": "−35 V am Eingang",
+    "cond_en": "−35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3",
+    "max": "6",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "15",
+    "max": "480",
+    "cond": "−27 bis −38 V",
+    "cond_en": "−27 to −38 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "15",
+    "max": "480",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−1",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "54",
+    "typ": "60",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "400",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "65",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Zum Grenzwert der Eingangsspannung ist das Datenblatt widersprüchlich: allgemein −35 V, beim 7924 aber Messung bis −38 V. Gemessen bei −33 V am Eingang und 500 mA, soweit nicht anders angegeben. Min. und max. nach dem Betrag. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 1,5 W Verlustleistung möglich. Quelle: Fairchild LM79XX, Rev. 1.0.3.",
+  "specs_note_en": "The datasheet contradicts itself on the input voltage limit: −35 V in general, but the 7924 is tested up to −38 V. Measured at −33 V input and 500 mA unless noted otherwise. Min. and max. refer to the magnitude. Without a heat sink only about 1.5 W can be dissipated at 25 °C ambient (calculated). Source: Fairchild LM79XX, Rev. 1.0.3.",
+  "value": "7924"
+ }
+]

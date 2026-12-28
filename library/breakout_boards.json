@@ -1,0 +1,1016 @@
+[
+ {
+  "id": "breakout_sop8",
+  "name": "Breakout-Board SOP-8 (Stiftleisten)",
+  "name_en": "Breakout board SOP-8 (pin headers)",
+  "prefix": "U",
+  "category": "Pads",
+  "generic": true,
+  "group": "SMD-Adapter SOP auf 2,54 mm",
+  "group_en": "SMD adapters SOP to 2.54 mm",
+  "info": "Adapterplatine für ein SMD-IC im Gehäuse SOP-8 (SO-8/SOIC-8), mit zwei Stiftleisten im 2,54-mm-Raster auf die Lochrasterplatine gesteckt bzw. gelötet. Außenmaße 12,0 × 12,0 mm. IC-Typ als Wert eintragen. Pin 1 unten links (Punkt), Zählung gegen den Uhrzeigersinn wie beim DIP (angenommen, bitte am Board prüfen). Reihenabstand 4 Löcher (10,16 mm) ist aus den Außenmaßen geschätzt und in den Eigenschaften änderbar.",
+  "info_en": "Adapter board for an SMD IC in SOP-8 (SO-8/SOIC-8), plugged or soldered onto the perfboard with two pin headers on the 2.54 mm grid. Outline 12.0 × 12.0 mm. Enter the IC type as value. Pin 1 bottom left (dot), numbered counter-clockwise like DIP (assumed, please check on the board). Row spacing 4 holes (10.16 mm) is estimated from the outline and adjustable in the properties.",
+  "params": {
+   "d": {
+    "label": "Reihenabstand (Löcher)",
+    "label_en": "Row spacing (holes)",
+    "default": 4,
+    "min": 2,
+    "max": 12
+   }
+  },
+  "pins": {
+   "gen": "dual_row",
+   "count": 8,
+   "row_distance": "d"
+  },
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.862,
+    "y": -0.362,
+    "w": 4.724,
+    "h": "d+0.724",
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 4,
+    "h": 1,
+    "fill": "#242424"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": "d-0.5",
+    "w": 4,
+    "h": 1,
+    "fill": "#242424"
+   },
+   {
+    "shape": "rect",
+    "x": 0.455,
+    "y": "d/2-1.181",
+    "w": 2.089,
+    "h": 2.362,
+    "fill": "#d4b25a"
+   },
+   {
+    "shape": "rect",
+    "x": 0.535,
+    "y": "d/2-0.768",
+    "w": 1.929,
+    "h": 1.535,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.785,
+    "cy": "d/2+0.518",
+    "r": 0.12,
+    "fill": "#bdbdbd"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": "d-1.1",
+    "text": "1",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.1,
+    "text": "8",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": "d-1.1",
+    "text": "4",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 1.1,
+    "text": "5",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "breakout_sop14",
+  "name": "Breakout-Board SOP-14 (Stiftleisten)",
+  "name_en": "Breakout board SOP-14 (pin headers)",
+  "prefix": "U",
+  "category": "Pads",
+  "generic": true,
+  "group": "SMD-Adapter SOP auf 2,54 mm",
+  "group_en": "SMD adapters SOP to 2.54 mm",
+  "info": "Adapterplatine für ein SMD-IC im Gehäuse SOP-14 (SO-14/SOIC-14), mit zwei Stiftleisten im 2,54-mm-Raster auf die Lochrasterplatine gesteckt bzw. gelötet. Außenmaße 17,8 × 17,7 mm. IC-Typ als Wert eintragen. Pin 1 unten links (Punkt), Zählung gegen den Uhrzeigersinn wie beim DIP (angenommen, bitte am Board prüfen). Reihenabstand 6 Löcher (15,24 mm) ist aus den Außenmaßen geschätzt und in den Eigenschaften änderbar.",
+  "info_en": "Adapter board for an SMD IC in SOP-14 (SO-14/SOIC-14), plugged or soldered onto the perfboard with two pin headers on the 2.54 mm grid. Outline 17.8 × 17.7 mm. Enter the IC type as value. Pin 1 bottom left (dot), numbered counter-clockwise like DIP (assumed, please check on the board). Row spacing 6 holes (15.24 mm) is estimated from the outline and adjustable in the properties.",
+  "params": {
+   "d": {
+    "label": "Reihenabstand (Löcher)",
+    "label_en": "Row spacing (holes)",
+    "default": 6,
+    "min": 2,
+    "max": 12
+   }
+  },
+  "pins": {
+   "gen": "dual_row",
+   "count": 14,
+   "row_distance": "d"
+  },
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.504,
+    "y": -0.484,
+    "w": 7.008,
+    "h": "d+0.969",
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 7,
+    "h": 1,
+    "fill": "#242424"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": "d-0.5",
+    "w": 7,
+    "h": 1,
+    "fill": "#242424"
+   },
+   {
+    "shape": "rect",
+    "x": 1.217,
+    "y": "d/2-1.181",
+    "w": 3.566,
+    "h": 2.362,
+    "fill": "#d4b25a"
+   },
+   {
+    "shape": "rect",
+    "x": 1.297,
+    "y": "d/2-0.768",
+    "w": 3.406,
+    "h": 1.535,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.547,
+    "cy": "d/2+0.518",
+    "r": 0.12,
+    "fill": "#bdbdbd"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": "d-1.1",
+    "text": "1",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.1,
+    "text": "14",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 6,
+    "y": "d-1.1",
+    "text": "7",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 6,
+    "y": 1.1,
+    "text": "8",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "breakout_sop16",
+  "name": "Breakout-Board SOP-16 (Stiftleisten)",
+  "name_en": "Breakout board SOP-16 (pin headers)",
+  "prefix": "U",
+  "category": "Pads",
+  "generic": true,
+  "group": "SMD-Adapter SOP auf 2,54 mm",
+  "group_en": "SMD adapters SOP to 2.54 mm",
+  "info": "Adapterplatine für ein SMD-IC im Gehäuse SOP-16 (SO-16/SOIC-16), mit zwei Stiftleisten im 2,54-mm-Raster auf die Lochrasterplatine gesteckt bzw. gelötet. Außenmaße 21,0 × 15,6 mm. IC-Typ als Wert eintragen. Pin 1 unten links (Punkt), Zählung gegen den Uhrzeigersinn wie beim DIP (angenommen, bitte am Board prüfen). Reihenabstand 5 Löcher (12,7 mm) ist aus den Außenmaßen geschätzt und in den Eigenschaften änderbar.",
+  "info_en": "Adapter board for an SMD IC in SOP-16 (SO-16/SOIC-16), plugged or soldered onto the perfboard with two pin headers on the 2.54 mm grid. Outline 21.0 × 15.6 mm. Enter the IC type as value. Pin 1 bottom left (dot), numbered counter-clockwise like DIP (assumed, please check on the board). Row spacing 5 holes (12.7 mm) is estimated from the outline and adjustable in the properties.",
+  "params": {
+   "d": {
+    "label": "Reihenabstand (Löcher)",
+    "label_en": "Row spacing (holes)",
+    "default": 5,
+    "min": 2,
+    "max": 12
+   }
+  },
+  "pins": {
+   "gen": "dual_row",
+   "count": 16,
+   "row_distance": "d"
+  },
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.634,
+    "y": -0.571,
+    "w": 8.268,
+    "h": "d+1.142",
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 8,
+    "h": 1,
+    "fill": "#242424"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": "d-0.5",
+    "w": 8,
+    "h": 1,
+    "fill": "#242424"
+   },
+   {
+    "shape": "rect",
+    "x": 1.471,
+    "y": "d/2-1.181",
+    "w": 4.058,
+    "h": 2.362,
+    "fill": "#d4b25a"
+   },
+   {
+    "shape": "rect",
+    "x": 1.551,
+    "y": "d/2-0.768",
+    "w": 3.898,
+    "h": 1.535,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.801,
+    "cy": "d/2+0.518",
+    "r": 0.12,
+    "fill": "#bdbdbd"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": "d-1.1",
+    "text": "1",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.1,
+    "text": "16",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 7,
+    "y": "d-1.1",
+    "text": "8",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 7,
+    "y": 1.1,
+    "text": "9",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "breakout_sop20",
+  "name": "Breakout-Board SOP-20 (Stiftleisten)",
+  "name_en": "Breakout board SOP-20 (pin headers)",
+  "prefix": "U",
+  "category": "Pads",
+  "generic": true,
+  "group": "SMD-Adapter SOP auf 2,54 mm",
+  "group_en": "SMD adapters SOP to 2.54 mm",
+  "info": "Adapterplatine für ein SMD-IC im Gehäuse SOP-20 (SO-20/SOIC-20), mit zwei Stiftleisten im 2,54-mm-Raster auf die Lochrasterplatine gesteckt bzw. gelötet. Außenmaße 25,4 × 17,8 mm. IC-Typ als Wert eintragen. Pin 1 unten links (Punkt), Zählung gegen den Uhrzeigersinn wie beim DIP (so auf dem Board aufgedruckt). Vorne SOP mit 1,27 mm, hinten SSOP mit 0,65 mm Raster; beide Seiten gleich beschriftet, derselbe Stift hat vorne und hinten verschiedene Nummern (z. B. 1 und 20). Reihenabstand 6 Löcher (15,24 mm) ist aus den Außenmaßen geschätzt und in den Eigenschaften änderbar.",
+  "info_en": "Adapter board for an SMD IC in SOP-20 (SO-20/SOIC-20), plugged or soldered onto the perfboard with two pin headers on the 2.54 mm grid. Outline 25.4 × 17.8 mm. Enter the IC type as value. Pin 1 bottom left (dot), numbered counter-clockwise like DIP (as printed on the board). Front SOP 1.27 mm, back SSOP 0.65 mm pitch; both sides labelled the same, so the same pin has different numbers front and back (e.g. 1 and 20). Row spacing 6 holes (15.24 mm) is estimated from the outline and adjustable in the properties.",
+  "params": {
+   "d": {
+    "label": "Reihenabstand (Löcher)",
+    "label_en": "Row spacing (holes)",
+    "default": 6,
+    "min": 2,
+    "max": 12
+   }
+  },
+  "pins": {
+   "gen": "dual_row",
+   "count": 20,
+   "row_distance": "d"
+  },
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.504,
+    "w": 10.0,
+    "h": "d+1.008",
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 10,
+    "h": 1,
+    "fill": "#242424"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": "d-0.5",
+    "w": 10,
+    "h": 1,
+    "fill": "#242424"
+   },
+   {
+    "shape": "rect",
+    "x": 1.9,
+    "y": "d/2-2.028",
+    "w": 5.199,
+    "h": 4.055,
+    "fill": "#d4b25a"
+   },
+   {
+    "shape": "rect",
+    "x": 1.98,
+    "y": "d/2-1.476",
+    "w": 5.039,
+    "h": 2.953,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": 2.23,
+    "cy": "d/2+1.226",
+    "r": 0.12,
+    "fill": "#bdbdbd"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": "d-1.1",
+    "text": "1",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.1,
+    "text": "20",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 9,
+    "y": "d-1.1",
+    "text": "10",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 9,
+    "y": 1.1,
+    "text": "11",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "breakout_sop24",
+  "name": "Breakout-Board SOP-24 (Stiftleisten)",
+  "name_en": "Breakout board SOP-24 (pin headers)",
+  "prefix": "U",
+  "category": "Pads",
+  "generic": true,
+  "group": "SMD-Adapter SOP auf 2,54 mm",
+  "group_en": "SMD adapters SOP to 2.54 mm",
+  "info": "Adapterplatine für ein SMD-IC im Gehäuse SOP-24 (SO-24/SOIC-24), mit zwei Stiftleisten im 2,54-mm-Raster auf die Lochrasterplatine gesteckt bzw. gelötet. Außenmaße 30,5 × 17,8 mm. IC-Typ als Wert eintragen. Pin 1 unten links (Punkt), Zählung gegen den Uhrzeigersinn wie beim DIP (so auf dem Board aufgedruckt). Vorne SOP mit 1,27 mm, hinten SSOP mit 0,65 mm Raster; beide Seiten gleich beschriftet, derselbe Stift hat vorne und hinten verschiedene Nummern (z. B. 1 und 24). Reihenabstand 6 Löcher (15,24 mm) ist aus den Außenmaßen geschätzt und in den Eigenschaften änderbar.",
+  "info_en": "Adapter board for an SMD IC in SOP-24 (SO-24/SOIC-24), plugged or soldered onto the perfboard with two pin headers on the 2.54 mm grid. Outline 30.5 × 17.8 mm. Enter the IC type as value. Pin 1 bottom left (dot), numbered counter-clockwise like DIP (as printed on the board). Front SOP 1.27 mm, back SSOP 0.65 mm pitch; both sides labelled the same, so the same pin has different numbers front and back (e.g. 1 and 24). Row spacing 6 holes (15.24 mm) is estimated from the outline and adjustable in the properties.",
+  "params": {
+   "d": {
+    "label": "Reihenabstand (Löcher)",
+    "label_en": "Row spacing (holes)",
+    "default": 6,
+    "min": 2,
+    "max": 12
+   }
+  },
+  "pins": {
+   "gen": "dual_row",
+   "count": 24,
+   "row_distance": "d"
+  },
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.504,
+    "y": -0.504,
+    "w": 12.008,
+    "h": "d+1.008",
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 12,
+    "h": 1,
+    "fill": "#242424"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": "d-0.5",
+    "w": 12,
+    "h": 1,
+    "fill": "#242424"
+   },
+   {
+    "shape": "rect",
+    "x": 2.389,
+    "y": "d/2-2.028",
+    "w": 6.223,
+    "h": 4.055,
+    "fill": "#d4b25a"
+   },
+   {
+    "shape": "rect",
+    "x": 2.469,
+    "y": "d/2-1.476",
+    "w": 6.063,
+    "h": 2.953,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": 2.719,
+    "cy": "d/2+1.226",
+    "r": 0.12,
+    "fill": "#bdbdbd"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": "d-1.1",
+    "text": "1",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.1,
+    "text": "24",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 11,
+    "y": "d-1.1",
+    "text": "12",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 11,
+    "y": 1.1,
+    "text": "13",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "breakout_sop28",
+  "name": "Breakout-Board SOP-28 (Stiftleisten)",
+  "name_en": "Breakout board SOP-28 (pin headers)",
+  "prefix": "U",
+  "category": "Pads",
+  "generic": true,
+  "group": "SMD-Adapter SOP auf 2,54 mm",
+  "group_en": "SMD adapters SOP to 2.54 mm",
+  "info": "Adapterplatine für ein SMD-IC im Gehäuse SOP-28 (SO-28/SOIC-28), mit zwei Stiftleisten im 2,54-mm-Raster auf die Lochrasterplatine gesteckt bzw. gelötet. Außenmaße 35,5 × 20,3 mm. IC-Typ als Wert eintragen. Pin 1 unten links (Punkt), Zählung gegen den Uhrzeigersinn wie beim DIP (so auf dem Board aufgedruckt). Vorne SOP mit 1,27 mm, hinten SSOP mit 0,65 mm Raster; beide Seiten gleich beschriftet, derselbe Stift hat vorne und hinten verschiedene Nummern (z. B. 1 und 28). Reihenabstand 7 Löcher (17,78 mm) ist aus den Außenmaßen geschätzt und in den Eigenschaften änderbar.",
+  "info_en": "Adapter board for an SMD IC in SOP-28 (SO-28/SOIC-28), plugged or soldered onto the perfboard with two pin headers on the 2.54 mm grid. Outline 35.5 × 20.3 mm. Enter the IC type as value. Pin 1 bottom left (dot), numbered counter-clockwise like DIP (as printed on the board). Front SOP 1.27 mm, back SSOP 0.65 mm pitch; both sides labelled the same, so the same pin has different numbers front and back (e.g. 1 and 28). Row spacing 7 holes (17.78 mm) is estimated from the outline and adjustable in the properties.",
+  "params": {
+   "d": {
+    "label": "Reihenabstand (Löcher)",
+    "label_en": "Row spacing (holes)",
+    "default": 7,
+    "min": 2,
+    "max": 12
+   }
+  },
+  "pins": {
+   "gen": "dual_row",
+   "count": 28,
+   "row_distance": "d"
+  },
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.488,
+    "y": -0.496,
+    "w": 13.976,
+    "h": "d+0.992",
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 14,
+    "h": 1,
+    "fill": "#242424"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": "d-0.5",
+    "w": 14,
+    "h": 1,
+    "fill": "#242424"
+   },
+   {
+    "shape": "rect",
+    "x": 2.896,
+    "y": "d/2-2.028",
+    "w": 7.207,
+    "h": 4.055,
+    "fill": "#d4b25a"
+   },
+   {
+    "shape": "rect",
+    "x": 2.976,
+    "y": "d/2-1.476",
+    "w": 7.047,
+    "h": 2.953,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": 3.226,
+    "cy": "d/2+1.226",
+    "r": 0.12,
+    "fill": "#bdbdbd"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": "d-1.1",
+    "text": "1",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.1,
+    "text": "28",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 13,
+    "y": "d-1.1",
+    "text": "14",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 13,
+    "y": 1.1,
+    "text": "15",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "breakout_sop10",
+  "name": "Breakout-Board SOP-10 (Stiftleisten)",
+  "name_en": "Breakout board SOP-10 (pin headers)",
+  "prefix": "U",
+  "category": "Pads",
+  "generic": true,
+  "group": "SMD-Adapter SOP auf 2,54 mm",
+  "group_en": "SMD adapters SOP to 2.54 mm",
+  "info": "Adapterplatine für ein SMD-Bauteil im Gehäuse SOP-10, mit zwei Stiftleisten im 2,54-mm-Raster. Außenmaße 12,7 × 10,2 mm. Typ als Wert eintragen. Reihenabstand 3 Löcher (7,62 mm) aus den Außenmaßen geschätzt, in den Eigenschaften änderbar. Pinzählung wie DIP angenommen (Pin 1 unten links, gegen den Uhrzeigersinn), bitte am Board prüfen. Auf dem Board sitzt vermutlich ein MSOP-10 (3 × 3 mm), ein SOIC-10 ist nicht genormt.",
+  "info_en": "Adapter board for an SMD part in SOP-10, with two pin headers on the 2.54 mm grid. Outline 12.7 × 10.2 mm. Enter the type as value. Row spacing 3 holes (7.62 mm) estimated from the outline, adjustable in the properties. Pin numbering assumed like DIP (pin 1 bottom left, counter-clockwise), please check on the board. The board most likely takes an MSOP-10 (3 × 3 mm); SOIC-10 is not a standard package.",
+  "params": {
+   "d": {
+    "label": "Reihenabstand (Löcher)",
+    "label_en": "Row spacing (holes)",
+    "default": 3,
+    "min": 2,
+    "max": 12
+   }
+  },
+  "pins": {
+   "gen": "dual_row",
+   "count": 10,
+   "row_distance": "d"
+  },
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.508,
+    "w": 5.0,
+    "h": "d+1.016",
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 5,
+    "h": 1,
+    "fill": "#242424"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": "d-0.5",
+    "w": 5,
+    "h": 1,
+    "fill": "#242424"
+   },
+   {
+    "shape": "rect",
+    "x": 1.359,
+    "y": "d/2-0.965",
+    "w": 1.281,
+    "h": 1.929,
+    "fill": "#d4b25a"
+   },
+   {
+    "shape": "rect",
+    "x": 1.409,
+    "y": "d/2-0.591",
+    "w": 1.181,
+    "h": 1.181,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.589,
+    "cy": "d/2+0.411",
+    "r": 0.08,
+    "fill": "#bdbdbd"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": "d-1.1",
+    "text": "1",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.1,
+    "text": "10",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": "d-1.1",
+    "text": "5",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": 1.1,
+    "text": "6",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "breakout_sot89",
+  "name": "Breakout-Board SOT-89 (Stiftleiste)",
+  "name_en": "Breakout board SOT-89 (pin header)",
+  "prefix": "U",
+  "category": "Pads",
+  "generic": true,
+  "group": "SMD-Adapter SOT auf 2,54 mm",
+  "group_en": "SMD adapters SOT to 2.54 mm",
+  "info": "Adapterplatine für ein SMD-Bauteil im Gehäuse SOT-89, Außenmaße 7,6 × 12,1 mm, eine Stiftleiste mit 3 Stiften im 2,54-mm-Raster an der kurzen Seite, Bauteil darüber (laut Foto von Uwe). Typ als Wert eintragen. Stift 1–3 von links = Anschluss 1–3 des SOT-89. Die Kühlfahne ist mit Stift 2 verbunden. Gängige Boards tragen SOT-89 vorne und SOT-223 hinten; beide Seiten sind von links nach rechts 1, 2, 3 beschriftet, derselbe Stift hat also vorne und hinten verschiedene Nummern (1 und 3 vertauscht).",
+  "info_en": "Adapter board for an SMD part in SOT-89, outline 7.6 × 12.1 mm, one pin header with 3 pins on the 2.54 mm grid on the short side, part above it. Enter the type as value. Pins 1–3 from the left = SOT-89 terminals 1–3. The tab is connected to pin 2. Common boards carry SOT-89 on the front and SOT-223 on the back; both sides are labelled 1, 2, 3 from left to right, so the same pin has different numbers front and back (1 and 3 swapped).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "2"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "3"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.496,
+    "y": -4.264,
+    "w": 2.992,
+    "h": 4.764,
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 3,
+    "h": 1,
+    "fill": "#242424"
+   },
+   {
+    "shape": "rect",
+    "x": 0.665,
+    "y": -3.424,
+    "w": 0.669,
+    "h": 0.5,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.289,
+    "y": -2.04,
+    "w": 0.24,
+    "h": 0.45,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.88,
+    "y": -2.04,
+    "w": 0.24,
+    "h": 0.45,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.471,
+    "y": -2.04,
+    "w": 0.24,
+    "h": 0.45,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.114,
+    "y": -2.974,
+    "w": 1.772,
+    "h": 0.984,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -1.05,
+    "text": "1",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.05,
+    "text": "2",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -1.05,
+    "text": "3",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "breakout_sot223",
+  "name": "Breakout-Board SOT-223 (Stiftleiste)",
+  "name_en": "Breakout board SOT-223 (pin header)",
+  "prefix": "U",
+  "category": "Pads",
+  "generic": true,
+  "group": "SMD-Adapter SOT auf 2,54 mm",
+  "group_en": "SMD adapters SOT to 2.54 mm",
+  "info": "Adapterplatine für ein SMD-Bauteil im Gehäuse SOT-223, Außenmaße 7,6 × 12,1 mm, eine Stiftleiste mit 3 Stiften im 2,54-mm-Raster an der kurzen Seite, Bauteil darüber (laut Foto von Uwe). Typ als Wert eintragen. Stift 1–3 von links = Anschluss 1–3 des SOT-223. Ob die Kühlfahne mit Stift 2 verbunden ist, ist nicht bestätigt. Gängige Boards tragen SOT-89 vorne und SOT-223 hinten; beide Seiten sind von links nach rechts 1, 2, 3 beschriftet, derselbe Stift hat also vorne und hinten verschiedene Nummern (1 und 3 vertauscht).",
+  "info_en": "Adapter board for an SMD part in SOT-223, outline 7.6 × 12.1 mm, one pin header with 3 pins on the 2.54 mm grid on the short side, part above it. Enter the type as value. Pins 1–3 from the left = SOT-223 terminals 1–3. Whether the tab is connected to pin 2 is not confirmed. Common boards carry SOT-89 on the front and SOT-223 on the back; both sides are labelled 1, 2, 3 from left to right, so the same pin has different numbers front and back (1 and 3 swapped).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "2"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "3"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.496,
+    "y": -4.264,
+    "w": 2.992,
+    "h": 4.764,
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 3,
+    "h": 1,
+    "fill": "#242424"
+   },
+   {
+    "shape": "rect",
+    "x": 0.409,
+    "y": -3.621,
+    "w": 1.181,
+    "h": 0.5,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -0.026,
+    "y": -1.843,
+    "w": 0.24,
+    "h": 0.45,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.88,
+    "y": -1.843,
+    "w": 0.24,
+    "h": 0.45,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.786,
+    "y": -1.843,
+    "w": 0.24,
+    "h": 0.45,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -0.28,
+    "y": -3.171,
+    "w": 2.559,
+    "h": 1.378,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -1.05,
+    "text": "1",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.05,
+    "text": "2",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -1.05,
+    "text": "3",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "hidden": true
+ }
+]

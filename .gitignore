@@ -1,0 +1,32 @@
+# Selbst zugeordnete Datenblätter: Copyright liegt bei den Herstellern, daher nicht veröffentlichen.
+datasheets/
+
+# Eigene Daten des Anwenders (eigene Typen, Datenblatt-Zuordnungen, Sicherungen)
+library/own_*.json
+library/eigene_*.json
+library/_old_*/
+lochraster_eigene_daten*.zip
+
+# Eigene Projekte bleiben privat, Beispielprojekte im Ordner examples/ werden veröffentlicht
+*.lrp
+*_projekt.json
+*.lrp.bak
+!/examples/**/*.lrp
+!/examples/**/*_projekt.json
+# Feste Vorlage der Tests, unabhängig von examples/
+!/dev/tests/data/**/*.lrp
+!/dev/tests/data/**/*_projekt.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Betriebssystem und Editoren
+Thumbs.db
+desktop.ini
+.DS_Store
+*~
+.idea/
+.vscode/

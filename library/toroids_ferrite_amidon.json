@@ -1,0 +1,483 @@
+{
+ "id": "ringkern_ferrit_amidon",
+ "name": "Ferrit-Ringkern Amidon FT23 … FT240",
+ "name_en": "Ferrite toroid Amidon FT23 … FT240",
+ "prefix": "L",
+ "category": "Inductors",
+ "info": "Ferrit-Ringkern für Übertrager, Drosseln und Baluns (Maße: Fair-Rite). Material als Wert eintragen, z. B. FT37-43, 12 + 4 Wdg. Material 43 und 61 für breitbandige HF-Übertrager, 77 und 75 für niedrige Frequenzen. Eine Wicklung: ca. 270°, Pins 1a/1e. Zwei Wicklungen (Übertrager): Wicklung 1 ca. 240°, Pins 1a/1e, Wicklung 2 ca. 60°, Pins 2a/2e. Anschlüsse knapp außerhalb des Kerns im 2,54-mm-Raster.",
+ "info_en": "Ferrite toroid for transformers, chokes and baluns (dimensions: Fair-Rite). Enter the mix as value, e.g. FT37-43, 12 + 4 turns. Mix 43 and 61 for broadband RF transformers, 77 and 75 for low frequencies. One winding: approx. 270°, pins 1a/1e. Two windings (transformer): winding 1 approx. 240°, pins 1a/1e, winding 2 approx. 60°, pins 2a/2e. Leads just outside the core on the 2.54 mm grid.",
+ "params": {
+  "da": {
+   "label": "Außendurchmesser (0,1 mm)",
+   "label_en": "Outer diameter (0.1 mm)",
+   "default": 95,
+   "min": 30,
+   "max": 1400
+  },
+  "di": {
+   "label": "Innendurchmesser (0,1 mm)",
+   "label_en": "Inner diameter (0.1 mm)",
+   "default": 48,
+   "min": 15,
+   "max": 800
+  },
+  "h": {
+   "label": "Höhe (0,1 mm, nur Information)",
+   "label_en": "Height (0.1 mm, information only)",
+   "default": 33,
+   "min": 10,
+   "max": 400
+  },
+  "windings": {
+   "label": "Wicklungen (2 = Übertrager)",
+   "label_en": "Windings (2 = transformer)",
+   "default": 1,
+   "min": 1,
+   "max": 2
+  }
+ },
+ "vars": {
+  "ra": "da/50.8",
+  "ri": "di/50.8",
+  "mg": 0.3,
+  "g": "45+15*(windings>1)",
+  "a1": "90+g",
+  "a2": "90-g",
+  "n": "int(2*ra*sin(radians(g))+0.9999)",
+  "cx": "n/2",
+  "cy": "-sqrt(max((ra+mg)*(ra+mg)-cx*cx,0.01))",
+  "rm": "(ra+ri)/2",
+  "wd": "ra-ri+0.3",
+  "xa": "round(cx-ra/2)",
+  "xb": "n-xa",
+  "yl": "max(int(cy+sqrt(max((ra+mg)*(ra+mg)-(cx-xa)*(cx-xa),0))+0.9999),1)"
+ },
+ "pins": [
+  [
+   0,
+   0
+  ],
+  [
+   "n",
+   0
+  ],
+  {
+   "x": "xa",
+   "y": "yl",
+   "if": "windings>1"
+  },
+  {
+   "x": "xb",
+   "y": "yl",
+   "if": "windings>1"
+  }
+ ],
+ "pin_names": [
+  "1a",
+  "1e",
+  "2a",
+  "2e"
+ ],
+ "shapes": [
+  {
+   "shape": "ring",
+   "cx": "cx",
+   "cy": "cy",
+   "r": "ra",
+   "r_inner": "ri",
+   "fill": "#2e3040"
+  },
+  {
+   "shape": "arc",
+   "cx": "cx",
+   "cy": "cy",
+   "r": "rm",
+   "from": "a1",
+   "to": "450-g",
+   "color": "#c8742b",
+   "width": "wd",
+   "dash": [
+    0.225,
+    0.525
+   ]
+  },
+  {
+   "shape": "line",
+   "x1": "cx+ra*cos(radians(a1))",
+   "y1": "cy+ra*sin(radians(a1))",
+   "x2": 0,
+   "y2": 0,
+   "color": "#c8742b",
+   "width": 0.0625
+  },
+  {
+   "shape": "line",
+   "x1": "cx+ra*cos(radians(a2))",
+   "y1": "cy+ra*sin(radians(a2))",
+   "x2": "n",
+   "y2": 0,
+   "color": "#c8742b",
+   "width": 0.0625
+  },
+  {
+   "shape": "arc",
+   "cx": "cx",
+   "cy": "cy",
+   "r": "rm",
+   "from": 60,
+   "to": 120,
+   "color": "#e0a24f",
+   "width": "wd",
+   "dash": [
+    0.225,
+    0.525
+   ],
+   "if": "windings>1"
+  },
+  {
+   "shape": "line",
+   "x1": "cx+ra*cos(radians(120))",
+   "y1": "cy+ra*sin(radians(120))",
+   "x2": "xa",
+   "y2": "yl",
+   "color": "#e0a24f",
+   "width": 0.0625,
+   "if": "windings>1"
+  },
+  {
+   "shape": "line",
+   "x1": "cx+ra*cos(radians(60))",
+   "y1": "cy+ra*sin(radians(60))",
+   "x2": "xb",
+   "y2": "yl",
+   "color": "#e0a24f",
+   "width": 0.0625,
+   "if": "windings>1"
+  }
+ ],
+ "presets": [
+  {
+   "name": "Ferritkern FT23",
+   "name_en": "Ferrite core FT23",
+   "p": {
+    "da": 60,
+    "di": 30,
+    "h": 16,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ferritkern FT37",
+   "name_en": "Ferrite core FT37",
+   "p": {
+    "da": 95,
+    "di": 48,
+    "h": 33,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ferritkern FT50",
+   "name_en": "Ferrite core FT50",
+   "p": {
+    "da": 127,
+    "di": 72,
+    "h": 49,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ferritkern FT50A",
+   "name_en": "Ferrite core FT50A",
+   "p": {
+    "da": 127,
+    "di": 79,
+    "h": 64,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ferritkern FT50B",
+   "name_en": "Ferrite core FT50B",
+   "p": {
+    "da": 127,
+    "di": 79,
+    "h": 127,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ferritkern FT82",
+   "name_en": "Ferrite core FT82",
+   "p": {
+    "da": 210,
+    "di": 132,
+    "h": 64,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ferritkern FT87",
+   "name_en": "Ferrite core FT87",
+   "p": {
+    "da": 221,
+    "di": 137,
+    "h": 64,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ferritkern FT87A",
+   "name_en": "Ferrite core FT87A",
+   "p": {
+    "da": 221,
+    "di": 137,
+    "h": 127,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ferritkern FT114",
+   "name_en": "Ferrite core FT114",
+   "p": {
+    "da": 290,
+    "di": 190,
+    "h": 75,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ferritkern FT114A",
+   "name_en": "Ferrite core FT114A",
+   "p": {
+    "da": 290,
+    "di": 190,
+    "h": 138,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ferritkern FT140",
+   "name_en": "Ferrite core FT140",
+   "p": {
+    "da": 356,
+    "di": 230,
+    "h": 127,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ferritkern FT150",
+   "name_en": "Ferrite core FT150",
+   "p": {
+    "da": 380,
+    "di": 190,
+    "h": 64,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ferritkern FT150A",
+   "name_en": "Ferrite core FT150A",
+   "p": {
+    "da": 381,
+    "di": 195,
+    "h": 127,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ferritkern FT193",
+   "name_en": "Ferrite core FT193",
+   "p": {
+    "da": 490,
+    "di": 318,
+    "h": 158,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ferritkern FT193A",
+   "name_en": "Ferrite core FT193A",
+   "p": {
+    "da": 491,
+    "di": 318,
+    "h": 195,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ferritkern FT240",
+   "name_en": "Ferrite core FT240",
+   "p": {
+    "da": 610,
+    "di": 356,
+    "h": 127,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ferritkern FT23 (2 Wicklungen, Übertrager)",
+   "name_en": "Ferrite core FT23 (2 windings, transformer)",
+   "p": {
+    "da": 60,
+    "di": 30,
+    "h": 16,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ferritkern FT37 (2 Wicklungen, Übertrager)",
+   "name_en": "Ferrite core FT37 (2 windings, transformer)",
+   "p": {
+    "da": 95,
+    "di": 48,
+    "h": 33,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ferritkern FT50 (2 Wicklungen, Übertrager)",
+   "name_en": "Ferrite core FT50 (2 windings, transformer)",
+   "p": {
+    "da": 127,
+    "di": 72,
+    "h": 49,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ferritkern FT50A (2 Wicklungen, Übertrager)",
+   "name_en": "Ferrite core FT50A (2 windings, transformer)",
+   "p": {
+    "da": 127,
+    "di": 79,
+    "h": 64,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ferritkern FT50B (2 Wicklungen, Übertrager)",
+   "name_en": "Ferrite core FT50B (2 windings, transformer)",
+   "p": {
+    "da": 127,
+    "di": 79,
+    "h": 127,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ferritkern FT82 (2 Wicklungen, Übertrager)",
+   "name_en": "Ferrite core FT82 (2 windings, transformer)",
+   "p": {
+    "da": 210,
+    "di": 132,
+    "h": 64,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ferritkern FT87 (2 Wicklungen, Übertrager)",
+   "name_en": "Ferrite core FT87 (2 windings, transformer)",
+   "p": {
+    "da": 221,
+    "di": 137,
+    "h": 64,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ferritkern FT87A (2 Wicklungen, Übertrager)",
+   "name_en": "Ferrite core FT87A (2 windings, transformer)",
+   "p": {
+    "da": 221,
+    "di": 137,
+    "h": 127,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ferritkern FT114 (2 Wicklungen, Übertrager)",
+   "name_en": "Ferrite core FT114 (2 windings, transformer)",
+   "p": {
+    "da": 290,
+    "di": 190,
+    "h": 75,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ferritkern FT114A (2 Wicklungen, Übertrager)",
+   "name_en": "Ferrite core FT114A (2 windings, transformer)",
+   "p": {
+    "da": 290,
+    "di": 190,
+    "h": 138,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ferritkern FT140 (2 Wicklungen, Übertrager)",
+   "name_en": "Ferrite core FT140 (2 windings, transformer)",
+   "p": {
+    "da": 356,
+    "di": 230,
+    "h": 127,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ferritkern FT150 (2 Wicklungen, Übertrager)",
+   "name_en": "Ferrite core FT150 (2 windings, transformer)",
+   "p": {
+    "da": 380,
+    "di": 190,
+    "h": 64,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ferritkern FT150A (2 Wicklungen, Übertrager)",
+   "name_en": "Ferrite core FT150A (2 windings, transformer)",
+   "p": {
+    "da": 381,
+    "di": 195,
+    "h": 127,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ferritkern FT193 (2 Wicklungen, Übertrager)",
+   "name_en": "Ferrite core FT193 (2 windings, transformer)",
+   "p": {
+    "da": 490,
+    "di": 318,
+    "h": 158,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ferritkern FT193A (2 Wicklungen, Übertrager)",
+   "name_en": "Ferrite core FT193A (2 windings, transformer)",
+   "p": {
+    "da": 491,
+    "di": 318,
+    "h": 195,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ferritkern FT240 (2 Wicklungen, Übertrager)",
+   "name_en": "Ferrite core FT240 (2 windings, transformer)",
+   "p": {
+    "da": 610,
+    "di": 356,
+    "h": 127,
+    "windings": 2
+   }
+  }
+ ],
+ "specs_table": "amidon_ferrite",
+ "group": "Ferrit-Ringkerne (Amidon)",
+ "group_en": "Ferrite toroids (Amidon)"
+}

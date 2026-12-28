@@ -1,0 +1,572 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "manufacturer": {
+      "name": "Uwe Schultes, DL9UWE",
+      "url": [
+        "https://github.com/schulteu/SolderCraft"
+      ],
+      "contact": [
+        {
+          "email": "info@soldercraft.de"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:github/schulteu/soldercraft@2026-12-28h",
+      "manufacturer": {
+        "name": "Uwe Schultes, DL9UWE",
+        "url": [
+          "https://github.com/schulteu/SolderCraft"
+        ],
+        "contact": [
+          {
+            "email": "info@soldercraft.de"
+          }
+        ]
+      },
+      "name": "SolderCraft",
+      "version": "2026-12-28h",
+      "purl": "pkg:github/schulteu/soldercraft@2026-12-28h",
+      "description": "Editor für Lochraster-, Streifenraster- und Pad-Platinen / perfboard, stripboard and pad board editor",
+      "licenses": [
+        {
+          "expression": "GPL-3.0-only",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "source-distribution",
+          "url": "https://github.com/schulteu/SolderCraft"
+        }
+      ]
+    },
+    "timestamp": "2026-12-28T13:47:04Z"
+  },
+  "components": [
+    {
+      "type": "file",
+      "bom-ref": "file:SolderCraft.py",
+      "manufacturer": {
+        "name": "Uwe Schultes, DL9UWE",
+        "url": [
+          "https://github.com/schulteu/SolderCraft"
+        ],
+        "contact": [
+          {
+            "email": "info@soldercraft.de"
+          }
+        ]
+      },
+      "name": "SolderCraft.py",
+      "version": "2026-12-28h",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "76644757b23a3633c87c39c052658447d9861c6905a76c2da40f2e4f7c34d7b88f67b58f701c4121527c24b88e637a7633139f3415e9673b50a1596cb27b33dc"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "GPL-3.0-only",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/schulteu/SolderCraft/blob/HEAD/SolderCraft.py",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "76644757b23a3633c87c39c052658447d9861c6905a76c2da40f2e4f7c34d7b88f67b58f701c4121527c24b88e637a7633139f3415e9673b50a1596cb27b33dc"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "SolderCraft.py"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:SolderCraft.bat",
+      "manufacturer": {
+        "name": "Uwe Schultes, DL9UWE",
+        "url": [
+          "https://github.com/schulteu/SolderCraft"
+        ],
+        "contact": [
+          {
+            "email": "info@soldercraft.de"
+          }
+        ]
+      },
+      "name": "SolderCraft.bat",
+      "version": "2026-12-28h",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f66abe54b21c0ef6129b39a5e1c804bd9e7fa3aeb6dae2372ba375857fda1828e0c93ee56a78be01e78f3f0935347c4eb18b35a0561c81a139c8a1c9ffa6cef9"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "GPL-3.0-only",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/schulteu/SolderCraft/blob/HEAD/SolderCraft.bat",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "f66abe54b21c0ef6129b39a5e1c804bd9e7fa3aeb6dae2372ba375857fda1828e0c93ee56a78be01e78f3f0935347c4eb18b35a0561c81a139c8a1c9ffa6cef9"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "SolderCraft.bat"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:SolderCraft.sh",
+      "manufacturer": {
+        "name": "Uwe Schultes, DL9UWE",
+        "url": [
+          "https://github.com/schulteu/SolderCraft"
+        ],
+        "contact": [
+          {
+            "email": "info@soldercraft.de"
+          }
+        ]
+      },
+      "name": "SolderCraft.sh",
+      "version": "2026-12-28h",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a1913eaf4a97d025ddd14f0de92c77b40a104c85b25ecd61bf832037600f3135836ba9c07908c2316650c3dd520406b622d76fee4a7c0fa3c50fa64615fd317d"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "GPL-3.0-only",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/schulteu/SolderCraft/blob/HEAD/SolderCraft.sh",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "a1913eaf4a97d025ddd14f0de92c77b40a104c85b25ecd61bf832037600f3135836ba9c07908c2316650c3dd520406b622d76fee4a7c0fa3c50fa64615fd317d"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "SolderCraft.sh"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:languages/en.json",
+      "manufacturer": {
+        "name": "Uwe Schultes, DL9UWE",
+        "url": [
+          "https://github.com/schulteu/SolderCraft"
+        ],
+        "contact": [
+          {
+            "email": "info@soldercraft.de"
+          }
+        ]
+      },
+      "name": "languages/en.json",
+      "version": "2026-12-28h",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "899a6135d0bb048f21dea54d5e0995143335acba69787cfc2db159282ecf8217f72bde85f704995ac7e2a8053f09fcc90581a295d7ada885674ba177b6d6b85b"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "GPL-3.0-only",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/schulteu/SolderCraft/blob/HEAD/languages/en.json",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "899a6135d0bb048f21dea54d5e0995143335acba69787cfc2db159282ecf8217f72bde85f704995ac7e2a8053f09fcc90581a295d7ada885674ba177b6d6b85b"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "en.json"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:languages/manual_de.json",
+      "manufacturer": {
+        "name": "Uwe Schultes, DL9UWE",
+        "url": [
+          "https://github.com/schulteu/SolderCraft"
+        ],
+        "contact": [
+          {
+            "email": "info@soldercraft.de"
+          }
+        ]
+      },
+      "name": "languages/manual_de.json",
+      "version": "2026-12-28h",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8cecefe675b0bb32addf013aaa84d0d6c2502f2c0c82a1063b9f8c88d5e521b206566075d636906a37bf7fd32bc8aebba83c289db72df619097b6590086f52fc"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "GPL-3.0-only",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/schulteu/SolderCraft/blob/HEAD/languages/manual_de.json",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "8cecefe675b0bb32addf013aaa84d0d6c2502f2c0c82a1063b9f8c88d5e521b206566075d636906a37bf7fd32bc8aebba83c289db72df619097b6590086f52fc"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "manual_de.json"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:languages/manual_en.json",
+      "manufacturer": {
+        "name": "Uwe Schultes, DL9UWE",
+        "url": [
+          "https://github.com/schulteu/SolderCraft"
+        ],
+        "contact": [
+          {
+            "email": "info@soldercraft.de"
+          }
+        ]
+      },
+      "name": "languages/manual_en.json",
+      "version": "2026-12-28h",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f0e4676178bd7a70ea4611b94a647ad8dcffec8433cce67857e65bf7158abe140a434e9fec9a941af085b836154b793c15a053f477a585543c6694ffa3274d70"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "GPL-3.0-only",
+          "acknowledgement": "concluded"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/schulteu/SolderCraft/blob/HEAD/languages/manual_en.json",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "f0e4676178bd7a70ea4611b94a647ad8dcffec8433cce67857e65bf7158abe140a434e9fec9a941af085b836154b793c15a053f477a585543c6694ffa3274d70"
+            }
+          ]
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsi:component:filename",
+          "value": "manual_en.json"
+        },
+        {
+          "name": "bsi:component:executable",
+          "value": "non-executable"
+        },
+        {
+          "name": "bsi:component:archive",
+          "value": "no archive"
+        },
+        {
+          "name": "bsi:component:structured",
+          "value": "unstructured"
+        }
+      ]
+    },
+    {
+      "type": "platform",
+      "bom-ref": "pkg:generic/python@3.15",
+      "manufacturer": {
+        "name": "Python Software Foundation",
+        "url": [
+          "https://www.python.org/"
+        ]
+      },
+      "name": "Python",
+      "version": "3.15",
+      "description": "Kleinste unterstützte Version, nicht mitgeliefert / minimum supported version, not shipped",
+      "licenses": [
+        {
+          "expression": "Python-2.0.1",
+          "acknowledgement": "declared"
+        }
+      ],
+      "purl": "pkg:generic/python@3.15",
+      "externalReferences": [
+        {
+          "type": "source-distribution",
+          "url": "https://github.com/python/cpython"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyside6-essentials@6.12",
+      "manufacturer": {
+        "name": "The Qt Company",
+        "url": [
+          "https://www.qt.io/"
+        ]
+      },
+      "name": "PySide6-Essentials",
+      "version": "6.12",
+      "description": "Kleinste unterstützte Version, nicht mitgeliefert / minimum supported version, not shipped",
+      "licenses": [
+        {
+          "expression": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+          "acknowledgement": "declared"
+        }
+      ],
+      "purl": "pkg:pypi/pyside6-essentials@6.12",
+      "externalReferences": [
+        {
+          "type": "source-distribution",
+          "url": "https://code.qt.io/cgit/pyside/pyside-setup.git/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/shiboken6@6.12",
+      "manufacturer": {
+        "name": "The Qt Company",
+        "url": [
+          "https://www.qt.io/"
+        ]
+      },
+      "name": "shiboken6",
+      "version": "6.12",
+      "description": "Kleinste unterstützte Version, nicht mitgeliefert / minimum supported version, not shipped",
+      "licenses": [
+        {
+          "expression": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+          "acknowledgement": "declared"
+        }
+      ],
+      "purl": "pkg:pypi/shiboken6@6.12",
+      "externalReferences": [
+        {
+          "type": "source-distribution",
+          "url": "https://code.qt.io/cgit/pyside/pyside-setup.git/"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:github/schulteu/soldercraft@2026-12-28h",
+      "dependsOn": [
+        "file:SolderCraft.py",
+        "file:SolderCraft.bat",
+        "file:SolderCraft.sh",
+        "file:languages/en.json",
+        "file:languages/manual_de.json",
+        "file:languages/manual_en.json"
+      ]
+    },
+    {
+      "ref": "file:SolderCraft.py",
+      "dependsOn": [
+        "pkg:generic/python@3.15",
+        "pkg:pypi/pyside6-essentials@6.12",
+        "pkg:pypi/shiboken6@6.12",
+        "file:languages/en.json",
+        "file:languages/manual_de.json",
+        "file:languages/manual_en.json"
+      ]
+    },
+    {
+      "ref": "file:SolderCraft.bat",
+      "dependsOn": [
+        "file:SolderCraft.py",
+        "pkg:generic/python@3.15"
+      ]
+    },
+    {
+      "ref": "file:SolderCraft.sh",
+      "dependsOn": [
+        "file:SolderCraft.py",
+        "pkg:generic/python@3.15"
+      ]
+    },
+    {
+      "ref": "file:languages/en.json",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:languages/manual_de.json",
+      "dependsOn": []
+    },
+    {
+      "ref": "file:languages/manual_en.json",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:generic/python@3.15",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pyside6-essentials@6.12",
+      "dependsOn": [
+        "pkg:pypi/shiboken6@6.12"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/shiboken6@6.12",
+      "dependsOn": []
+    }
+  ],
+  "compositions": [
+    {
+      "aggregate": "complete",
+      "dependencies": [
+        "pkg:github/schulteu/soldercraft@2026-12-28h",
+        "file:SolderCraft.py",
+        "file:languages/en.json",
+        "file:languages/manual_de.json",
+        "file:languages/manual_en.json"
+      ]
+    },
+    {
+      "aggregate": "incomplete",
+      "dependencies": [
+        "file:SolderCraft.bat",
+        "file:SolderCraft.sh",
+        "pkg:generic/python@3.15",
+        "pkg:pypi/pyside6-essentials@6.12",
+        "pkg:pypi/shiboken6@6.12"
+      ]
+    }
+  ],
+  "serialNumber": "urn:uuid:824b3418-5f93-4143-9758-58e965cea581"
+}

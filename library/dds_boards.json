@@ -1,0 +1,281 @@
+[
+ {
+  "id": "dds_ad9833_7pin",
+  "name": "AD9833-Modul (7 Stifte, 18 × 13 mm)",
+  "name_en": "AD9833 module (7 pins, 18 × 13 mm)",
+  "prefix": "U",
+  "category": "DDS boards",
+  "value": "AD9833",
+  "info": "DDS-Signalgenerator AD9833 mit 25-MHz-Oszillator: Sinus, Dreieck und Rechteck, gesteuert über SPI. Draufsicht mit Stiftleiste unten, VCC links. Die Boards sind je nach Lieferant 17 bis 18 mm breit und 12 bis 13,5 mm tief. Prüfe vor dem Löten den Aufdruck: Größere AD9833-Boards mit REF-Anschluss oder mit Verstärker (PGA) sind anders belegt.",
+  "info_en": "AD9833 DDS signal generator with 25 MHz oscillator: sine, triangle and square wave, controlled via SPI. Top view with the pin header at the bottom, VCC on the left. Depending on the supplier the boards are 17 to 18 mm wide and 12 to 13.5 mm deep. Check the silkscreen before soldering: larger AD9833 boards with a REF pin or with an amplifier (PGA) have a different pinout.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "VCC"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "DGND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "SDATA"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "SCLK"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "FSYNC"
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "name": "AGND"
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.543,
+    "y": -4.508,
+    "w": 7.087,
+    "h": 5.118,
+    "fill": "#1d6f9e"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.5,
+    "cy": -3.484,
+    "r": 0.807,
+    "fill": "#d4b25a"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.5,
+    "cy": -3.484,
+    "r": 0.61,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "circ",
+    "cx": 5.5,
+    "cy": -3.484,
+    "r": 0.807,
+    "fill": "#d4b25a"
+   },
+   {
+    "shape": "circ",
+    "cx": 5.5,
+    "cy": -3.484,
+    "r": 0.61,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "rect",
+    "x": 2.803,
+    "y": -2.539,
+    "w": 1.181,
+    "h": 1.181,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "rect",
+    "x": 1.445,
+    "y": -2.697,
+    "w": 0.984,
+    "h": 1.26,
+    "fill": "#c9ccd0"
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": -3.445,
+    "text": "AD9833",
+    "size": 0.5,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.45,
+    "w": 7,
+    "h": 0.9,
+    "fill": "#151515"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.97,
+    "text": "VCC",
+    "size": 0.38,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.5,
+    "text": "DGND",
+    "size": 0.38,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.97,
+    "text": "SDATA",
+    "size": 0.38,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": -1.5,
+    "text": "SCLK",
+    "size": 0.38,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": -0.97,
+    "text": "FSYNC",
+    "size": 0.38,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 5,
+    "y": -1.5,
+    "text": "AGND",
+    "size": 0.38,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 6,
+    "y": -0.97,
+    "text": "OUT",
+    "size": 0.38,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "VCC",
+    "func": "Versorgung 2,3 bis 5,5 V",
+    "func_en": "Supply 2.3 to 5.5 V"
+   },
+   {
+    "pin": "2",
+    "name": "DGND",
+    "func": "Digitale Masse",
+    "func_en": "Digital ground"
+   },
+   {
+    "pin": "3",
+    "name": "SDATA",
+    "func": "SPI-Daten (MOSI)",
+    "func_en": "SPI data (MOSI)",
+    "note": "16 Bit je Wort, höchstes Bit zuerst",
+    "note_en": "16 bits per word, MSB first"
+   },
+   {
+    "pin": "4",
+    "name": "SCLK",
+    "func": "SPI-Takt, max. 40 MHz",
+    "func_en": "SPI clock, max. 40 MHz",
+    "note": "SPI-Modus 2, Übernahme mit fallender Flanke",
+    "note_en": "SPI mode 2, data latched on the falling edge"
+   },
+   {
+    "pin": "5",
+    "name": "FSYNC",
+    "func": "Freigabe, aktiv low (CS)",
+    "func_en": "Frame sync, active low (CS)"
+   },
+   {
+    "pin": "6",
+    "name": "AGND",
+    "func": "Analoge Masse",
+    "func_en": "Analog ground",
+    "note": "Bezug für OUT",
+    "note_en": "reference for OUT"
+   },
+   {
+    "pin": "7",
+    "name": "OUT",
+    "func": "Signalausgang",
+    "func_en": "Signal output",
+    "note": "nicht gepuffert, ca. 200 Ω am Chip",
+    "note_en": "not buffered, about 200 Ω on the chip"
+   }
+  ],
+  "pinout_note": "Gezählt von links, Stiftleiste unten. SPI-Pegel höchstens VCC + 0,3 V. Bei 5 V Versorgung genügen 2,8 V als High, ein Mikrocontroller mit 3,3 V passt also direkt.",
+  "pinout_note_en": "Counted from the left, header at the bottom. SPI levels at most VCC + 0.3 V. With a 5 V supply 2.8 V is enough for a high level, so a 3.3 V microcontroller fits directly.",
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply voltage",
+    "unit": "V",
+    "min": "2.3",
+    "max": "5.5"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Supply current",
+    "unit": "mA",
+    "typ": "4.5",
+    "max": "5.5",
+    "cond": "nur AD9833",
+    "cond_en": "AD9833 only"
+   },
+   {
+    "name": "Takt",
+    "name_en": "Clock",
+    "unit": "MHz",
+    "typ": "25",
+    "cond": "auf dem Board",
+    "cond_en": "on the board"
+   },
+   {
+    "name": "Schrittweite",
+    "name_en": "Frequency step",
+    "unit": "Hz",
+    "typ": "0.1",
+    "cond": "25 MHz Takt",
+    "cond_en": "25 MHz clock"
+   },
+   {
+    "name": "Sinus, Dreieck",
+    "name_en": "Sine, triangle",
+    "unit": "V",
+    "min": "0.038",
+    "max": "0.65",
+    "cond": "Pegel an OUT",
+    "cond_en": "level at OUT"
+   }
+  ],
+  "specs_note": "Quelle: Analog Devices, Datenblatt AD9833. Rechteck geht bis zur Versorgungsspannung. Theoretisch reicht die Ausgangsfrequenz bis zum halben Takt (12,5 MHz), ein sauberer Sinus braucht dort ein Tiefpassfilter.",
+  "specs_note_en": "Source: Analog Devices, AD9833 datasheet. The square wave reaches the supply voltage. In theory the output frequency goes up to half the clock (12.5 MHz); a clean sine wave needs a low-pass filter there."
+ }
+]

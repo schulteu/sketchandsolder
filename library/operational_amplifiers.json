@@ -1,0 +1,3657 @@
+[
+ {
+  "id": "opamp_ua741_dip8",
+  "name": "µA741 (Einzel-OP, DIP-8)",
+  "name_en": "µA741 (single op-amp, DIP-8)",
+  "prefix": "IC",
+  "category": "Operational amplifiers",
+  "value": "µA741",
+  "info": "Klassischer Universal-OP (auch UA741, LM741), intern kompensiert, für Gleichspannung und niedrige Frequenzen. Pin 1 unten links (Kerbe links, Punkt an Pin 1), Zählung gegen den Uhrzeigersinn. 100 nF nah an die Versorgungspins setzen.",
+  "info_en": "Classic general-purpose op-amp (also UA741, LM741), internally compensated, for DC and low frequencies. Pin 1 bottom left (notch left, dot at pin 1), numbered counter-clockwise. Place 100 nF close to the supply pins.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 3,
+    "name": "OS1"
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "name": "−IN"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "name": "+IN"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "V−"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "OS2"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "V+"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "NC"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.4,
+    "y": 0.25,
+    "w": 3.8,
+    "h": 2.5,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.4,
+    "cy": 1.5,
+    "r": 0.3,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": 1.9,
+    "r": 0.12,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 2.3,
+    "text": "OS1",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 2.3,
+    "text": "−IN",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 2.3,
+    "text": "+IN",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 2.3,
+    "text": "V−",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 0.7,
+    "text": "OS2",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.7,
+    "text": "OUT",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.7,
+    "text": "V+",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.7,
+    "text": "NC",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "OS1",
+    "func": "Offset-Abgleich 1",
+    "func_en": "Offset null 1",
+    "note": "sonst frei lassen",
+    "note_en": "otherwise leave open"
+   },
+   {
+    "pin": "2",
+    "name": "−IN",
+    "func": "Invertierender Eingang",
+    "func_en": "Inverting input"
+   },
+   {
+    "pin": "3",
+    "name": "+IN",
+    "func": "Nichtinvertierender Eingang",
+    "func_en": "Non-inverting input"
+   },
+   {
+    "pin": "4",
+    "name": "V−",
+    "func": "Negative Versorgung",
+    "func_en": "Negative supply"
+   },
+   {
+    "pin": "5",
+    "name": "OS2",
+    "func": "Offset-Abgleich 2",
+    "func_en": "Offset null 2",
+    "note": "sonst frei lassen",
+    "note_en": "otherwise leave open"
+   },
+   {
+    "pin": "6",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "7",
+    "name": "V+",
+    "func": "Positive Versorgung",
+    "func_en": "Positive supply"
+   },
+   {
+    "pin": "8",
+    "name": "NC",
+    "func": "Nicht belegt",
+    "func_en": "Not connected"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply voltage",
+    "unit": "V",
+    "min": "5",
+    "max": "40",
+    "cond": "gesamt",
+    "cond_en": "total"
+   },
+   {
+    "name": "Offsetspannung",
+    "name_en": "Input offset voltage",
+    "unit": "mV",
+    "typ": "1",
+    "max": "5"
+   },
+   {
+    "name": "Eingangs-Ruhestrom",
+    "name_en": "Input bias current",
+    "unit": "nA",
+    "typ": "10",
+    "max": "100"
+   },
+   {
+    "name": "Bandbreite",
+    "name_en": "Bandwidth",
+    "unit": "MHz",
+    "min": "0.7",
+    "typ": "1",
+    "cond": "GBW",
+    "cond_en": "GBW"
+   },
+   {
+    "name": "Anstiegsrate",
+    "name_en": "Slew rate",
+    "unit": "V/µs",
+    "min": "0.25",
+    "typ": "0.5"
+   },
+   {
+    "name": "Rauschen",
+    "name_en": "Input noise",
+    "unit": "nV/√Hz",
+    "typ": "23",
+    "cond": "1 kHz",
+    "cond_en": "1 kHz"
+   },
+   {
+    "name": "Leerlauf-Verstärkung",
+    "name_en": "Open-loop gain",
+    "unit": "V/mV",
+    "min": "50",
+    "typ": "200"
+   },
+   {
+    "name": "Gleichtakt-Unterdrückung",
+    "name_en": "Common-mode rejection",
+    "unit": "dB",
+    "min": "70",
+    "typ": "90"
+   },
+   {
+    "name": "Ausgangshub",
+    "name_en": "Output swing",
+    "unit": "V",
+    "min": "±10",
+    "typ": "±13",
+    "cond": "2 kΩ",
+    "cond_en": "2 kΩ"
+   },
+   {
+    "name": "Kurzschluss-Strom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "min": "10",
+    "typ": "25",
+    "max": "40"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Supply current",
+    "unit": "mA",
+    "typ": "1.7",
+    "max": "2.8",
+    "cond": "gesamt",
+    "cond_en": "total"
+   },
+   {
+    "name": "Temperatur",
+    "name_en": "Temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Bei ±15 V und 25 °C, UA741C, ST DocID5304 Rev 3. Andere Hersteller weichen ab. TI liefert laut Datenblatt von 2026 einen neuen Chip ohne Offset-Abgleich (Pin 1 und 5 nicht belegt).",
+  "specs_note_en": "At ±15 V and 25 °C, UA741C, ST DocID5304 Rev 3. Other manufacturers differ. According to its 2026 datasheet, TI ships a new die without offset null (pins 1 and 5 not connected)."
+ },
+ {
+  "id": "opamp_ne5532_dip8",
+  "name": "NE5532 (Doppel-OP, DIP-8)",
+  "name_en": "NE5532 (dual op-amp, DIP-8)",
+  "prefix": "IC",
+  "category": "Operational amplifiers",
+  "value": "NE5532",
+  "info": "Rauscharmer Doppel-OP für Audio, treibt 600 Ω, stabil ab Verstärkung 1. Schutzdioden zwischen den Eingängen: Differenzspannung höchstens etwa 0,6 V ohne Vorwiderstand. Pin 1 unten links (Kerbe links, Punkt an Pin 1), Zählung gegen den Uhrzeigersinn. 100 nF nah an die Versorgungspins setzen.",
+  "info_en": "Low-noise dual op-amp for audio, drives 600 Ω, unity-gain stable. Protection diodes between the inputs: differential voltage at most about 0.6 V without a series resistor. Pin 1 bottom left (notch left, dot at pin 1), numbered counter-clockwise. Place 100 nF close to the supply pins.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 3,
+    "name": "OUT1"
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "name": "−IN1"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "name": "+IN1"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "V−"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "+IN2"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "−IN2"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "OUT2"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "V+"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.4,
+    "y": 0.25,
+    "w": 3.8,
+    "h": 2.5,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.4,
+    "cy": 1.5,
+    "r": 0.3,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": 1.9,
+    "r": 0.12,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 2.3,
+    "text": "OUT1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 2.3,
+    "text": "−IN1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 2.3,
+    "text": "+IN1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 2.3,
+    "text": "V−",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 0.7,
+    "text": "+IN2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.7,
+    "text": "−IN2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.7,
+    "text": "OUT2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.7,
+    "text": "V+",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "OUT1",
+    "func": "Ausgang 1",
+    "func_en": "Output 1"
+   },
+   {
+    "pin": "2",
+    "name": "−IN1",
+    "func": "Invertierender Eingang 1",
+    "func_en": "Inverting input 1"
+   },
+   {
+    "pin": "3",
+    "name": "+IN1",
+    "func": "Nichtinvertierender Eingang 1",
+    "func_en": "Non-inverting input 1"
+   },
+   {
+    "pin": "4",
+    "name": "V−",
+    "func": "Negative Versorgung",
+    "func_en": "Negative supply"
+   },
+   {
+    "pin": "5",
+    "name": "+IN2",
+    "func": "Nichtinvertierender Eingang 2",
+    "func_en": "Non-inverting input 2"
+   },
+   {
+    "pin": "6",
+    "name": "−IN2",
+    "func": "Invertierender Eingang 2",
+    "func_en": "Inverting input 2"
+   },
+   {
+    "pin": "7",
+    "name": "OUT2",
+    "func": "Ausgang 2",
+    "func_en": "Output 2"
+   },
+   {
+    "pin": "8",
+    "name": "V+",
+    "func": "Positive Versorgung",
+    "func_en": "Positive supply"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply voltage",
+    "unit": "V",
+    "min": "±5",
+    "max": "±15"
+   },
+   {
+    "name": "Offsetspannung",
+    "name_en": "Input offset voltage",
+    "unit": "mV",
+    "typ": "0.5",
+    "max": "4"
+   },
+   {
+    "name": "Eingangs-Ruhestrom",
+    "name_en": "Input bias current",
+    "unit": "nA",
+    "typ": "200",
+    "max": "800"
+   },
+   {
+    "name": "Bandbreite",
+    "name_en": "Bandwidth",
+    "unit": "MHz",
+    "typ": "12",
+    "cond": "Verstärkung 1",
+    "cond_en": "unity gain"
+   },
+   {
+    "name": "Anstiegsrate",
+    "name_en": "Slew rate",
+    "unit": "V/µs",
+    "typ": "5"
+   },
+   {
+    "name": "Rauschen",
+    "name_en": "Input noise",
+    "unit": "nV/√Hz",
+    "typ": "5",
+    "cond": "1 kHz",
+    "cond_en": "1 kHz"
+   },
+   {
+    "name": "Leerlauf-Verstärkung",
+    "name_en": "Open-loop gain",
+    "unit": "V/mV",
+    "min": "25",
+    "typ": "100"
+   },
+   {
+    "name": "Gleichtakt-Unterdrückung",
+    "name_en": "Common-mode rejection",
+    "unit": "dB",
+    "min": "70",
+    "typ": "100"
+   },
+   {
+    "name": "Kurzschluss-Strom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "38"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Supply current",
+    "unit": "mA",
+    "typ": "6",
+    "max": "16",
+    "cond": "gesamt",
+    "cond_en": "total"
+   },
+   {
+    "name": "Temperatur",
+    "name_en": "Temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Bei ±15 V und 25 °C, TI SLOS075K (2025). Grenzwert der Versorgung ±18 V.",
+  "specs_note_en": "At ±15 V and 25 °C, TI SLOS075K (2025). Absolute maximum supply ±18 V."
+ },
+ {
+  "id": "opamp_ne5534_dip8",
+  "name": "NE5534 (Einzel-OP, DIP-8)",
+  "name_en": "NE5534 (single op-amp, DIP-8)",
+  "prefix": "IC",
+  "category": "Operational amplifiers",
+  "value": "NE5534",
+  "info": "Rauscharmer Einzel-OP für Audio, treibt 600 Ω. Ohne Kondensator erst ab Verstärkung 3 stabil, darunter 22 pF zwischen Pin 5 und Pin 8. Schutzdioden zwischen den Eingängen: Differenzspannung höchstens etwa 0,6 V ohne Vorwiderstand. Pin 1 unten links (Kerbe links, Punkt an Pin 1), Zählung gegen den Uhrzeigersinn. 100 nF nah an die Versorgungspins setzen.",
+  "info_en": "Low-noise single op-amp for audio, drives 600 Ω. Without a capacitor only stable from a gain of 3, below that 22 pF between pin 5 and pin 8. Protection diodes between the inputs: differential voltage at most about 0.6 V without a series resistor. Pin 1 bottom left (notch left, dot at pin 1), numbered counter-clockwise. Place 100 nF close to the supply pins.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 3,
+    "name": "BAL"
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "name": "−IN"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "name": "+IN"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "V−"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "COMP"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "V+"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "C/B"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.4,
+    "y": 0.25,
+    "w": 3.8,
+    "h": 2.5,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.4,
+    "cy": 1.5,
+    "r": 0.3,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": 1.9,
+    "r": 0.12,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 2.3,
+    "text": "BAL",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 2.3,
+    "text": "−IN",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 2.3,
+    "text": "+IN",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 2.3,
+    "text": "V−",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 0.7,
+    "text": "COMP",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.7,
+    "text": "OUT",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.7,
+    "text": "V+",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.7,
+    "text": "C/B",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "BAL",
+    "func": "Offset-Abgleich",
+    "func_en": "Offset null",
+    "note": "mit Pin 8",
+    "note_en": "with pin 8"
+   },
+   {
+    "pin": "2",
+    "name": "−IN",
+    "func": "Invertierender Eingang",
+    "func_en": "Inverting input"
+   },
+   {
+    "pin": "3",
+    "name": "+IN",
+    "func": "Nichtinvertierender Eingang",
+    "func_en": "Non-inverting input"
+   },
+   {
+    "pin": "4",
+    "name": "V−",
+    "func": "Negative Versorgung",
+    "func_en": "Negative supply"
+   },
+   {
+    "pin": "5",
+    "name": "COMP",
+    "func": "Frequenz-Kompensation",
+    "func_en": "Frequency compensation",
+    "note": "22 pF nach Pin 8",
+    "note_en": "22 pF to pin 8"
+   },
+   {
+    "pin": "6",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "7",
+    "name": "V+",
+    "func": "Positive Versorgung",
+    "func_en": "Positive supply"
+   },
+   {
+    "pin": "8",
+    "name": "C/B",
+    "func": "Kompensation und Offset-Abgleich",
+    "func_en": "Compensation and offset null",
+    "note": "Datenblatt: COMP/BAL",
+    "note_en": "datasheet: COMP/BAL"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply voltage",
+    "unit": "V",
+    "min": "±5",
+    "max": "±15"
+   },
+   {
+    "name": "Offsetspannung",
+    "name_en": "Input offset voltage",
+    "unit": "mV",
+    "typ": "0.5",
+    "max": "4"
+   },
+   {
+    "name": "Eingangs-Ruhestrom",
+    "name_en": "Input bias current",
+    "unit": "nA",
+    "typ": "500",
+    "max": "1500"
+   },
+   {
+    "name": "Bandbreite",
+    "name_en": "Bandwidth",
+    "unit": "MHz",
+    "typ": "10",
+    "cond": "mit 22 pF",
+    "cond_en": "with 22 pF"
+   },
+   {
+    "name": "Anstiegsrate",
+    "name_en": "Slew rate",
+    "unit": "V/µs",
+    "typ": "13",
+    "cond": "ohne 22 pF",
+    "cond_en": "without 22 pF"
+   },
+   {
+    "name": "Anstiegsrate",
+    "name_en": "Slew rate",
+    "unit": "V/µs",
+    "typ": "6",
+    "cond": "mit 22 pF",
+    "cond_en": "with 22 pF"
+   },
+   {
+    "name": "Rauschen",
+    "name_en": "Input noise",
+    "unit": "nV/√Hz",
+    "typ": "4",
+    "cond": "1 kHz",
+    "cond_en": "1 kHz"
+   },
+   {
+    "name": "Leerlauf-Verstärkung",
+    "name_en": "Open-loop gain",
+    "unit": "V/mV",
+    "min": "25",
+    "typ": "100"
+   },
+   {
+    "name": "Gleichtakt-Unterdrückung",
+    "name_en": "Common-mode rejection",
+    "unit": "dB",
+    "min": "70",
+    "typ": "100"
+   },
+   {
+    "name": "Ausgangshub",
+    "name_en": "Output swing",
+    "unit": "V",
+    "min": "±12",
+    "typ": "±13",
+    "cond": "600 Ω",
+    "cond_en": "600 Ω"
+   },
+   {
+    "name": "Kurzschluss-Strom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "38"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Supply current",
+    "unit": "mA",
+    "typ": "4",
+    "max": "8",
+    "cond": "gesamt",
+    "cond_en": "total"
+   },
+   {
+    "name": "Temperatur",
+    "name_en": "Temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Bei ±15 V und 25 °C, TI SLOS070D. NE5534A: Rauschen typ. 3,5, max. 4,5 nV/√Hz. Grenzwert der Versorgung ±22 V.",
+  "specs_note_en": "At ±15 V and 25 °C, TI SLOS070D. NE5534A: noise typ. 3.5, max. 4.5 nV/√Hz. Absolute maximum supply ±22 V."
+ },
+ {
+  "id": "opamp_tl071_dip8",
+  "name": "TL071 (Einzel-OP, DIP-8)",
+  "name_en": "TL071 (single op-amp, DIP-8)",
+  "prefix": "IC",
+  "category": "Operational amplifiers",
+  "value": "TL071",
+  "info": "JFET-Eingang, sehr hochohmig, rauscharm, für Audio und Filter. Eingänge mindestens 4 V über V− halten. Pin 1 unten links (Kerbe links, Punkt an Pin 1), Zählung gegen den Uhrzeigersinn. 100 nF nah an die Versorgungspins setzen.",
+  "info_en": "JFET input, very high impedance, low noise, for audio and filters. Keep the inputs at least 4 V above V−. Pin 1 bottom left (notch left, dot at pin 1), numbered counter-clockwise. Place 100 nF close to the supply pins.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 3,
+    "name": "NC"
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "name": "−IN"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "name": "+IN"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "V−"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "NC"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "V+"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "NC"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.4,
+    "y": 0.25,
+    "w": 3.8,
+    "h": 2.5,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.4,
+    "cy": 1.5,
+    "r": 0.3,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": 1.9,
+    "r": 0.12,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 2.3,
+    "text": "NC",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 2.3,
+    "text": "−IN",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 2.3,
+    "text": "+IN",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 2.3,
+    "text": "V−",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 0.7,
+    "text": "NC",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.7,
+    "text": "OUT",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.7,
+    "text": "V+",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.7,
+    "text": "NC",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "NC",
+    "func": "Nicht anschließen",
+    "func_en": "Do not connect",
+    "note": "ältere Ausführungen: Offset-Abgleich 1",
+    "note_en": "older versions: offset null 1"
+   },
+   {
+    "pin": "2",
+    "name": "−IN",
+    "func": "Invertierender Eingang",
+    "func_en": "Inverting input"
+   },
+   {
+    "pin": "3",
+    "name": "+IN",
+    "func": "Nichtinvertierender Eingang",
+    "func_en": "Non-inverting input"
+   },
+   {
+    "pin": "4",
+    "name": "V−",
+    "func": "Negative Versorgung",
+    "func_en": "Negative supply"
+   },
+   {
+    "pin": "5",
+    "name": "NC",
+    "func": "Nicht anschließen",
+    "func_en": "Do not connect",
+    "note": "ältere Ausführungen: Offset-Abgleich 2",
+    "note_en": "older versions: offset null 2"
+   },
+   {
+    "pin": "6",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "7",
+    "name": "V+",
+    "func": "Positive Versorgung",
+    "func_en": "Positive supply"
+   },
+   {
+    "pin": "8",
+    "name": "NC",
+    "func": "Nicht anschließen",
+    "func_en": "Do not connect"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply voltage",
+    "unit": "V",
+    "min": "4.5",
+    "max": "40",
+    "cond": "gesamt",
+    "cond_en": "total"
+   },
+   {
+    "name": "Offsetspannung",
+    "name_en": "Input offset voltage",
+    "unit": "mV",
+    "typ": "3",
+    "max": "10"
+   },
+   {
+    "name": "Eingangs-Ruhestrom",
+    "name_en": "Input bias current",
+    "unit": "pA",
+    "typ": "65",
+    "max": "200"
+   },
+   {
+    "name": "Bandbreite",
+    "name_en": "Bandwidth",
+    "unit": "MHz",
+    "typ": "5.25",
+    "cond": "GBW",
+    "cond_en": "GBW"
+   },
+   {
+    "name": "Anstiegsrate",
+    "name_en": "Slew rate",
+    "unit": "V/µs",
+    "min": "8",
+    "typ": "20"
+   },
+   {
+    "name": "Rauschen",
+    "name_en": "Input noise",
+    "unit": "nV/√Hz",
+    "typ": "37",
+    "cond": "1 kHz",
+    "cond_en": "1 kHz"
+   },
+   {
+    "name": "Leerlauf-Verstärkung",
+    "name_en": "Open-loop gain",
+    "unit": "V/mV",
+    "min": "25",
+    "typ": "200"
+   },
+   {
+    "name": "Gleichtakt-Unterdrückung",
+    "name_en": "Common-mode rejection",
+    "unit": "dB",
+    "min": "70",
+    "typ": "100"
+   },
+   {
+    "name": "Ausgangshub",
+    "name_en": "Output swing",
+    "unit": "V",
+    "min": "±12",
+    "typ": "±13.5",
+    "cond": "10 kΩ",
+    "cond_en": "10 kΩ"
+   },
+   {
+    "name": "Kurzschluss-Strom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "±26",
+    "cond": "TL071H",
+    "cond_en": "TL071H"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Supply current",
+    "unit": "mA",
+    "typ": "1.4",
+    "max": "2.5",
+    "cond": "je Verstärker",
+    "cond_en": "per amplifier"
+   },
+   {
+    "name": "Temperatur",
+    "name_en": "Temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Bei ±15 V und 25 °C, TL071C, TI SLOS080W (2025). TL07xM, TL08xM und SO-Gehäuse (PS, NS): nur 10–30 V (±5 bis ±15 V), 3 MHz und 18 nV/√Hz. Ältere Bestände dürften eher dort liegen, also sicherheitshalber höchstens ±15 V.",
+  "specs_note_en": "At ±15 V and 25 °C, TL071C, TI SLOS080W (2025). TL07xM, TL08xM and SO packages (PS, NS): only 10–30 V (±5 to ±15 V), 3 MHz and 18 nV/√Hz. Older stock is probably closer to that, so stay at ±15 V or below to be safe."
+ },
+ {
+  "id": "opamp_tl072_dip8",
+  "name": "TL072 (Doppel-OP, DIP-8)",
+  "name_en": "TL072 (dual op-amp, DIP-8)",
+  "prefix": "IC",
+  "category": "Operational amplifiers",
+  "value": "TL072",
+  "info": "JFET-Eingang, sehr hochohmig, rauscharm, für Audio und Filter. Eingänge mindestens 4 V über V− halten. Pin 1 unten links (Kerbe links, Punkt an Pin 1), Zählung gegen den Uhrzeigersinn. 100 nF nah an die Versorgungspins setzen.",
+  "info_en": "JFET input, very high impedance, low noise, for audio and filters. Keep the inputs at least 4 V above V−. Pin 1 bottom left (notch left, dot at pin 1), numbered counter-clockwise. Place 100 nF close to the supply pins.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 3,
+    "name": "OUT1"
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "name": "−IN1"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "name": "+IN1"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "V−"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "+IN2"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "−IN2"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "OUT2"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "V+"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.4,
+    "y": 0.25,
+    "w": 3.8,
+    "h": 2.5,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.4,
+    "cy": 1.5,
+    "r": 0.3,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": 1.9,
+    "r": 0.12,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 2.3,
+    "text": "OUT1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 2.3,
+    "text": "−IN1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 2.3,
+    "text": "+IN1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 2.3,
+    "text": "V−",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 0.7,
+    "text": "+IN2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.7,
+    "text": "−IN2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.7,
+    "text": "OUT2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.7,
+    "text": "V+",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "OUT1",
+    "func": "Ausgang 1",
+    "func_en": "Output 1"
+   },
+   {
+    "pin": "2",
+    "name": "−IN1",
+    "func": "Invertierender Eingang 1",
+    "func_en": "Inverting input 1"
+   },
+   {
+    "pin": "3",
+    "name": "+IN1",
+    "func": "Nichtinvertierender Eingang 1",
+    "func_en": "Non-inverting input 1"
+   },
+   {
+    "pin": "4",
+    "name": "V−",
+    "func": "Negative Versorgung",
+    "func_en": "Negative supply"
+   },
+   {
+    "pin": "5",
+    "name": "+IN2",
+    "func": "Nichtinvertierender Eingang 2",
+    "func_en": "Non-inverting input 2"
+   },
+   {
+    "pin": "6",
+    "name": "−IN2",
+    "func": "Invertierender Eingang 2",
+    "func_en": "Inverting input 2"
+   },
+   {
+    "pin": "7",
+    "name": "OUT2",
+    "func": "Ausgang 2",
+    "func_en": "Output 2"
+   },
+   {
+    "pin": "8",
+    "name": "V+",
+    "func": "Positive Versorgung",
+    "func_en": "Positive supply"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply voltage",
+    "unit": "V",
+    "min": "4.5",
+    "max": "40",
+    "cond": "gesamt",
+    "cond_en": "total"
+   },
+   {
+    "name": "Offsetspannung",
+    "name_en": "Input offset voltage",
+    "unit": "mV",
+    "typ": "3",
+    "max": "10"
+   },
+   {
+    "name": "Eingangs-Ruhestrom",
+    "name_en": "Input bias current",
+    "unit": "pA",
+    "typ": "65",
+    "max": "200"
+   },
+   {
+    "name": "Bandbreite",
+    "name_en": "Bandwidth",
+    "unit": "MHz",
+    "typ": "5.25",
+    "cond": "GBW",
+    "cond_en": "GBW"
+   },
+   {
+    "name": "Anstiegsrate",
+    "name_en": "Slew rate",
+    "unit": "V/µs",
+    "min": "8",
+    "typ": "20"
+   },
+   {
+    "name": "Rauschen",
+    "name_en": "Input noise",
+    "unit": "nV/√Hz",
+    "typ": "37",
+    "cond": "1 kHz",
+    "cond_en": "1 kHz"
+   },
+   {
+    "name": "Leerlauf-Verstärkung",
+    "name_en": "Open-loop gain",
+    "unit": "V/mV",
+    "min": "25",
+    "typ": "200"
+   },
+   {
+    "name": "Gleichtakt-Unterdrückung",
+    "name_en": "Common-mode rejection",
+    "unit": "dB",
+    "min": "70",
+    "typ": "100"
+   },
+   {
+    "name": "Ausgangshub",
+    "name_en": "Output swing",
+    "unit": "V",
+    "min": "±12",
+    "typ": "±13.5",
+    "cond": "10 kΩ",
+    "cond_en": "10 kΩ"
+   },
+   {
+    "name": "Kurzschluss-Strom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "±26",
+    "cond": "TL072H",
+    "cond_en": "TL072H"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Supply current",
+    "unit": "mA",
+    "typ": "1.4",
+    "max": "2.5",
+    "cond": "je Verstärker",
+    "cond_en": "per amplifier"
+   },
+   {
+    "name": "Temperatur",
+    "name_en": "Temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Bei ±15 V und 25 °C, TL072C, TI SLOS080W (2025). TL07xM, TL08xM und SO-Gehäuse (PS, NS): nur 10–30 V (±5 bis ±15 V), 3 MHz und 18 nV/√Hz. Ältere Bestände dürften eher dort liegen, also sicherheitshalber höchstens ±15 V.",
+  "specs_note_en": "At ±15 V and 25 °C, TL072C, TI SLOS080W (2025). TL07xM, TL08xM and SO packages (PS, NS): only 10–30 V (±5 to ±15 V), 3 MHz and 18 nV/√Hz. Older stock is probably closer to that, so stay at ±15 V or below to be safe."
+ },
+ {
+  "id": "opamp_tl074_dip14",
+  "name": "TL074 (Vierfach-OP, DIP-14)",
+  "name_en": "TL074 (quad op-amp, DIP-14)",
+  "prefix": "IC",
+  "category": "Operational amplifiers",
+  "value": "TL074",
+  "info": "JFET-Eingang, sehr hochohmig, rauscharm, für Audio und Filter. Eingänge mindestens 4 V über V− halten. Pin 1 unten links (Kerbe links, Punkt an Pin 1), Zählung gegen den Uhrzeigersinn. 100 nF nah an die Versorgungspins setzen.",
+  "info_en": "JFET input, very high impedance, low noise, for audio and filters. Keep the inputs at least 4 V above V−. Pin 1 bottom left (notch left, dot at pin 1), numbered counter-clockwise. Place 100 nF close to the supply pins.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 3,
+    "name": "OUT1"
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "name": "−IN1"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "name": "+IN1"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "V+"
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "name": "+IN2"
+   },
+   {
+    "x": 5,
+    "y": 3,
+    "name": "−IN2"
+   },
+   {
+    "x": 6,
+    "y": 3,
+    "name": "OUT2"
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "name": "OUT3"
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "name": "−IN3"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "+IN3"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "V−"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "+IN4"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "−IN4"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT4"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.4,
+    "y": 0.25,
+    "w": 6.8,
+    "h": 2.5,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.4,
+    "cy": 1.5,
+    "r": 0.3,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": 1.9,
+    "r": 0.12,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 2.3,
+    "text": "OUT1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 2.3,
+    "text": "−IN1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 2.3,
+    "text": "+IN1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 2.3,
+    "text": "V+",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": 2.3,
+    "text": "+IN2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 5,
+    "y": 2.3,
+    "text": "−IN2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 6,
+    "y": 2.3,
+    "text": "OUT2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 6,
+    "y": 0.7,
+    "text": "OUT3",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 5,
+    "y": 0.7,
+    "text": "−IN3",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": 0.7,
+    "text": "+IN3",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 0.7,
+    "text": "V−",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.7,
+    "text": "+IN4",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.7,
+    "text": "−IN4",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.7,
+    "text": "OUT4",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "OUT1",
+    "func": "Ausgang 1",
+    "func_en": "Output 1"
+   },
+   {
+    "pin": "2",
+    "name": "−IN1",
+    "func": "Invertierender Eingang 1",
+    "func_en": "Inverting input 1"
+   },
+   {
+    "pin": "3",
+    "name": "+IN1",
+    "func": "Nichtinvertierender Eingang 1",
+    "func_en": "Non-inverting input 1"
+   },
+   {
+    "pin": "4",
+    "name": "V+",
+    "func": "Positive Versorgung",
+    "func_en": "Positive supply"
+   },
+   {
+    "pin": "5",
+    "name": "+IN2",
+    "func": "Nichtinvertierender Eingang 2",
+    "func_en": "Non-inverting input 2"
+   },
+   {
+    "pin": "6",
+    "name": "−IN2",
+    "func": "Invertierender Eingang 2",
+    "func_en": "Inverting input 2"
+   },
+   {
+    "pin": "7",
+    "name": "OUT2",
+    "func": "Ausgang 2",
+    "func_en": "Output 2"
+   },
+   {
+    "pin": "8",
+    "name": "OUT3",
+    "func": "Ausgang 3",
+    "func_en": "Output 3"
+   },
+   {
+    "pin": "9",
+    "name": "−IN3",
+    "func": "Invertierender Eingang 3",
+    "func_en": "Inverting input 3"
+   },
+   {
+    "pin": "10",
+    "name": "+IN3",
+    "func": "Nichtinvertierender Eingang 3",
+    "func_en": "Non-inverting input 3"
+   },
+   {
+    "pin": "11",
+    "name": "V−",
+    "func": "Negative Versorgung",
+    "func_en": "Negative supply"
+   },
+   {
+    "pin": "12",
+    "name": "+IN4",
+    "func": "Nichtinvertierender Eingang 4",
+    "func_en": "Non-inverting input 4"
+   },
+   {
+    "pin": "13",
+    "name": "−IN4",
+    "func": "Invertierender Eingang 4",
+    "func_en": "Inverting input 4"
+   },
+   {
+    "pin": "14",
+    "name": "OUT4",
+    "func": "Ausgang 4",
+    "func_en": "Output 4"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply voltage",
+    "unit": "V",
+    "min": "4.5",
+    "max": "40",
+    "cond": "gesamt",
+    "cond_en": "total"
+   },
+   {
+    "name": "Offsetspannung",
+    "name_en": "Input offset voltage",
+    "unit": "mV",
+    "typ": "3",
+    "max": "10"
+   },
+   {
+    "name": "Eingangs-Ruhestrom",
+    "name_en": "Input bias current",
+    "unit": "pA",
+    "typ": "65",
+    "max": "200"
+   },
+   {
+    "name": "Bandbreite",
+    "name_en": "Bandwidth",
+    "unit": "MHz",
+    "typ": "5.25",
+    "cond": "GBW",
+    "cond_en": "GBW"
+   },
+   {
+    "name": "Anstiegsrate",
+    "name_en": "Slew rate",
+    "unit": "V/µs",
+    "min": "8",
+    "typ": "20"
+   },
+   {
+    "name": "Rauschen",
+    "name_en": "Input noise",
+    "unit": "nV/√Hz",
+    "typ": "37",
+    "cond": "1 kHz",
+    "cond_en": "1 kHz"
+   },
+   {
+    "name": "Leerlauf-Verstärkung",
+    "name_en": "Open-loop gain",
+    "unit": "V/mV",
+    "min": "25",
+    "typ": "200"
+   },
+   {
+    "name": "Gleichtakt-Unterdrückung",
+    "name_en": "Common-mode rejection",
+    "unit": "dB",
+    "min": "70",
+    "typ": "100"
+   },
+   {
+    "name": "Ausgangshub",
+    "name_en": "Output swing",
+    "unit": "V",
+    "min": "±12",
+    "typ": "±13.5",
+    "cond": "10 kΩ",
+    "cond_en": "10 kΩ"
+   },
+   {
+    "name": "Kurzschluss-Strom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "±26",
+    "cond": "TL074H",
+    "cond_en": "TL074H"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Supply current",
+    "unit": "mA",
+    "typ": "1.4",
+    "max": "2.5",
+    "cond": "je Verstärker",
+    "cond_en": "per amplifier"
+   },
+   {
+    "name": "Temperatur",
+    "name_en": "Temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Bei ±15 V und 25 °C, TL074C, TI SLOS080W (2025). TL07xM, TL08xM und SO-Gehäuse (PS, NS): nur 10–30 V (±5 bis ±15 V), 3 MHz und 18 nV/√Hz. Ältere Bestände dürften eher dort liegen, also sicherheitshalber höchstens ±15 V.",
+  "specs_note_en": "At ±15 V and 25 °C, TL074C, TI SLOS080W (2025). TL07xM, TL08xM and SO packages (PS, NS): only 10–30 V (±5 to ±15 V), 3 MHz and 18 nV/√Hz. Older stock is probably closer to that, so stay at ±15 V or below to be safe."
+ },
+ {
+  "id": "opamp_tl081_dip8",
+  "name": "TL081 (Einzel-OP, DIP-8)",
+  "name_en": "TL081 (single op-amp, DIP-8)",
+  "prefix": "IC",
+  "category": "Operational amplifiers",
+  "value": "TL081",
+  "info": "JFET-Eingang, sehr hochohmig, universell. Eingänge mindestens 4 V über V− halten. Pin 1 unten links (Kerbe links, Punkt an Pin 1), Zählung gegen den Uhrzeigersinn. 100 nF nah an die Versorgungspins setzen.",
+  "info_en": "JFET input, very high impedance, general purpose. Keep the inputs at least 4 V above V−. Pin 1 bottom left (notch left, dot at pin 1), numbered counter-clockwise. Place 100 nF close to the supply pins.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 3,
+    "name": "NC"
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "name": "−IN"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "name": "+IN"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "V−"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "NC"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "V+"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "NC"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.4,
+    "y": 0.25,
+    "w": 3.8,
+    "h": 2.5,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.4,
+    "cy": 1.5,
+    "r": 0.3,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": 1.9,
+    "r": 0.12,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 2.3,
+    "text": "NC",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 2.3,
+    "text": "−IN",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 2.3,
+    "text": "+IN",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 2.3,
+    "text": "V−",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 0.7,
+    "text": "NC",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.7,
+    "text": "OUT",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.7,
+    "text": "V+",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.7,
+    "text": "NC",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "NC",
+    "func": "Nicht anschließen",
+    "func_en": "Do not connect",
+    "note": "ältere Ausführungen: Offset-Abgleich 1",
+    "note_en": "older versions: offset null 1"
+   },
+   {
+    "pin": "2",
+    "name": "−IN",
+    "func": "Invertierender Eingang",
+    "func_en": "Inverting input"
+   },
+   {
+    "pin": "3",
+    "name": "+IN",
+    "func": "Nichtinvertierender Eingang",
+    "func_en": "Non-inverting input"
+   },
+   {
+    "pin": "4",
+    "name": "V−",
+    "func": "Negative Versorgung",
+    "func_en": "Negative supply"
+   },
+   {
+    "pin": "5",
+    "name": "NC",
+    "func": "Nicht anschließen",
+    "func_en": "Do not connect",
+    "note": "ältere Ausführungen: Offset-Abgleich 2",
+    "note_en": "older versions: offset null 2"
+   },
+   {
+    "pin": "6",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "7",
+    "name": "V+",
+    "func": "Positive Versorgung",
+    "func_en": "Positive supply"
+   },
+   {
+    "pin": "8",
+    "name": "NC",
+    "func": "Nicht anschließen",
+    "func_en": "Do not connect"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply voltage",
+    "unit": "V",
+    "min": "4.5",
+    "max": "40",
+    "cond": "gesamt",
+    "cond_en": "total"
+   },
+   {
+    "name": "Offsetspannung",
+    "name_en": "Input offset voltage",
+    "unit": "mV",
+    "typ": "3",
+    "max": "10"
+   },
+   {
+    "name": "Eingangs-Ruhestrom",
+    "name_en": "Input bias current",
+    "unit": "pA",
+    "typ": "65",
+    "max": "200"
+   },
+   {
+    "name": "Bandbreite",
+    "name_en": "Bandwidth",
+    "unit": "MHz",
+    "typ": "5.25",
+    "cond": "GBW",
+    "cond_en": "GBW"
+   },
+   {
+    "name": "Anstiegsrate",
+    "name_en": "Slew rate",
+    "unit": "V/µs",
+    "min": "8",
+    "typ": "20"
+   },
+   {
+    "name": "Rauschen",
+    "name_en": "Input noise",
+    "unit": "nV/√Hz",
+    "typ": "37",
+    "cond": "1 kHz",
+    "cond_en": "1 kHz"
+   },
+   {
+    "name": "Leerlauf-Verstärkung",
+    "name_en": "Open-loop gain",
+    "unit": "V/mV",
+    "min": "25",
+    "typ": "200"
+   },
+   {
+    "name": "Gleichtakt-Unterdrückung",
+    "name_en": "Common-mode rejection",
+    "unit": "dB",
+    "min": "70",
+    "typ": "100"
+   },
+   {
+    "name": "Ausgangshub",
+    "name_en": "Output swing",
+    "unit": "V",
+    "min": "±12",
+    "typ": "±13.5",
+    "cond": "10 kΩ",
+    "cond_en": "10 kΩ"
+   },
+   {
+    "name": "Kurzschluss-Strom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "±26",
+    "cond": "TL081H",
+    "cond_en": "TL081H"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Supply current",
+    "unit": "mA",
+    "typ": "1.4",
+    "max": "2.5",
+    "cond": "je Verstärker",
+    "cond_en": "per amplifier"
+   },
+   {
+    "name": "Temperatur",
+    "name_en": "Temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Bei ±15 V und 25 °C, TL081C, TI SLOS081O (2025). TL07xM, TL08xM und SO-Gehäuse (PS, NS): nur 10–30 V (±5 bis ±15 V), 3 MHz und 18 nV/√Hz. Ältere Bestände dürften eher dort liegen, also sicherheitshalber höchstens ±15 V.",
+  "specs_note_en": "At ±15 V and 25 °C, TL081C, TI SLOS081O (2025). TL07xM, TL08xM and SO packages (PS, NS): only 10–30 V (±5 to ±15 V), 3 MHz and 18 nV/√Hz. Older stock is probably closer to that, so stay at ±15 V or below to be safe."
+ },
+ {
+  "id": "opamp_tl082_dip8",
+  "name": "TL082 (Doppel-OP, DIP-8)",
+  "name_en": "TL082 (dual op-amp, DIP-8)",
+  "prefix": "IC",
+  "category": "Operational amplifiers",
+  "value": "TL082",
+  "info": "JFET-Eingang, sehr hochohmig, universell. Eingänge mindestens 4 V über V− halten. Pin 1 unten links (Kerbe links, Punkt an Pin 1), Zählung gegen den Uhrzeigersinn. 100 nF nah an die Versorgungspins setzen.",
+  "info_en": "JFET input, very high impedance, general purpose. Keep the inputs at least 4 V above V−. Pin 1 bottom left (notch left, dot at pin 1), numbered counter-clockwise. Place 100 nF close to the supply pins.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 3,
+    "name": "OUT1"
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "name": "−IN1"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "name": "+IN1"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "V−"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "+IN2"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "−IN2"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "OUT2"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "V+"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.4,
+    "y": 0.25,
+    "w": 3.8,
+    "h": 2.5,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.4,
+    "cy": 1.5,
+    "r": 0.3,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": 1.9,
+    "r": 0.12,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 2.3,
+    "text": "OUT1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 2.3,
+    "text": "−IN1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 2.3,
+    "text": "+IN1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 2.3,
+    "text": "V−",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 0.7,
+    "text": "+IN2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.7,
+    "text": "−IN2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.7,
+    "text": "OUT2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.7,
+    "text": "V+",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "OUT1",
+    "func": "Ausgang 1",
+    "func_en": "Output 1"
+   },
+   {
+    "pin": "2",
+    "name": "−IN1",
+    "func": "Invertierender Eingang 1",
+    "func_en": "Inverting input 1"
+   },
+   {
+    "pin": "3",
+    "name": "+IN1",
+    "func": "Nichtinvertierender Eingang 1",
+    "func_en": "Non-inverting input 1"
+   },
+   {
+    "pin": "4",
+    "name": "V−",
+    "func": "Negative Versorgung",
+    "func_en": "Negative supply"
+   },
+   {
+    "pin": "5",
+    "name": "+IN2",
+    "func": "Nichtinvertierender Eingang 2",
+    "func_en": "Non-inverting input 2"
+   },
+   {
+    "pin": "6",
+    "name": "−IN2",
+    "func": "Invertierender Eingang 2",
+    "func_en": "Inverting input 2"
+   },
+   {
+    "pin": "7",
+    "name": "OUT2",
+    "func": "Ausgang 2",
+    "func_en": "Output 2"
+   },
+   {
+    "pin": "8",
+    "name": "V+",
+    "func": "Positive Versorgung",
+    "func_en": "Positive supply"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply voltage",
+    "unit": "V",
+    "min": "4.5",
+    "max": "40",
+    "cond": "gesamt",
+    "cond_en": "total"
+   },
+   {
+    "name": "Offsetspannung",
+    "name_en": "Input offset voltage",
+    "unit": "mV",
+    "typ": "3",
+    "max": "10"
+   },
+   {
+    "name": "Eingangs-Ruhestrom",
+    "name_en": "Input bias current",
+    "unit": "pA",
+    "typ": "65",
+    "max": "200"
+   },
+   {
+    "name": "Bandbreite",
+    "name_en": "Bandwidth",
+    "unit": "MHz",
+    "typ": "5.25",
+    "cond": "GBW",
+    "cond_en": "GBW"
+   },
+   {
+    "name": "Anstiegsrate",
+    "name_en": "Slew rate",
+    "unit": "V/µs",
+    "min": "8",
+    "typ": "20"
+   },
+   {
+    "name": "Rauschen",
+    "name_en": "Input noise",
+    "unit": "nV/√Hz",
+    "typ": "37",
+    "cond": "1 kHz",
+    "cond_en": "1 kHz"
+   },
+   {
+    "name": "Leerlauf-Verstärkung",
+    "name_en": "Open-loop gain",
+    "unit": "V/mV",
+    "min": "25",
+    "typ": "200"
+   },
+   {
+    "name": "Gleichtakt-Unterdrückung",
+    "name_en": "Common-mode rejection",
+    "unit": "dB",
+    "min": "70",
+    "typ": "100"
+   },
+   {
+    "name": "Ausgangshub",
+    "name_en": "Output swing",
+    "unit": "V",
+    "min": "±12",
+    "typ": "±13.5",
+    "cond": "10 kΩ",
+    "cond_en": "10 kΩ"
+   },
+   {
+    "name": "Kurzschluss-Strom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "±26",
+    "cond": "TL082H",
+    "cond_en": "TL082H"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Supply current",
+    "unit": "mA",
+    "typ": "1.4",
+    "max": "2.5",
+    "cond": "je Verstärker",
+    "cond_en": "per amplifier"
+   },
+   {
+    "name": "Temperatur",
+    "name_en": "Temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Bei ±15 V und 25 °C, TL082C, TI SLOS081O (2025). TL07xM, TL08xM und SO-Gehäuse (PS, NS): nur 10–30 V (±5 bis ±15 V), 3 MHz und 18 nV/√Hz. Ältere Bestände dürften eher dort liegen, also sicherheitshalber höchstens ±15 V.",
+  "specs_note_en": "At ±15 V and 25 °C, TL082C, TI SLOS081O (2025). TL07xM, TL08xM and SO packages (PS, NS): only 10–30 V (±5 to ±15 V), 3 MHz and 18 nV/√Hz. Older stock is probably closer to that, so stay at ±15 V or below to be safe."
+ },
+ {
+  "id": "opamp_tl084_dip14",
+  "name": "TL084 (Vierfach-OP, DIP-14)",
+  "name_en": "TL084 (quad op-amp, DIP-14)",
+  "prefix": "IC",
+  "category": "Operational amplifiers",
+  "value": "TL084",
+  "info": "JFET-Eingang, sehr hochohmig, universell. Eingänge mindestens 4 V über V− halten. Pin 1 unten links (Kerbe links, Punkt an Pin 1), Zählung gegen den Uhrzeigersinn. 100 nF nah an die Versorgungspins setzen.",
+  "info_en": "JFET input, very high impedance, general purpose. Keep the inputs at least 4 V above V−. Pin 1 bottom left (notch left, dot at pin 1), numbered counter-clockwise. Place 100 nF close to the supply pins.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 3,
+    "name": "OUT1"
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "name": "−IN1"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "name": "+IN1"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "V+"
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "name": "+IN2"
+   },
+   {
+    "x": 5,
+    "y": 3,
+    "name": "−IN2"
+   },
+   {
+    "x": 6,
+    "y": 3,
+    "name": "OUT2"
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "name": "OUT3"
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "name": "−IN3"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "+IN3"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "V−"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "+IN4"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "−IN4"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT4"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.4,
+    "y": 0.25,
+    "w": 6.8,
+    "h": 2.5,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.4,
+    "cy": 1.5,
+    "r": 0.3,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": 1.9,
+    "r": 0.12,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 2.3,
+    "text": "OUT1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 2.3,
+    "text": "−IN1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 2.3,
+    "text": "+IN1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 2.3,
+    "text": "V+",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": 2.3,
+    "text": "+IN2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 5,
+    "y": 2.3,
+    "text": "−IN2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 6,
+    "y": 2.3,
+    "text": "OUT2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 6,
+    "y": 0.7,
+    "text": "OUT3",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 5,
+    "y": 0.7,
+    "text": "−IN3",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": 0.7,
+    "text": "+IN3",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 0.7,
+    "text": "V−",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.7,
+    "text": "+IN4",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.7,
+    "text": "−IN4",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.7,
+    "text": "OUT4",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "OUT1",
+    "func": "Ausgang 1",
+    "func_en": "Output 1"
+   },
+   {
+    "pin": "2",
+    "name": "−IN1",
+    "func": "Invertierender Eingang 1",
+    "func_en": "Inverting input 1"
+   },
+   {
+    "pin": "3",
+    "name": "+IN1",
+    "func": "Nichtinvertierender Eingang 1",
+    "func_en": "Non-inverting input 1"
+   },
+   {
+    "pin": "4",
+    "name": "V+",
+    "func": "Positive Versorgung",
+    "func_en": "Positive supply"
+   },
+   {
+    "pin": "5",
+    "name": "+IN2",
+    "func": "Nichtinvertierender Eingang 2",
+    "func_en": "Non-inverting input 2"
+   },
+   {
+    "pin": "6",
+    "name": "−IN2",
+    "func": "Invertierender Eingang 2",
+    "func_en": "Inverting input 2"
+   },
+   {
+    "pin": "7",
+    "name": "OUT2",
+    "func": "Ausgang 2",
+    "func_en": "Output 2"
+   },
+   {
+    "pin": "8",
+    "name": "OUT3",
+    "func": "Ausgang 3",
+    "func_en": "Output 3"
+   },
+   {
+    "pin": "9",
+    "name": "−IN3",
+    "func": "Invertierender Eingang 3",
+    "func_en": "Inverting input 3"
+   },
+   {
+    "pin": "10",
+    "name": "+IN3",
+    "func": "Nichtinvertierender Eingang 3",
+    "func_en": "Non-inverting input 3"
+   },
+   {
+    "pin": "11",
+    "name": "V−",
+    "func": "Negative Versorgung",
+    "func_en": "Negative supply"
+   },
+   {
+    "pin": "12",
+    "name": "+IN4",
+    "func": "Nichtinvertierender Eingang 4",
+    "func_en": "Non-inverting input 4"
+   },
+   {
+    "pin": "13",
+    "name": "−IN4",
+    "func": "Invertierender Eingang 4",
+    "func_en": "Inverting input 4"
+   },
+   {
+    "pin": "14",
+    "name": "OUT4",
+    "func": "Ausgang 4",
+    "func_en": "Output 4"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply voltage",
+    "unit": "V",
+    "min": "4.5",
+    "max": "40",
+    "cond": "gesamt",
+    "cond_en": "total"
+   },
+   {
+    "name": "Offsetspannung",
+    "name_en": "Input offset voltage",
+    "unit": "mV",
+    "typ": "3",
+    "max": "10"
+   },
+   {
+    "name": "Eingangs-Ruhestrom",
+    "name_en": "Input bias current",
+    "unit": "pA",
+    "typ": "65",
+    "max": "200"
+   },
+   {
+    "name": "Bandbreite",
+    "name_en": "Bandwidth",
+    "unit": "MHz",
+    "typ": "5.25",
+    "cond": "GBW",
+    "cond_en": "GBW"
+   },
+   {
+    "name": "Anstiegsrate",
+    "name_en": "Slew rate",
+    "unit": "V/µs",
+    "min": "8",
+    "typ": "20"
+   },
+   {
+    "name": "Rauschen",
+    "name_en": "Input noise",
+    "unit": "nV/√Hz",
+    "typ": "37",
+    "cond": "1 kHz",
+    "cond_en": "1 kHz"
+   },
+   {
+    "name": "Leerlauf-Verstärkung",
+    "name_en": "Open-loop gain",
+    "unit": "V/mV",
+    "min": "25",
+    "typ": "200"
+   },
+   {
+    "name": "Gleichtakt-Unterdrückung",
+    "name_en": "Common-mode rejection",
+    "unit": "dB",
+    "min": "70",
+    "typ": "100"
+   },
+   {
+    "name": "Ausgangshub",
+    "name_en": "Output swing",
+    "unit": "V",
+    "min": "±12",
+    "typ": "±13.5",
+    "cond": "10 kΩ",
+    "cond_en": "10 kΩ"
+   },
+   {
+    "name": "Kurzschluss-Strom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "±26",
+    "cond": "TL084H",
+    "cond_en": "TL084H"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Supply current",
+    "unit": "mA",
+    "typ": "1.4",
+    "max": "2.5",
+    "cond": "je Verstärker",
+    "cond_en": "per amplifier"
+   },
+   {
+    "name": "Temperatur",
+    "name_en": "Temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Bei ±15 V und 25 °C, TL084C, TI SLOS081O (2025). TL07xM, TL08xM und SO-Gehäuse (PS, NS): nur 10–30 V (±5 bis ±15 V), 3 MHz und 18 nV/√Hz. Ältere Bestände dürften eher dort liegen, also sicherheitshalber höchstens ±15 V.",
+  "specs_note_en": "At ±15 V and 25 °C, TL084C, TI SLOS081O (2025). TL07xM, TL08xM and SO packages (PS, NS): only 10–30 V (±5 to ±15 V), 3 MHz and 18 nV/√Hz. Older stock is probably closer to that, so stay at ±15 V or below to be safe."
+ },
+ {
+  "id": "opamp_lm358_dip8",
+  "name": "LM358 (Doppel-OP, DIP-8)",
+  "name_en": "LM358 (dual op-amp, DIP-8)",
+  "prefix": "IC",
+  "category": "Operational amplifiers",
+  "value": "LM358",
+  "info": "Doppel-OP für einfache Versorgung: Eingänge und Ausgang reichen bis an V− (Masse) heran, nach oben fehlen etwa 1,5 V. Für NF wegen Übernahmeverzerrungen weniger geeignet. Pin 1 unten links (Kerbe links, Punkt an Pin 1), Zählung gegen den Uhrzeigersinn. 100 nF nah an die Versorgungspins setzen.",
+  "info_en": "Dual op-amp for single supply: inputs and output reach down to V− (ground), about 1.5 V is lost at the top. Less suited for audio because of crossover distortion. Pin 1 bottom left (notch left, dot at pin 1), numbered counter-clockwise. Place 100 nF close to the supply pins.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 3,
+    "name": "OUT1"
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "name": "−IN1"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "name": "+IN1"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "V−"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "+IN2"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "−IN2"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "OUT2"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "V+"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.4,
+    "y": 0.25,
+    "w": 3.8,
+    "h": 2.5,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.4,
+    "cy": 1.5,
+    "r": 0.3,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": 1.9,
+    "r": 0.12,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 2.3,
+    "text": "OUT1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 2.3,
+    "text": "−IN1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 2.3,
+    "text": "+IN1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 2.3,
+    "text": "V−",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 0.7,
+    "text": "+IN2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.7,
+    "text": "−IN2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.7,
+    "text": "OUT2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.7,
+    "text": "V+",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "OUT1",
+    "func": "Ausgang 1",
+    "func_en": "Output 1"
+   },
+   {
+    "pin": "2",
+    "name": "−IN1",
+    "func": "Invertierender Eingang 1",
+    "func_en": "Inverting input 1"
+   },
+   {
+    "pin": "3",
+    "name": "+IN1",
+    "func": "Nichtinvertierender Eingang 1",
+    "func_en": "Non-inverting input 1"
+   },
+   {
+    "pin": "4",
+    "name": "V−",
+    "func": "Negative Versorgung",
+    "func_en": "Negative supply",
+    "note": "bei einfacher Versorgung Masse",
+    "note_en": "ground with a single supply"
+   },
+   {
+    "pin": "5",
+    "name": "+IN2",
+    "func": "Nichtinvertierender Eingang 2",
+    "func_en": "Non-inverting input 2"
+   },
+   {
+    "pin": "6",
+    "name": "−IN2",
+    "func": "Invertierender Eingang 2",
+    "func_en": "Inverting input 2"
+   },
+   {
+    "pin": "7",
+    "name": "OUT2",
+    "func": "Ausgang 2",
+    "func_en": "Output 2"
+   },
+   {
+    "pin": "8",
+    "name": "V+",
+    "func": "Positive Versorgung",
+    "func_en": "Positive supply"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply voltage",
+    "unit": "V",
+    "min": "3",
+    "max": "30",
+    "cond": "gesamt",
+    "cond_en": "total"
+   },
+   {
+    "name": "Offsetspannung",
+    "name_en": "Input offset voltage",
+    "unit": "mV",
+    "typ": "3",
+    "max": "7"
+   },
+   {
+    "name": "Eingangs-Ruhestrom",
+    "name_en": "Input bias current",
+    "unit": "nA",
+    "typ": "−20",
+    "max": "−250"
+   },
+   {
+    "name": "Bandbreite",
+    "name_en": "Bandwidth",
+    "unit": "MHz",
+    "typ": "0.7",
+    "cond": "GBW",
+    "cond_en": "GBW"
+   },
+   {
+    "name": "Anstiegsrate",
+    "name_en": "Slew rate",
+    "unit": "V/µs",
+    "typ": "0.3"
+   },
+   {
+    "name": "Rauschen",
+    "name_en": "Input noise",
+    "unit": "nV/√Hz",
+    "typ": "40",
+    "cond": "1 kHz",
+    "cond_en": "1 kHz"
+   },
+   {
+    "name": "Leerlauf-Verstärkung",
+    "name_en": "Open-loop gain",
+    "unit": "V/mV",
+    "min": "25",
+    "typ": "100"
+   },
+   {
+    "name": "Gleichtakt-Unterdrückung",
+    "name_en": "Common-mode rejection",
+    "unit": "dB",
+    "min": "65",
+    "typ": "80"
+   },
+   {
+    "name": "Ausgang bis V+ fehlen",
+    "name_en": "Output headroom to V+",
+    "unit": "V",
+    "max": "1.5",
+    "cond": "≥ 2 kΩ",
+    "cond_en": "≥ 2 kΩ"
+   },
+   {
+    "name": "Ausgangsstrom liefernd",
+    "name_en": "Output current, source",
+    "unit": "mA",
+    "min": "20",
+    "typ": "30",
+    "cond": "15 V",
+    "cond_en": "15 V"
+   },
+   {
+    "name": "Ausgangsstrom aufnehmend",
+    "name_en": "Output current, sink",
+    "unit": "mA",
+    "min": "10",
+    "typ": "20",
+    "cond": "15 V",
+    "cond_en": "15 V"
+   },
+   {
+    "name": "Kurzschluss-Strom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "±40",
+    "max": "±60",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Supply current",
+    "unit": "mA",
+    "typ": "0.35",
+    "max": "0.6",
+    "cond": "je Verstärker",
+    "cond_en": "per amplifier"
+   },
+   {
+    "name": "Temperatur",
+    "name_en": "Temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Bei 5 V und 25 °C, soweit nicht anders angegeben (Leerlaufverstärkung bei 15 V), LM358, TI SLOS068AB. Versorgung auch symmetrisch: ±1,5 bis ±15 V. Der LM358B hat teils bessere Werte und verträgt 36 V.",
+  "specs_note_en": "At 5 V and 25 °C unless noted (open-loop gain at 15 V), LM358, TI SLOS068AB. Dual supply also possible: ±1.5 to ±15 V. The LM358B is partly better and accepts 36 V."
+ },
+ {
+  "id": "opamp_lm324_dip14",
+  "name": "LM324 (Vierfach-OP, DIP-14)",
+  "name_en": "LM324 (quad op-amp, DIP-14)",
+  "prefix": "IC",
+  "category": "Operational amplifiers",
+  "value": "LM324",
+  "info": "Vierfach-OP für einfache Versorgung: Eingänge und Ausgang reichen bis an V− (Masse) heran, nach oben fehlen etwa 2 V. Für NF wegen Übernahmeverzerrungen weniger geeignet. Achtung: Pin 4 ist V+, Pin 11 Masse. Pin 1 unten links (Kerbe links, Punkt an Pin 1), Zählung gegen den Uhrzeigersinn. 100 nF nah an die Versorgungspins setzen.",
+  "info_en": "Quad op-amp for single supply: inputs and output reach down to V− (ground), about 2 V is lost at the top. Less suited for audio because of crossover distortion. Caution: pin 4 is V+, pin 11 is ground. Pin 1 bottom left (notch left, dot at pin 1), numbered counter-clockwise. Place 100 nF close to the supply pins.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 3,
+    "name": "OUT1"
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "name": "−IN1"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "name": "+IN1"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "V+"
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "name": "+IN2"
+   },
+   {
+    "x": 5,
+    "y": 3,
+    "name": "−IN2"
+   },
+   {
+    "x": 6,
+    "y": 3,
+    "name": "OUT2"
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "name": "OUT3"
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "name": "−IN3"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "+IN3"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "V−"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "+IN4"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "−IN4"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT4"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.4,
+    "y": 0.25,
+    "w": 6.8,
+    "h": 2.5,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.4,
+    "cy": 1.5,
+    "r": 0.3,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": 1.9,
+    "r": 0.12,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 2.3,
+    "text": "OUT1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 2.3,
+    "text": "−IN1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 2.3,
+    "text": "+IN1",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 2.3,
+    "text": "V+",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": 2.3,
+    "text": "+IN2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 5,
+    "y": 2.3,
+    "text": "−IN2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 6,
+    "y": 2.3,
+    "text": "OUT2",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 6,
+    "y": 0.7,
+    "text": "OUT3",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 5,
+    "y": 0.7,
+    "text": "−IN3",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": 0.7,
+    "text": "+IN3",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 0.7,
+    "text": "V−",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.7,
+    "text": "+IN4",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.7,
+    "text": "−IN4",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.7,
+    "text": "OUT4",
+    "size": 0.31,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "OUT1",
+    "func": "Ausgang 1",
+    "func_en": "Output 1"
+   },
+   {
+    "pin": "2",
+    "name": "−IN1",
+    "func": "Invertierender Eingang 1",
+    "func_en": "Inverting input 1"
+   },
+   {
+    "pin": "3",
+    "name": "+IN1",
+    "func": "Nichtinvertierender Eingang 1",
+    "func_en": "Non-inverting input 1"
+   },
+   {
+    "pin": "4",
+    "name": "V+",
+    "func": "Positive Versorgung",
+    "func_en": "Positive supply"
+   },
+   {
+    "pin": "5",
+    "name": "+IN2",
+    "func": "Nichtinvertierender Eingang 2",
+    "func_en": "Non-inverting input 2"
+   },
+   {
+    "pin": "6",
+    "name": "−IN2",
+    "func": "Invertierender Eingang 2",
+    "func_en": "Inverting input 2"
+   },
+   {
+    "pin": "7",
+    "name": "OUT2",
+    "func": "Ausgang 2",
+    "func_en": "Output 2"
+   },
+   {
+    "pin": "8",
+    "name": "OUT3",
+    "func": "Ausgang 3",
+    "func_en": "Output 3"
+   },
+   {
+    "pin": "9",
+    "name": "−IN3",
+    "func": "Invertierender Eingang 3",
+    "func_en": "Inverting input 3"
+   },
+   {
+    "pin": "10",
+    "name": "+IN3",
+    "func": "Nichtinvertierender Eingang 3",
+    "func_en": "Non-inverting input 3"
+   },
+   {
+    "pin": "11",
+    "name": "V−",
+    "func": "Negative Versorgung",
+    "func_en": "Negative supply",
+    "note": "bei einfacher Versorgung Masse",
+    "note_en": "ground with a single supply"
+   },
+   {
+    "pin": "12",
+    "name": "+IN4",
+    "func": "Nichtinvertierender Eingang 4",
+    "func_en": "Non-inverting input 4"
+   },
+   {
+    "pin": "13",
+    "name": "−IN4",
+    "func": "Invertierender Eingang 4",
+    "func_en": "Inverting input 4"
+   },
+   {
+    "pin": "14",
+    "name": "OUT4",
+    "func": "Ausgang 4",
+    "func_en": "Output 4"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply voltage",
+    "unit": "V",
+    "min": "3",
+    "max": "30",
+    "cond": "gesamt",
+    "cond_en": "total"
+   },
+   {
+    "name": "Offsetspannung",
+    "name_en": "Input offset voltage",
+    "unit": "mV",
+    "typ": "3",
+    "max": "7"
+   },
+   {
+    "name": "Eingangs-Ruhestrom",
+    "name_en": "Input bias current",
+    "unit": "nA",
+    "typ": "−20",
+    "max": "−250"
+   },
+   {
+    "name": "Bandbreite",
+    "name_en": "Bandwidth",
+    "unit": "MHz",
+    "typ": "1.2",
+    "cond": "±15 V",
+    "cond_en": "±15 V"
+   },
+   {
+    "name": "Anstiegsrate",
+    "name_en": "Slew rate",
+    "unit": "V/µs",
+    "typ": "0.5",
+    "cond": "±15 V",
+    "cond_en": "±15 V"
+   },
+   {
+    "name": "Rauschen",
+    "name_en": "Input noise",
+    "unit": "nV/√Hz",
+    "typ": "35",
+    "cond": "1 kHz, ±15 V",
+    "cond_en": "1 kHz, ±15 V"
+   },
+   {
+    "name": "Leerlauf-Verstärkung",
+    "name_en": "Open-loop gain",
+    "unit": "V/mV",
+    "min": "25",
+    "typ": "100"
+   },
+   {
+    "name": "Gleichtakt-Unterdrückung",
+    "name_en": "Common-mode rejection",
+    "unit": "dB",
+    "min": "65",
+    "typ": "80"
+   },
+   {
+    "name": "Ausgang bis V+ fehlen",
+    "name_en": "Output headroom to V+",
+    "unit": "V",
+    "typ": "2",
+    "max": "3",
+    "cond": "30 V, 10 kΩ",
+    "cond_en": "30 V, 10 kΩ"
+   },
+   {
+    "name": "Ausgangsstrom liefernd",
+    "name_en": "Output current, source",
+    "unit": "mA",
+    "min": "20",
+    "typ": "30",
+    "max": "60",
+    "cond": "15 V",
+    "cond_en": "15 V"
+   },
+   {
+    "name": "Ausgangsstrom aufnehmend",
+    "name_en": "Output current, sink",
+    "unit": "mA",
+    "min": "10",
+    "typ": "20",
+    "cond": "15 V",
+    "cond_en": "15 V"
+   },
+   {
+    "name": "Kurzschluss-Strom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "±40",
+    "max": "±60"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Supply current",
+    "unit": "mA",
+    "typ": "0.7",
+    "max": "1.2",
+    "cond": "gesamt",
+    "cond_en": "total"
+   },
+   {
+    "name": "Temperatur",
+    "name_en": "Temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Bei 5 V und 25 °C, soweit nicht anders angegeben (Leerlaufverstärkung bei 15 V), LM324, TI SLOS066AE (2025). Stromaufnahme für alle vier zusammen. Versorgung auch symmetrisch: ±1,5 bis ±15 V.",
+  "specs_note_en": "At 5 V and 25 °C unless noted (open-loop gain at 15 V), LM324, TI SLOS066AE (2025). Supply current for all four together. Dual supply also possible: ±1.5 to ±15 V."
+ }
+]

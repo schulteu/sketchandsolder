@@ -1,0 +1,1008 @@
+[
+ {
+  "id": "ringkern_amidon_multifilar",
+  "name": "Ringkern Amidon bifilar/trifilar",
+  "name_en": "Toroid Amidon bifilar/trifilar",
+  "prefix": "L",
+  "category": "Inductors",
+  "vivid": true,
+  "group": "Ringkerne bifilar/trifilar (Eisenpulver)",
+  "group_en": "Toroids bifilar/trifilar (iron powder)",
+  "info": "Eisenpulver-Ringkern mit bifilarer (2 Drähte) oder trifilarer (3 Drähte) Wicklung über ca. 270°, für Baluns und Auskoppeltransformatoren. Die Drähte liegen nebeneinander und werden gemeinsam gewickelt. a = Anfang, e = Ende: Draht 1 kupferfarben 1a/1e, Draht 2 blau 2a/2e, Draht 3 pink 3a/3e. Alle Anfänge haben denselben Wickelsinn (Punkt im Schaltplan). In Reihe wird das Ende eines Drahts mit dem Anfang des nächsten verbunden, z. B. 1e mit 2a als Mittelanzapfung. Trage Kern und Windungen als Wert ein, z. B. T-50-2, 2 × 10 Wdg.. Die Zeichnung zeigt nicht die echte Windungszahl. Maße: Micrometals 2023.",
+  "info_en": "Iron powder toroid with bifilar (2 wires) or trifilar (3 wires) winding over approx. 270°, for baluns and output transformers. The wires lie side by side and are wound together. a = start, e = end: wire 1 copper 1a/1e, wire 2 blue 2a/2e, wire 3 pink 3a/3e. All starts have the same winding sense (dot in the schematic). In series, join the end of one wire to the start of the next, e.g. 1e to 2a as centre tap. Enter core and turns as value, e.g. T-50-2, 2 × 10 turns. The drawing does not show the real number of turns. Dimensions: Micrometals 2023.",
+  "params": {
+   "da": {
+    "label": "Außendurchmesser (0,1 mm)",
+    "label_en": "Outer diameter (0.1 mm)",
+    "default": 95,
+    "min": 30,
+    "max": 1400
+   },
+   "di": {
+    "label": "Innendurchmesser (0,1 mm)",
+    "label_en": "Inner diameter (0.1 mm)",
+    "default": 52,
+    "min": 15,
+    "max": 800
+   },
+   "h": {
+    "label": "Höhe (0,1 mm, nur Information)",
+    "label_en": "Height (0.1 mm, information only)",
+    "default": 33,
+    "min": 10,
+    "max": 400
+   },
+   "strands": {
+    "label": "Drähte (2 = bifilar, 3 = trifilar)",
+    "label_en": "Wires (2 = bifilar, 3 = trifilar)",
+    "default": 2,
+    "min": 2,
+    "max": 3
+   }
+  },
+  "vars": {
+   "ra": "da/50.8",
+   "ri": "di/50.8",
+   "mg": 0.3,
+   "k": "strands",
+   "n": "int(2*ra*sin(radians(45))+0.9999)",
+   "cx": "k-1+n/2",
+   "cy": "-sqrt(max((ra+mg)*(ra+mg)-n*n/4,0.01))",
+   "rm": "(ra+ri)/2",
+   "wd": "ra-ri+0.3",
+   "m": "max(6,round(radians(270)*rm/(wd*(0.35+0.2*k))))",
+   "u": "0.7",
+   "t": "270/(m-1+u)",
+   "s": "t*u/k",
+   "on": "radians(s*0.94)*rm/wd",
+   "off": "radians(t)*rm/wd-on"
+  },
+  "pins": [
+   [
+    0,
+    0
+   ],
+   {
+    "x": "k-1+n+0",
+    "y": 0
+   },
+   [
+    1,
+    0
+   ],
+   {
+    "x": "k-1+n+1",
+    "y": 0
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "if": "strands>2"
+   },
+   {
+    "x": "k-1+n+2",
+    "y": 0,
+    "if": "strands>2"
+   }
+  ],
+  "pin_names": [
+   "1a",
+   "1e",
+   "2a",
+   "2e",
+   "3a",
+   "3e"
+  ],
+  "shapes": [
+   {
+    "shape": "ring",
+    "cx": "cx",
+    "cy": "cy",
+    "r": "ra",
+    "r_inner": "ri",
+    "fill": "#8f8a84"
+   },
+   {
+    "shape": "arc",
+    "cx": "cx",
+    "cy": "cy",
+    "r": "rm",
+    "from": "135+(k-1)*s",
+    "to": "135+(k-1)*s+(m-1)*t+s*0.94",
+    "color": "#c8742b",
+    "width": "wd",
+    "dash": [
+     "on",
+     "off"
+    ]
+   },
+   {
+    "shape": "line",
+    "x1": "cx+(ra+0.1)*cos(radians(135+(k-1)*s+s*0.47))",
+    "y1": "cy+(ra+0.1)*sin(radians(135+(k-1)*s+s*0.47))",
+    "x2": 0,
+    "y2": 0,
+    "color": "#c8742b",
+    "width": 0.11
+   },
+   {
+    "shape": "line",
+    "x1": "cx+(ra+0.1)*cos(radians(135+(k-1)*s+s*0.47+(m-1)*t))",
+    "y1": "cy+(ra+0.1)*sin(radians(135+(k-1)*s+s*0.47+(m-1)*t))",
+    "x2": "k-1+n+0",
+    "y2": 0,
+    "color": "#c8742b",
+    "width": 0.11
+   },
+   {
+    "shape": "arc",
+    "cx": "cx",
+    "cy": "cy",
+    "r": "rm",
+    "from": "135+(k-2)*s",
+    "to": "135+(k-2)*s+(m-1)*t+s*0.94",
+    "color": "#3f7fe8",
+    "width": "wd",
+    "dash": [
+     "on",
+     "off"
+    ]
+   },
+   {
+    "shape": "line",
+    "x1": "cx+(ra+0.1)*cos(radians(135+(k-2)*s+s*0.47))",
+    "y1": "cy+(ra+0.1)*sin(radians(135+(k-2)*s+s*0.47))",
+    "x2": 1,
+    "y2": 0,
+    "color": "#3f7fe8",
+    "width": 0.11
+   },
+   {
+    "shape": "line",
+    "x1": "cx+(ra+0.1)*cos(radians(135+(k-2)*s+s*0.47+(m-1)*t))",
+    "y1": "cy+(ra+0.1)*sin(radians(135+(k-2)*s+s*0.47+(m-1)*t))",
+    "x2": "k-1+n+1",
+    "y2": 0,
+    "color": "#3f7fe8",
+    "width": 0.11
+   },
+   {
+    "shape": "arc",
+    "cx": "cx",
+    "cy": "cy",
+    "r": "rm",
+    "from": "135+(k-3)*s",
+    "to": "135+(k-3)*s+(m-1)*t+s*0.94",
+    "color": "#e04fb4",
+    "width": "wd",
+    "dash": [
+     "on",
+     "off"
+    ],
+    "if": "strands>2"
+   },
+   {
+    "shape": "line",
+    "x1": "cx+(ra+0.1)*cos(radians(135+(k-3)*s+s*0.47))",
+    "y1": "cy+(ra+0.1)*sin(radians(135+(k-3)*s+s*0.47))",
+    "x2": 2,
+    "y2": 0,
+    "color": "#e04fb4",
+    "width": 0.11,
+    "if": "strands>2"
+   },
+   {
+    "shape": "line",
+    "x1": "cx+(ra+0.1)*cos(radians(135+(k-3)*s+s*0.47+(m-1)*t))",
+    "y1": "cy+(ra+0.1)*sin(radians(135+(k-3)*s+s*0.47+(m-1)*t))",
+    "x2": "k-1+n+2",
+    "y2": 0,
+    "color": "#e04fb4",
+    "width": 0.11,
+    "if": "strands>2"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.62,
+    "text": "1a",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "k-1+n+0",
+    "y": 0.62,
+    "text": "1e",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.62,
+    "text": "2a",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "k-1+n+1",
+    "y": 0.62,
+    "text": "2e",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.62,
+    "text": "3a",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true,
+    "if": "strands>2"
+   },
+   {
+    "shape": "text",
+    "x": "k-1+n+2",
+    "y": 0.62,
+    "text": "3e",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true,
+    "if": "strands>2"
+   }
+  ],
+  "presets": [
+   {
+    "name": "Ringkern T-37 bifilar (2 Drähte)",
+    "name_en": "Toroid T-37 bifilar (2 wires)",
+    "p": {
+     "da": 95,
+     "di": 52,
+     "h": 33,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ringkern T-44 bifilar (2 Drähte)",
+    "name_en": "Toroid T-44 bifilar (2 wires)",
+    "p": {
+     "da": 112,
+     "di": 58,
+     "h": 40,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ringkern T-50 bifilar (2 Drähte)",
+    "name_en": "Toroid T-50 bifilar (2 wires)",
+    "p": {
+     "da": 127,
+     "di": 77,
+     "h": 48,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ringkern T-68 bifilar (2 Drähte)",
+    "name_en": "Toroid T-68 bifilar (2 wires)",
+    "p": {
+     "da": 175,
+     "di": 94,
+     "h": 48,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ringkern T-80 bifilar (2 Drähte)",
+    "name_en": "Toroid T-80 bifilar (2 wires)",
+    "p": {
+     "da": 202,
+     "di": 126,
+     "h": 64,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ringkern T-94 bifilar (2 Drähte)",
+    "name_en": "Toroid T-94 bifilar (2 wires)",
+    "p": {
+     "da": 239,
+     "di": 142,
+     "h": 79,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ringkern T-106 bifilar (2 Drähte)",
+    "name_en": "Toroid T-106 bifilar (2 wires)",
+    "p": {
+     "da": 269,
+     "di": 145,
+     "h": 111,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ringkern T-130 bifilar (2 Drähte)",
+    "name_en": "Toroid T-130 bifilar (2 wires)",
+    "p": {
+     "da": 330,
+     "di": 198,
+     "h": 111,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ringkern T-37 trifilar (3 Drähte)",
+    "name_en": "Toroid T-37 trifilar (3 wires)",
+    "p": {
+     "da": 95,
+     "di": 52,
+     "h": 33,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ringkern T-44 trifilar (3 Drähte)",
+    "name_en": "Toroid T-44 trifilar (3 wires)",
+    "p": {
+     "da": 112,
+     "di": 58,
+     "h": 40,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ringkern T-50 trifilar (3 Drähte)",
+    "name_en": "Toroid T-50 trifilar (3 wires)",
+    "p": {
+     "da": 127,
+     "di": 77,
+     "h": 48,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ringkern T-68 trifilar (3 Drähte)",
+    "name_en": "Toroid T-68 trifilar (3 wires)",
+    "p": {
+     "da": 175,
+     "di": 94,
+     "h": 48,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ringkern T-80 trifilar (3 Drähte)",
+    "name_en": "Toroid T-80 trifilar (3 wires)",
+    "p": {
+     "da": 202,
+     "di": 126,
+     "h": 64,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ringkern T-94 trifilar (3 Drähte)",
+    "name_en": "Toroid T-94 trifilar (3 wires)",
+    "p": {
+     "da": 239,
+     "di": 142,
+     "h": 79,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ringkern T-106 trifilar (3 Drähte)",
+    "name_en": "Toroid T-106 trifilar (3 wires)",
+    "p": {
+     "da": 269,
+     "di": 145,
+     "h": 111,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ringkern T-130 trifilar (3 Drähte)",
+    "name_en": "Toroid T-130 trifilar (3 wires)",
+    "p": {
+     "da": 330,
+     "di": 198,
+     "h": 111,
+     "strands": 3
+    }
+   }
+  ],
+  "specs_table": "amidon"
+ },
+ {
+  "id": "ringkern_ferrit_amidon_multifilar",
+  "name": "Ferrit-Ringkern Amidon bifilar/trifilar",
+  "name_en": "Ferrite toroid Amidon bifilar/trifilar",
+  "prefix": "L",
+  "category": "Inductors",
+  "vivid": true,
+  "group": "Ringkerne bifilar/trifilar (Ferrit)",
+  "group_en": "Toroids bifilar/trifilar (ferrite)",
+  "info": "Ferrit-Ringkern mit bifilarer (2 Drähte) oder trifilarer (3 Drähte) Wicklung über ca. 270°, für Baluns und Auskoppeltransformatoren. Die Drähte liegen nebeneinander und werden gemeinsam gewickelt. a = Anfang, e = Ende: Draht 1 kupferfarben 1a/1e, Draht 2 blau 2a/2e, Draht 3 pink 3a/3e. Alle Anfänge haben denselben Wickelsinn (Punkt im Schaltplan). In Reihe wird das Ende eines Drahts mit dem Anfang des nächsten verbunden, z. B. 1e mit 2a als Mittelanzapfung. Trage Kern und Windungen als Wert ein, z. B. FT50-43, 2 × 8 Wdg.. Die Zeichnung zeigt nicht die echte Windungszahl. Maße: Fair-Rite.",
+  "info_en": "Ferrite toroid with bifilar (2 wires) or trifilar (3 wires) winding over approx. 270°, for baluns and output transformers. The wires lie side by side and are wound together. a = start, e = end: wire 1 copper 1a/1e, wire 2 blue 2a/2e, wire 3 pink 3a/3e. All starts have the same winding sense (dot in the schematic). In series, join the end of one wire to the start of the next, e.g. 1e to 2a as centre tap. Enter core and turns as value, e.g. FT50-43, 2 × 8 turns. The drawing does not show the real number of turns. Dimensions: Fair-Rite.",
+  "params": {
+   "da": {
+    "label": "Außendurchmesser (0,1 mm)",
+    "label_en": "Outer diameter (0.1 mm)",
+    "default": 95,
+    "min": 30,
+    "max": 1400
+   },
+   "di": {
+    "label": "Innendurchmesser (0,1 mm)",
+    "label_en": "Inner diameter (0.1 mm)",
+    "default": 48,
+    "min": 15,
+    "max": 800
+   },
+   "h": {
+    "label": "Höhe (0,1 mm, nur Information)",
+    "label_en": "Height (0.1 mm, information only)",
+    "default": 33,
+    "min": 10,
+    "max": 400
+   },
+   "strands": {
+    "label": "Drähte (2 = bifilar, 3 = trifilar)",
+    "label_en": "Wires (2 = bifilar, 3 = trifilar)",
+    "default": 2,
+    "min": 2,
+    "max": 3
+   }
+  },
+  "vars": {
+   "ra": "da/50.8",
+   "ri": "di/50.8",
+   "mg": 0.3,
+   "k": "strands",
+   "n": "int(2*ra*sin(radians(45))+0.9999)",
+   "cx": "k-1+n/2",
+   "cy": "-sqrt(max((ra+mg)*(ra+mg)-n*n/4,0.01))",
+   "rm": "(ra+ri)/2",
+   "wd": "ra-ri+0.3",
+   "m": "max(6,round(radians(270)*rm/(wd*(0.35+0.2*k))))",
+   "u": "0.7",
+   "t": "270/(m-1+u)",
+   "s": "t*u/k",
+   "on": "radians(s*0.94)*rm/wd",
+   "off": "radians(t)*rm/wd-on"
+  },
+  "pins": [
+   [
+    0,
+    0
+   ],
+   {
+    "x": "k-1+n+0",
+    "y": 0
+   },
+   [
+    1,
+    0
+   ],
+   {
+    "x": "k-1+n+1",
+    "y": 0
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "if": "strands>2"
+   },
+   {
+    "x": "k-1+n+2",
+    "y": 0,
+    "if": "strands>2"
+   }
+  ],
+  "pin_names": [
+   "1a",
+   "1e",
+   "2a",
+   "2e",
+   "3a",
+   "3e"
+  ],
+  "shapes": [
+   {
+    "shape": "ring",
+    "cx": "cx",
+    "cy": "cy",
+    "r": "ra",
+    "r_inner": "ri",
+    "fill": "#2e3040"
+   },
+   {
+    "shape": "arc",
+    "cx": "cx",
+    "cy": "cy",
+    "r": "rm",
+    "from": "135+(k-1)*s",
+    "to": "135+(k-1)*s+(m-1)*t+s*0.94",
+    "color": "#c8742b",
+    "width": "wd",
+    "dash": [
+     "on",
+     "off"
+    ]
+   },
+   {
+    "shape": "line",
+    "x1": "cx+(ra+0.1)*cos(radians(135+(k-1)*s+s*0.47))",
+    "y1": "cy+(ra+0.1)*sin(radians(135+(k-1)*s+s*0.47))",
+    "x2": 0,
+    "y2": 0,
+    "color": "#c8742b",
+    "width": 0.11
+   },
+   {
+    "shape": "line",
+    "x1": "cx+(ra+0.1)*cos(radians(135+(k-1)*s+s*0.47+(m-1)*t))",
+    "y1": "cy+(ra+0.1)*sin(radians(135+(k-1)*s+s*0.47+(m-1)*t))",
+    "x2": "k-1+n+0",
+    "y2": 0,
+    "color": "#c8742b",
+    "width": 0.11
+   },
+   {
+    "shape": "arc",
+    "cx": "cx",
+    "cy": "cy",
+    "r": "rm",
+    "from": "135+(k-2)*s",
+    "to": "135+(k-2)*s+(m-1)*t+s*0.94",
+    "color": "#3f7fe8",
+    "width": "wd",
+    "dash": [
+     "on",
+     "off"
+    ]
+   },
+   {
+    "shape": "line",
+    "x1": "cx+(ra+0.1)*cos(radians(135+(k-2)*s+s*0.47))",
+    "y1": "cy+(ra+0.1)*sin(radians(135+(k-2)*s+s*0.47))",
+    "x2": 1,
+    "y2": 0,
+    "color": "#3f7fe8",
+    "width": 0.11
+   },
+   {
+    "shape": "line",
+    "x1": "cx+(ra+0.1)*cos(radians(135+(k-2)*s+s*0.47+(m-1)*t))",
+    "y1": "cy+(ra+0.1)*sin(radians(135+(k-2)*s+s*0.47+(m-1)*t))",
+    "x2": "k-1+n+1",
+    "y2": 0,
+    "color": "#3f7fe8",
+    "width": 0.11
+   },
+   {
+    "shape": "arc",
+    "cx": "cx",
+    "cy": "cy",
+    "r": "rm",
+    "from": "135+(k-3)*s",
+    "to": "135+(k-3)*s+(m-1)*t+s*0.94",
+    "color": "#e04fb4",
+    "width": "wd",
+    "dash": [
+     "on",
+     "off"
+    ],
+    "if": "strands>2"
+   },
+   {
+    "shape": "line",
+    "x1": "cx+(ra+0.1)*cos(radians(135+(k-3)*s+s*0.47))",
+    "y1": "cy+(ra+0.1)*sin(radians(135+(k-3)*s+s*0.47))",
+    "x2": 2,
+    "y2": 0,
+    "color": "#e04fb4",
+    "width": 0.11,
+    "if": "strands>2"
+   },
+   {
+    "shape": "line",
+    "x1": "cx+(ra+0.1)*cos(radians(135+(k-3)*s+s*0.47+(m-1)*t))",
+    "y1": "cy+(ra+0.1)*sin(radians(135+(k-3)*s+s*0.47+(m-1)*t))",
+    "x2": "k-1+n+2",
+    "y2": 0,
+    "color": "#e04fb4",
+    "width": 0.11,
+    "if": "strands>2"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.62,
+    "text": "1a",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "k-1+n+0",
+    "y": 0.62,
+    "text": "1e",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.62,
+    "text": "2a",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "k-1+n+1",
+    "y": 0.62,
+    "text": "2e",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.62,
+    "text": "3a",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true,
+    "if": "strands>2"
+   },
+   {
+    "shape": "text",
+    "x": "k-1+n+2",
+    "y": 0.62,
+    "text": "3e",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true,
+    "if": "strands>2"
+   }
+  ],
+  "presets": [
+   {
+    "name": "Ferritkern FT23 bifilar (2 Drähte)",
+    "name_en": "Ferrite core FT23 bifilar (2 wires)",
+    "p": {
+     "da": 60,
+     "di": 30,
+     "h": 16,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ferritkern FT37 bifilar (2 Drähte)",
+    "name_en": "Ferrite core FT37 bifilar (2 wires)",
+    "p": {
+     "da": 95,
+     "di": 48,
+     "h": 33,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ferritkern FT50 bifilar (2 Drähte)",
+    "name_en": "Ferrite core FT50 bifilar (2 wires)",
+    "p": {
+     "da": 127,
+     "di": 72,
+     "h": 49,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ferritkern FT50A bifilar (2 Drähte)",
+    "name_en": "Ferrite core FT50A bifilar (2 wires)",
+    "p": {
+     "da": 127,
+     "di": 79,
+     "h": 64,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ferritkern FT50B bifilar (2 Drähte)",
+    "name_en": "Ferrite core FT50B bifilar (2 wires)",
+    "p": {
+     "da": 127,
+     "di": 79,
+     "h": 127,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ferritkern FT82 bifilar (2 Drähte)",
+    "name_en": "Ferrite core FT82 bifilar (2 wires)",
+    "p": {
+     "da": 210,
+     "di": 132,
+     "h": 64,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ferritkern FT87 bifilar (2 Drähte)",
+    "name_en": "Ferrite core FT87 bifilar (2 wires)",
+    "p": {
+     "da": 221,
+     "di": 137,
+     "h": 64,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ferritkern FT87A bifilar (2 Drähte)",
+    "name_en": "Ferrite core FT87A bifilar (2 wires)",
+    "p": {
+     "da": 221,
+     "di": 137,
+     "h": 127,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ferritkern FT114 bifilar (2 Drähte)",
+    "name_en": "Ferrite core FT114 bifilar (2 wires)",
+    "p": {
+     "da": 290,
+     "di": 190,
+     "h": 75,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ferritkern FT114A bifilar (2 Drähte)",
+    "name_en": "Ferrite core FT114A bifilar (2 wires)",
+    "p": {
+     "da": 290,
+     "di": 190,
+     "h": 138,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ferritkern FT140 bifilar (2 Drähte)",
+    "name_en": "Ferrite core FT140 bifilar (2 wires)",
+    "p": {
+     "da": 356,
+     "di": 230,
+     "h": 127,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ferritkern FT150 bifilar (2 Drähte)",
+    "name_en": "Ferrite core FT150 bifilar (2 wires)",
+    "p": {
+     "da": 380,
+     "di": 190,
+     "h": 64,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ferritkern FT150A bifilar (2 Drähte)",
+    "name_en": "Ferrite core FT150A bifilar (2 wires)",
+    "p": {
+     "da": 381,
+     "di": 195,
+     "h": 127,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ferritkern FT193 bifilar (2 Drähte)",
+    "name_en": "Ferrite core FT193 bifilar (2 wires)",
+    "p": {
+     "da": 490,
+     "di": 318,
+     "h": 158,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ferritkern FT193A bifilar (2 Drähte)",
+    "name_en": "Ferrite core FT193A bifilar (2 wires)",
+    "p": {
+     "da": 491,
+     "di": 318,
+     "h": 195,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ferritkern FT240 bifilar (2 Drähte)",
+    "name_en": "Ferrite core FT240 bifilar (2 wires)",
+    "p": {
+     "da": 610,
+     "di": 356,
+     "h": 127,
+     "strands": 2
+    }
+   },
+   {
+    "name": "Ferritkern FT23 trifilar (3 Drähte)",
+    "name_en": "Ferrite core FT23 trifilar (3 wires)",
+    "p": {
+     "da": 60,
+     "di": 30,
+     "h": 16,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ferritkern FT37 trifilar (3 Drähte)",
+    "name_en": "Ferrite core FT37 trifilar (3 wires)",
+    "p": {
+     "da": 95,
+     "di": 48,
+     "h": 33,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ferritkern FT50 trifilar (3 Drähte)",
+    "name_en": "Ferrite core FT50 trifilar (3 wires)",
+    "p": {
+     "da": 127,
+     "di": 72,
+     "h": 49,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ferritkern FT50A trifilar (3 Drähte)",
+    "name_en": "Ferrite core FT50A trifilar (3 wires)",
+    "p": {
+     "da": 127,
+     "di": 79,
+     "h": 64,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ferritkern FT50B trifilar (3 Drähte)",
+    "name_en": "Ferrite core FT50B trifilar (3 wires)",
+    "p": {
+     "da": 127,
+     "di": 79,
+     "h": 127,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ferritkern FT82 trifilar (3 Drähte)",
+    "name_en": "Ferrite core FT82 trifilar (3 wires)",
+    "p": {
+     "da": 210,
+     "di": 132,
+     "h": 64,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ferritkern FT87 trifilar (3 Drähte)",
+    "name_en": "Ferrite core FT87 trifilar (3 wires)",
+    "p": {
+     "da": 221,
+     "di": 137,
+     "h": 64,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ferritkern FT87A trifilar (3 Drähte)",
+    "name_en": "Ferrite core FT87A trifilar (3 wires)",
+    "p": {
+     "da": 221,
+     "di": 137,
+     "h": 127,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ferritkern FT114 trifilar (3 Drähte)",
+    "name_en": "Ferrite core FT114 trifilar (3 wires)",
+    "p": {
+     "da": 290,
+     "di": 190,
+     "h": 75,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ferritkern FT114A trifilar (3 Drähte)",
+    "name_en": "Ferrite core FT114A trifilar (3 wires)",
+    "p": {
+     "da": 290,
+     "di": 190,
+     "h": 138,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ferritkern FT140 trifilar (3 Drähte)",
+    "name_en": "Ferrite core FT140 trifilar (3 wires)",
+    "p": {
+     "da": 356,
+     "di": 230,
+     "h": 127,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ferritkern FT150 trifilar (3 Drähte)",
+    "name_en": "Ferrite core FT150 trifilar (3 wires)",
+    "p": {
+     "da": 380,
+     "di": 190,
+     "h": 64,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ferritkern FT150A trifilar (3 Drähte)",
+    "name_en": "Ferrite core FT150A trifilar (3 wires)",
+    "p": {
+     "da": 381,
+     "di": 195,
+     "h": 127,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ferritkern FT193 trifilar (3 Drähte)",
+    "name_en": "Ferrite core FT193 trifilar (3 wires)",
+    "p": {
+     "da": 490,
+     "di": 318,
+     "h": 158,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ferritkern FT193A trifilar (3 Drähte)",
+    "name_en": "Ferrite core FT193A trifilar (3 wires)",
+    "p": {
+     "da": 491,
+     "di": 318,
+     "h": 195,
+     "strands": 3
+    }
+   },
+   {
+    "name": "Ferritkern FT240 trifilar (3 Drähte)",
+    "name_en": "Ferrite core FT240 trifilar (3 wires)",
+    "p": {
+     "da": 610,
+     "di": 356,
+     "h": 127,
+     "strands": 3
+    }
+   }
+  ],
+  "specs_table": "amidon_ferrite"
+ }
+]

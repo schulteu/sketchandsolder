@@ -1,0 +1,3189 @@
+[
+ {
+  "id": "drum_we_ti_744743101",
+  "name": "Tonnenspule 100 µH, Würth/Fastron (744743101 / 07HCP-101)",
+  "name_en": "Drum core inductor 100 µH, Würth/Fastron (744743101 / 07HCP-101)",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "Tonnenspulen Ø 8 mm",
+  "group_en": "Drum core inductors Ø 8 mm",
+  "value": "100 µH",
+  "info": "Würth WE-TI 8012B, 744743101: 100 µH ±10 %, Nennstrom 1,5 A (40 K Erwärmung), Sättigung 2,1 A (−10 % L), max. 0,3 Ω, Resonanz 5,1 MHz, Ø max. 8 mm, Höhe max. 12,5 mm, Draht 0,7 mm.\nFastron 07HCP-101: 100 µH, Strom max. 0,9 A, Sättigung typ. 1,6 A, max. 0,2 Ω, Ø max. 8,3 mm, Höhe max. 10 mm, Draht 0,7 mm.\nAchtung: Fastron verträgt weniger Strom (0,9 statt 1,5 A).\nUngeschirmt, stehend. Anschlussabstand 5 mm = 2 Löcher (5,08 mm), Bohrung 1,2 mm empfohlen (Würth). Punkt (nur Würth) = Wicklungsanfang, hier Pin 1.",
+  "info_en": "Würth WE-TI 8012B, 744743101: 100 µH ±10 %, rated current 1.5 A (40 K rise), saturation 2.1 A (−10 % L), max. 0.3 Ω, resonance 5.1 MHz, Ø max. 8 mm, height max. 12.5 mm, wire 0.7 mm.\nFastron 07HCP-101: 100 µH, current max. 0.9 A, saturation typ. 1.6 A, max. 0.2 Ω, Ø max. 8.3 mm, height max. 10 mm, wire 0.7 mm.\nCaution: the Fastron part handles less current (0.9 instead of 1.5 A).\nUnshielded, upright. Lead spacing 5 mm = 2 holes (5.08 mm), 1.2 mm hole recommended (Würth). Dot (Würth only) = start of winding, here pin 1.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.575,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.475,
+    "fill": "#4a4d52"
+   },
+   {
+    "shape": "line",
+    "x1": 0.084,
+    "y1": 0.916,
+    "x2": -0.092,
+    "y2": 1.092,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1.916,
+    "y1": -0.916,
+    "x2": 2.092,
+    "y2": -1.092,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "arc",
+    "cx": 0.6,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.0,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.4,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": -0.65,
+    "r": 0.15,
+    "fill": "#f2f2f2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Induktivität",
+    "name_en": "Inductance",
+    "unit": "µH",
+    "typ": "100"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±10",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "1.5",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.9",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "2.1",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "1.6",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "0.3",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "0.2",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "typ": "5.1",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   }
+  ],
+  "specs_note": "Würth: Nennstrom bei 40 K Erwärmung, Sättigung bei 10 % weniger Induktivität. Quelle: Würth 744743101, Fastron 07HCP.",
+  "specs_note_en": "Würth: rated current at 40 K temperature rise, saturation at 10 % inductance drop. Source: Würth 744743101, Fastron 07HCP."
+ },
+ {
+  "id": "drum_we_ti_744743221",
+  "name": "Tonnenspule 220 µH, Würth/Fastron (744743221 / 07HCP-221)",
+  "name_en": "Drum core inductor 220 µH, Würth/Fastron (744743221 / 07HCP-221)",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "Tonnenspulen Ø 8 mm",
+  "group_en": "Drum core inductors Ø 8 mm",
+  "value": "220 µH",
+  "info": "Würth WE-TI 8012B, 744743221: 220 µH ±10 %, Nennstrom 0,96 A (40 K Erwärmung), Sättigung 1,4 A (−10 % L), max. 0,55 Ω, Resonanz 3,5 MHz, Ø max. 8 mm, Höhe max. 12,5 mm, Draht 0,7 mm.\nFastron 07HCP-221: 220 µH, Strom max. 0,64 A, Sättigung typ. 1,2 A, max. 0,38 Ω, Ø max. 8,3 mm, Höhe max. 10 mm, Draht 0,7 mm.\nAchtung: Fastron verträgt weniger Strom (0,64 statt 0,96 A).\nUngeschirmt, stehend. Anschlussabstand 5 mm = 2 Löcher (5,08 mm), Bohrung 1,2 mm empfohlen (Würth). Punkt (nur Würth) = Wicklungsanfang, hier Pin 1.",
+  "info_en": "Würth WE-TI 8012B, 744743221: 220 µH ±10 %, rated current 0.96 A (40 K rise), saturation 1.4 A (−10 % L), max. 0.55 Ω, resonance 3.5 MHz, Ø max. 8 mm, height max. 12.5 mm, wire 0.7 mm.\nFastron 07HCP-221: 220 µH, current max. 0.64 A, saturation typ. 1.2 A, max. 0.38 Ω, Ø max. 8.3 mm, height max. 10 mm, wire 0.7 mm.\nCaution: the Fastron part handles less current (0.64 instead of 0.96 A).\nUnshielded, upright. Lead spacing 5 mm = 2 holes (5.08 mm), 1.2 mm hole recommended (Würth). Dot (Würth only) = start of winding, here pin 1.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.575,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.475,
+    "fill": "#4a4d52"
+   },
+   {
+    "shape": "line",
+    "x1": 0.084,
+    "y1": 0.916,
+    "x2": -0.092,
+    "y2": 1.092,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1.916,
+    "y1": -0.916,
+    "x2": 2.092,
+    "y2": -1.092,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "arc",
+    "cx": 0.6,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.0,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.4,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": -0.65,
+    "r": 0.15,
+    "fill": "#f2f2f2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Induktivität",
+    "name_en": "Inductance",
+    "unit": "µH",
+    "typ": "220"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±10",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.96",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.64",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "1.4",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "1.2",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "0.55",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "0.38",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "typ": "3.5",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   }
+  ],
+  "specs_note": "Würth: Nennstrom bei 40 K Erwärmung, Sättigung bei 10 % weniger Induktivität. Quelle: Würth 744743221, Fastron 07HCP.",
+  "specs_note_en": "Würth: rated current at 40 K temperature rise, saturation at 10 % inductance drop. Source: Würth 744743221, Fastron 07HCP."
+ },
+ {
+  "id": "drum_we_ti_744743331",
+  "name": "Tonnenspule 330 µH, Würth/Fastron (744743331 / 07HCP-331)",
+  "name_en": "Drum core inductor 330 µH, Würth/Fastron (744743331 / 07HCP-331)",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "Tonnenspulen Ø 8 mm",
+  "group_en": "Drum core inductors Ø 8 mm",
+  "value": "330 µH",
+  "info": "Würth WE-TI 8012B, 744743331: 330 µH ±10 %, Nennstrom 0,74 A (40 K Erwärmung), Sättigung 1 A (−10 % L), max. 1,2 Ω, Resonanz 2,8 MHz, Ø max. 8 mm, Höhe max. 12,5 mm, Draht 0,7 mm.\nFastron 07HCP-331: 330 µH, Strom max. 0,51 A, Sättigung typ. 0,95 A, max. 0,7 Ω, Ø max. 8,3 mm, Höhe max. 10 mm, Draht 0,7 mm.\nAchtung: Fastron verträgt weniger Strom (0,51 statt 0,74 A).\nUngeschirmt, stehend. Anschlussabstand 5 mm = 2 Löcher (5,08 mm), Bohrung 1,2 mm empfohlen (Würth). Punkt (nur Würth) = Wicklungsanfang, hier Pin 1.",
+  "info_en": "Würth WE-TI 8012B, 744743331: 330 µH ±10 %, rated current 0.74 A (40 K rise), saturation 1 A (−10 % L), max. 1.2 Ω, resonance 2.8 MHz, Ø max. 8 mm, height max. 12.5 mm, wire 0.7 mm.\nFastron 07HCP-331: 330 µH, current max. 0.51 A, saturation typ. 0.95 A, max. 0.7 Ω, Ø max. 8.3 mm, height max. 10 mm, wire 0.7 mm.\nCaution: the Fastron part handles less current (0.51 instead of 0.74 A).\nUnshielded, upright. Lead spacing 5 mm = 2 holes (5.08 mm), 1.2 mm hole recommended (Würth). Dot (Würth only) = start of winding, here pin 1.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.575,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.475,
+    "fill": "#4a4d52"
+   },
+   {
+    "shape": "line",
+    "x1": 0.084,
+    "y1": 0.916,
+    "x2": -0.092,
+    "y2": 1.092,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1.916,
+    "y1": -0.916,
+    "x2": 2.092,
+    "y2": -1.092,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "arc",
+    "cx": 0.6,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.0,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.4,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": -0.65,
+    "r": 0.15,
+    "fill": "#f2f2f2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Induktivität",
+    "name_en": "Inductance",
+    "unit": "µH",
+    "typ": "330"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±10",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.74",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.51",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "1",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.95",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "1.2",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "0.7",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "typ": "2.8",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   }
+  ],
+  "specs_note": "Würth: Nennstrom bei 40 K Erwärmung, Sättigung bei 10 % weniger Induktivität. Quelle: Würth 744743331, Fastron 07HCP.",
+  "specs_note_en": "Würth: rated current at 40 K temperature rise, saturation at 10 % inductance drop. Source: Würth 744743331, Fastron 07HCP."
+ },
+ {
+  "id": "drum_we_ti_744743471",
+  "name": "Tonnenspule 470 µH, Würth/Fastron (744743471 / 07HCP-471)",
+  "name_en": "Drum core inductor 470 µH, Würth/Fastron (744743471 / 07HCP-471)",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "Tonnenspulen Ø 8 mm",
+  "group_en": "Drum core inductors Ø 8 mm",
+  "value": "470 µH",
+  "info": "Würth WE-TI 8012B, 744743471: 470 µH ±10 %, Nennstrom 0,58 A (40 K Erwärmung), Sättigung 0,98 A (−10 % L), max. 1,5 Ω, Resonanz 2,3 MHz, Ø max. 8 mm, Höhe max. 12,5 mm, Draht 0,7 mm.\nFastron 07HCP-471: 470 µH, Strom max. 0,43 A, Sättigung typ. 0,8 A, max. 0,89 Ω, Ø max. 8,3 mm, Höhe max. 10 mm, Draht 0,7 mm.\nAchtung: Fastron verträgt weniger Strom (0,43 statt 0,58 A).\nUngeschirmt, stehend. Anschlussabstand 5 mm = 2 Löcher (5,08 mm), Bohrung 1,2 mm empfohlen (Würth). Punkt (nur Würth) = Wicklungsanfang, hier Pin 1.",
+  "info_en": "Würth WE-TI 8012B, 744743471: 470 µH ±10 %, rated current 0.58 A (40 K rise), saturation 0.98 A (−10 % L), max. 1.5 Ω, resonance 2.3 MHz, Ø max. 8 mm, height max. 12.5 mm, wire 0.7 mm.\nFastron 07HCP-471: 470 µH, current max. 0.43 A, saturation typ. 0.8 A, max. 0.89 Ω, Ø max. 8.3 mm, height max. 10 mm, wire 0.7 mm.\nCaution: the Fastron part handles less current (0.43 instead of 0.58 A).\nUnshielded, upright. Lead spacing 5 mm = 2 holes (5.08 mm), 1.2 mm hole recommended (Würth). Dot (Würth only) = start of winding, here pin 1.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.575,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.475,
+    "fill": "#4a4d52"
+   },
+   {
+    "shape": "line",
+    "x1": 0.084,
+    "y1": 0.916,
+    "x2": -0.092,
+    "y2": 1.092,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1.916,
+    "y1": -0.916,
+    "x2": 2.092,
+    "y2": -1.092,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "arc",
+    "cx": 0.6,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.0,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.4,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": -0.65,
+    "r": 0.15,
+    "fill": "#f2f2f2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Induktivität",
+    "name_en": "Inductance",
+    "unit": "µH",
+    "typ": "470"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±10",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.58",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.43",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.98",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.8",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "1.5",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "0.89",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "typ": "2.3",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   }
+  ],
+  "specs_note": "Würth: Nennstrom bei 40 K Erwärmung, Sättigung bei 10 % weniger Induktivität. Quelle: Würth 744743471, Fastron 07HCP.",
+  "specs_note_en": "Würth: rated current at 40 K temperature rise, saturation at 10 % inductance drop. Source: Würth 744743471, Fastron 07HCP."
+ },
+ {
+  "id": "drum_we_ti_744743102",
+  "name": "Tonnenspule 1 mH, Würth/Fastron (744743102 / 07HCP-102)",
+  "name_en": "Drum core inductor 1 mH, Würth/Fastron (744743102 / 07HCP-102)",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "Tonnenspulen Ø 8 mm",
+  "group_en": "Drum core inductors Ø 8 mm",
+  "value": "1 mH",
+  "info": "Würth WE-TI 8012B, 744743102: 1 mH ±5 %, Nennstrom 0,42 A (40 K Erwärmung), Sättigung 0,69 A (−10 % L), max. 2,5 Ω, Resonanz 1,6 MHz, Ø max. 8 mm, Höhe max. 12,5 mm, Draht 0,7 mm.\nFastron 07HCP-102: 1 mH, Strom max. 0,3 A, Sättigung typ. 0,5 A, max. 1,95 Ω, Ø max. 8,3 mm, Höhe max. 10 mm, Draht 0,7 mm.\nAchtung: Fastron verträgt weniger Strom (0,3 statt 0,42 A).\nUngeschirmt, stehend. Anschlussabstand 5 mm = 2 Löcher (5,08 mm), Bohrung 1,2 mm empfohlen (Würth). Punkt (nur Würth) = Wicklungsanfang, hier Pin 1.",
+  "info_en": "Würth WE-TI 8012B, 744743102: 1 mH ±5 %, rated current 0.42 A (40 K rise), saturation 0.69 A (−10 % L), max. 2.5 Ω, resonance 1.6 MHz, Ø max. 8 mm, height max. 12.5 mm, wire 0.7 mm.\nFastron 07HCP-102: 1 mH, current max. 0.3 A, saturation typ. 0.5 A, max. 1.95 Ω, Ø max. 8.3 mm, height max. 10 mm, wire 0.7 mm.\nCaution: the Fastron part handles less current (0.3 instead of 0.42 A).\nUnshielded, upright. Lead spacing 5 mm = 2 holes (5.08 mm), 1.2 mm hole recommended (Würth). Dot (Würth only) = start of winding, here pin 1.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.575,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.475,
+    "fill": "#4a4d52"
+   },
+   {
+    "shape": "line",
+    "x1": 0.084,
+    "y1": 0.916,
+    "x2": -0.092,
+    "y2": 1.092,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1.916,
+    "y1": -0.916,
+    "x2": 2.092,
+    "y2": -1.092,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "arc",
+    "cx": 0.6,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.0,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.4,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": -0.65,
+    "r": 0.15,
+    "fill": "#f2f2f2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Induktivität",
+    "name_en": "Inductance",
+    "unit": "mH",
+    "typ": "1"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±5",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.42",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.3",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.69",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.5",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "2.5",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "1.95",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "typ": "1.6",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   }
+  ],
+  "specs_note": "Würth: Nennstrom bei 40 K Erwärmung, Sättigung bei 10 % weniger Induktivität. Quelle: Würth 744743102, Fastron 07HCP.",
+  "specs_note_en": "Würth: rated current at 40 K temperature rise, saturation at 10 % inductance drop. Source: Würth 744743102, Fastron 07HCP."
+ },
+ {
+  "id": "drum_we_ti_7447452100",
+  "name": "Tonnenspule 10 µH, Würth/Fastron (7447452100 / 09P-100)",
+  "name_en": "Drum core inductor 10 µH, Würth/Fastron (7447452100 / 09P-100)",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "Tonnenspulen Ø 9,5 mm",
+  "group_en": "Drum core inductors Ø 9.5 mm",
+  "value": "10 µH",
+  "info": "Würth WE-TI 8012, 7447452100: 10 µH ±10 %, Nennstrom 4,7 A (40 K Erwärmung), Sättigung 5,4 A (−10 % L), max. 0,02 Ω, Resonanz 20 MHz, Ø max. 9,5 mm, Höhe max. 13,5 mm, Draht 0,65 mm.\nFastron 09P-100: 10 µH, Strom max. 3,15 A, Sättigung typ. 2,72 A, max. 0,03 Ω, Ø max. 8,8 mm, Höhe max. 12,5 mm, Draht 0,7 mm, mit Schrumpfschlauch.\nAchtung: Fastron verträgt weniger Strom (3,15 statt 4,7 A).\nUngeschirmt, stehend. Anschlussabstand 5 mm = 2 Löcher (5,08 mm), Bohrung 1,2 mm empfohlen (Würth). Punkt (nur Würth) = Wicklungsanfang, hier Pin 1.",
+  "info_en": "Würth WE-TI 8012, 7447452100: 10 µH ±10 %, rated current 4.7 A (40 K rise), saturation 5.4 A (−10 % L), max. 0.02 Ω, resonance 20 MHz, Ø max. 9.5 mm, height max. 13.5 mm, wire 0.65 mm.\nFastron 09P-100: 10 µH, current max. 3.15 A, saturation typ. 2.72 A, max. 0.03 Ω, Ø max. 8.8 mm, height max. 12.5 mm, wire 0.7 mm, with shrink tube.\nCaution: the Fastron part handles less current (3.15 instead of 4.7 A).\nUnshielded, upright. Lead spacing 5 mm = 2 holes (5.08 mm), 1.2 mm hole recommended (Würth). Dot (Würth only) = start of winding, here pin 1.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.87,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.77,
+    "fill": "#4a4d52"
+   },
+   {
+    "shape": "line",
+    "x1": -0.124,
+    "y1": 1.124,
+    "x2": -0.301,
+    "y2": 1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.124,
+    "y1": -1.124,
+    "x2": 2.301,
+    "y2": -1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "arc",
+    "cx": 0.6,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.0,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.4,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": -0.65,
+    "r": 0.15,
+    "fill": "#f2f2f2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Induktivität",
+    "name_en": "Inductance",
+    "unit": "µH",
+    "typ": "10"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±10",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "4.7",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "3.15",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "5.4",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "2.72",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "0.02",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "0.03",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "typ": "20",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   }
+  ],
+  "specs_note": "Würth: Nennstrom bei 40 K Erwärmung, Sättigung bei 10 % weniger Induktivität. Quelle: Würth 7447452100, Fastron 09P.",
+  "specs_note_en": "Würth: rated current at 40 K temperature rise, saturation at 10 % inductance drop. Source: Würth 7447452100, Fastron 09P."
+ },
+ {
+  "id": "drum_we_ti_7447452101",
+  "name": "Tonnenspule 100 µH, Würth/Fastron (7447452101 / 09P-101)",
+  "name_en": "Drum core inductor 100 µH, Würth/Fastron (7447452101 / 09P-101)",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "Tonnenspulen Ø 9,5 mm",
+  "group_en": "Drum core inductors Ø 9.5 mm",
+  "value": "100 µH",
+  "info": "Würth WE-TI 8012, 7447452101: 100 µH ±10 %, Nennstrom 1,8 A (40 K Erwärmung), Sättigung 1,5 A (−10 % L), max. 0,16 Ω, Resonanz 4,8 MHz, Ø max. 9,5 mm, Höhe max. 13,5 mm, Draht 0,65 mm.\nFastron 09P-101: 100 µH, Strom max. 1,2 A, Sättigung typ. 0,81 A, max. 0,25 Ω, Ø max. 8,8 mm, Höhe max. 12,5 mm, Draht 0,7 mm, mit Schrumpfschlauch.\nAchtung: Fastron verträgt weniger Strom (1,2 statt 1,8 A).\nUngeschirmt, stehend. Anschlussabstand 5 mm = 2 Löcher (5,08 mm), Bohrung 1,2 mm empfohlen (Würth). Punkt (nur Würth) = Wicklungsanfang, hier Pin 1.",
+  "info_en": "Würth WE-TI 8012, 7447452101: 100 µH ±10 %, rated current 1.8 A (40 K rise), saturation 1.5 A (−10 % L), max. 0.16 Ω, resonance 4.8 MHz, Ø max. 9.5 mm, height max. 13.5 mm, wire 0.65 mm.\nFastron 09P-101: 100 µH, current max. 1.2 A, saturation typ. 0.81 A, max. 0.25 Ω, Ø max. 8.8 mm, height max. 12.5 mm, wire 0.7 mm, with shrink tube.\nCaution: the Fastron part handles less current (1.2 instead of 1.8 A).\nUnshielded, upright. Lead spacing 5 mm = 2 holes (5.08 mm), 1.2 mm hole recommended (Würth). Dot (Würth only) = start of winding, here pin 1.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.87,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.77,
+    "fill": "#4a4d52"
+   },
+   {
+    "shape": "line",
+    "x1": -0.124,
+    "y1": 1.124,
+    "x2": -0.301,
+    "y2": 1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.124,
+    "y1": -1.124,
+    "x2": 2.301,
+    "y2": -1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "arc",
+    "cx": 0.6,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.0,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.4,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": -0.65,
+    "r": 0.15,
+    "fill": "#f2f2f2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Induktivität",
+    "name_en": "Inductance",
+    "unit": "µH",
+    "typ": "100"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±10",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "1.8",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "1.2",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "1.5",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.81",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "0.16",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "0.25",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "typ": "4.8",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   }
+  ],
+  "specs_note": "Würth: Nennstrom bei 40 K Erwärmung, Sättigung bei 10 % weniger Induktivität. Quelle: Würth 7447452101, Fastron 09P.",
+  "specs_note_en": "Würth: rated current at 40 K temperature rise, saturation at 10 % inductance drop. Source: Würth 7447452101, Fastron 09P."
+ },
+ {
+  "id": "drum_we_ti_7447452221",
+  "name": "Tonnenspule 220 µH, Würth/Fastron (7447452221 / 09P-221)",
+  "name_en": "Drum core inductor 220 µH, Würth/Fastron (7447452221 / 09P-221)",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "Tonnenspulen Ø 9,5 mm",
+  "group_en": "Drum core inductors Ø 9.5 mm",
+  "value": "220 µH",
+  "info": "Würth WE-TI 8012, 7447452221: 220 µH ±10 %, Nennstrom 1,2 A (40 K Erwärmung), Sättigung 1,2 A (−10 % L), max. 0,29 Ω, Resonanz 3,4 MHz, Ø max. 9,5 mm, Höhe max. 13,5 mm, Draht 0,65 mm.\nFastron 09P-221: 220 µH, Strom max. 0,8 A, Sättigung typ. 0,53 A, max. 0,5 Ω, Ø max. 8,8 mm, Höhe max. 12,5 mm, Draht 0,7 mm, mit Schrumpfschlauch.\nAchtung: Fastron verträgt weniger Strom (0,8 statt 1,2 A).\nUngeschirmt, stehend. Anschlussabstand 5 mm = 2 Löcher (5,08 mm), Bohrung 1,2 mm empfohlen (Würth). Punkt (nur Würth) = Wicklungsanfang, hier Pin 1.",
+  "info_en": "Würth WE-TI 8012, 7447452221: 220 µH ±10 %, rated current 1.2 A (40 K rise), saturation 1.2 A (−10 % L), max. 0.29 Ω, resonance 3.4 MHz, Ø max. 9.5 mm, height max. 13.5 mm, wire 0.65 mm.\nFastron 09P-221: 220 µH, current max. 0.8 A, saturation typ. 0.53 A, max. 0.5 Ω, Ø max. 8.8 mm, height max. 12.5 mm, wire 0.7 mm, with shrink tube.\nCaution: the Fastron part handles less current (0.8 instead of 1.2 A).\nUnshielded, upright. Lead spacing 5 mm = 2 holes (5.08 mm), 1.2 mm hole recommended (Würth). Dot (Würth only) = start of winding, here pin 1.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.87,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.77,
+    "fill": "#4a4d52"
+   },
+   {
+    "shape": "line",
+    "x1": -0.124,
+    "y1": 1.124,
+    "x2": -0.301,
+    "y2": 1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.124,
+    "y1": -1.124,
+    "x2": 2.301,
+    "y2": -1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "arc",
+    "cx": 0.6,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.0,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.4,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": -0.65,
+    "r": 0.15,
+    "fill": "#f2f2f2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Induktivität",
+    "name_en": "Inductance",
+    "unit": "µH",
+    "typ": "220"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±10",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "1.2",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.8",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "1.2",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.53",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "0.29",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "0.5",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "typ": "3.4",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   }
+  ],
+  "specs_note": "Würth: Nennstrom bei 40 K Erwärmung, Sättigung bei 10 % weniger Induktivität. Quelle: Würth 7447452221, Fastron 09P.",
+  "specs_note_en": "Würth: rated current at 40 K temperature rise, saturation at 10 % inductance drop. Source: Würth 7447452221, Fastron 09P."
+ },
+ {
+  "id": "drum_we_ti_7447452331",
+  "name": "Tonnenspule 330 µH, Würth/Fastron (7447452331 / 09P-331)",
+  "name_en": "Drum core inductor 330 µH, Würth/Fastron (7447452331 / 09P-331)",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "Tonnenspulen Ø 9,5 mm",
+  "group_en": "Drum core inductors Ø 9.5 mm",
+  "value": "330 µH",
+  "info": "Würth WE-TI 8012, 7447452331: 330 µH ±10 %, Nennstrom 1,1 A (40 K Erwärmung), Sättigung 1 A (−10 % L), max. 0,47 Ω, Resonanz 2,6 MHz, Ø max. 9,5 mm, Höhe max. 13,5 mm, Draht 0,65 mm.\nFastron 09P-331: 330 µH, Strom max. 0,65 A, Sättigung typ. 0,45 A, max. 0,95 Ω, Ø max. 8,8 mm, Höhe max. 12,5 mm, Draht 0,7 mm, mit Schrumpfschlauch.\nAchtung: Fastron verträgt weniger Strom (0,65 statt 1,1 A).\nUngeschirmt, stehend. Anschlussabstand 5 mm = 2 Löcher (5,08 mm), Bohrung 1,2 mm empfohlen (Würth). Punkt (nur Würth) = Wicklungsanfang, hier Pin 1.",
+  "info_en": "Würth WE-TI 8012, 7447452331: 330 µH ±10 %, rated current 1.1 A (40 K rise), saturation 1 A (−10 % L), max. 0.47 Ω, resonance 2.6 MHz, Ø max. 9.5 mm, height max. 13.5 mm, wire 0.65 mm.\nFastron 09P-331: 330 µH, current max. 0.65 A, saturation typ. 0.45 A, max. 0.95 Ω, Ø max. 8.8 mm, height max. 12.5 mm, wire 0.7 mm, with shrink tube.\nCaution: the Fastron part handles less current (0.65 instead of 1.1 A).\nUnshielded, upright. Lead spacing 5 mm = 2 holes (5.08 mm), 1.2 mm hole recommended (Würth). Dot (Würth only) = start of winding, here pin 1.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.87,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.77,
+    "fill": "#4a4d52"
+   },
+   {
+    "shape": "line",
+    "x1": -0.124,
+    "y1": 1.124,
+    "x2": -0.301,
+    "y2": 1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.124,
+    "y1": -1.124,
+    "x2": 2.301,
+    "y2": -1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "arc",
+    "cx": 0.6,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.0,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.4,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": -0.65,
+    "r": 0.15,
+    "fill": "#f2f2f2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Induktivität",
+    "name_en": "Inductance",
+    "unit": "µH",
+    "typ": "330"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±10",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "1.1",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.65",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "1",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.45",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "0.47",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "0.95",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "typ": "2.6",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   }
+  ],
+  "specs_note": "Würth: Nennstrom bei 40 K Erwärmung, Sättigung bei 10 % weniger Induktivität. Quelle: Würth 7447452331, Fastron 09P.",
+  "specs_note_en": "Würth: rated current at 40 K temperature rise, saturation at 10 % inductance drop. Source: Würth 7447452331, Fastron 09P."
+ },
+ {
+  "id": "drum_we_ti_7447452391",
+  "name": "Tonnenspule 390 µH, Würth/Fastron (7447452391 / 09P-391)",
+  "name_en": "Drum core inductor 390 µH, Würth/Fastron (7447452391 / 09P-391)",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "Tonnenspulen Ø 9,5 mm",
+  "group_en": "Drum core inductors Ø 9.5 mm",
+  "value": "390 µH",
+  "info": "Würth WE-TI 8012, 7447452391: 390 µH ±10 %, Nennstrom 1 A (40 K Erwärmung), Sättigung 0,91 A (−10 % L), max. 0,52 Ω, Resonanz 2,4 MHz, Ø max. 9,5 mm, Höhe max. 13,5 mm, Draht 0,65 mm.\nFastron 09P-391: 390 µH, Strom max. 0,55 A, Sättigung typ. 0,4 A, max. 1,05 Ω, Ø max. 8,8 mm, Höhe max. 12,5 mm, Draht 0,7 mm, mit Schrumpfschlauch.\nAchtung: Fastron verträgt weniger Strom (0,55 statt 1 A).\nUngeschirmt, stehend. Anschlussabstand 5 mm = 2 Löcher (5,08 mm), Bohrung 1,2 mm empfohlen (Würth). Punkt (nur Würth) = Wicklungsanfang, hier Pin 1.",
+  "info_en": "Würth WE-TI 8012, 7447452391: 390 µH ±10 %, rated current 1 A (40 K rise), saturation 0.91 A (−10 % L), max. 0.52 Ω, resonance 2.4 MHz, Ø max. 9.5 mm, height max. 13.5 mm, wire 0.65 mm.\nFastron 09P-391: 390 µH, current max. 0.55 A, saturation typ. 0.4 A, max. 1.05 Ω, Ø max. 8.8 mm, height max. 12.5 mm, wire 0.7 mm, with shrink tube.\nCaution: the Fastron part handles less current (0.55 instead of 1 A).\nUnshielded, upright. Lead spacing 5 mm = 2 holes (5.08 mm), 1.2 mm hole recommended (Würth). Dot (Würth only) = start of winding, here pin 1.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.87,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.77,
+    "fill": "#4a4d52"
+   },
+   {
+    "shape": "line",
+    "x1": -0.124,
+    "y1": 1.124,
+    "x2": -0.301,
+    "y2": 1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.124,
+    "y1": -1.124,
+    "x2": 2.301,
+    "y2": -1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "arc",
+    "cx": 0.6,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.0,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.4,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": -0.65,
+    "r": 0.15,
+    "fill": "#f2f2f2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Induktivität",
+    "name_en": "Inductance",
+    "unit": "µH",
+    "typ": "390"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±10",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "1",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.55",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.91",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.4",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "0.52",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "1.05",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "typ": "2.4",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   }
+  ],
+  "specs_note": "Würth: Nennstrom bei 40 K Erwärmung, Sättigung bei 10 % weniger Induktivität. Quelle: Würth 7447452391, Fastron 09P.",
+  "specs_note_en": "Würth: rated current at 40 K temperature rise, saturation at 10 % inductance drop. Source: Würth 7447452391, Fastron 09P."
+ },
+ {
+  "id": "drum_we_ti_7447452561",
+  "name": "Tonnenspule 560 µH, Würth/Fastron (7447452561 / 09P-561)",
+  "name_en": "Drum core inductor 560 µH, Würth/Fastron (7447452561 / 09P-561)",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "Tonnenspulen Ø 9,5 mm",
+  "group_en": "Drum core inductors Ø 9.5 mm",
+  "value": "560 µH",
+  "info": "Würth WE-TI 8012, 7447452561: 560 µH ±10 %, Nennstrom 0,81 A (40 K Erwärmung), Sättigung 0,75 A (−10 % L), max. 0,85 Ω, Resonanz 1,9 MHz, Ø max. 9,5 mm, Höhe max. 13,5 mm, Draht 0,65 mm.\nFastron 09P-561: 560 µH, Strom max. 0,5 A, Sättigung typ. 0,35 A, max. 1,45 Ω, Ø max. 8,8 mm, Höhe max. 12,5 mm, Draht 0,7 mm, mit Schrumpfschlauch.\nAchtung: Fastron verträgt weniger Strom (0,5 statt 0,81 A).\nUngeschirmt, stehend. Anschlussabstand 5 mm = 2 Löcher (5,08 mm), Bohrung 1,2 mm empfohlen (Würth). Punkt (nur Würth) = Wicklungsanfang, hier Pin 1.",
+  "info_en": "Würth WE-TI 8012, 7447452561: 560 µH ±10 %, rated current 0.81 A (40 K rise), saturation 0.75 A (−10 % L), max. 0.85 Ω, resonance 1.9 MHz, Ø max. 9.5 mm, height max. 13.5 mm, wire 0.65 mm.\nFastron 09P-561: 560 µH, current max. 0.5 A, saturation typ. 0.35 A, max. 1.45 Ω, Ø max. 8.8 mm, height max. 12.5 mm, wire 0.7 mm, with shrink tube.\nCaution: the Fastron part handles less current (0.5 instead of 0.81 A).\nUnshielded, upright. Lead spacing 5 mm = 2 holes (5.08 mm), 1.2 mm hole recommended (Würth). Dot (Würth only) = start of winding, here pin 1.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.87,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.77,
+    "fill": "#4a4d52"
+   },
+   {
+    "shape": "line",
+    "x1": -0.124,
+    "y1": 1.124,
+    "x2": -0.301,
+    "y2": 1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.124,
+    "y1": -1.124,
+    "x2": 2.301,
+    "y2": -1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "arc",
+    "cx": 0.6,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.0,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.4,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": -0.65,
+    "r": 0.15,
+    "fill": "#f2f2f2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Induktivität",
+    "name_en": "Inductance",
+    "unit": "µH",
+    "typ": "560"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±10",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.81",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.5",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.75",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.35",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "0.85",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "1.45",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "typ": "1.9",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   }
+  ],
+  "specs_note": "Würth: Nennstrom bei 40 K Erwärmung, Sättigung bei 10 % weniger Induktivität. Quelle: Würth 7447452561, Fastron 09P.",
+  "specs_note_en": "Würth: rated current at 40 K temperature rise, saturation at 10 % inductance drop. Source: Würth 7447452561, Fastron 09P."
+ },
+ {
+  "id": "drum_we_ti_7447452821",
+  "name": "Tonnenspule 820 µH, Würth/Fastron (7447452821 / 09P-821)",
+  "name_en": "Drum core inductor 820 µH, Würth/Fastron (7447452821 / 09P-821)",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "Tonnenspulen Ø 9,5 mm",
+  "group_en": "Drum core inductors Ø 9.5 mm",
+  "value": "820 µH",
+  "info": "Würth WE-TI 8012, 7447452821: 820 µH ±10 %, Nennstrom 0,7 A (40 K Erwärmung), Sättigung 0,6 A (−10 % L), max. 1,2 Ω, Resonanz 1,5 MHz, Ø max. 9,5 mm, Höhe max. 13,5 mm, Draht 0,65 mm.\nFastron 09P-821: 820 µH, Strom max. 0,4 A, Sättigung typ. 0,25 A, max. 2,2 Ω, Ø max. 8,8 mm, Höhe max. 12,5 mm, Draht 0,7 mm, mit Schrumpfschlauch.\nAchtung: Fastron verträgt weniger Strom (0,4 statt 0,7 A).\nUngeschirmt, stehend. Anschlussabstand 5 mm = 2 Löcher (5,08 mm), Bohrung 1,2 mm empfohlen (Würth). Punkt (nur Würth) = Wicklungsanfang, hier Pin 1.",
+  "info_en": "Würth WE-TI 8012, 7447452821: 820 µH ±10 %, rated current 0.7 A (40 K rise), saturation 0.6 A (−10 % L), max. 1.2 Ω, resonance 1.5 MHz, Ø max. 9.5 mm, height max. 13.5 mm, wire 0.65 mm.\nFastron 09P-821: 820 µH, current max. 0.4 A, saturation typ. 0.25 A, max. 2.2 Ω, Ø max. 8.8 mm, height max. 12.5 mm, wire 0.7 mm, with shrink tube.\nCaution: the Fastron part handles less current (0.4 instead of 0.7 A).\nUnshielded, upright. Lead spacing 5 mm = 2 holes (5.08 mm), 1.2 mm hole recommended (Würth). Dot (Würth only) = start of winding, here pin 1.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.87,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.77,
+    "fill": "#4a4d52"
+   },
+   {
+    "shape": "line",
+    "x1": -0.124,
+    "y1": 1.124,
+    "x2": -0.301,
+    "y2": 1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.124,
+    "y1": -1.124,
+    "x2": 2.301,
+    "y2": -1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "arc",
+    "cx": 0.6,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.0,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.4,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": -0.65,
+    "r": 0.15,
+    "fill": "#f2f2f2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Induktivität",
+    "name_en": "Inductance",
+    "unit": "µH",
+    "typ": "820"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±10",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.7",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.4",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.6",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.25",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "1.2",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "2.2",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "typ": "1.5",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   }
+  ],
+  "specs_note": "Würth: Nennstrom bei 40 K Erwärmung, Sättigung bei 10 % weniger Induktivität. Quelle: Würth 7447452821, Fastron 09P.",
+  "specs_note_en": "Würth: rated current at 40 K temperature rise, saturation at 10 % inductance drop. Source: Würth 7447452821, Fastron 09P."
+ },
+ {
+  "id": "drum_we_ti_7447452102",
+  "name": "Tonnenspule 1 mH, Würth/Fastron (7447452102 / 09P-102)",
+  "name_en": "Drum core inductor 1 mH, Würth/Fastron (7447452102 / 09P-102)",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "Tonnenspulen Ø 9,5 mm",
+  "group_en": "Drum core inductors Ø 9.5 mm",
+  "value": "1 mH",
+  "info": "Würth WE-TI 8012, 7447452102: 1 mH ±5 %, Nennstrom 0,6 A (40 K Erwärmung), Sättigung 0,55 A (−10 % L), max. 1,55 Ω, Resonanz 1,4 MHz, Ø max. 9,5 mm, Höhe max. 13,5 mm, Draht 0,65 mm.\nFastron 09P-102: 1 mH, Strom max. 0,4 A, Sättigung typ. 0,25 A, max. 2,3 Ω, Ø max. 8,8 mm, Höhe max. 12,5 mm, Draht 0,7 mm, mit Schrumpfschlauch.\nAchtung: Fastron verträgt weniger Strom (0,4 statt 0,6 A).\nUngeschirmt, stehend. Anschlussabstand 5 mm = 2 Löcher (5,08 mm), Bohrung 1,2 mm empfohlen (Würth). Punkt (nur Würth) = Wicklungsanfang, hier Pin 1.",
+  "info_en": "Würth WE-TI 8012, 7447452102: 1 mH ±5 %, rated current 0.6 A (40 K rise), saturation 0.55 A (−10 % L), max. 1.55 Ω, resonance 1.4 MHz, Ø max. 9.5 mm, height max. 13.5 mm, wire 0.65 mm.\nFastron 09P-102: 1 mH, current max. 0.4 A, saturation typ. 0.25 A, max. 2.3 Ω, Ø max. 8.8 mm, height max. 12.5 mm, wire 0.7 mm, with shrink tube.\nCaution: the Fastron part handles less current (0.4 instead of 0.6 A).\nUnshielded, upright. Lead spacing 5 mm = 2 holes (5.08 mm), 1.2 mm hole recommended (Würth). Dot (Würth only) = start of winding, here pin 1.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.87,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.77,
+    "fill": "#4a4d52"
+   },
+   {
+    "shape": "line",
+    "x1": -0.124,
+    "y1": 1.124,
+    "x2": -0.301,
+    "y2": 1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.124,
+    "y1": -1.124,
+    "x2": 2.301,
+    "y2": -1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "arc",
+    "cx": 0.6,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.0,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.4,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": -0.65,
+    "r": 0.15,
+    "fill": "#f2f2f2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Induktivität",
+    "name_en": "Inductance",
+    "unit": "mH",
+    "typ": "1"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±5",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.6",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.4",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.55",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.25",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "1.55",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "2.3",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "typ": "1.4",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   }
+  ],
+  "specs_note": "Würth: Nennstrom bei 40 K Erwärmung, Sättigung bei 10 % weniger Induktivität. Quelle: Würth 7447452102, Fastron 09P.",
+  "specs_note_en": "Würth: rated current at 40 K temperature rise, saturation at 10 % inductance drop. Source: Würth 7447452102, Fastron 09P."
+ },
+ {
+  "id": "drum_we_ti_7447452152",
+  "name": "Tonnenspule 1,5 mH, Würth/Fastron (7447452152 / 09P-152)",
+  "name_en": "Drum core inductor 1.5 mH, Würth/Fastron (7447452152 / 09P-152)",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "Tonnenspulen Ø 9,5 mm",
+  "group_en": "Drum core inductors Ø 9.5 mm",
+  "value": "1,5 mH",
+  "info": "Würth WE-TI 8012, 7447452152: 1,5 mH ±5 %, Nennstrom 0,5 A (40 K Erwärmung), Sättigung 0,43 A (−10 % L), max. 2,1 Ω, Resonanz 1,37 MHz, Ø max. 9,5 mm, Höhe max. 13,5 mm, Draht 0,65 mm.\nFastron 09P-152: 1,5 mH, Strom max. 0,3 A, Sättigung typ. 0,2 A, max. 3,3 Ω, Ø max. 8,8 mm, Höhe max. 12,5 mm, Draht 0,7 mm, mit Schrumpfschlauch.\nAchtung: Fastron verträgt weniger Strom (0,3 statt 0,5 A).\nUngeschirmt, stehend. Anschlussabstand 5 mm = 2 Löcher (5,08 mm), Bohrung 1,2 mm empfohlen (Würth). Punkt (nur Würth) = Wicklungsanfang, hier Pin 1.",
+  "info_en": "Würth WE-TI 8012, 7447452152: 1.5 mH ±5 %, rated current 0.5 A (40 K rise), saturation 0.43 A (−10 % L), max. 2.1 Ω, resonance 1.37 MHz, Ø max. 9.5 mm, height max. 13.5 mm, wire 0.65 mm.\nFastron 09P-152: 1.5 mH, current max. 0.3 A, saturation typ. 0.2 A, max. 3.3 Ω, Ø max. 8.8 mm, height max. 12.5 mm, wire 0.7 mm, with shrink tube.\nCaution: the Fastron part handles less current (0.3 instead of 0.5 A).\nUnshielded, upright. Lead spacing 5 mm = 2 holes (5.08 mm), 1.2 mm hole recommended (Würth). Dot (Würth only) = start of winding, here pin 1.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.87,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.77,
+    "fill": "#4a4d52"
+   },
+   {
+    "shape": "line",
+    "x1": -0.124,
+    "y1": 1.124,
+    "x2": -0.301,
+    "y2": 1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.124,
+    "y1": -1.124,
+    "x2": 2.301,
+    "y2": -1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "arc",
+    "cx": 0.6,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.0,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.4,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": -0.65,
+    "r": 0.15,
+    "fill": "#f2f2f2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Induktivität",
+    "name_en": "Inductance",
+    "unit": "mH",
+    "typ": "1.5"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±5",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.5",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.3",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.43",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.2",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "2.1",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "3.3",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "typ": "1.37",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   }
+  ],
+  "specs_note": "Würth: Nennstrom bei 40 K Erwärmung, Sättigung bei 10 % weniger Induktivität. Quelle: Würth 7447452152, Fastron 09P.",
+  "specs_note_en": "Würth: rated current at 40 K temperature rise, saturation at 10 % inductance drop. Source: Würth 7447452152, Fastron 09P."
+ },
+ {
+  "id": "drum_we_ti_7447452222",
+  "name": "Tonnenspule 2,2 mH, Würth/Fastron (7447452222 / 09P-222)",
+  "name_en": "Drum core inductor 2.2 mH, Würth/Fastron (7447452222 / 09P-222)",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "Tonnenspulen Ø 9,5 mm",
+  "group_en": "Drum core inductors Ø 9.5 mm",
+  "value": "2,2 mH",
+  "info": "Würth WE-TI 8012, 7447452222: 2,2 mH ±5 %, Nennstrom 0,4 A (40 K Erwärmung), Sättigung 0,4 A (−10 % L), max. 2,9 Ω, Resonanz 0,95 MHz, Ø max. 9,5 mm, Höhe max. 13,5 mm, Draht 0,65 mm.\nFastron 09P-222: 2,2 mH, Strom max. 0,25 A, Sättigung typ. 0,155 A, max. 5,05 Ω, Ø max. 8,8 mm, Höhe max. 12,5 mm, Draht 0,7 mm, mit Schrumpfschlauch.\nAchtung: Fastron verträgt weniger Strom (0,25 statt 0,4 A).\nUngeschirmt, stehend. Anschlussabstand 5 mm = 2 Löcher (5,08 mm), Bohrung 1,2 mm empfohlen (Würth). Punkt (nur Würth) = Wicklungsanfang, hier Pin 1.",
+  "info_en": "Würth WE-TI 8012, 7447452222: 2.2 mH ±5 %, rated current 0.4 A (40 K rise), saturation 0.4 A (−10 % L), max. 2.9 Ω, resonance 0.95 MHz, Ø max. 9.5 mm, height max. 13.5 mm, wire 0.65 mm.\nFastron 09P-222: 2.2 mH, current max. 0.25 A, saturation typ. 0.155 A, max. 5.05 Ω, Ø max. 8.8 mm, height max. 12.5 mm, wire 0.7 mm, with shrink tube.\nCaution: the Fastron part handles less current (0.25 instead of 0.4 A).\nUnshielded, upright. Lead spacing 5 mm = 2 holes (5.08 mm), 1.2 mm hole recommended (Würth). Dot (Würth only) = start of winding, here pin 1.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.87,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.77,
+    "fill": "#4a4d52"
+   },
+   {
+    "shape": "line",
+    "x1": -0.124,
+    "y1": 1.124,
+    "x2": -0.301,
+    "y2": 1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.124,
+    "y1": -1.124,
+    "x2": 2.301,
+    "y2": -1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "arc",
+    "cx": 0.6,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.0,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.4,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": -0.65,
+    "r": 0.15,
+    "fill": "#f2f2f2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Induktivität",
+    "name_en": "Inductance",
+    "unit": "mH",
+    "typ": "2.2"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±5",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.4",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.25",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.4",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.155",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "2.9",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "5.05",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "typ": "0.95",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   }
+  ],
+  "specs_note": "Würth: Nennstrom bei 40 K Erwärmung, Sättigung bei 10 % weniger Induktivität. Quelle: Würth 7447452222, Fastron 09P.",
+  "specs_note_en": "Würth: rated current at 40 K temperature rise, saturation at 10 % inductance drop. Source: Würth 7447452222, Fastron 09P."
+ },
+ {
+  "id": "drum_we_ti_7447452392",
+  "name": "Tonnenspule 3,9 mH, Würth/Fastron (7447452392 / 09P-392)",
+  "name_en": "Drum core inductor 3.9 mH, Würth/Fastron (7447452392 / 09P-392)",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "Tonnenspulen Ø 9,5 mm",
+  "group_en": "Drum core inductors Ø 9.5 mm",
+  "value": "3,9 mH",
+  "info": "Würth WE-TI 8012, 7447452392: 3,9 mH ±5 %, Nennstrom 0,28 A (40 K Erwärmung), Sättigung 0,28 A (−10 % L), max. 4,8 Ω, Resonanz 0,78 MHz, Ø max. 9,5 mm, Höhe max. 13,5 mm, Draht 0,65 mm.\nFastron 09P-392: 3,9 mH, Strom max. 0,2 A, Sättigung typ. 0,14 A, max. 10 Ω, Ø max. 8,8 mm, Höhe max. 12,5 mm, Draht 0,7 mm, mit Schrumpfschlauch.\nAchtung: Fastron verträgt weniger Strom (0,2 statt 0,28 A).\nUngeschirmt, stehend. Anschlussabstand 5 mm = 2 Löcher (5,08 mm), Bohrung 1,2 mm empfohlen (Würth). Punkt (nur Würth) = Wicklungsanfang, hier Pin 1.",
+  "info_en": "Würth WE-TI 8012, 7447452392: 3.9 mH ±5 %, rated current 0.28 A (40 K rise), saturation 0.28 A (−10 % L), max. 4.8 Ω, resonance 0.78 MHz, Ø max. 9.5 mm, height max. 13.5 mm, wire 0.65 mm.\nFastron 09P-392: 3.9 mH, current max. 0.2 A, saturation typ. 0.14 A, max. 10 Ω, Ø max. 8.8 mm, height max. 12.5 mm, wire 0.7 mm, with shrink tube.\nCaution: the Fastron part handles less current (0.2 instead of 0.28 A).\nUnshielded, upright. Lead spacing 5 mm = 2 holes (5.08 mm), 1.2 mm hole recommended (Würth). Dot (Würth only) = start of winding, here pin 1.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.87,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.77,
+    "fill": "#4a4d52"
+   },
+   {
+    "shape": "line",
+    "x1": -0.124,
+    "y1": 1.124,
+    "x2": -0.301,
+    "y2": 1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.124,
+    "y1": -1.124,
+    "x2": 2.301,
+    "y2": -1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "arc",
+    "cx": 0.6,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.0,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.4,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": -0.65,
+    "r": 0.15,
+    "fill": "#f2f2f2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Induktivität",
+    "name_en": "Inductance",
+    "unit": "mH",
+    "typ": "3.9"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±5",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.28",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.2",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.28",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.14",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "4.8",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "10",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "typ": "0.78",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   }
+  ],
+  "specs_note": "Würth: Nennstrom bei 40 K Erwärmung, Sättigung bei 10 % weniger Induktivität. Quelle: Würth 7447452392, Fastron 09P.",
+  "specs_note_en": "Würth: rated current at 40 K temperature rise, saturation at 10 % inductance drop. Source: Würth 7447452392, Fastron 09P."
+ },
+ {
+  "id": "drum_we_ti_7447452472",
+  "name": "Tonnenspule 4,7 mH, Würth/Fastron (7447452472 / 09P-472)",
+  "name_en": "Drum core inductor 4.7 mH, Würth/Fastron (7447452472 / 09P-472)",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "Tonnenspulen Ø 9,5 mm",
+  "group_en": "Drum core inductors Ø 9.5 mm",
+  "value": "4,7 mH",
+  "info": "Würth WE-TI 8012, 7447452472: 4,7 mH ±5 %, Nennstrom 0,23 A (40 K Erwärmung), Sättigung 0,26 A (−10 % L), max. 7 Ω, Resonanz 0,65 MHz, Ø max. 9,5 mm, Höhe max. 13,5 mm, Draht 0,65 mm.\nFastron 09P-472: 4,7 mH, Strom max. 0,18 A, Sättigung typ. 0,12 A, max. 11,5 Ω, Ø max. 8,8 mm, Höhe max. 12,5 mm, Draht 0,7 mm, mit Schrumpfschlauch.\nAchtung: Fastron verträgt weniger Strom (0,18 statt 0,23 A).\nUngeschirmt, stehend. Anschlussabstand 5 mm = 2 Löcher (5,08 mm), Bohrung 1,2 mm empfohlen (Würth). Punkt (nur Würth) = Wicklungsanfang, hier Pin 1.",
+  "info_en": "Würth WE-TI 8012, 7447452472: 4.7 mH ±5 %, rated current 0.23 A (40 K rise), saturation 0.26 A (−10 % L), max. 7 Ω, resonance 0.65 MHz, Ø max. 9.5 mm, height max. 13.5 mm, wire 0.65 mm.\nFastron 09P-472: 4.7 mH, current max. 0.18 A, saturation typ. 0.12 A, max. 11.5 Ω, Ø max. 8.8 mm, height max. 12.5 mm, wire 0.7 mm, with shrink tube.\nCaution: the Fastron part handles less current (0.18 instead of 0.23 A).\nUnshielded, upright. Lead spacing 5 mm = 2 holes (5.08 mm), 1.2 mm hole recommended (Würth). Dot (Würth only) = start of winding, here pin 1.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.87,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.77,
+    "fill": "#4a4d52"
+   },
+   {
+    "shape": "line",
+    "x1": -0.124,
+    "y1": 1.124,
+    "x2": -0.301,
+    "y2": 1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.124,
+    "y1": -1.124,
+    "x2": 2.301,
+    "y2": -1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "arc",
+    "cx": 0.6,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.0,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.4,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": -0.65,
+    "r": 0.15,
+    "fill": "#f2f2f2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Induktivität",
+    "name_en": "Inductance",
+    "unit": "mH",
+    "typ": "4.7"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±5",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.23",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.18",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.26",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.12",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "7",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "11.5",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "typ": "0.65",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   }
+  ],
+  "specs_note": "Würth: Nennstrom bei 40 K Erwärmung, Sättigung bei 10 % weniger Induktivität. Quelle: Würth 7447452472, Fastron 09P.",
+  "specs_note_en": "Würth: rated current at 40 K temperature rise, saturation at 10 % inductance drop. Source: Würth 7447452472, Fastron 09P."
+ },
+ {
+  "id": "drum_we_ti_7447452103",
+  "name": "Tonnenspule 10 mH, Würth/Fastron (7447452103 / 09P-103)",
+  "name_en": "Drum core inductor 10 mH, Würth/Fastron (7447452103 / 09P-103)",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "Tonnenspulen Ø 9,5 mm",
+  "group_en": "Drum core inductors Ø 9.5 mm",
+  "value": "10 mH",
+  "info": "Würth WE-TI 8012, 7447452103: 10 mH ±5 %, Nennstrom 0,18 A (40 K Erwärmung), Sättigung 0,18 A (−10 % L), max. 16,6 Ω, Resonanz 0,45 MHz, Ø max. 9,5 mm, Höhe max. 13,5 mm, Draht 0,65 mm.\nFastron 09P-103: 10 mH, Strom max. 0,14 A, Sättigung typ. 0,08 A, max. 23 Ω, Ø max. 8,8 mm, Höhe max. 12,5 mm, Draht 0,7 mm, mit Schrumpfschlauch.\nAchtung: Fastron verträgt weniger Strom (0,14 statt 0,18 A).\nUngeschirmt, stehend. Anschlussabstand 5 mm = 2 Löcher (5,08 mm), Bohrung 1,2 mm empfohlen (Würth). Punkt (nur Würth) = Wicklungsanfang, hier Pin 1.",
+  "info_en": "Würth WE-TI 8012, 7447452103: 10 mH ±5 %, rated current 0.18 A (40 K rise), saturation 0.18 A (−10 % L), max. 16.6 Ω, resonance 0.45 MHz, Ø max. 9.5 mm, height max. 13.5 mm, wire 0.65 mm.\nFastron 09P-103: 10 mH, current max. 0.14 A, saturation typ. 0.08 A, max. 23 Ω, Ø max. 8.8 mm, height max. 12.5 mm, wire 0.7 mm, with shrink tube.\nCaution: the Fastron part handles less current (0.14 instead of 0.18 A).\nUnshielded, upright. Lead spacing 5 mm = 2 holes (5.08 mm), 1.2 mm hole recommended (Würth). Dot (Würth only) = start of winding, here pin 1.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.87,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.77,
+    "fill": "#4a4d52"
+   },
+   {
+    "shape": "line",
+    "x1": -0.124,
+    "y1": 1.124,
+    "x2": -0.301,
+    "y2": 1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.124,
+    "y1": -1.124,
+    "x2": 2.301,
+    "y2": -1.301,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "arc",
+    "cx": 0.6,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.0,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.4,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": -0.65,
+    "r": 0.15,
+    "fill": "#f2f2f2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Induktivität",
+    "name_en": "Inductance",
+    "unit": "mH",
+    "typ": "10"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±5",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.18",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.14",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.18",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.08",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "16.6",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "23",
+    "cond": "Fastron",
+    "cond_en": "Fastron"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "typ": "0.45",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   }
+  ],
+  "specs_note": "Würth: Nennstrom bei 40 K Erwärmung, Sättigung bei 10 % weniger Induktivität. Quelle: Würth 7447452103, Fastron 09P.",
+  "specs_note_en": "Würth: rated current at 40 K temperature rise, saturation at 10 % inductance drop. Source: Würth 7447452103, Fastron 09P."
+ },
+ {
+  "id": "drum_we_ti_7447452683",
+  "name": "Tonnenspule 68 mH, Würth (7447452683)",
+  "name_en": "Drum core inductor 68 mH, Würth (7447452683)",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "Tonnenspulen Ø 9,5 mm",
+  "group_en": "Drum core inductors Ø 9.5 mm",
+  "value": "68 mH",
+  "info": "Würth WE-TI 8012, 7447452683: 68 mH ±5 %, Nennstrom 0,05 A (40 K Erwärmung), Sättigung 0,07 A (−10 % L), max. 106 Ω, Resonanz 0,16 MHz, Ø max. 9,2 mm, Höhe max. 12,5 mm, Draht 0,65 mm.\nUngeschirmt, stehend. Anschlussabstand 5 mm = 2 Löcher (5,08 mm), Bohrung 1,2 mm empfohlen (Würth). Punkt (nur Würth) = Wicklungsanfang, hier Pin 1.",
+  "info_en": "Würth WE-TI 8012, 7447452683: 68 mH ±5 %, rated current 0.05 A (40 K rise), saturation 0.07 A (−10 % L), max. 106 Ω, resonance 0.16 MHz, Ø max. 9.2 mm, height max. 12.5 mm, wire 0.65 mm.\nUnshielded, upright. Lead spacing 5 mm = 2 holes (5.08 mm), 1.2 mm hole recommended (Würth). Dot (Würth only) = start of winding, here pin 1.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.811,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 0,
+    "r": 1.711,
+    "fill": "#4a4d52"
+   },
+   {
+    "shape": "line",
+    "x1": -0.083,
+    "y1": 1.083,
+    "x2": -0.259,
+    "y2": 1.259,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.083,
+    "y1": -1.083,
+    "x2": 2.259,
+    "y2": -1.259,
+    "color": "#e39a4c",
+    "width": 0.16
+   },
+   {
+    "shape": "arc",
+    "cx": 0.6,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.0,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "arc",
+    "cx": 1.4,
+    "cy": 0.1,
+    "r": 0.2,
+    "from": 180,
+    "to": 360,
+    "color": "#f2f2f2",
+    "width": 0.1
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": -0.65,
+    "r": 0.15,
+    "fill": "#f2f2f2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Induktivität",
+    "name_en": "Inductance",
+    "unit": "mH",
+    "typ": "68"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±5",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Nennstrom",
+    "name_en": "Rated current",
+    "unit": "A",
+    "max": "0.05",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Sättigungsstrom",
+    "name_en": "Saturation current",
+    "unit": "A",
+    "typ": "0.07",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Gleichstromwiderstand",
+    "name_en": "DC resistance",
+    "unit": "Ω",
+    "max": "106",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   },
+   {
+    "name": "Resonanzfrequenz",
+    "name_en": "Resonant frequency",
+    "unit": "MHz",
+    "typ": "0.16",
+    "cond": "Würth",
+    "cond_en": "Würth"
+   }
+  ],
+  "specs_note": "Würth: Nennstrom bei 40 K Erwärmung, Sättigung bei 10 % weniger Induktivität. Quelle: Würth 7447452683.",
+  "specs_note_en": "Würth: rated current at 40 K temperature rise, saturation at 10 % inductance drop. Source: Würth 7447452683."
+ }
+]

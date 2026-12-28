@@ -1,0 +1,382 @@
+[
+ {
+  "name": "Widerstand 0204 (0,25 W) liegend",
+  "name_en": "Resistor 0204 (0.25 W) horizontal",
+  "prefix": "R",
+  "category": "Resistors",
+  "info": "Bauform 0204: Körper 3,6 x 1,6 mm, Belastbarkeit 0,25 W. Liegend, Anschlussabstand einstellbar (mindestens 2 Löcher). Die Farbringe ergeben sich aus dem Wert (z. B. 4k7) und der Toleranz in den Eigenschaften.",
+  "info_en": "Size 0204: body 3.6 x 1.6 mm, power rating 0.25 W. Horizontal, adjustable lead spacing (at least 2 holes). The colour bands follow from the value (e.g. 4k7) and the tolerance in the properties.",
+  "params": {
+   "span": {
+    "label": "Rastermaß (Löcher)",
+    "label_en": "Pitch (holes)",
+    "default": 3,
+    "min": 2,
+    "max": 20
+   }
+  },
+  "pins": [
+   [
+    0,
+    0
+   ],
+   [
+    "span",
+    0
+   ]
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": "span",
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.12
+   },
+   {
+    "shape": "rect",
+    "x": "span/2-0.709",
+    "y": -0.315,
+    "w": 1.417,
+    "h": 0.63,
+    "fill": "#7fa7d9"
+   },
+   {
+    "shape": "bands",
+    "x": "span/2-0.709",
+    "y": -0.315,
+    "w": 1.417,
+    "h": 0.63
+   }
+  ],
+  "group": "Widerstände liegend",
+  "group_en": "Resistors horizontal",
+  "generic": true
+ },
+ {
+  "name": "Widerstand 0204 (0,25 W) stehend",
+  "name_en": "Resistor 0204 (0.25 W) vertical",
+  "prefix": "R",
+  "category": "Resistors",
+  "info": "Bauform 0204: Körper Ø 1,6 mm, 3,6 mm hoch, Belastbarkeit 0,25 W. Stehend über Pin 1, der obere Draht ist zum Loch 2,54 mm daneben zurückgebogen.",
+  "info_en": "Size 0204: body Ø 1.6 mm, 3.6 mm tall, power rating 0.25 W. Upright above pin 1, the top lead is bent back to the hole 2.54 mm away.",
+  "pins": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 1,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.12
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.315,
+    "fill": "#7fa7d9"
+   }
+  ],
+  "group": "Widerstände stehend",
+  "group_en": "Resistors vertical",
+  "generic": true
+ },
+ {
+  "name": "Widerstand 0207 (0,25–0,6 W) liegend",
+  "name_en": "Resistor 0207 (0.25–0.6 W) horizontal",
+  "prefix": "R",
+  "category": "Resistors",
+  "info": "Bauform 0207: Körper 6,6 x 2,5 mm, Belastbarkeit 0,25–0,6 W. Liegend, Anschlussabstand einstellbar (mindestens 3 Löcher). Die Farbringe ergeben sich aus dem Wert (z. B. 4k7) und der Toleranz in den Eigenschaften.",
+  "info_en": "Size 0207: body 6.6 x 2.5 mm, power rating 0.25–0.6 W. Horizontal, adjustable lead spacing (at least 3 holes). The colour bands follow from the value (e.g. 4k7) and the tolerance in the properties.",
+  "params": {
+   "span": {
+    "label": "Rastermaß (Löcher)",
+    "label_en": "Pitch (holes)",
+    "default": 4,
+    "min": 3,
+    "max": 20
+   }
+  },
+  "pins": [
+   [
+    0,
+    0
+   ],
+   [
+    "span",
+    0
+   ]
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": "span",
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.12
+   },
+   {
+    "shape": "rect",
+    "x": "span/2-1.299",
+    "y": -0.492,
+    "w": 2.598,
+    "h": 0.984,
+    "fill": "#7fa7d9"
+   },
+   {
+    "shape": "bands",
+    "x": "span/2-1.299",
+    "y": -0.492,
+    "w": 2.598,
+    "h": 0.984
+   }
+  ],
+  "group": "Widerstände liegend",
+  "group_en": "Resistors horizontal",
+  "generic": true
+ },
+ {
+  "name": "Widerstand 0207 (0,25–0,6 W) stehend",
+  "name_en": "Resistor 0207 (0.25–0.6 W) vertical",
+  "prefix": "R",
+  "category": "Resistors",
+  "info": "Bauform 0207: Körper Ø 2,5 mm, 6,6 mm hoch, Belastbarkeit 0,25–0,6 W. Stehend über Pin 1, der obere Draht ist zum Loch 2,54 mm daneben zurückgebogen.",
+  "info_en": "Size 0207: body Ø 2.5 mm, 6.6 mm tall, power rating 0.25–0.6 W. Upright above pin 1, the top lead is bent back to the hole 2.54 mm away.",
+  "pins": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 1,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.12
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.492,
+    "fill": "#7fa7d9"
+   }
+  ],
+  "group": "Widerstände stehend",
+  "group_en": "Resistors vertical",
+  "generic": true
+ },
+ {
+  "name": "Widerstand 0414 (0,6–1 W) liegend",
+  "name_en": "Resistor 0414 (0.6–1 W) horizontal",
+  "prefix": "R",
+  "category": "Resistors",
+  "info": "Bauform 0414: Körper 11,9 x 4,5 mm, Belastbarkeit 0,6–1 W. Liegend, Anschlussabstand einstellbar (mindestens 5 Löcher). Die Farbringe ergeben sich aus dem Wert (z. B. 4k7) und der Toleranz in den Eigenschaften.",
+  "info_en": "Size 0414: body 11.9 x 4.5 mm, power rating 0.6–1 W. Horizontal, adjustable lead spacing (at least 5 holes). The colour bands follow from the value (e.g. 4k7) and the tolerance in the properties.",
+  "params": {
+   "span": {
+    "label": "Rastermaß (Löcher)",
+    "label_en": "Pitch (holes)",
+    "default": 6,
+    "min": 5,
+    "max": 20
+   }
+  },
+  "pins": [
+   [
+    0,
+    0
+   ],
+   [
+    "span",
+    0
+   ]
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": "span",
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.12
+   },
+   {
+    "shape": "rect",
+    "x": "span/2-2.343",
+    "y": -0.886,
+    "w": 4.685,
+    "h": 1.772,
+    "fill": "#e3cfa0"
+   },
+   {
+    "shape": "bands",
+    "x": "span/2-2.343",
+    "y": -0.886,
+    "w": 4.685,
+    "h": 1.772
+   }
+  ],
+  "group": "Widerstände liegend",
+  "group_en": "Resistors horizontal",
+  "generic": true
+ },
+ {
+  "name": "Widerstand 0414 (0,6–1 W) stehend",
+  "name_en": "Resistor 0414 (0.6–1 W) vertical",
+  "prefix": "R",
+  "category": "Resistors",
+  "info": "Bauform 0414: Körper Ø 4,5 mm, 11,9 mm hoch, Belastbarkeit 0,6–1 W. Stehend über Pin 1, der obere Draht ist zum Loch 5,08 mm daneben zurückgebogen.",
+  "info_en": "Size 0414: body Ø 4.5 mm, 11.9 mm tall, power rating 0.6–1 W. Upright above pin 1, the top lead is bent back to the hole 5.08 mm away.",
+  "pins": [
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 2,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.12
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.886,
+    "fill": "#e3cfa0"
+   }
+  ],
+  "group": "Widerstände stehend",
+  "group_en": "Resistors vertical",
+  "generic": true
+ },
+ {
+  "name": "Widerstand 0617 (0,7–2 W) liegend",
+  "name_en": "Resistor 0617 (0.7–2 W) horizontal",
+  "prefix": "R",
+  "category": "Resistors",
+  "info": "Bauform 0617: Körper 17 x 6 mm, Belastbarkeit 0,7–2 W. Liegend, Anschlussabstand einstellbar (mindestens 8 Löcher). Die Farbringe ergeben sich aus dem Wert (z. B. 4k7) und der Toleranz in den Eigenschaften.",
+  "info_en": "Size 0617: body 17 x 6 mm, power rating 0.7–2 W. Horizontal, adjustable lead spacing (at least 8 holes). The colour bands follow from the value (e.g. 4k7) and the tolerance in the properties.",
+  "params": {
+   "span": {
+    "label": "Rastermaß (Löcher)",
+    "label_en": "Pitch (holes)",
+    "default": 8,
+    "min": 8,
+    "max": 20
+   }
+  },
+  "pins": [
+   [
+    0,
+    0
+   ],
+   [
+    "span",
+    0
+   ]
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": "span",
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.12
+   },
+   {
+    "shape": "rect",
+    "x": "span/2-3.346",
+    "y": -1.181,
+    "w": 6.693,
+    "h": 2.362,
+    "fill": "#e3cfa0"
+   },
+   {
+    "shape": "bands",
+    "x": "span/2-3.346",
+    "y": -1.181,
+    "w": 6.693,
+    "h": 2.362
+   }
+  ],
+  "group": "Widerstände liegend",
+  "group_en": "Resistors horizontal",
+  "generic": true
+ },
+ {
+  "name": "Widerstand 0617 (0,7–2 W) stehend",
+  "name_en": "Resistor 0617 (0.7–2 W) vertical",
+  "prefix": "R",
+  "category": "Resistors",
+  "info": "Bauform 0617: Körper Ø 6 mm, 17 mm hoch, Belastbarkeit 0,7–2 W. Stehend über Pin 1, der obere Draht ist zum Loch 5,08 mm daneben zurückgebogen.",
+  "info_en": "Size 0617: body Ø 6 mm, 17 mm tall, power rating 0.7–2 W. Upright above pin 1, the top lead is bent back to the hole 5.08 mm away.",
+  "pins": [
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 2,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.12
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 1.181,
+    "fill": "#e3cfa0"
+   }
+  ],
+  "group": "Widerstände stehend",
+  "group_en": "Resistors vertical",
+  "generic": true
+ }
+]

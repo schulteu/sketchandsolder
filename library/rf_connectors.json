@@ -1,0 +1,647 @@
+[
+ {
+  "name": "SMA-Buchse stehend",
+  "name_en": "SMA jack vertical",
+  "prefix": "J",
+  "category": "RF connectors",
+  "info": "SMA-Buchse 50 Ω zum Einlöten (Maße wie Amphenol 132134): Mittelkontakt S, vier Massepins M1–M4 im Quadrat 5,08 mm, passt genau ins Raster. Buchse zeigt nach oben. Hinweis: Lötaugen aufbohren, Mittelkontakt auf 1,5 mm, Massepins auf 1,7 mm. Masse: die Massepins unter der Platine mit Draht verbinden (Werkzeug „Lötbahn unten“) und von dort zur Schaltungsmasse führen.",
+  "info_en": "50 Ω SMA jack for soldering (dimensions as Amphenol 132134): centre contact S, four ground pins M1–M4 on a 5.08 mm square, fits the grid exactly. Jack points upwards. Note: drill out the pads, centre contact to 1.5 mm, ground pins to 1.7 mm. Ground: join the ground pins under the board with wire (tool \"Solder trace (bottom)\") and run it from there to circuit ground.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": -1,
+    "y": -1,
+    "name": "M1"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "M2"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "name": "M3"
+   },
+   {
+    "x": -1,
+    "y": 1,
+    "name": "M4"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.378,
+    "y": -1.378,
+    "w": 2.756,
+    "h": 2.756,
+    "fill": "#c9a227"
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 1.25,
+    "fill": "#c9a227"
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.807,
+    "fill": "#f0f0f0"
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.256,
+    "fill": "#c9a227"
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical"
+ },
+ {
+  "name": "SMA-Buchse liegend",
+  "name_en": "SMA jack right angle",
+  "prefix": "J",
+  "category": "RF connectors",
+  "info": "SMA-Buchse 50 Ω zum Einlöten (Maße wie Amphenol 901-143): Mittelkontakt S, vier Massepins M1–M4 im Quadrat 5,08 mm, passt genau ins Raster. Gewinde parallel zur Platine, zeigt in der Draufsicht nach unten (über den Platinenrand stellen). Hinweis: Lötaugen aufbohren, Mittelkontakt auf 1,5 mm, Massepins auf 1,7 mm. Masse: die Massepins unter der Platine mit Draht verbinden (Werkzeug „Lötbahn unten“) und von dort zur Schaltungsmasse führen.",
+  "info_en": "50 Ω SMA jack for soldering (dimensions as Amphenol 901-143): centre contact S, four ground pins M1–M4 on a 5.08 mm square, fits the grid exactly. Thread parallel to the board, pointing down in the top view (place it over the board edge). Note: drill out the pads, centre contact to 1.5 mm, ground pins to 1.7 mm. Ground: join the ground pins under the board with wire (tool \"Solder trace (bottom)\") and run it from there to circuit ground.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": -1,
+    "y": -1,
+    "name": "M1"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "M2"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "name": "M3"
+   },
+   {
+    "x": -1,
+    "y": 1,
+    "name": "M4"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.378,
+    "y": -1.378,
+    "w": 2.756,
+    "h": 2.756,
+    "fill": "#c9a227"
+   },
+   {
+    "shape": "rect",
+    "x": -1.25,
+    "y": 1.378,
+    "w": 2.5,
+    "h": 3.15,
+    "fill": "#c9a227"
+   },
+   {
+    "shape": "line",
+    "x1": -1.25,
+    "y1": 1.772,
+    "x2": 1.25,
+    "y2": 1.772,
+    "color": "#7a6210",
+    "width": 0.04
+   },
+   {
+    "shape": "line",
+    "x1": -1.25,
+    "y1": 2.165,
+    "x2": 1.25,
+    "y2": 2.165,
+    "color": "#7a6210",
+    "width": 0.04
+   },
+   {
+    "shape": "line",
+    "x1": -1.25,
+    "y1": 2.559,
+    "x2": 1.25,
+    "y2": 2.559,
+    "color": "#7a6210",
+    "width": 0.04
+   },
+   {
+    "shape": "line",
+    "x1": -1.25,
+    "y1": 2.953,
+    "x2": 1.25,
+    "y2": 2.953,
+    "color": "#7a6210",
+    "width": 0.04
+   },
+   {
+    "shape": "line",
+    "x1": -1.25,
+    "y1": 3.346,
+    "x2": 1.25,
+    "y2": 3.346,
+    "color": "#7a6210",
+    "width": 0.04
+   },
+   {
+    "shape": "line",
+    "x1": -1.25,
+    "y1": 3.74,
+    "x2": 1.25,
+    "y2": 3.74,
+    "color": "#7a6210",
+    "width": 0.04
+   },
+   {
+    "shape": "line",
+    "x1": -1.25,
+    "y1": 4.134,
+    "x2": 1.25,
+    "y2": 4.134,
+    "color": "#7a6210",
+    "width": 0.04
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal"
+ },
+ {
+  "name": "BNC-Buchse stehend",
+  "name_en": "BNC jack vertical",
+  "prefix": "J",
+  "category": "RF connectors",
+  "info": "BNC-Buchse 50 Ω zum Einlöten (Maße wie Amphenol 031-5539): Mittelkontakt S, Massepin M 2,54 mm daneben, zwei Haltestifte H1/H2 diagonal (±5,08 mm), alles im Raster. Gehäuse 14,5 mm × 14,5 mm, Buchse zeigt nach oben. Hinweis: Löcher der Haltestifte auf 2,0 mm aufbohren, S und M passen in normale Löcher (0,9 mm). Die Haltestifte liegen auf Masse und können die Masseverbindung verstärken. Masse: die Massepins unter der Platine mit Draht verbinden (Werkzeug „Lötbahn unten“) und von dort zur Schaltungsmasse führen.",
+  "info_en": "50 Ω BNC jack for soldering (dimensions as Amphenol 031-5539): centre contact S, ground pin M 2.54 mm beside it, two support posts H1/H2 diagonal (±5.08 mm), all on the grid. Case 14.5 mm × 14.5 mm, jack points upwards. Note: drill the support post holes to 2.0 mm, S and M fit normal holes (0.9 mm). The support posts are grounded and can reinforce the ground connection. Ground: join the ground pins under the board with wire (tool \"Solder trace (bottom)\") and run it from there to circuit ground.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "M"
+   },
+   {
+    "x": -2,
+    "y": 2,
+    "name": "H1"
+   },
+   {
+    "x": 2,
+    "y": -2,
+    "name": "H2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -2.854,
+    "y": -2.854,
+    "w": 5.709,
+    "h": 5.709,
+    "fill": "#5a5a5a"
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 1.89,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "circ",
+    "cx": -2.087,
+    "cy": 0,
+    "r": 0.236,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "circ",
+    "cx": 2.087,
+    "cy": 0,
+    "r": 0.236,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 1.26,
+    "fill": "#f0f0f0"
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.276,
+    "fill": "#c9a227"
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical"
+ },
+ {
+  "name": "BNC-Buchse liegend",
+  "name_en": "BNC jack right angle",
+  "prefix": "J",
+  "category": "RF connectors",
+  "info": "BNC-Buchse 50 Ω zum Einlöten, gewinkelt (Maße wie TE 1478035): Mittelkontakt S, vier Massepins M1–M4 im Quadrat 10,05 mm (hier 4 Löcher = 10,16 mm, 0,08 mm daneben). Gehäuse 11 mm × 11 mm, Bajonett zeigt in der Draufsicht nach unten (über den Platinenrand stellen). Hinweis: Massepins auf 1,5 mm und Mittelkontakt auf 1,1 mm aufbohren. Masse: die Massepins unter der Platine mit Draht verbinden (Werkzeug „Lötbahn unten“) und von dort zur Schaltungsmasse führen.",
+  "info_en": "50 Ω right-angle BNC jack for soldering (dimensions as TE 1478035): centre contact S, four ground pins M1–M4 on a 10.05 mm square (here 4 holes = 10.16 mm, 0.08 mm off). Case 11 mm × 11 mm, bayonet pointing down in the top view (place it over the board edge). Note: drill the ground pins to 1.5 mm and the centre contact to 1.1 mm. Ground: join the ground pins under the board with wire (tool \"Solder trace (bottom)\") and run it from there to circuit ground.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": -2,
+    "y": -2,
+    "name": "M1"
+   },
+   {
+    "x": 2,
+    "y": -2,
+    "name": "M2"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "name": "M3"
+   },
+   {
+    "x": -2,
+    "y": 2,
+    "name": "M4"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -2.165,
+    "y": -2.165,
+    "w": 4.331,
+    "h": 4.331,
+    "fill": "#5a5a5a"
+   },
+   {
+    "shape": "rect",
+    "x": -1.89,
+    "y": 2.165,
+    "w": 3.78,
+    "h": 4.488,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "rect",
+    "x": -2.205,
+    "y": 5.118,
+    "w": 0.315,
+    "h": 0.551,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "rect",
+    "x": 1.89,
+    "y": 5.118,
+    "w": 0.315,
+    "h": 0.551,
+    "fill": "#b8bcc2"
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal"
+ },
+ {
+  "id": "sma_plug_vertical",
+  "name": "SMA-Stecker stehend",
+  "name_en": "SMA plug vertical",
+  "prefix": "J",
+  "category": "RF connectors",
+  "generic": true,
+  "info": "SMA-Stecker (mit Stift und Überwurfmutter, Schlüsselweite 8 mm) zum Einlöten, allgemeine Bauform für alle Typen mit diesem Lochbild: Mittelkontakt S, vier Massepins M1–M4 im Quadrat 5,08 mm, passt genau ins Raster. Stecker zeigt nach oben. Hinweis: Lötaugen aufbohren, je nach Typ auf 1,5 bis 1,7 mm. Masse: die Massepins unter der Platine mit Draht verbinden (Werkzeug „Lötbahn unten“) und von dort zur Schaltungsmasse führen.",
+  "info_en": "SMA plug (with pin and coupling nut, 8 mm across flats) for soldering, general package for all types with this hole pattern: centre contact S, four ground pins M1–M4 on a 5.08 mm square, fits the grid exactly. Plug points upwards. Note: drill out the pads, depending on the type to 1.5 to 1.7 mm. Ground: join the ground pins under the board with wire (tool \"Solder trace (bottom)\") and run it from there to circuit ground.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": -1,
+    "y": -1,
+    "name": "M1"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "M2"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "name": "M3"
+   },
+   {
+    "x": -1,
+    "y": 1,
+    "name": "M4"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.378,
+    "y": -1.378,
+    "w": 2.756,
+    "h": 2.756,
+    "fill": "#c9a227"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.818,
+      0.0
+     ],
+     [
+      0.909,
+      1.575
+     ],
+     [
+      -0.909,
+      1.575
+     ],
+     [
+      -1.818,
+      0.0
+     ],
+     [
+      -0.909,
+      -1.575
+     ],
+     [
+      0.909,
+      -1.575
+     ]
+    ],
+    "fill": "#c9a227"
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 1.25,
+    "fill": "#8a7120"
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.906,
+    "fill": "#f0f0f0"
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.197,
+    "fill": "#c9a227"
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical"
+ },
+ {
+  "id": "sma_plug_right_angle",
+  "name": "SMA-Stecker liegend",
+  "name_en": "SMA plug right angle",
+  "prefix": "J",
+  "category": "RF connectors",
+  "generic": true,
+  "info": "SMA-Stecker (mit Stift und Überwurfmutter, Schlüsselweite 8 mm) zum Einlöten, allgemeine Bauform für alle Typen mit diesem Lochbild: Mittelkontakt S, vier Massepins M1–M4 im Quadrat 5,08 mm, passt genau ins Raster. Überwurfmutter parallel zur Platine, zeigt in der Draufsicht nach unten (über den Platinenrand stellen, damit sie sich drehen lässt); Vorderkante etwa 12,8 mm vor dem Mittelkontakt. Hinweis: Lötaugen aufbohren, je nach Typ auf 1,5 bis 1,7 mm. Masse: die Massepins unter der Platine mit Draht verbinden (Werkzeug „Lötbahn unten“) und von dort zur Schaltungsmasse führen.",
+  "info_en": "SMA plug (with pin and coupling nut, 8 mm across flats) for soldering, general package for all types with this hole pattern: centre contact S, four ground pins M1–M4 on a 5.08 mm square, fits the grid exactly. Coupling nut parallel to the board, pointing down in the top view (place it over the board edge so that it can turn); front edge about 12.8 mm from the centre contact. Note: drill out the pads, depending on the type to 1.5 to 1.7 mm. Ground: join the ground pins under the board with wire (tool \"Solder trace (bottom)\") and run it from there to circuit ground.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": -1,
+    "y": -1,
+    "name": "M1"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "M2"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "name": "M3"
+   },
+   {
+    "x": -1,
+    "y": 1,
+    "name": "M4"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.378,
+    "y": -1.378,
+    "w": 2.756,
+    "h": 2.756,
+    "fill": "#c9a227"
+   },
+   {
+    "shape": "rect",
+    "x": -1.083,
+    "y": 1.378,
+    "w": 2.165,
+    "h": 1.142,
+    "fill": "#c9a227"
+   },
+   {
+    "shape": "rect",
+    "x": -1.575,
+    "y": 2.52,
+    "w": 3.15,
+    "h": 2.52,
+    "fill": "#c9a227"
+   },
+   {
+    "shape": "line",
+    "x1": -0.787,
+    "y1": 2.52,
+    "x2": -0.787,
+    "y2": 5.039,
+    "color": "#7a6210",
+    "width": 0.05
+   },
+   {
+    "shape": "line",
+    "x1": 0.787,
+    "y1": 2.52,
+    "x2": 0.787,
+    "y2": 5.039,
+    "color": "#7a6210",
+    "width": 0.05
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal"
+ },
+ {
+  "id": "sma_jack_edge",
+  "name": "SMA-Buchse Platinenkante",
+  "name_en": "SMA jack edge mount",
+  "prefix": "J",
+  "category": "RF connectors",
+  "generic": true,
+  "info": "SMA-Buchse 50 Ω für die Platinenkante (Maße wie Amphenol 132289), für Pad-Platinen mit Raster 5,08 mm und mit Massefläche. Sie wird ohne Bohrungen flach auf das Kupfer gelötet: Mittelkontakt S auf die Insel, die Massebeine M1 und M2 links und rechts davon. Auf der Massefläche reicht die Insel unter dem Mittelkontakt von selbst bis zur Kante. Öffnung zeigt ungedreht nach unten. Die Buchse klemmt auf Platinen von etwa 1,6 mm Dicke.",
+  "info_en": "50 Ω SMA jack for the board edge (dimensions as Amphenol 132289), for pad boards with 5.08 mm pitch and with ground plane. It is soldered flat onto the copper without holes: centre contact S onto the island, ground legs M1 and M2 to its left and right. On the ground plane the island under the centre contact extends to the edge by itself. Opening points down when not rotated. The jack clamps onto boards about 1.6 mm thick.",
+  "params": {
+   "e": {
+    "label": "Mittelkontakt bis Platinenkante (0,1 mm)",
+    "label_en": "Centre contact to board edge (0.1 mm)",
+    "default": 25,
+    "min": 10,
+    "max": 44
+   }
+  },
+  "vars": {
+   "E": "e/25.4"
+  },
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": -1,
+    "y": 0,
+    "name": "M1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "M2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.5,
+    "y": "E-1.752",
+    "w": 0.5,
+    "h": 1.752,
+    "fill": "#c9a227"
+   },
+   {
+    "shape": "rect",
+    "x": 2.0,
+    "y": "E-1.752",
+    "w": 0.5,
+    "h": 1.752,
+    "fill": "#c9a227"
+   },
+   {
+    "shape": "rect",
+    "x": 0.303,
+    "y": "E-1.752",
+    "w": 0.394,
+    "h": 1.752,
+    "fill": "#c9a227"
+   },
+   {
+    "shape": "rect",
+    "x": -1.5,
+    "y": "E+0.000",
+    "w": 4.0,
+    "h": 0.75,
+    "fill": "#c9a227"
+   },
+   {
+    "shape": "rect",
+    "x": -0.75,
+    "y": "E+0.750",
+    "w": 2.5,
+    "h": 3.75,
+    "fill": "#c9a227"
+   },
+   {
+    "shape": "line",
+    "x1": -0.75,
+    "y1": "E+1.378",
+    "x2": 1.75,
+    "y2": "E+1.378",
+    "color": "#7a6210",
+    "width": 0.04
+   },
+   {
+    "shape": "line",
+    "x1": -0.75,
+    "y1": "E+1.969",
+    "x2": 1.75,
+    "y2": "E+1.969",
+    "color": "#7a6210",
+    "width": 0.04
+   },
+   {
+    "shape": "line",
+    "x1": -0.75,
+    "y1": "E+2.559",
+    "x2": 1.75,
+    "y2": "E+2.559",
+    "color": "#7a6210",
+    "width": 0.04
+   },
+   {
+    "shape": "line",
+    "x1": -0.75,
+    "y1": "E+3.150",
+    "x2": 1.75,
+    "y2": "E+3.150",
+    "color": "#7a6210",
+    "width": 0.04
+   },
+   {
+    "shape": "line",
+    "x1": -0.75,
+    "y1": "E+3.740",
+    "x2": 1.75,
+    "y2": "E+3.740",
+    "color": "#7a6210",
+    "width": 0.04
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal"
+ }
+]

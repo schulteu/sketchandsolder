@@ -1,0 +1,3511 @@
+[
+ {
+  "id": "regulator_7805_dpak",
+  "name": "7805 SMD (+5 V, 1 A, DPAK)",
+  "name_en": "7805 SMD (+5 V, 1 A, DPAK)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "smd": true,
+  "group": "SMD DPAK: 78xx, positive Festspannungsregler",
+  "group_en": "SMD DPAK: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler MC7805 / LM7805, +5 V, bis 1 A, SMD-Gehäuse DPAK (TO-252). Sitzt auf der Lötseite (in der Ansicht Bestückungsseite blass, auf der Lötseite kräftig). Ansicht durch die Platine: OUT links, IN rechts – von der Lötseite gesehen IN, GND, OUT wie beim TO-220. Mittleres Beinchen gekürzt, GND = Kühlfahne, auf die beiden GND-Löcher löten (Lötpunkte verbinden). Beinchenabstand 2,29 mm: äußere Beinchen auf das 2,54-mm-Raster gesetzt (je 0,25 mm daneben, gelbe Ringe = Sollposition), leicht biegen. Maße: onsemi MC7800/D.",
+  "info_en": "Positive fixed regulator MC7805 / LM7805, +5 V, up to 1 A, SMD package DPAK (TO-252). Mounted on the solder side (faint in the component-side view, solid on the solder side). View through the board: OUT left, IN right – seen from the solder side IN, GND, OUT as with TO-220. Middle lead trimmed, GND = tab, solder it to the two GND holes (bridge the pads). Lead pitch 2.29 mm: outer leads placed on the 2.54 mm grid (0.25 mm off each, yellow rings = true position), bend slightly. Dimensions: onsemi MC7800/D.",
+  "pins": [
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": -2,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": -3,
+    "name": "GND"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.062,
+    "y": -1.102,
+    "w": 0.32,
+    "h": 1.452,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.84,
+    "y": -1.102,
+    "w": 0.32,
+    "h": 0.35,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.742,
+    "y": -1.102,
+    "w": 0.32,
+    "h": 1.452,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -0.287,
+    "y": -3.504,
+    "w": 2.575,
+    "h": 2.402,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.024,
+    "y": -3.854,
+    "w": 2.047,
+    "h": 0.55,
+    "fill": "#b0b0b0"
+   },
+   {
+    "shape": "ring",
+    "cx": 0.098,
+    "cy": 0,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.902,
+    "cy": 0,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -1.652,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -1.652,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -3.6,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse, 2 Anschlüsse",
+    "func_en": "Ground, 2 leads"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "4.8",
+    "typ": "5.0",
+    "max": "5.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "4.75",
+    "max": "5.25",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "7",
+    "max": "20",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "600",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3.2",
+    "max": "6.5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "0.5",
+    "max": "20",
+    "cond": "7,5–20 V",
+    "cond_en": "7.5–20 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "1.3",
+    "max": "25",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "62",
+    "typ": "83",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   }
+  ],
+  "specs_note": "Gemessen bei 10 V am Eingang und 500 mA, soweit nicht anders angegeben. Der Wärmewiderstand zur Luft hängt von der Kupferfläche ab. Quelle: onsemi MC7800/D, Rev. 29, Ausführung C.",
+  "specs_note_en": "Measured at 10 V input and 500 mA unless noted otherwise. Thermal resistance to air depends on the copper area. Source: onsemi MC7800/D, Rev. 29, version C."
+ },
+ {
+  "id": "regulator_7808_dpak",
+  "name": "7808 SMD (+8 V, 1 A, DPAK)",
+  "name_en": "7808 SMD (+8 V, 1 A, DPAK)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "smd": true,
+  "group": "SMD DPAK: 78xx, positive Festspannungsregler",
+  "group_en": "SMD DPAK: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler MC7808 / LM7808, +8 V, bis 1 A, SMD-Gehäuse DPAK (TO-252). Sitzt auf der Lötseite (in der Ansicht Bestückungsseite blass, auf der Lötseite kräftig). Ansicht durch die Platine: OUT links, IN rechts – von der Lötseite gesehen IN, GND, OUT wie beim TO-220. Mittleres Beinchen gekürzt, GND = Kühlfahne, auf die beiden GND-Löcher löten (Lötpunkte verbinden). Beinchenabstand 2,29 mm: äußere Beinchen auf das 2,54-mm-Raster gesetzt (je 0,25 mm daneben, gelbe Ringe = Sollposition), leicht biegen. Maße: onsemi MC7800/D.",
+  "info_en": "Positive fixed regulator MC7808 / LM7808, +8 V, up to 1 A, SMD package DPAK (TO-252). Mounted on the solder side (faint in the component-side view, solid on the solder side). View through the board: OUT left, IN right – seen from the solder side IN, GND, OUT as with TO-220. Middle lead trimmed, GND = tab, solder it to the two GND holes (bridge the pads). Lead pitch 2.29 mm: outer leads placed on the 2.54 mm grid (0.25 mm off each, yellow rings = true position), bend slightly. Dimensions: onsemi MC7800/D.",
+  "pins": [
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": -2,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": -3,
+    "name": "GND"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.062,
+    "y": -1.102,
+    "w": 0.32,
+    "h": 1.452,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.84,
+    "y": -1.102,
+    "w": 0.32,
+    "h": 0.35,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.742,
+    "y": -1.102,
+    "w": 0.32,
+    "h": 1.452,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -0.287,
+    "y": -3.504,
+    "w": 2.575,
+    "h": 2.402,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.024,
+    "y": -3.854,
+    "w": 2.047,
+    "h": 0.55,
+    "fill": "#b0b0b0"
+   },
+   {
+    "shape": "ring",
+    "cx": 0.098,
+    "cy": 0,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.902,
+    "cy": 0,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -1.652,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -1.652,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -3.6,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse, 2 Anschlüsse",
+    "func_en": "Ground, 2 leads"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "7.7",
+    "typ": "8.0",
+    "max": "8.3",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "7.6",
+    "max": "8.4",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "10.5",
+    "max": "23",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "200",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3.3",
+    "max": "8",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "6.0",
+    "max": "32",
+    "cond": "10,5–25 V",
+    "cond_en": "10.5–25 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "1.4",
+    "max": "35",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "56",
+    "typ": "62",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   }
+  ],
+  "specs_note": "Gemessen bei 14 V am Eingang und 500 mA, soweit nicht anders angegeben. Der Wärmewiderstand zur Luft hängt von der Kupferfläche ab. Quelle: onsemi MC7800/D, Rev. 29, Ausführung C.",
+  "specs_note_en": "Measured at 14 V input and 500 mA unless noted otherwise. Thermal resistance to air depends on the copper area. Source: onsemi MC7800/D, Rev. 29, version C."
+ },
+ {
+  "id": "regulator_7812_dpak",
+  "name": "7812 SMD (+12 V, 1 A, DPAK)",
+  "name_en": "7812 SMD (+12 V, 1 A, DPAK)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "smd": true,
+  "group": "SMD DPAK: 78xx, positive Festspannungsregler",
+  "group_en": "SMD DPAK: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler MC7812 / LM7812, +12 V, bis 1 A, SMD-Gehäuse DPAK (TO-252). Sitzt auf der Lötseite (in der Ansicht Bestückungsseite blass, auf der Lötseite kräftig). Ansicht durch die Platine: OUT links, IN rechts – von der Lötseite gesehen IN, GND, OUT wie beim TO-220. Mittleres Beinchen gekürzt, GND = Kühlfahne, auf die beiden GND-Löcher löten (Lötpunkte verbinden). Beinchenabstand 2,29 mm: äußere Beinchen auf das 2,54-mm-Raster gesetzt (je 0,25 mm daneben, gelbe Ringe = Sollposition), leicht biegen. Maße: onsemi MC7800/D.",
+  "info_en": "Positive fixed regulator MC7812 / LM7812, +12 V, up to 1 A, SMD package DPAK (TO-252). Mounted on the solder side (faint in the component-side view, solid on the solder side). View through the board: OUT left, IN right – seen from the solder side IN, GND, OUT as with TO-220. Middle lead trimmed, GND = tab, solder it to the two GND holes (bridge the pads). Lead pitch 2.29 mm: outer leads placed on the 2.54 mm grid (0.25 mm off each, yellow rings = true position), bend slightly. Dimensions: onsemi MC7800/D.",
+  "pins": [
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": -2,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": -3,
+    "name": "GND"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.062,
+    "y": -1.102,
+    "w": 0.32,
+    "h": 1.452,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.84,
+    "y": -1.102,
+    "w": 0.32,
+    "h": 0.35,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.742,
+    "y": -1.102,
+    "w": 0.32,
+    "h": 1.452,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -0.287,
+    "y": -3.504,
+    "w": 2.575,
+    "h": 2.402,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.024,
+    "y": -3.854,
+    "w": 2.047,
+    "h": 0.55,
+    "fill": "#b0b0b0"
+   },
+   {
+    "shape": "ring",
+    "cx": 0.098,
+    "cy": 0,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.902,
+    "cy": 0,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -1.652,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -1.652,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -3.6,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse, 2 Anschlüsse",
+    "func_en": "Ground, 2 leads"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "11.5",
+    "typ": "12",
+    "max": "12.5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "11.4",
+    "max": "12.6",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "14.5",
+    "max": "27",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "200",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3.4",
+    "max": "6.5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "3.8",
+    "max": "24",
+    "cond": "14,5–30 V",
+    "cond_en": "14.5–30 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "8.1",
+    "max": "60",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "55",
+    "typ": "60",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   }
+  ],
+  "specs_note": "Gemessen bei 19 V am Eingang und 500 mA, soweit nicht anders angegeben. Der Wärmewiderstand zur Luft hängt von der Kupferfläche ab. Quelle: onsemi MC7800/D, Rev. 29, Ausführung C.",
+  "specs_note_en": "Measured at 19 V input and 500 mA unless noted otherwise. Thermal resistance to air depends on the copper area. Source: onsemi MC7800/D, Rev. 29, version C."
+ },
+ {
+  "id": "regulator_7815_dpak",
+  "name": "7815 SMD (+15 V, 1 A, DPAK)",
+  "name_en": "7815 SMD (+15 V, 1 A, DPAK)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "smd": true,
+  "group": "SMD DPAK: 78xx, positive Festspannungsregler",
+  "group_en": "SMD DPAK: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler MC7815 / LM7815, +15 V, bis 1 A, SMD-Gehäuse DPAK (TO-252). Sitzt auf der Lötseite (in der Ansicht Bestückungsseite blass, auf der Lötseite kräftig). Ansicht durch die Platine: OUT links, IN rechts – von der Lötseite gesehen IN, GND, OUT wie beim TO-220. Mittleres Beinchen gekürzt, GND = Kühlfahne, auf die beiden GND-Löcher löten (Lötpunkte verbinden). Beinchenabstand 2,29 mm: äußere Beinchen auf das 2,54-mm-Raster gesetzt (je 0,25 mm daneben, gelbe Ringe = Sollposition), leicht biegen. Maße: onsemi MC7800/D.",
+  "info_en": "Positive fixed regulator MC7815 / LM7815, +15 V, up to 1 A, SMD package DPAK (TO-252). Mounted on the solder side (faint in the component-side view, solid on the solder side). View through the board: OUT left, IN right – seen from the solder side IN, GND, OUT as with TO-220. Middle lead trimmed, GND = tab, solder it to the two GND holes (bridge the pads). Lead pitch 2.29 mm: outer leads placed on the 2.54 mm grid (0.25 mm off each, yellow rings = true position), bend slightly. Dimensions: onsemi MC7800/D.",
+  "pins": [
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": -2,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": -3,
+    "name": "GND"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.062,
+    "y": -1.102,
+    "w": 0.32,
+    "h": 1.452,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.84,
+    "y": -1.102,
+    "w": 0.32,
+    "h": 0.35,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.742,
+    "y": -1.102,
+    "w": 0.32,
+    "h": 1.452,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -0.287,
+    "y": -3.504,
+    "w": 2.575,
+    "h": 2.402,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.024,
+    "y": -3.854,
+    "w": 2.047,
+    "h": 0.55,
+    "fill": "#b0b0b0"
+   },
+   {
+    "shape": "ring",
+    "cx": 0.098,
+    "cy": 0,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.902,
+    "cy": 0,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -1.652,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -1.652,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -3.6,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse, 2 Anschlüsse",
+    "func_en": "Ground, 2 leads"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "14.4",
+    "typ": "15",
+    "max": "15.6",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "14.25",
+    "max": "15.75",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "17.5",
+    "max": "30",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "200",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3.5",
+    "max": "6.5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "8.5",
+    "max": "30",
+    "cond": "17,9–30 V",
+    "cond_en": "17.9–30 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "1.8",
+    "max": "55",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "54",
+    "typ": "58",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   }
+  ],
+  "specs_note": "Gemessen bei 23 V am Eingang und 500 mA, soweit nicht anders angegeben. Der Wärmewiderstand zur Luft hängt von der Kupferfläche ab. Quelle: onsemi MC7800/D, Rev. 29, Ausführung C.",
+  "specs_note_en": "Measured at 23 V input and 500 mA unless noted otherwise. Thermal resistance to air depends on the copper area. Source: onsemi MC7800/D, Rev. 29, version C."
+ },
+ {
+  "id": "regulator_7805_d2pak",
+  "name": "7805 SMD (+5 V, 1 A, D2PAK)",
+  "name_en": "7805 SMD (+5 V, 1 A, D2PAK)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "smd": true,
+  "group": "SMD D2PAK: 78xx, positive Festspannungsregler",
+  "group_en": "SMD D2PAK: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler MC7805 / LM7805, +5 V, bis 1 A, SMD-Gehäuse D2PAK (TO-263). Sitzt auf der Lötseite (in der Ansicht Bestückungsseite blass, auf der Lötseite kräftig). Ansicht durch die Platine: OUT links, IN rechts – von der Lötseite gesehen IN, GND, OUT wie beim TO-220. Mittleres Beinchen gekürzt, GND = Kühlfahne, auf die beiden GND-Löcher löten (Lötpunkte verbinden). Maße: onsemi MC7800/D.",
+  "info_en": "Positive fixed regulator MC7805 / LM7805, +5 V, up to 1 A, SMD package D2PAK (TO-263). Mounted on the solder side (faint in the component-side view, solid on the solder side). View through the board: OUT left, IN right – seen from the solder side IN, GND, OUT as with TO-220. Middle lead trimmed, GND = tab, solder it to the two GND holes (bridge the pads). Dimensions: onsemi MC7800/D.",
+  "pins": [
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": -3,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": -4,
+    "name": "GND"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.16,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 0.35,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -0.811,
+    "y": -5.197,
+    "w": 3.622,
+    "h": 3.937,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.575,
+    "y": -5.547,
+    "w": 3.15,
+    "h": 0.55,
+    "fill": "#b0b0b0"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -1.81,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -1.81,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -4.6,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse, 2 Anschlüsse",
+    "func_en": "Ground, 2 leads"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "4.8",
+    "typ": "5.0",
+    "max": "5.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "4.75",
+    "max": "5.25",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "7",
+    "max": "20",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "600",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3.2",
+    "max": "6.5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "0.5",
+    "max": "20",
+    "cond": "7,5–20 V",
+    "cond_en": "7.5–20 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "1.3",
+    "max": "25",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "62",
+    "typ": "83",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   }
+  ],
+  "specs_note": "Gemessen bei 10 V am Eingang und 500 mA, soweit nicht anders angegeben. Der Wärmewiderstand zur Luft hängt von der Kupferfläche ab. Quelle: onsemi MC7800/D, Rev. 29, Ausführung C.",
+  "specs_note_en": "Measured at 10 V input and 500 mA unless noted otherwise. Thermal resistance to air depends on the copper area. Source: onsemi MC7800/D, Rev. 29, version C."
+ },
+ {
+  "id": "regulator_7808_d2pak",
+  "name": "7808 SMD (+8 V, 1 A, D2PAK)",
+  "name_en": "7808 SMD (+8 V, 1 A, D2PAK)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "smd": true,
+  "group": "SMD D2PAK: 78xx, positive Festspannungsregler",
+  "group_en": "SMD D2PAK: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler MC7808 / LM7808, +8 V, bis 1 A, SMD-Gehäuse D2PAK (TO-263). Sitzt auf der Lötseite (in der Ansicht Bestückungsseite blass, auf der Lötseite kräftig). Ansicht durch die Platine: OUT links, IN rechts – von der Lötseite gesehen IN, GND, OUT wie beim TO-220. Mittleres Beinchen gekürzt, GND = Kühlfahne, auf die beiden GND-Löcher löten (Lötpunkte verbinden). Maße: onsemi MC7800/D.",
+  "info_en": "Positive fixed regulator MC7808 / LM7808, +8 V, up to 1 A, SMD package D2PAK (TO-263). Mounted on the solder side (faint in the component-side view, solid on the solder side). View through the board: OUT left, IN right – seen from the solder side IN, GND, OUT as with TO-220. Middle lead trimmed, GND = tab, solder it to the two GND holes (bridge the pads). Dimensions: onsemi MC7800/D.",
+  "pins": [
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": -3,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": -4,
+    "name": "GND"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.16,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 0.35,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -0.811,
+    "y": -5.197,
+    "w": 3.622,
+    "h": 3.937,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.575,
+    "y": -5.547,
+    "w": 3.15,
+    "h": 0.55,
+    "fill": "#b0b0b0"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -1.81,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -1.81,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -4.6,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse, 2 Anschlüsse",
+    "func_en": "Ground, 2 leads"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "7.7",
+    "typ": "8.0",
+    "max": "8.3",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "7.6",
+    "max": "8.4",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "10.5",
+    "max": "23",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "200",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3.3",
+    "max": "8",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "6.0",
+    "max": "32",
+    "cond": "10,5–25 V",
+    "cond_en": "10.5–25 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "1.4",
+    "max": "35",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "56",
+    "typ": "62",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   }
+  ],
+  "specs_note": "Gemessen bei 14 V am Eingang und 500 mA, soweit nicht anders angegeben. Der Wärmewiderstand zur Luft hängt von der Kupferfläche ab. Quelle: onsemi MC7800/D, Rev. 29, Ausführung C.",
+  "specs_note_en": "Measured at 14 V input and 500 mA unless noted otherwise. Thermal resistance to air depends on the copper area. Source: onsemi MC7800/D, Rev. 29, version C."
+ },
+ {
+  "id": "regulator_7809_d2pak",
+  "name": "7809 SMD (+9 V, 1 A, D2PAK)",
+  "name_en": "7809 SMD (+9 V, 1 A, D2PAK)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "smd": true,
+  "group": "SMD D2PAK: 78xx, positive Festspannungsregler",
+  "group_en": "SMD D2PAK: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler MC7809 / LM7809, +9 V, bis 1 A, SMD-Gehäuse D2PAK (TO-263). Sitzt auf der Lötseite (in der Ansicht Bestückungsseite blass, auf der Lötseite kräftig). Ansicht durch die Platine: OUT links, IN rechts – von der Lötseite gesehen IN, GND, OUT wie beim TO-220. Mittleres Beinchen gekürzt, GND = Kühlfahne, auf die beiden GND-Löcher löten (Lötpunkte verbinden). Maße: onsemi MC7800/D.",
+  "info_en": "Positive fixed regulator MC7809 / LM7809, +9 V, up to 1 A, SMD package D2PAK (TO-263). Mounted on the solder side (faint in the component-side view, solid on the solder side). View through the board: OUT left, IN right – seen from the solder side IN, GND, OUT as with TO-220. Middle lead trimmed, GND = tab, solder it to the two GND holes (bridge the pads). Dimensions: onsemi MC7800/D.",
+  "pins": [
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": -3,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": -4,
+    "name": "GND"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.16,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 0.35,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -0.811,
+    "y": -5.197,
+    "w": 3.622,
+    "h": 3.937,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.575,
+    "y": -5.547,
+    "w": 3.15,
+    "h": 0.55,
+    "fill": "#b0b0b0"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -1.81,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -1.81,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -4.6,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse, 2 Anschlüsse",
+    "func_en": "Ground, 2 leads"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "8.65",
+    "typ": "9.0",
+    "max": "9.35",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "8.55",
+    "max": "9.45",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "11.5",
+    "max": "24",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "200",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3.4",
+    "max": "8",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "6.2",
+    "max": "32",
+    "cond": "11–26 V",
+    "cond_en": "11–26 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "1.5",
+    "max": "35",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "56",
+    "typ": "61",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   }
+  ],
+  "specs_note": "Gemessen bei 15 V am Eingang und 500 mA, soweit nicht anders angegeben. Der Wärmewiderstand zur Luft hängt von der Kupferfläche ab. Quelle: onsemi MC7800/D, Rev. 29, Ausführung C.",
+  "specs_note_en": "Measured at 15 V input and 500 mA unless noted otherwise. Thermal resistance to air depends on the copper area. Source: onsemi MC7800/D, Rev. 29, version C."
+ },
+ {
+  "id": "regulator_7812_d2pak",
+  "name": "7812 SMD (+12 V, 1 A, D2PAK)",
+  "name_en": "7812 SMD (+12 V, 1 A, D2PAK)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "smd": true,
+  "group": "SMD D2PAK: 78xx, positive Festspannungsregler",
+  "group_en": "SMD D2PAK: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler MC7812 / LM7812, +12 V, bis 1 A, SMD-Gehäuse D2PAK (TO-263). Sitzt auf der Lötseite (in der Ansicht Bestückungsseite blass, auf der Lötseite kräftig). Ansicht durch die Platine: OUT links, IN rechts – von der Lötseite gesehen IN, GND, OUT wie beim TO-220. Mittleres Beinchen gekürzt, GND = Kühlfahne, auf die beiden GND-Löcher löten (Lötpunkte verbinden). Maße: onsemi MC7800/D.",
+  "info_en": "Positive fixed regulator MC7812 / LM7812, +12 V, up to 1 A, SMD package D2PAK (TO-263). Mounted on the solder side (faint in the component-side view, solid on the solder side). View through the board: OUT left, IN right – seen from the solder side IN, GND, OUT as with TO-220. Middle lead trimmed, GND = tab, solder it to the two GND holes (bridge the pads). Dimensions: onsemi MC7800/D.",
+  "pins": [
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": -3,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": -4,
+    "name": "GND"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.16,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 0.35,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -0.811,
+    "y": -5.197,
+    "w": 3.622,
+    "h": 3.937,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.575,
+    "y": -5.547,
+    "w": 3.15,
+    "h": 0.55,
+    "fill": "#b0b0b0"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -1.81,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -1.81,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -4.6,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse, 2 Anschlüsse",
+    "func_en": "Ground, 2 leads"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "11.5",
+    "typ": "12",
+    "max": "12.5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "11.4",
+    "max": "12.6",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "14.5",
+    "max": "27",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "200",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3.4",
+    "max": "6.5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "3.8",
+    "max": "24",
+    "cond": "14,5–30 V",
+    "cond_en": "14.5–30 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "8.1",
+    "max": "60",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "55",
+    "typ": "60",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   }
+  ],
+  "specs_note": "Gemessen bei 19 V am Eingang und 500 mA, soweit nicht anders angegeben. Der Wärmewiderstand zur Luft hängt von der Kupferfläche ab. Quelle: onsemi MC7800/D, Rev. 29, Ausführung C.",
+  "specs_note_en": "Measured at 19 V input and 500 mA unless noted otherwise. Thermal resistance to air depends on the copper area. Source: onsemi MC7800/D, Rev. 29, version C."
+ },
+ {
+  "id": "regulator_7815_d2pak",
+  "name": "7815 SMD (+15 V, 1 A, D2PAK)",
+  "name_en": "7815 SMD (+15 V, 1 A, D2PAK)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "smd": true,
+  "group": "SMD D2PAK: 78xx, positive Festspannungsregler",
+  "group_en": "SMD D2PAK: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler MC7815 / LM7815, +15 V, bis 1 A, SMD-Gehäuse D2PAK (TO-263). Sitzt auf der Lötseite (in der Ansicht Bestückungsseite blass, auf der Lötseite kräftig). Ansicht durch die Platine: OUT links, IN rechts – von der Lötseite gesehen IN, GND, OUT wie beim TO-220. Mittleres Beinchen gekürzt, GND = Kühlfahne, auf die beiden GND-Löcher löten (Lötpunkte verbinden). Maße: onsemi MC7800/D.",
+  "info_en": "Positive fixed regulator MC7815 / LM7815, +15 V, up to 1 A, SMD package D2PAK (TO-263). Mounted on the solder side (faint in the component-side view, solid on the solder side). View through the board: OUT left, IN right – seen from the solder side IN, GND, OUT as with TO-220. Middle lead trimmed, GND = tab, solder it to the two GND holes (bridge the pads). Dimensions: onsemi MC7800/D.",
+  "pins": [
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": -3,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": -4,
+    "name": "GND"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.16,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 0.35,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -0.811,
+    "y": -5.197,
+    "w": 3.622,
+    "h": 3.937,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.575,
+    "y": -5.547,
+    "w": 3.15,
+    "h": 0.55,
+    "fill": "#b0b0b0"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -1.81,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -1.81,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -4.6,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse, 2 Anschlüsse",
+    "func_en": "Ground, 2 leads"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "14.4",
+    "typ": "15",
+    "max": "15.6",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "14.25",
+    "max": "15.75",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "17.5",
+    "max": "30",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "200",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3.5",
+    "max": "6.5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "8.5",
+    "max": "30",
+    "cond": "17,9–30 V",
+    "cond_en": "17.9–30 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "1.8",
+    "max": "55",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "54",
+    "typ": "58",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   }
+  ],
+  "specs_note": "Gemessen bei 23 V am Eingang und 500 mA, soweit nicht anders angegeben. Der Wärmewiderstand zur Luft hängt von der Kupferfläche ab. Quelle: onsemi MC7800/D, Rev. 29, Ausführung C.",
+  "specs_note_en": "Measured at 23 V input and 500 mA unless noted otherwise. Thermal resistance to air depends on the copper area. Source: onsemi MC7800/D, Rev. 29, version C."
+ },
+ {
+  "id": "regulator_7818_d2pak",
+  "name": "7818 SMD (+18 V, 1 A, D2PAK)",
+  "name_en": "7818 SMD (+18 V, 1 A, D2PAK)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "smd": true,
+  "group": "SMD D2PAK: 78xx, positive Festspannungsregler",
+  "group_en": "SMD D2PAK: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler MC7818 / LM7818, +18 V, bis 1 A, SMD-Gehäuse D2PAK (TO-263). Sitzt auf der Lötseite (in der Ansicht Bestückungsseite blass, auf der Lötseite kräftig). Ansicht durch die Platine: OUT links, IN rechts – von der Lötseite gesehen IN, GND, OUT wie beim TO-220. Mittleres Beinchen gekürzt, GND = Kühlfahne, auf die beiden GND-Löcher löten (Lötpunkte verbinden). Maße: onsemi MC7800/D.",
+  "info_en": "Positive fixed regulator MC7818 / LM7818, +18 V, up to 1 A, SMD package D2PAK (TO-263). Mounted on the solder side (faint in the component-side view, solid on the solder side). View through the board: OUT left, IN right – seen from the solder side IN, GND, OUT as with TO-220. Middle lead trimmed, GND = tab, solder it to the two GND holes (bridge the pads). Dimensions: onsemi MC7800/D.",
+  "pins": [
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": -3,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": -4,
+    "name": "GND"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.16,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 0.35,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -0.811,
+    "y": -5.197,
+    "w": 3.622,
+    "h": 3.937,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.575,
+    "y": -5.547,
+    "w": 3.15,
+    "h": 0.55,
+    "fill": "#b0b0b0"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -1.81,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -1.81,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -4.6,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse, 2 Anschlüsse",
+    "func_en": "Ground, 2 leads"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "17.3",
+    "typ": "18",
+    "max": "18.7",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "17.1",
+    "max": "18.9",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "21",
+    "max": "33",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "200",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3.5",
+    "max": "6.5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "9.5",
+    "max": "50",
+    "cond": "21–33 V",
+    "cond_en": "21–33 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "2.0",
+    "max": "55",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "53",
+    "typ": "57",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   }
+  ],
+  "specs_note": "Gemessen bei 27 V am Eingang und 500 mA, soweit nicht anders angegeben. Der Wärmewiderstand zur Luft hängt von der Kupferfläche ab. Quelle: onsemi MC7800/D, Rev. 29, Ausführung C.",
+  "specs_note_en": "Measured at 27 V input and 500 mA unless noted otherwise. Thermal resistance to air depends on the copper area. Source: onsemi MC7800/D, Rev. 29, version C."
+ },
+ {
+  "id": "regulator_7824_d2pak",
+  "name": "7824 SMD (+24 V, 1 A, D2PAK)",
+  "name_en": "7824 SMD (+24 V, 1 A, D2PAK)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "smd": true,
+  "group": "SMD D2PAK: 78xx, positive Festspannungsregler",
+  "group_en": "SMD D2PAK: 78xx, positive fixed regulators",
+  "info": "Positiver Festspannungsregler MC7824 / LM7824, +24 V, bis 1 A, SMD-Gehäuse D2PAK (TO-263). Sitzt auf der Lötseite (in der Ansicht Bestückungsseite blass, auf der Lötseite kräftig). Ansicht durch die Platine: OUT links, IN rechts – von der Lötseite gesehen IN, GND, OUT wie beim TO-220. Mittleres Beinchen gekürzt, GND = Kühlfahne, auf die beiden GND-Löcher löten (Lötpunkte verbinden). Maße: onsemi MC7800/D.",
+  "info_en": "Positive fixed regulator MC7824 / LM7824, +24 V, up to 1 A, SMD package D2PAK (TO-263). Mounted on the solder side (faint in the component-side view, solid on the solder side). View through the board: OUT left, IN right – seen from the solder side IN, GND, OUT as with TO-220. Middle lead trimmed, GND = tab, solder it to the two GND holes (bridge the pads). Dimensions: onsemi MC7800/D.",
+  "pins": [
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": -3,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": -4,
+    "name": "GND"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.16,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 0.35,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -0.811,
+    "y": -5.197,
+    "w": 3.622,
+    "h": 3.937,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.575,
+    "y": -5.547,
+    "w": 3.15,
+    "h": 0.55,
+    "fill": "#b0b0b0"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -1.81,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -1.81,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -4.6,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse, 2 Anschlüsse",
+    "func_en": "Ground, 2 leads"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "23",
+    "typ": "24",
+    "max": "25",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "22.8",
+    "max": "25.2",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "27",
+    "max": "38",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "40",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "2",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "typ": "2.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Kurzschlussstrom",
+    "name_en": "Short-circuit current",
+    "unit": "mA",
+    "typ": "200",
+    "cond": "35 V am Eingang",
+    "cond_en": "35 V input"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3.6",
+    "max": "6.5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "2.7",
+    "max": "60",
+    "cond": "27–38 V",
+    "cond_en": "27–38 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "4.4",
+    "max": "65",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "50",
+    "typ": "54",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   }
+  ],
+  "specs_note": "Gemessen bei 33 V am Eingang und 500 mA, soweit nicht anders angegeben. Der Wärmewiderstand zur Luft hängt von der Kupferfläche ab. Quelle: onsemi MC7800/D, Rev. 29, Ausführung C.",
+  "specs_note_en": "Measured at 33 V input and 500 mA unless noted otherwise. Thermal resistance to air depends on the copper area. Source: onsemi MC7800/D, Rev. 29, version C."
+ },
+ {
+  "id": "regulator_7905_d2pak",
+  "name": "7905 SMD (−5 V, 1 A, D2PAK)",
+  "name_en": "7905 SMD (−5 V, 1 A, D2PAK)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "smd": true,
+  "group": "SMD D2PAK: 79xx, negative Festspannungsregler",
+  "group_en": "SMD D2PAK: 79xx, negative fixed regulators",
+  "info": "Negativer Festspannungsregler MC7905, −5 V, bis 1 A, SMD-Gehäuse D2PAK (TO-263). Sitzt auf der Lötseite (in der Ansicht Bestückungsseite blass, auf der Lötseite kräftig). Achtung, andere Belegung als 78xx: Pin 1 GND, Pin 2 IN, Pin 3 OUT, die Kühlfahne liegt auf IN (nicht auf GND). Ansicht durch die Platine: OUT links, GND rechts – von der Lötseite gesehen GND, IN, OUT wie beim TO-220. Mittleres Beinchen gekürzt, Kühlfahne auf die beiden IN-Löcher löten (Lötpunkte verbinden). Maße und Belegung: onsemi MC7900/D.",
+  "info_en": "Negative fixed regulator MC7905, −5 V, up to 1 A, SMD package D2PAK (TO-263). Mounted on the solder side (faint in the component-side view, solid on the solder side). Note the pinout differs from 78xx: pin 1 GND, pin 2 IN, pin 3 OUT, the tab is IN (not GND). View through the board: OUT left, GND right – seen from the solder side GND, IN, OUT as with TO-220. Middle lead trimmed, solder the tab to the two IN holes (bridge the pads). Dimensions and pinout: onsemi MC7900/D.",
+  "pins": [
+   {
+    "x": 2,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": -3,
+    "name": "IN"
+   },
+   {
+    "x": 1,
+    "y": -4,
+    "name": "IN"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.16,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 0.35,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -0.811,
+    "y": -5.197,
+    "w": 3.622,
+    "h": 3.937,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.575,
+    "y": -5.547,
+    "w": 3.15,
+    "h": 0.55,
+    "fill": "#b0b0b0"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -1.81,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -1.81,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -4.6,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "2",
+    "name": "IN",
+    "func": "Eingang, 2 Anschlüsse",
+    "func_en": "Input, 2 leads"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−4.8",
+    "typ": "−5.0",
+    "max": "−5.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−4.75",
+    "max": "−5.25",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "−7",
+    "max": "−20",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "−35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "1.3",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "4.3",
+    "max": "8",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "35",
+    "max": "100",
+    "cond": "−7 bis −25 V",
+    "cond_en": "−7 to −25 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "11",
+    "max": "100",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−1",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "typ": "70",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "40",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   }
+  ],
+  "specs_note": "Gemessen bei −10 V am Eingang und 500 mA, soweit nicht anders angegeben. Min. und max. nach dem Betrag. Der Wärmewiderstand zur Luft hängt von der Kupferfläche ab. Quelle: onsemi MC7900/D, Rev. 21.",
+  "specs_note_en": "Measured at −10 V input and 500 mA unless noted otherwise. Min. and max. refer to the magnitude. Thermal resistance to air depends on the copper area. Source: onsemi MC7900/D, Rev. 21."
+ },
+ {
+  "id": "regulator_7912_d2pak",
+  "name": "7912 SMD (−12 V, 1 A, D2PAK)",
+  "name_en": "7912 SMD (−12 V, 1 A, D2PAK)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "smd": true,
+  "group": "SMD D2PAK: 79xx, negative Festspannungsregler",
+  "group_en": "SMD D2PAK: 79xx, negative fixed regulators",
+  "info": "Negativer Festspannungsregler MC7912, −12 V, bis 1 A, SMD-Gehäuse D2PAK (TO-263). Sitzt auf der Lötseite (in der Ansicht Bestückungsseite blass, auf der Lötseite kräftig). Achtung, andere Belegung als 78xx: Pin 1 GND, Pin 2 IN, Pin 3 OUT, die Kühlfahne liegt auf IN (nicht auf GND). Ansicht durch die Platine: OUT links, GND rechts – von der Lötseite gesehen GND, IN, OUT wie beim TO-220. Mittleres Beinchen gekürzt, Kühlfahne auf die beiden IN-Löcher löten (Lötpunkte verbinden). Maße und Belegung: onsemi MC7900/D.",
+  "info_en": "Negative fixed regulator MC7912, −12 V, up to 1 A, SMD package D2PAK (TO-263). Mounted on the solder side (faint in the component-side view, solid on the solder side). Note the pinout differs from 78xx: pin 1 GND, pin 2 IN, pin 3 OUT, the tab is IN (not GND). View through the board: OUT left, GND right – seen from the solder side GND, IN, OUT as with TO-220. Middle lead trimmed, solder the tab to the two IN holes (bridge the pads). Dimensions and pinout: onsemi MC7900/D.",
+  "pins": [
+   {
+    "x": 2,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": -3,
+    "name": "IN"
+   },
+   {
+    "x": 1,
+    "y": -4,
+    "name": "IN"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.16,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 0.35,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -0.811,
+    "y": -5.197,
+    "w": 3.622,
+    "h": 3.937,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.575,
+    "y": -5.547,
+    "w": 3.15,
+    "h": 0.55,
+    "fill": "#b0b0b0"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -1.81,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -1.81,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -4.6,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "2",
+    "name": "IN",
+    "func": "Eingang, 2 Anschlüsse",
+    "func_en": "Input, 2 leads"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−11.5",
+    "typ": "−12",
+    "max": "−12.5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−11.4",
+    "max": "−12.6",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "−14.5",
+    "max": "−27",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "−35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "1.3",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "4.4",
+    "max": "8",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "55",
+    "max": "240",
+    "cond": "−14,5 bis −30 V",
+    "cond_en": "−14.5 to −30 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "46",
+    "max": "240",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−1",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "typ": "61",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "75",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   }
+  ],
+  "specs_note": "Gemessen bei −19 V am Eingang und 500 mA, soweit nicht anders angegeben. Min. und max. nach dem Betrag. Der Wärmewiderstand zur Luft hängt von der Kupferfläche ab. Quelle: onsemi MC7900/D, Rev. 21.",
+  "specs_note_en": "Measured at −19 V input and 500 mA unless noted otherwise. Min. and max. refer to the magnitude. Thermal resistance to air depends on the copper area. Source: onsemi MC7900/D, Rev. 21."
+ },
+ {
+  "id": "regulator_7915_d2pak",
+  "name": "7915 SMD (−15 V, 1 A, D2PAK)",
+  "name_en": "7915 SMD (−15 V, 1 A, D2PAK)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "smd": true,
+  "group": "SMD D2PAK: 79xx, negative Festspannungsregler",
+  "group_en": "SMD D2PAK: 79xx, negative fixed regulators",
+  "info": "Negativer Festspannungsregler MC7915, −15 V, bis 1 A, SMD-Gehäuse D2PAK (TO-263). Sitzt auf der Lötseite (in der Ansicht Bestückungsseite blass, auf der Lötseite kräftig). Achtung, andere Belegung als 78xx: Pin 1 GND, Pin 2 IN, Pin 3 OUT, die Kühlfahne liegt auf IN (nicht auf GND). Ansicht durch die Platine: OUT links, GND rechts – von der Lötseite gesehen GND, IN, OUT wie beim TO-220. Mittleres Beinchen gekürzt, Kühlfahne auf die beiden IN-Löcher löten (Lötpunkte verbinden). Maße und Belegung: onsemi MC7900/D.",
+  "info_en": "Negative fixed regulator MC7915, −15 V, up to 1 A, SMD package D2PAK (TO-263). Mounted on the solder side (faint in the component-side view, solid on the solder side). Note the pinout differs from 78xx: pin 1 GND, pin 2 IN, pin 3 OUT, the tab is IN (not GND). View through the board: OUT left, GND right – seen from the solder side GND, IN, OUT as with TO-220. Middle lead trimmed, solder the tab to the two IN holes (bridge the pads). Dimensions and pinout: onsemi MC7900/D.",
+  "pins": [
+   {
+    "x": 2,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": -3,
+    "name": "IN"
+   },
+   {
+    "x": 1,
+    "y": -4,
+    "name": "IN"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.16,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 0.35,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -0.811,
+    "y": -5.197,
+    "w": 3.622,
+    "h": 3.937,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.575,
+    "y": -5.547,
+    "w": 3.15,
+    "h": 0.55,
+    "fill": "#b0b0b0"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -1.81,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -1.81,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -4.6,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "2",
+    "name": "IN",
+    "func": "Eingang, 2 Anschlüsse",
+    "func_en": "Input, 2 leads"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−14.4",
+    "typ": "−15",
+    "max": "−15.6",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−14.25",
+    "max": "−15.75",
+    "cond": "über Temperatur, bis 1 A und 15 W",
+    "cond_en": "over temperature, up to 1 A and 15 W"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "−17.5",
+    "max": "−30",
+    "cond": "Betrieb bis 1 A",
+    "cond_en": "operation up to 1 A"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "−35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "1.3",
+    "cond": "1 A, 25 °C",
+    "cond_en": "1 A, 25 °C"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "4.4",
+    "max": "8",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "57",
+    "max": "300",
+    "cond": "−17,5 bis −30 V",
+    "cond_en": "−17.5 to −30 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "68",
+    "max": "300",
+    "cond": "5 mA bis 1,5 A",
+    "cond_en": "5 mA to 1.5 A"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−1",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "typ": "60",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "90",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "5"
+   }
+  ],
+  "specs_note": "Gemessen bei −23 V am Eingang und 500 mA, soweit nicht anders angegeben. Min. und max. nach dem Betrag. Der Wärmewiderstand zur Luft hängt von der Kupferfläche ab. Quelle: onsemi MC7900/D, Rev. 21.",
+  "specs_note_en": "Measured at −23 V input and 500 mA unless noted otherwise. Min. and max. refer to the magnitude. Thermal resistance to air depends on the copper area. Source: onsemi MC7900/D, Rev. 21."
+ },
+ {
+  "id": "regulator_lm317_d2pak",
+  "name": "LM317 SMD (1,2–37 V, 1,5 A, D2PAK)",
+  "name_en": "LM317 SMD (1.2–37 V, 1.5 A, D2PAK)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "smd": true,
+  "group": "SMD D2PAK: LM317, einstellbar",
+  "group_en": "SMD D2PAK: LM317, adjustable",
+  "info": "Einstellbarer Spannungsregler LM317, 1,25–37 V, bis 1,5 A, SMD-Gehäuse D2PAK (TI: KTT, TO-263). Sitzt auf der Lötseite (in der Ansicht Bestückungsseite blass, auf der Lötseite kräftig). Belegung wie beim LM317 im TO-220: Pin 1 ADJ, Pin 2 OUT, Pin 3 IN, die Kühlfahne liegt auf OUT. Ansicht durch die Platine: IN links, ADJ rechts – von der Lötseite gesehen ADJ, OUT, IN. Mittleres Beinchen gekürzt, Kühlfahne auf die beiden OUT-Löcher löten (Lötpunkte verbinden). Werte für R1/R2 liefert Tools > LM317-Rechner. Belegung: TI LM317 (SLVS044Z), Maße D2PAK: onsemi case 936.",
+  "info_en": "Adjustable regulator LM317, 1.25–37 V, up to 1.5 A, SMD package D2PAK (TI: KTT, TO-263). Mounted on the solder side (faint in the component-side view, solid on the solder side). Pinout as LM317 in TO-220: pin 1 ADJ, pin 2 OUT, pin 3 IN, the tab is OUT. View through the board: IN left, ADJ right – seen from the solder side ADJ, OUT, IN. Middle lead trimmed, solder the tab to the two OUT holes (bridge the pads). R1/R2 values: Tools > LM317 calculator. Pinout: TI LM317 (SLVS044Z), D2PAK dimensions: onsemi case 936.",
+  "pins": [
+   {
+    "x": 2,
+    "y": 0,
+    "name": "ADJ"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 1,
+    "y": -3,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": -4,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.16,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 0.35,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.84,
+    "y": -1.26,
+    "w": 0.32,
+    "h": 1.61,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": -0.811,
+    "y": -5.197,
+    "w": 3.622,
+    "h": 3.937,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "rect",
+    "x": -0.575,
+    "y": -5.547,
+    "w": 3.15,
+    "h": 0.55,
+    "fill": "#b0b0b0"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -1.81,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -1.81,
+    "text": "ADJ",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -4.6,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "ADJ",
+    "func": "Einstellanschluss",
+    "func_en": "Adjust"
+   },
+   {
+    "pin": "2",
+    "name": "OUT",
+    "func": "Ausgang, 2 Anschlüsse",
+    "func_en": "Output, 2 leads"
+   },
+   {
+    "pin": "3",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Referenzspannung",
+    "name_en": "Reference voltage",
+    "unit": "V",
+    "min": "1.20",
+    "typ": "1.25",
+    "max": "1.30",
+    "cond": "OUT gegen ADJ",
+    "cond_en": "OUT to ADJ"
+   },
+   {
+    "name": "Eingang minus Ausgang",
+    "name_en": "Input minus output",
+    "unit": "V",
+    "min": "3",
+    "max": "40"
+   },
+   {
+    "name": "Mindestlast",
+    "name_en": "Minimum load current",
+    "unit": "mA",
+    "typ": "3.5",
+    "max": "10",
+    "cond": "40 V Differenz",
+    "cond_en": "40 V difference"
+   },
+   {
+    "name": "Strombegrenzung",
+    "name_en": "Current limit",
+    "unit": "A",
+    "min": "1.5",
+    "typ": "2.2",
+    "cond": "bis 15 V Differenz",
+    "cond_en": "up to 15 V difference"
+   },
+   {
+    "name": "Strombegrenzung",
+    "name_en": "Current limit",
+    "unit": "A",
+    "min": "0.15",
+    "typ": "0.4",
+    "cond": "40 V Differenz",
+    "cond_en": "40 V difference"
+   },
+   {
+    "name": "Strom am ADJ-Pin",
+    "name_en": "Adjustment pin current",
+    "unit": "µA",
+    "typ": "50",
+    "max": "100"
+   },
+   {
+    "name": "Änderung des ADJ-Stroms",
+    "name_en": "Adjustment pin current change",
+    "unit": "µA",
+    "typ": "0.2",
+    "max": "5"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "%/V",
+    "typ": "0.01",
+    "max": "0.04",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "%",
+    "typ": "0.1",
+    "max": "0.5",
+    "cond": "10 mA bis 1,5 A, 25 °C",
+    "cond_en": "10 mA to 1.5 A, 25 °C"
+   },
+   {
+    "name": "Temperaturstabilität",
+    "name_en": "Temperature stability",
+    "unit": "%",
+    "typ": "1"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "typ": "65",
+    "cond": "ohne Kondensator an ADJ",
+    "cond_en": "no capacitor at ADJ"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "66",
+    "typ": "80",
+    "cond": "10 µF an ADJ",
+    "cond_en": "10 µF at ADJ"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "typ": "0.9",
+    "cond": "Unterseite",
+    "cond_en": "bottom"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "typ": "41",
+    "cond": "auf Testplatine",
+    "cond_en": "on test board"
+   }
+  ],
+  "specs_note": "Bei 5 V Differenz und 10 mA, soweit nicht anders angegeben. Der Wärmewiderstand zur Luft hängt von der Kupferfläche ab. Quelle: TI LM317, SLVS044Z, Spalte „New Chip“.",
+  "specs_note_en": "At 5 V difference and 10 mA unless noted otherwise. Thermal resistance to air depends on the copper area. Source: TI LM317, SLVS044Z, column “New Chip”."
+ }
+]

@@ -1,0 +1,163 @@
+[
+ {
+  "id": "luftspule_einlagig",
+  "name": "Luftspule einlagig",
+  "name_en": "Air coil, single layer",
+  "prefix": "L",
+  "category": "Inductors",
+  "generic": true,
+  "info": "Einlagige Luftspule. Maße kommen am besten aus Tools > Luftspulenrechner („Auf Platine setzen“); Wert = Windungszahl und Draht. Liegend: Anschlüsse an beiden Enden im 2,54-mm-Raster. Stehend: Draufsicht, Anschlüsse links und rechts am Außenrand.",
+  "info_en": "Single-layer air-core coil. Dimensions best come from Tools > Air coil calculator (“Place on board”); value = number of turns and wire. Horizontal: leads at both ends on the 2.54 mm grid. Upright: top view, leads left and right at the outer edge.",
+  "params": {
+   "l": {
+    "label": "Wickellänge (0,1 mm)",
+    "label_en": "Winding length (0.1 mm)",
+    "default": 86,
+    "min": 5,
+    "max": 2000
+   },
+   "da": {
+    "label": "Außendurchmesser (0,1 mm)",
+    "label_en": "Outer diameter (0.1 mm)",
+    "default": 97,
+    "min": 10,
+    "max": 1000
+   },
+   "di": {
+    "label": "Innendurchmesser = Dorn (0,1 mm)",
+    "label_en": "Inner diameter = former (0.1 mm)",
+    "default": 80,
+    "min": 5,
+    "max": 990
+   },
+   "dw": {
+    "label": "Drahtdurchmesser außen (0,01 mm)",
+    "label_en": "Wire outer diameter (0.01 mm)",
+    "default": 86,
+    "min": 5,
+    "max": 500
+   },
+   "pt": {
+    "label": "Steigung je Windung (0,01 mm)",
+    "label_en": "Pitch per turn (0.01 mm)",
+    "default": 86,
+    "min": 5,
+    "max": 2000
+   },
+   "stehend": {
+    "label": "Stehend (0/1)",
+    "label_en": "Upright (0/1)",
+    "default": 0,
+    "min": 0,
+    "max": 1
+   }
+  },
+  "vars": {
+   "lg": "l/25.4",
+   "ra": "da/50.8",
+   "ri": "di/50.8",
+   "wg": "dw/254",
+   "pg": "pt/254",
+   "n": "max(int(lg+0.6+0.9999),2)*(stehend<1)+max(int(2*ra-0.2+0.9999),1)*(stehend>0)",
+   "x0": "(n-lg)/2"
+  },
+  "pins": [
+   [
+    0,
+    0
+   ],
+   [
+    "n",
+    0
+   ]
+  ],
+  "pin_names": [
+   "1",
+   "2"
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": "n",
+    "y2": 0,
+    "color": "#d9893a",
+    "width": "wg",
+    "if": "stehend<1"
+   },
+   {
+    "shape": "rect",
+    "x": "x0",
+    "y": "-ra",
+    "w": "lg",
+    "h": "2*ra",
+    "fill": "#7a4519",
+    "if": "stehend<1"
+   },
+   {
+    "shape": "line",
+    "x1": "x0+lg/5*0.275",
+    "y1": 0,
+    "x2": "x0+lg-lg/5*0.275",
+    "y2": 0,
+    "color": "#d9893a",
+    "width": "2*ra-0.04",
+    "dash": [
+     "lg/5*0.45/(2*ra-0.04)",
+     "lg/5*0.55/(2*ra-0.04)"
+    ],
+    "if": "stehend<1"
+   },
+   {
+    "shape": "ring",
+    "cx": "n/2",
+    "cy": 0,
+    "r": "ra",
+    "r_inner": "ri",
+    "fill": "#d9893a",
+    "if": "stehend>0"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": "n/2-ra+wg/2",
+    "y2": 0,
+    "color": "#d9893a",
+    "width": "wg",
+    "if": "stehend>0"
+   },
+   {
+    "shape": "line",
+    "x1": "n/2+ra-wg/2",
+    "y1": 0,
+    "x2": "n",
+    "y2": 0,
+    "color": "#d9893a",
+    "width": "wg",
+    "if": "stehend>0"
+   }
+  ],
+  "presets": [
+   {
+    "name": "Luftspule einlagig, liegend",
+    "name_en": "Air coil, single layer, horizontal",
+    "group": "Luftspulen",
+    "group_en": "Air coils",
+    "p": {
+     "stehend": 0
+    }
+   },
+   {
+    "name": "Luftspule einlagig, stehend",
+    "name_en": "Air coil, single layer, upright",
+    "group": "Luftspulen",
+    "group_en": "Air coils",
+    "p": {
+     "stehend": 1
+    }
+   }
+  ]
+ }
+]

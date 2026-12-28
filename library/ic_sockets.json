@@ -1,0 +1,221 @@
+[
+ {
+  "id": "ic_socket_narrow",
+  "name": "IC-Fassung schmal",
+  "name_en": "IC socket narrow",
+  "prefix": "XIC",
+  "category": "IC sockets",
+  "generic": true,
+  "socket": true,
+  "group": "IC-Fassungen schmal (7,62 mm)",
+  "group_en": "IC sockets narrow (7.62 mm)",
+  "info": "Fassung (Sockel, DIL-Fassung) für ICs mit Reihenabstand 7,62 mm (3 Löcher). Das IC auf dieselben Löcher setzen: Es gilt dann als eingesteckt, die Fassung liegt darunter und steht in der Stückliste. Zum Auswählen der Fassung auf ihren Rand klicken; beim Verschieben, Drehen und Spiegeln geht das IC mit. Kerbe links wie beim IC, Pin 1 unten links, Zählung gegen den Uhrzeigersinn. 100-nF-Kondensator neben die Fassung setzen.",
+  "info_en": "Socket (DIL socket) for ICs with 7.62 mm row spacing (3 holes). Place the IC on the same holes: it then counts as plugged in, the socket lies underneath and appears in the parts list. To select the socket, click its edge; the IC moves, rotates and mirrors along with it. Notch on the left like the IC, pin 1 bottom left, numbered counter-clockwise. Place the 100 nF capacitor next to the socket.",
+  "params": {
+   "n": {
+    "label": "Pins",
+    "label_en": "Pins",
+    "default": 8,
+    "min": 6,
+    "max": 64,
+    "step": 2
+   }
+  },
+  "pins": {
+   "gen": "dual_row",
+   "count": "n",
+   "row_distance": 3
+  },
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": "n/2",
+    "h": 1,
+    "fill": "#7f93ab"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": 2.5,
+    "w": "n/2",
+    "h": 1,
+    "fill": "#7f93ab"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": 0.5,
+    "w": 0.5,
+    "h": 2,
+    "fill": "#7f93ab"
+   },
+   {
+    "shape": "rect",
+    "x": "n/2-1",
+    "y": 0.5,
+    "w": 0.5,
+    "h": 2,
+    "fill": "#7f93ab"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.5,
+    "cy": 1.5,
+    "r": 0.25,
+    "fill": "#e3eaf2"
+   }
+  ],
+  "presets": [
+   {
+    "name": "IC-Fassung DIP-8",
+    "name_en": "IC socket DIP-8",
+    "p": {
+     "n": 8
+    }
+   },
+   {
+    "name": "IC-Fassung DIP-14",
+    "name_en": "IC socket DIP-14",
+    "p": {
+     "n": 14
+    }
+   },
+   {
+    "name": "IC-Fassung DIP-16",
+    "name_en": "IC socket DIP-16",
+    "p": {
+     "n": 16
+    }
+   },
+   {
+    "name": "IC-Fassung DIP-18",
+    "name_en": "IC socket DIP-18",
+    "p": {
+     "n": 18
+    }
+   },
+   {
+    "name": "IC-Fassung DIP-20",
+    "name_en": "IC socket DIP-20",
+    "p": {
+     "n": 20
+    }
+   },
+   {
+    "name": "IC-Fassung DIP-24 schmal",
+    "name_en": "IC socket DIP-24 narrow",
+    "p": {
+     "n": 24
+    }
+   },
+   {
+    "name": "IC-Fassung DIP-28 schmal",
+    "name_en": "IC socket DIP-28 narrow",
+    "p": {
+     "n": 28
+    }
+   }
+  ]
+ },
+ {
+  "id": "ic_socket_wide",
+  "name": "IC-Fassung breit",
+  "name_en": "IC socket wide",
+  "prefix": "XIC",
+  "category": "IC sockets",
+  "generic": true,
+  "socket": true,
+  "group": "IC-Fassungen breit (15,24 mm)",
+  "group_en": "IC sockets wide (15.24 mm)",
+  "info": "Fassung (Sockel, DIL-Fassung) für ICs mit Reihenabstand 15,24 mm (6 Löcher). Das IC auf dieselben Löcher setzen: Es gilt dann als eingesteckt, die Fassung liegt darunter und steht in der Stückliste. Zum Auswählen der Fassung auf ihren Rand klicken; beim Verschieben, Drehen und Spiegeln geht das IC mit. Kerbe links wie beim IC, Pin 1 unten links, Zählung gegen den Uhrzeigersinn. 100-nF-Kondensator neben die Fassung setzen.",
+  "info_en": "Socket (DIL socket) for ICs with 15.24 mm row spacing (6 holes). Place the IC on the same holes: it then counts as plugged in, the socket lies underneath and appears in the parts list. To select the socket, click its edge; the IC moves, rotates and mirrors along with it. Notch on the left like the IC, pin 1 bottom left, numbered counter-clockwise. Place the 100 nF capacitor next to the socket.",
+  "params": {
+   "n": {
+    "label": "Pins",
+    "label_en": "Pins",
+    "default": 24,
+    "min": 6,
+    "max": 64,
+    "step": 2
+   }
+  },
+  "pins": {
+   "gen": "dual_row",
+   "count": "n",
+   "row_distance": 6
+  },
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": "n/2",
+    "h": 1,
+    "fill": "#7f93ab"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": 5.5,
+    "w": "n/2",
+    "h": 1,
+    "fill": "#7f93ab"
+   },
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": 0.5,
+    "w": 0.5,
+    "h": 5,
+    "fill": "#7f93ab"
+   },
+   {
+    "shape": "rect",
+    "x": "n/2-1",
+    "y": 0.5,
+    "w": 0.5,
+    "h": 5,
+    "fill": "#7f93ab"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.5,
+    "cy": 3.0,
+    "r": 0.25,
+    "fill": "#e3eaf2"
+   }
+  ],
+  "presets": [
+   {
+    "name": "IC-Fassung DIP-24 breit",
+    "name_en": "IC socket DIP-24 wide",
+    "p": {
+     "n": 24
+    }
+   },
+   {
+    "name": "IC-Fassung DIP-28 breit",
+    "name_en": "IC socket DIP-28 wide",
+    "p": {
+     "n": 28
+    }
+   },
+   {
+    "name": "IC-Fassung DIP-32",
+    "name_en": "IC socket DIP-32",
+    "p": {
+     "n": 32
+    }
+   },
+   {
+    "name": "IC-Fassung DIP-40",
+    "name_en": "IC socket DIP-40",
+    "p": {
+     "n": 40
+    }
+   }
+  ]
+ }
+]

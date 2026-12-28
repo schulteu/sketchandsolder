@@ -1,0 +1,211 @@
+[
+ {
+  "id": "regler_lm317_to220",
+  "name": "Spannungsregler LM317 TO-220 (einstellbar)",
+  "name_en": "Voltage regulator LM317 TO-220 (adjustable)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "info": "Einstellbarer Regler, stehend eingebaut. Pins von links (Vorderseite, Kühlfahne hinten): ADJ, OUT, IN. Belegung im Datenblatt deines Herstellers prüfen.",
+  "info_en": "Adjustable regulator, mounted upright. Pins from the left (front, tab at the back): ADJ, OUT, IN. Check the pinout in your manufacturer's datasheet.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "ADJ"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -0.974,
+    "w": 4.0,
+    "h": 0.512,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -0.463,
+    "w": 4.0,
+    "h": 1.201,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "ADJ",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "IN",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "ADJ",
+    "func": "Einstellanschluss",
+    "func_en": "Adjust"
+   },
+   {
+    "pin": "2",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "3",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Referenzspannung",
+    "name_en": "Reference voltage",
+    "unit": "V",
+    "min": "1.20",
+    "typ": "1.25",
+    "max": "1.30",
+    "cond": "OUT gegen ADJ",
+    "cond_en": "OUT to ADJ"
+   },
+   {
+    "name": "Eingang minus Ausgang",
+    "name_en": "Input minus output",
+    "unit": "V",
+    "min": "3",
+    "max": "40"
+   },
+   {
+    "name": "Mindestlast",
+    "name_en": "Minimum load current",
+    "unit": "mA",
+    "typ": "3.5",
+    "max": "10",
+    "cond": "40 V Differenz",
+    "cond_en": "40 V difference"
+   },
+   {
+    "name": "Strombegrenzung",
+    "name_en": "Current limit",
+    "unit": "A",
+    "min": "1.5",
+    "typ": "2.2",
+    "max": "3.4",
+    "cond": "bis 15 V Differenz",
+    "cond_en": "up to 15 V difference"
+   },
+   {
+    "name": "Strombegrenzung",
+    "name_en": "Current limit",
+    "unit": "A",
+    "min": "0.15",
+    "typ": "0.4",
+    "cond": "40 V Differenz",
+    "cond_en": "40 V difference"
+   },
+   {
+    "name": "Strom am ADJ-Pin",
+    "name_en": "Adjustment pin current",
+    "unit": "µA",
+    "typ": "50",
+    "max": "100"
+   },
+   {
+    "name": "Änderung des ADJ-Stroms",
+    "name_en": "Adjustment pin current change",
+    "unit": "µA",
+    "typ": "0.2",
+    "max": "5"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "%/V",
+    "typ": "0.01",
+    "max": "0.04",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "%",
+    "typ": "0.1",
+    "max": "0.5",
+    "cond": "10 mA bis 1,5 A, 25 °C",
+    "cond_en": "10 mA to 1.5 A, 25 °C"
+   },
+   {
+    "name": "Temperaturstabilität",
+    "name_en": "Temperature stability",
+    "unit": "%",
+    "typ": "1"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "typ": "65",
+    "cond": "ohne Kondensator an ADJ",
+    "cond_en": "no capacitor at ADJ"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "66",
+    "typ": "80",
+    "cond": "10 µF an ADJ",
+    "cond_en": "10 µF at ADJ"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "typ": "4"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "typ": "50",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Bei 5 V Differenz und 10 mA, soweit nicht anders angegeben. Ohne Kühlkörper sind bei 25 °C Umgebung rechnerisch nur etwa 2 W Verlustleistung möglich. Quelle: National LM117/LM317A/LM317, Spalte LM317.",
+  "specs_note_en": "At 5 V difference and 10 mA unless noted otherwise. Without a heat sink only about 2 W can be dissipated at 25 °C ambient (calculated). Source: National LM117/LM317A/LM317, column LM317."
+ }
+]

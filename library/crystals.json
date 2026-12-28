@@ -1,0 +1,1561 @@
+[
+ {
+  "id": "crystal_hc49u_v",
+  "name": "Quarz HC49/U, stehend",
+  "name_en": "Crystal HC49/U, vertical",
+  "prefix": "Q",
+  "category": "Crystals",
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "info": "Hohe Bauform, 11,05 × 4,7 mm, Höhe ca. 13,6 mm, ab etwa 1,8 MHz. Ungepolt. Anschlussabstand 4,88 mm = 2 Löcher (5,08 mm). Frequenz als Wert eintragen, z. B. 9 MHz. Lastkondensatoren: Ca = Cb = 2 × (CL − Cstreu), Cstreu meist 2 bis 4 pF. Quarz und Kondensatoren dicht ans IC setzen, keine Signalleitungen darunter führen. Das Metallgehäuse ist leitend: Abstand zu Drähten und Lötstellen halten oder isolieren.",
+  "info_en": "Tall package, 11.05 × 4.7 mm, height approx. 13.6 mm, from about 1.8 MHz. Not polarised. Lead spacing 4.88 mm = 2 holes (5.08 mm). Enter the frequency as the value, e.g. 9 MHz. Load capacitors: Ca = Cb = 2 × (CL − Cstray), Cstray is usually 2 to 4 pF. Place crystal and capacitors close to the IC, do not route signals underneath. The metal case is conductive: keep it clear of wires and solder joints or insulate it.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      2.25,
+      -0.925
+     ],
+     [
+      2.489,
+      -0.894
+     ],
+     [
+      2.713,
+      -0.801
+     ],
+     [
+      2.904,
+      -0.654
+     ],
+     [
+      3.051,
+      -0.463
+     ],
+     [
+      3.144,
+      -0.239
+     ],
+     [
+      3.175,
+      -0.0
+     ],
+     [
+      3.144,
+      0.239
+     ],
+     [
+      3.051,
+      0.463
+     ],
+     [
+      2.904,
+      0.654
+     ],
+     [
+      2.713,
+      0.801
+     ],
+     [
+      2.489,
+      0.894
+     ],
+     [
+      2.25,
+      0.925
+     ],
+     [
+      -0.25,
+      0.925
+     ],
+     [
+      -0.489,
+      0.894
+     ],
+     [
+      -0.713,
+      0.801
+     ],
+     [
+      -0.904,
+      0.654
+     ],
+     [
+      -1.051,
+      0.463
+     ],
+     [
+      -1.144,
+      0.239
+     ],
+     [
+      -1.175,
+      0.0
+     ],
+     [
+      -1.144,
+      -0.239
+     ],
+     [
+      -1.051,
+      -0.463
+     ],
+     [
+      -0.904,
+      -0.654
+     ],
+     [
+      -0.713,
+      -0.801
+     ],
+     [
+      -0.489,
+      -0.894
+     ],
+     [
+      -0.25,
+      -0.925
+     ]
+    ],
+    "fill": "#9aa3ad"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      2.25,
+      -0.748
+     ],
+     [
+      2.444,
+      -0.723
+     ],
+     [
+      2.624,
+      -0.648
+     ],
+     [
+      2.779,
+      -0.529
+     ],
+     [
+      2.898,
+      -0.374
+     ],
+     [
+      2.973,
+      -0.194
+     ],
+     [
+      2.998,
+      -0.0
+     ],
+     [
+      2.973,
+      0.194
+     ],
+     [
+      2.898,
+      0.374
+     ],
+     [
+      2.779,
+      0.529
+     ],
+     [
+      2.624,
+      0.648
+     ],
+     [
+      2.444,
+      0.723
+     ],
+     [
+      2.25,
+      0.748
+     ],
+     [
+      -0.25,
+      0.748
+     ],
+     [
+      -0.444,
+      0.723
+     ],
+     [
+      -0.624,
+      0.648
+     ],
+     [
+      -0.779,
+      0.529
+     ],
+     [
+      -0.898,
+      0.374
+     ],
+     [
+      -0.973,
+      0.194
+     ],
+     [
+      -0.998,
+      0.0
+     ],
+     [
+      -0.973,
+      -0.194
+     ],
+     [
+      -0.898,
+      -0.374
+     ],
+     [
+      -0.779,
+      -0.529
+     ],
+     [
+      -0.624,
+      -0.648
+     ],
+     [
+      -0.444,
+      -0.723
+     ],
+     [
+      -0.25,
+      -0.748
+     ]
+    ],
+    "fill": "#cdd3da"
+   }
+  ],
+  "generic": true
+ },
+ {
+  "id": "crystal_hc49_4h_v",
+  "name": "Quarz HC49/4H, stehend",
+  "name_en": "Crystal HC49/4H, vertical",
+  "prefix": "Q",
+  "category": "Crystals",
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "info": "Flache Bauform, 11,05 × 4,7 mm, Höhe ca. 4,1 mm, ab etwa 3,3 MHz. Ungepolt. Anschlussabstand 4,88 mm = 2 Löcher (5,08 mm). Frequenz als Wert eintragen, z. B. 9 MHz. Lastkondensatoren: Ca = Cb = 2 × (CL − Cstreu), Cstreu meist 2 bis 4 pF. Quarz und Kondensatoren dicht ans IC setzen, keine Signalleitungen darunter führen. Das Metallgehäuse ist leitend: Abstand zu Drähten und Lötstellen halten oder isolieren.",
+  "info_en": "Low-profile package, 11.05 × 4.7 mm, height approx. 4.1 mm, from about 3.3 MHz. Not polarised. Lead spacing 4.88 mm = 2 holes (5.08 mm). Enter the frequency as the value, e.g. 9 MHz. Load capacitors: Ca = Cb = 2 × (CL − Cstray), Cstray is usually 2 to 4 pF. Place crystal and capacitors close to the IC, do not route signals underneath. The metal case is conductive: keep it clear of wires and solder joints or insulate it.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      2.25,
+      -0.925
+     ],
+     [
+      2.489,
+      -0.894
+     ],
+     [
+      2.713,
+      -0.801
+     ],
+     [
+      2.904,
+      -0.654
+     ],
+     [
+      3.051,
+      -0.463
+     ],
+     [
+      3.144,
+      -0.239
+     ],
+     [
+      3.175,
+      -0.0
+     ],
+     [
+      3.144,
+      0.239
+     ],
+     [
+      3.051,
+      0.463
+     ],
+     [
+      2.904,
+      0.654
+     ],
+     [
+      2.713,
+      0.801
+     ],
+     [
+      2.489,
+      0.894
+     ],
+     [
+      2.25,
+      0.925
+     ],
+     [
+      -0.25,
+      0.925
+     ],
+     [
+      -0.489,
+      0.894
+     ],
+     [
+      -0.713,
+      0.801
+     ],
+     [
+      -0.904,
+      0.654
+     ],
+     [
+      -1.051,
+      0.463
+     ],
+     [
+      -1.144,
+      0.239
+     ],
+     [
+      -1.175,
+      0.0
+     ],
+     [
+      -1.144,
+      -0.239
+     ],
+     [
+      -1.051,
+      -0.463
+     ],
+     [
+      -0.904,
+      -0.654
+     ],
+     [
+      -0.713,
+      -0.801
+     ],
+     [
+      -0.489,
+      -0.894
+     ],
+     [
+      -0.25,
+      -0.925
+     ]
+    ],
+    "fill": "#9aa3ad"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      2.25,
+      -0.748
+     ],
+     [
+      2.444,
+      -0.723
+     ],
+     [
+      2.624,
+      -0.648
+     ],
+     [
+      2.779,
+      -0.529
+     ],
+     [
+      2.898,
+      -0.374
+     ],
+     [
+      2.973,
+      -0.194
+     ],
+     [
+      2.998,
+      -0.0
+     ],
+     [
+      2.973,
+      0.194
+     ],
+     [
+      2.898,
+      0.374
+     ],
+     [
+      2.779,
+      0.529
+     ],
+     [
+      2.624,
+      0.648
+     ],
+     [
+      2.444,
+      0.723
+     ],
+     [
+      2.25,
+      0.748
+     ],
+     [
+      -0.25,
+      0.748
+     ],
+     [
+      -0.444,
+      0.723
+     ],
+     [
+      -0.624,
+      0.648
+     ],
+     [
+      -0.779,
+      0.529
+     ],
+     [
+      -0.898,
+      0.374
+     ],
+     [
+      -0.973,
+      0.194
+     ],
+     [
+      -0.998,
+      0.0
+     ],
+     [
+      -0.973,
+      -0.194
+     ],
+     [
+      -0.898,
+      -0.374
+     ],
+     [
+      -0.779,
+      -0.529
+     ],
+     [
+      -0.624,
+      -0.648
+     ],
+     [
+      -0.444,
+      -0.723
+     ],
+     [
+      -0.25,
+      -0.748
+     ]
+    ],
+    "fill": "#cdd3da"
+   }
+  ],
+  "generic": true
+ },
+ {
+  "id": "crystal_kx3h_v",
+  "name": "Quarz HC-49/U3H (Geyer KX-3H), stehend",
+  "name_en": "Crystal HC-49/U3H (Geyer KX-3H), vertical",
+  "prefix": "Q",
+  "category": "Crystals",
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "info": "Flache Bauform, 11,35 × 4,65 mm, Höhe 3,6 mm. Ungepolt. Anschlussabstand 4,88 mm = 2 Löcher (5,08 mm). Frequenz als Wert eintragen, z. B. 9 MHz. Lastkondensatoren: Ca = Cb = 2 × (CL − Cstreu), Cstreu meist 2 bis 4 pF. Quarz und Kondensatoren dicht ans IC setzen, keine Signalleitungen darunter führen. Das Metallgehäuse ist leitend: Abstand zu Drähten und Lötstellen halten oder isolieren.",
+  "info_en": "Low-profile package, 11.35 × 4.65 mm, height 3.6 mm. Not polarised. Lead spacing 4.88 mm = 2 holes (5.08 mm). Enter the frequency as the value, e.g. 9 MHz. Load capacitors: Ca = Cb = 2 × (CL − Cstray), Cstray is usually 2 to 4 pF. Place crystal and capacitors close to the IC, do not route signals underneath. The metal case is conductive: keep it clear of wires and solder joints or insulate it.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      2.319,
+      -0.915
+     ],
+     [
+      2.556,
+      -0.884
+     ],
+     [
+      2.777,
+      -0.793
+     ],
+     [
+      2.966,
+      -0.647
+     ],
+     [
+      3.112,
+      -0.458
+     ],
+     [
+      3.203,
+      -0.237
+     ],
+     [
+      3.234,
+      -0.0
+     ],
+     [
+      3.203,
+      0.237
+     ],
+     [
+      3.112,
+      0.458
+     ],
+     [
+      2.966,
+      0.647
+     ],
+     [
+      2.777,
+      0.793
+     ],
+     [
+      2.556,
+      0.884
+     ],
+     [
+      2.319,
+      0.915
+     ],
+     [
+      -0.319,
+      0.915
+     ],
+     [
+      -0.556,
+      0.884
+     ],
+     [
+      -0.777,
+      0.793
+     ],
+     [
+      -0.966,
+      0.647
+     ],
+     [
+      -1.112,
+      0.458
+     ],
+     [
+      -1.203,
+      0.237
+     ],
+     [
+      -1.234,
+      0.0
+     ],
+     [
+      -1.203,
+      -0.237
+     ],
+     [
+      -1.112,
+      -0.458
+     ],
+     [
+      -0.966,
+      -0.647
+     ],
+     [
+      -0.777,
+      -0.793
+     ],
+     [
+      -0.556,
+      -0.884
+     ],
+     [
+      -0.319,
+      -0.915
+     ]
+    ],
+    "fill": "#9aa3ad"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      2.319,
+      -0.738
+     ],
+     [
+      2.51,
+      -0.713
+     ],
+     [
+      2.688,
+      -0.639
+     ],
+     [
+      2.841,
+      -0.522
+     ],
+     [
+      2.958,
+      -0.369
+     ],
+     [
+      3.032,
+      -0.191
+     ],
+     [
+      3.057,
+      -0.0
+     ],
+     [
+      3.032,
+      0.191
+     ],
+     [
+      2.958,
+      0.369
+     ],
+     [
+      2.841,
+      0.522
+     ],
+     [
+      2.688,
+      0.639
+     ],
+     [
+      2.51,
+      0.713
+     ],
+     [
+      2.319,
+      0.738
+     ],
+     [
+      -0.319,
+      0.738
+     ],
+     [
+      -0.51,
+      0.713
+     ],
+     [
+      -0.688,
+      0.639
+     ],
+     [
+      -0.841,
+      0.522
+     ],
+     [
+      -0.958,
+      0.369
+     ],
+     [
+      -1.032,
+      0.191
+     ],
+     [
+      -1.057,
+      0.0
+     ],
+     [
+      -1.032,
+      -0.191
+     ],
+     [
+      -0.958,
+      -0.369
+     ],
+     [
+      -0.841,
+      -0.522
+     ],
+     [
+      -0.688,
+      -0.639
+     ],
+     [
+      -0.51,
+      -0.713
+     ],
+     [
+      -0.319,
+      -0.738
+     ]
+    ],
+    "fill": "#cdd3da"
+   }
+  ],
+  "value": "",
+  "specs": [
+   {
+    "name": "Frequenzbereich",
+    "name_en": "Frequency range",
+    "min": "3.2",
+    "typ": "",
+    "max": "70",
+    "unit": "MHz",
+    "cond": "ab 35 MHz auch 3. Oberton",
+    "cond_en": "3rd overtone also from 35 MHz"
+   },
+   {
+    "name": "Lastkapazität CL",
+    "name_en": "Load capacitance CL",
+    "min": "12",
+    "typ": "16",
+    "max": "30",
+    "unit": "pF",
+    "cond": "typ. = Standard",
+    "cond_en": "typ. = standard"
+   },
+   {
+    "name": "Serienwiderstand R1",
+    "name_en": "Series resistance R1",
+    "min": "",
+    "typ": "",
+    "max": "150",
+    "unit": "Ω",
+    "cond": "3,5–3,99 MHz",
+    "cond_en": "3.5–3.99 MHz"
+   },
+   {
+    "name": "Serienwiderstand R1",
+    "name_en": "Series resistance R1",
+    "min": "",
+    "typ": "",
+    "max": "120",
+    "unit": "Ω",
+    "cond": "4–5,99 MHz",
+    "cond_en": "4–5.99 MHz"
+   },
+   {
+    "name": "Serienwiderstand R1",
+    "name_en": "Series resistance R1",
+    "min": "",
+    "typ": "",
+    "max": "80",
+    "unit": "Ω",
+    "cond": "6–7,99 MHz",
+    "cond_en": "6–7.99 MHz"
+   },
+   {
+    "name": "Serienwiderstand R1",
+    "name_en": "Series resistance R1",
+    "min": "",
+    "typ": "",
+    "max": "60",
+    "unit": "Ω",
+    "cond": "8–9,99 MHz",
+    "cond_en": "8–9.99 MHz"
+   },
+   {
+    "name": "Serienwiderstand R1",
+    "name_en": "Series resistance R1",
+    "min": "",
+    "typ": "",
+    "max": "50",
+    "unit": "Ω",
+    "cond": "10–40 MHz",
+    "cond_en": "10–40 MHz"
+   },
+   {
+    "name": "Parallelkapazität C0",
+    "name_en": "Shunt capacitance C0",
+    "min": "",
+    "typ": "",
+    "max": "7",
+    "unit": "pF",
+    "cond": "",
+    "cond_en": ""
+   },
+   {
+    "name": "Belastung",
+    "name_en": "Drive level",
+    "min": "",
+    "typ": "",
+    "max": "0.1",
+    "unit": "mW",
+    "cond": "",
+    "cond_en": ""
+   }
+  ],
+  "specs_note": "Geyer KX-3H, Standardausführung; einzelne Frequenzen weichen ab.",
+  "specs_note_en": "Geyer KX-3H, standard version; individual frequencies differ."
+ },
+ {
+  "id": "crystal_kx38_v",
+  "name": "Uhrenquarz KX-38 (Geyer, 3 × 8 mm), stehend",
+  "name_en": "Watch crystal KX-38 (Geyer, 3 × 8 mm), vertical",
+  "prefix": "Q",
+  "category": "Crystals",
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "info": "Uhrenquarz im Röhrchen, Ø 3 × 8 mm, ungepolt. Die Anschlüsse stehen enger als 2,54 mm und werden auf 1 Loch gespreizt. Verträgt nur sehr wenig Leistung und keine lange Löthitze. Lastkondensatoren: Ca = Cb = 2 × (CL − Cstreu), Cstreu meist 2 bis 4 pF. Quarz und Kondensatoren dicht ans IC setzen, keine Signalleitungen darunter führen.",
+  "info_en": "Watch crystal in a cylindrical can, Ø 3 × 8 mm, not polarised. The leads are closer than 2.54 mm and are spread to 1 hole. Tolerates only very little drive power and no prolonged soldering heat. Load capacitors: Ca = Cb = 2 × (CL − Cstray), Cstray is usually 2 to 4 pF. Place crystal and capacitors close to the IC, do not route signals underneath.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 0.5,
+    "cy": 0,
+    "r": 0.591,
+    "fill": "#cdd3da"
+   }
+  ],
+  "value": "32,768 kHz",
+  "specs": [
+   {
+    "name": "Frequenz",
+    "name_en": "Frequency",
+    "min": "",
+    "typ": "32.768",
+    "max": "",
+    "unit": "kHz",
+    "cond": "",
+    "cond_en": ""
+   },
+   {
+    "name": "Lastkapazität CL",
+    "name_en": "Load capacitance CL",
+    "min": "6",
+    "typ": "",
+    "max": "12.5",
+    "unit": "pF",
+    "cond": "je nach Ausführung 6, 7 oder 12,5",
+    "cond_en": "6, 7 or 12.5 depending on version"
+   },
+   {
+    "name": "Serienwiderstand R1",
+    "name_en": "Series resistance R1",
+    "min": "",
+    "typ": "",
+    "max": "30",
+    "unit": "kΩ",
+    "cond": "",
+    "cond_en": ""
+   },
+   {
+    "name": "Belastung",
+    "name_en": "Drive level",
+    "min": "",
+    "typ": "0.01",
+    "max": "0.02",
+    "unit": "mW",
+    "cond": "KX-38T",
+    "cond_en": "KX-38T"
+   }
+  ],
+  "specs_note": "Geyer KX-38 / KX-38T. Lastkapazität der gekauften Ausführung prüfen.",
+  "specs_note_en": "Geyer KX-38 / KX-38T. Check the load capacitance of the version you bought."
+ },
+ {
+  "id": "crystal_hc6u_v",
+  "name": "Quarz HC-6/U (alte Funkgeräte), stehend",
+  "name_en": "Crystal HC-6/U (vintage radios), vertical",
+  "prefix": "Q",
+  "category": "Crystals",
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "info": "Große Bauform mit Steckstiften, z. B. aus dem Drake R-4, 19,3 × 8,9 mm, Höhe ca. 19,8 mm. Auch für HC-33/U (gleiches Gehäuse mit Lötdrähten). Ungepolt. Stiftabstand 12,34 mm = 5 Löcher (12,7 mm). Die Stifte sind 1,27 mm dick: Löcher aufbohren oder die Quarzfassung HC-6/U verwenden (Quarz auf dieselben Löcher setzen). Nicht um 45° drehen, die starren Stifte passen dann nicht. Frequenz als Wert eintragen, z. B. 9 MHz. Lastkondensatoren: Ca = Cb = 2 × (CL − Cstreu), Cstreu meist 2 bis 4 pF. Quarz und Kondensatoren dicht ans IC setzen, keine Signalleitungen darunter führen. Das Metallgehäuse ist leitend: Abstand zu Drähten und Lötstellen halten oder isolieren.",
+  "info_en": "Large package with plug-in pins, e.g. from the Drake R-4, 19.3 × 8.9 mm, height approx. 19.8 mm. Also for HC-33/U (same case with wire leads). Not polarised. Pin spacing 12.34 mm = 5 holes (12.7 mm). The pins are 1.27 mm thick: enlarge the holes or use the HC-6/U crystal socket (place the crystal on the same holes). Do not rotate by 45°, the rigid pins will not fit then. Enter the frequency as the value, e.g. 9 MHz. Load capacitors: Ca = Cb = 2 × (CL − Cstray), Cstray is usually 2 to 4 pF. Place crystal and capacitors close to the IC, do not route signals underneath. The metal case is conductive: keep it clear of wires and solder joints or insulate it.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      4.547,
+      -1.752
+     ],
+     [
+      5.001,
+      -1.692
+     ],
+     [
+      5.423,
+      -1.517
+     ],
+     [
+      5.786,
+      -1.239
+     ],
+     [
+      6.064,
+      -0.876
+     ],
+     [
+      6.24,
+      -0.453
+     ],
+     [
+      6.299,
+      -0.0
+     ],
+     [
+      6.24,
+      0.453
+     ],
+     [
+      6.064,
+      0.876
+     ],
+     [
+      5.786,
+      1.239
+     ],
+     [
+      5.423,
+      1.517
+     ],
+     [
+      5.001,
+      1.692
+     ],
+     [
+      4.547,
+      1.752
+     ],
+     [
+      0.453,
+      1.752
+     ],
+     [
+      -0.001,
+      1.692
+     ],
+     [
+      -0.423,
+      1.517
+     ],
+     [
+      -0.786,
+      1.239
+     ],
+     [
+      -1.064,
+      0.876
+     ],
+     [
+      -1.24,
+      0.453
+     ],
+     [
+      -1.299,
+      0.0
+     ],
+     [
+      -1.24,
+      -0.453
+     ],
+     [
+      -1.064,
+      -0.876
+     ],
+     [
+      -0.786,
+      -1.239
+     ],
+     [
+      -0.423,
+      -1.517
+     ],
+     [
+      -0.001,
+      -1.692
+     ],
+     [
+      0.453,
+      -1.752
+     ]
+    ],
+    "fill": "#9aa3ad"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      4.547,
+      -1.575
+     ],
+     [
+      4.955,
+      -1.521
+     ],
+     [
+      5.335,
+      -1.364
+     ],
+     [
+      5.661,
+      -1.114
+     ],
+     [
+      5.911,
+      -0.787
+     ],
+     [
+      6.068,
+      -0.408
+     ],
+     [
+      6.122,
+      -0.0
+     ],
+     [
+      6.068,
+      0.408
+     ],
+     [
+      5.911,
+      0.787
+     ],
+     [
+      5.661,
+      1.114
+     ],
+     [
+      5.335,
+      1.364
+     ],
+     [
+      4.955,
+      1.521
+     ],
+     [
+      4.547,
+      1.575
+     ],
+     [
+      0.453,
+      1.575
+     ],
+     [
+      0.045,
+      1.521
+     ],
+     [
+      -0.335,
+      1.364
+     ],
+     [
+      -0.661,
+      1.114
+     ],
+     [
+      -0.911,
+      0.787
+     ],
+     [
+      -1.068,
+      0.408
+     ],
+     [
+      -1.122,
+      0.0
+     ],
+     [
+      -1.068,
+      -0.408
+     ],
+     [
+      -0.911,
+      -0.787
+     ],
+     [
+      -0.661,
+      -1.114
+     ],
+     [
+      -0.335,
+      -1.364
+     ],
+     [
+      0.045,
+      -1.521
+     ],
+     [
+      0.453,
+      -1.575
+     ]
+    ],
+    "fill": "#cdd3da"
+   }
+  ],
+  "generic": true
+ },
+ {
+  "id": "crystal_hc49u_h",
+  "name": "Quarz HC49/U, liegend",
+  "name_en": "Crystal HC49/U, horizontal",
+  "prefix": "Q",
+  "category": "Crystals",
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "info": "Hohe Bauform, flach auf die Platine gelegt, belegt 11,05 × ca. 15,6 mm. Drähte erst 2 mm hinter dem Gehäuse biegen. Ungepolt. Anschlussabstand 4,88 mm = 2 Löcher (5,08 mm). Frequenz als Wert eintragen, z. B. 9 MHz. Lastkondensatoren: Ca = Cb = 2 × (CL − Cstreu), Cstreu meist 2 bis 4 pF. Quarz und Kondensatoren dicht ans IC setzen, keine Signalleitungen darunter führen. Das Metallgehäuse ist leitend: Abstand zu Drähten und Lötstellen halten oder isolieren.",
+  "info_en": "Tall package laid flat on the board, occupies 11.05 × approx. 15.6 mm. Bend the leads no closer than 2 mm to the case. Not polarised. Lead spacing 4.88 mm = 2 holes (5.08 mm). Enter the frequency as the value, e.g. 9 MHz. Load capacitors: Ca = Cb = 2 × (CL − Cstray), Cstray is usually 2 to 4 pF. Place crystal and capacitors close to the IC, do not route signals underneath. The metal case is conductive: keep it clear of wires and solder joints or insulate it.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": 0.8,
+    "color": "#c8c8c8",
+    "width": 0.17
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": 0.8,
+    "color": "#c8c8c8",
+    "width": 0.17
+   },
+   {
+    "shape": "rect",
+    "x": -1.175,
+    "y": 0.8,
+    "w": 4.35,
+    "h": 0.3,
+    "fill": "#9aa3ad"
+   },
+   {
+    "shape": "rect",
+    "x": -1.025,
+    "y": 1.1,
+    "w": 4.05,
+    "h": 5.054,
+    "fill": "#cdd3da"
+   }
+  ],
+  "generic": true
+ },
+ {
+  "id": "crystal_kx38_h",
+  "name": "Uhrenquarz KX-38 (Geyer, 3 × 8 mm), liegend",
+  "name_en": "Watch crystal KX-38 (Geyer, 3 × 8 mm), horizontal",
+  "prefix": "Q",
+  "category": "Crystals",
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "info": "Uhrenquarz im Röhrchen, Ø 3 × 8 mm, ungepolt. Die Anschlüsse stehen enger als 2,54 mm und werden auf 1 Loch gespreizt. Verträgt nur sehr wenig Leistung und keine lange Löthitze. Lastkondensatoren: Ca = Cb = 2 × (CL − Cstreu), Cstreu meist 2 bis 4 pF. Quarz und Kondensatoren dicht ans IC setzen, keine Signalleitungen darunter führen.",
+  "info_en": "Watch crystal in a cylindrical can, Ø 3 × 8 mm, not polarised. The leads are closer than 2.54 mm and are spread to 1 hole. Tolerates only very little drive power and no prolonged soldering heat. Load capacitors: Ca = Cb = 2 × (CL − Cstray), Cstray is usually 2 to 4 pF. Place crystal and capacitors close to the IC, do not route signals underneath.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0.2,
+    "y2": 0.6,
+    "color": "#c8c8c8",
+    "width": 0.17
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 0.8,
+    "y2": 0.6,
+    "color": "#c8c8c8",
+    "width": 0.17
+   },
+   {
+    "shape": "rect",
+    "x": -0.091,
+    "y": 0.6,
+    "w": 1.181,
+    "h": 3.15,
+    "fill": "#cdd3da"
+   }
+  ],
+  "value": "32,768 kHz",
+  "specs": [
+   {
+    "name": "Frequenz",
+    "name_en": "Frequency",
+    "min": "",
+    "typ": "32.768",
+    "max": "",
+    "unit": "kHz",
+    "cond": "",
+    "cond_en": ""
+   },
+   {
+    "name": "Lastkapazität CL",
+    "name_en": "Load capacitance CL",
+    "min": "6",
+    "typ": "",
+    "max": "12.5",
+    "unit": "pF",
+    "cond": "je nach Ausführung 6, 7 oder 12,5",
+    "cond_en": "6, 7 or 12.5 depending on version"
+   },
+   {
+    "name": "Serienwiderstand R1",
+    "name_en": "Series resistance R1",
+    "min": "",
+    "typ": "",
+    "max": "30",
+    "unit": "kΩ",
+    "cond": "",
+    "cond_en": ""
+   },
+   {
+    "name": "Belastung",
+    "name_en": "Drive level",
+    "min": "",
+    "typ": "0.01",
+    "max": "0.02",
+    "unit": "mW",
+    "cond": "KX-38T",
+    "cond_en": "KX-38T"
+   }
+  ],
+  "specs_note": "Geyer KX-38 / KX-38T. Lastkapazität der gekauften Ausführung prüfen.",
+  "specs_note_en": "Geyer KX-38 / KX-38T. Check the load capacitance of the version you bought."
+ },
+ {
+  "id": "socket_hc6u",
+  "name": "Quarzfassung HC-6/U",
+  "name_en": "Crystal socket HC-6/U",
+  "prefix": "XQ",
+  "category": "Crystals",
+  "group": "Quarzfassungen",
+  "group_en": "Crystal sockets",
+  "info": "Fassung (Sockel) für große Quarze HC-6/U mit Steckstiften. Den Quarz HC-6/U auf dieselben Löcher setzen: Er gilt dann als eingesteckt, die Fassung liegt darunter und steht in der Stückliste. Zum Auswählen der Fassung auf ihren Rand klicken; beim Verschieben, Drehen und Spiegeln geht der Quarz mit. Anschlussabstand 12,34 mm = 5 Löcher (12,7 mm). Körpermaß 21,5 × 11 mm ist angenommen, Fassungen fallen je nach Hersteller verschieden aus, manche sind nur für die Chassismontage gedacht. Vor dem Bohren an der eigenen Fassung Maße und Dicke der Anschlüsse prüfen.",
+  "info_en": "Socket for large HC-6/U crystals with plug-in pins. Place the HC-6/U crystal on the same holes: it then counts as plugged in, the socket lies underneath and appears in the parts list. To select the socket, click its edge; the crystal moves, rotates and mirrors along with it. Terminal spacing 12.34 mm = 5 holes (12.7 mm). The body size 21.5 × 11 mm is assumed, sockets differ between manufacturers, some are made for chassis mounting only. Check dimensions and terminal thickness of your own socket before drilling.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      4.567,
+      -2.165
+     ],
+     [
+      5.127,
+      -2.092
+     ],
+     [
+      5.65,
+      -1.875
+     ],
+     [
+      6.098,
+      -1.531
+     ],
+     [
+      6.442,
+      -1.083
+     ],
+     [
+      6.659,
+      -0.56
+     ],
+     [
+      6.732,
+      -0.0
+     ],
+     [
+      6.659,
+      0.56
+     ],
+     [
+      6.442,
+      1.083
+     ],
+     [
+      6.098,
+      1.531
+     ],
+     [
+      5.65,
+      1.875
+     ],
+     [
+      5.127,
+      2.092
+     ],
+     [
+      4.567,
+      2.165
+     ],
+     [
+      0.433,
+      2.165
+     ],
+     [
+      -0.127,
+      2.092
+     ],
+     [
+      -0.65,
+      1.875
+     ],
+     [
+      -1.098,
+      1.531
+     ],
+     [
+      -1.442,
+      1.083
+     ],
+     [
+      -1.659,
+      0.56
+     ],
+     [
+      -1.732,
+      0.0
+     ],
+     [
+      -1.659,
+      -0.56
+     ],
+     [
+      -1.442,
+      -1.083
+     ],
+     [
+      -1.098,
+      -1.531
+     ],
+     [
+      -0.65,
+      -1.875
+     ],
+     [
+      -0.127,
+      -2.092
+     ],
+     [
+      0.433,
+      -2.165
+     ]
+    ],
+    "fill": "#d8cdb0"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      4.547,
+      -1.752
+     ],
+     [
+      5.001,
+      -1.692
+     ],
+     [
+      5.423,
+      -1.517
+     ],
+     [
+      5.786,
+      -1.239
+     ],
+     [
+      6.064,
+      -0.876
+     ],
+     [
+      6.24,
+      -0.453
+     ],
+     [
+      6.299,
+      -0.0
+     ],
+     [
+      6.24,
+      0.453
+     ],
+     [
+      6.064,
+      0.876
+     ],
+     [
+      5.786,
+      1.239
+     ],
+     [
+      5.423,
+      1.517
+     ],
+     [
+      5.001,
+      1.692
+     ],
+     [
+      4.547,
+      1.752
+     ],
+     [
+      0.453,
+      1.752
+     ],
+     [
+      -0.001,
+      1.692
+     ],
+     [
+      -0.423,
+      1.517
+     ],
+     [
+      -0.786,
+      1.239
+     ],
+     [
+      -1.064,
+      0.876
+     ],
+     [
+      -1.24,
+      0.453
+     ],
+     [
+      -1.299,
+      0.0
+     ],
+     [
+      -1.24,
+      -0.453
+     ],
+     [
+      -1.064,
+      -0.876
+     ],
+     [
+      -0.786,
+      -1.239
+     ],
+     [
+      -0.423,
+      -1.517
+     ],
+     [
+      -0.001,
+      -1.692
+     ],
+     [
+      0.453,
+      -1.752
+     ]
+    ],
+    "fill": "#b9aa84"
+   }
+  ],
+  "generic": true,
+  "socket": true,
+  "symbol": "none"
+ }
+]

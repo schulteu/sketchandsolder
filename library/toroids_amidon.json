@@ -1,0 +1,321 @@
+{
+ "id": "ringkern_amidon",
+ "name": "Ringkern Amidon T-37 … T-130",
+ "name_en": "Toroid Amidon T-37 … T-130",
+ "prefix": "L",
+ "category": "Inductors",
+ "info": "Eisenpulver-Ringkern (Maße: Micrometals 2023). Eine Wicklung: ca. 270°, Anschlüsse knapp außerhalb des Kerns im 2,54-mm-Raster. Bei 2 Wicklungen (Bandfilter): Wicklung 1 ca. 240°, Wicklung 2 60° mit weniger Windungen. Wicklung 1: Pins 1a/1e, Wicklung 2: Pins 2a/2e.",
+ "info_en": "Iron powder toroid (dimensions: Micrometals 2023). One winding: approx. 270°, leads just outside the core on the 2.54 mm grid. With 2 windings (band filter): winding 1 approx. 240°, winding 2 60° with fewer turns. Winding 1: pins 1a/1e, winding 2: pins 2a/2e.",
+ "params": {
+  "da": {
+   "label": "Außendurchmesser (0,1 mm)",
+   "label_en": "Outer diameter (0.1 mm)",
+   "default": 95,
+   "min": 30,
+   "max": 1400
+  },
+  "di": {
+   "label": "Innendurchmesser (0,1 mm)",
+   "label_en": "Inner diameter (0.1 mm)",
+   "default": 52,
+   "min": 15,
+   "max": 800
+  },
+  "h": {
+   "label": "Höhe (0,1 mm, nur Information)",
+   "label_en": "Height (0.1 mm, information only)",
+   "default": 33,
+   "min": 10,
+   "max": 400
+  },
+  "windings": {
+   "label": "Wicklungen (2 = Bandfilter)",
+   "label_en": "Windings (2 = band filter)",
+   "default": 1,
+   "min": 1,
+   "max": 2
+  }
+ },
+ "vars": {
+  "ra": "da/50.8",
+  "ri": "di/50.8",
+  "mg": 0.3,
+  "g": "45+15*(windings>1)",
+  "a1": "90+g",
+  "a2": "90-g",
+  "n": "int(2*ra*sin(radians(g))+0.9999)",
+  "cx": "n/2",
+  "cy": "-sqrt(max((ra+mg)*(ra+mg)-cx*cx,0.01))",
+  "rm": "(ra+ri)/2",
+  "wd": "ra-ri+0.3",
+  "xa": "round(cx-ra/2)",
+  "xb": "n-xa",
+  "yl": "max(int(cy+sqrt(max((ra+mg)*(ra+mg)-(cx-xa)*(cx-xa),0))+0.9999),1)"
+ },
+ "pins": [
+  [
+   0,
+   0
+  ],
+  [
+   "n",
+   0
+  ],
+  {
+   "x": "xa",
+   "y": "yl",
+   "if": "windings>1"
+  },
+  {
+   "x": "xb",
+   "y": "yl",
+   "if": "windings>1"
+  }
+ ],
+ "pin_names": [
+  "1a",
+  "1e",
+  "2a",
+  "2e"
+ ],
+ "shapes": [
+  {
+   "shape": "ring",
+   "cx": "cx",
+   "cy": "cy",
+   "r": "ra",
+   "r_inner": "ri",
+   "fill": "#8f8a84"
+  },
+  {
+   "shape": "arc",
+   "cx": "cx",
+   "cy": "cy",
+   "r": "rm",
+   "from": "a1",
+   "to": "450-g",
+   "color": "#c8742b",
+   "width": "wd",
+   "dash": [
+    0.225,
+    0.525
+   ]
+  },
+  {
+   "shape": "line",
+   "x1": "cx+ra*cos(radians(a1))",
+   "y1": "cy+ra*sin(radians(a1))",
+   "x2": 0,
+   "y2": 0,
+   "color": "#c8742b",
+   "width": 0.0625
+  },
+  {
+   "shape": "line",
+   "x1": "cx+ra*cos(radians(a2))",
+   "y1": "cy+ra*sin(radians(a2))",
+   "x2": "n",
+   "y2": 0,
+   "color": "#c8742b",
+   "width": 0.0625
+  },
+  {
+   "shape": "arc",
+   "cx": "cx",
+   "cy": "cy",
+   "r": "rm",
+   "from": 60,
+   "to": 120,
+   "color": "#e0a24f",
+   "width": "wd",
+   "dash": [
+    0.225,
+    0.525
+   ],
+   "if": "windings>1"
+  },
+  {
+   "shape": "line",
+   "x1": "cx+ra*cos(radians(120))",
+   "y1": "cy+ra*sin(radians(120))",
+   "x2": "xa",
+   "y2": "yl",
+   "color": "#e0a24f",
+   "width": 0.0625,
+   "if": "windings>1"
+  },
+  {
+   "shape": "line",
+   "x1": "cx+ra*cos(radians(60))",
+   "y1": "cy+ra*sin(radians(60))",
+   "x2": "xb",
+   "y2": "yl",
+   "color": "#e0a24f",
+   "width": 0.0625,
+   "if": "windings>1"
+  }
+ ],
+ "presets": [
+  {
+   "name": "Ringkern T-37",
+   "name_en": "Toroid T-37",
+   "p": {
+    "da": 95,
+    "di": 52,
+    "h": 33,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ringkern T-44",
+   "name_en": "Toroid T-44",
+   "p": {
+    "da": 112,
+    "di": 58,
+    "h": 40,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ringkern T-50",
+   "name_en": "Toroid T-50",
+   "p": {
+    "da": 127,
+    "di": 77,
+    "h": 48,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ringkern T-68",
+   "name_en": "Toroid T-68",
+   "p": {
+    "da": 175,
+    "di": 94,
+    "h": 48,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ringkern T-80",
+   "name_en": "Toroid T-80",
+   "p": {
+    "da": 202,
+    "di": 126,
+    "h": 64,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ringkern T-94",
+   "name_en": "Toroid T-94",
+   "p": {
+    "da": 239,
+    "di": 142,
+    "h": 79,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ringkern T-106",
+   "name_en": "Toroid T-106",
+   "p": {
+    "da": 269,
+    "di": 145,
+    "h": 111,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ringkern T-130",
+   "name_en": "Toroid T-130",
+   "p": {
+    "da": 330,
+    "di": 198,
+    "h": 111,
+    "windings": 1
+   }
+  },
+  {
+   "name": "Ringkern T-37 (2 Wicklungen, Bandfilter)",
+   "name_en": "Toroid T-37 (2 windings, band filter)",
+   "p": {
+    "da": 95,
+    "di": 52,
+    "h": 33,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ringkern T-44 (2 Wicklungen, Bandfilter)",
+   "name_en": "Toroid T-44 (2 windings, band filter)",
+   "p": {
+    "da": 112,
+    "di": 58,
+    "h": 40,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ringkern T-50 (2 Wicklungen, Bandfilter)",
+   "name_en": "Toroid T-50 (2 windings, band filter)",
+   "p": {
+    "da": 127,
+    "di": 77,
+    "h": 48,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ringkern T-68 (2 Wicklungen, Bandfilter)",
+   "name_en": "Toroid T-68 (2 windings, band filter)",
+   "p": {
+    "da": 175,
+    "di": 94,
+    "h": 48,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ringkern T-80 (2 Wicklungen, Bandfilter)",
+   "name_en": "Toroid T-80 (2 windings, band filter)",
+   "p": {
+    "da": 202,
+    "di": 126,
+    "h": 64,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ringkern T-94 (2 Wicklungen, Bandfilter)",
+   "name_en": "Toroid T-94 (2 windings, band filter)",
+   "p": {
+    "da": 239,
+    "di": 142,
+    "h": 79,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ringkern T-106 (2 Wicklungen, Bandfilter)",
+   "name_en": "Toroid T-106 (2 windings, band filter)",
+   "p": {
+    "da": 269,
+    "di": 145,
+    "h": 111,
+    "windings": 2
+   }
+  },
+  {
+   "name": "Ringkern T-130 (2 Wicklungen, Bandfilter)",
+   "name_en": "Toroid T-130 (2 windings, band filter)",
+   "p": {
+    "da": 330,
+    "di": 198,
+    "h": 111,
+    "windings": 2
+   }
+  }
+ ],
+ "specs_table": "amidon"
+}

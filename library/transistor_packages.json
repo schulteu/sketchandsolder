@@ -1,0 +1,2692 @@
+[
+ {
+  "name": "TO-3 (Metall, Flansch)",
+  "name_en": "TO-3 (metal, flange)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "info": "Leistungstransistor im Metallgehäuse, Draufsicht. Flansch ca. 39,4 x 26,7 mm, Kappe ca. Ø 21 mm, Befestigungslöcher Ø 4 mm im Abstand 30,15 mm. Die Pins (10,92 mm Abstand) liegen hier 4 Löcher (10,16 mm) auseinander, also je 0,38 mm daneben: Beinchen leicht biegen. Gehäuse = Kollektor (Anschluss über die Befestigungsschraube). Belegung B/E mit dem Datenblatt prüfen.",
+  "info_en": "Power transistor in metal case, top view. Flange approx. 39.4 x 26.7 mm, cap approx. Ø 21 mm, mounting holes Ø 4 mm, 30.15 mm apart. The leads (10.92 mm apart) sit 4 holes (10.16 mm) apart here, 0.38 mm off each: bend the leads slightly. Case = collector (connected via the mounting screw). Check the B/E pinout against the datasheet.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      8.467,
+      2.0
+     ],
+     [
+      8.46,
+      2.158
+     ],
+     [
+      8.439,
+      2.314
+     ],
+     [
+      8.405,
+      2.469
+     ],
+     [
+      8.357,
+      2.619
+     ],
+     [
+      8.297,
+      2.765
+     ],
+     [
+      8.224,
+      2.906
+     ],
+     [
+      8.139,
+      3.039
+     ],
+     [
+      8.043,
+      3.164
+     ],
+     [
+      7.936,
+      3.281
+     ],
+     [
+      7.82,
+      3.387
+     ],
+     [
+      3.732,
+      6.301
+     ],
+     [
+      3.345,
+      6.547
+     ],
+     [
+      2.939,
+      6.758
+     ],
+     [
+      2.516,
+      6.933
+     ],
+     [
+      2.079,
+      7.071
+     ],
+     [
+      1.632,
+      7.17
+     ],
+     [
+      1.178,
+      7.23
+     ],
+     [
+      0.72,
+      7.25
+     ],
+     [
+      0.263,
+      7.23
+     ],
+     [
+      -0.191,
+      7.17
+     ],
+     [
+      -0.638,
+      7.071
+     ],
+     [
+      -1.075,
+      6.933
+     ],
+     [
+      -1.498,
+      6.758
+     ],
+     [
+      -1.905,
+      6.547
+     ],
+     [
+      -2.291,
+      6.301
+     ],
+     [
+      -6.379,
+      3.387
+     ],
+     [
+      -6.495,
+      3.281
+     ],
+     [
+      -6.602,
+      3.164
+     ],
+     [
+      -6.698,
+      3.039
+     ],
+     [
+      -6.783,
+      2.906
+     ],
+     [
+      -6.856,
+      2.765
+     ],
+     [
+      -6.916,
+      2.619
+     ],
+     [
+      -6.964,
+      2.469
+     ],
+     [
+      -6.998,
+      2.314
+     ],
+     [
+      -7.019,
+      2.158
+     ],
+     [
+      -7.026,
+      2.0
+     ],
+     [
+      -7.019,
+      1.842
+     ],
+     [
+      -6.998,
+      1.686
+     ],
+     [
+      -6.964,
+      1.531
+     ],
+     [
+      -6.916,
+      1.381
+     ],
+     [
+      -6.856,
+      1.235
+     ],
+     [
+      -6.783,
+      1.094
+     ],
+     [
+      -6.698,
+      0.961
+     ],
+     [
+      -6.602,
+      0.836
+     ],
+     [
+      -6.495,
+      0.719
+     ],
+     [
+      -6.379,
+      0.613
+     ],
+     [
+      -2.291,
+      -2.301
+     ],
+     [
+      -1.905,
+      -2.547
+     ],
+     [
+      -1.498,
+      -2.758
+     ],
+     [
+      -1.075,
+      -2.933
+     ],
+     [
+      -0.638,
+      -3.071
+     ],
+     [
+      -0.191,
+      -3.17
+     ],
+     [
+      0.263,
+      -3.23
+     ],
+     [
+      0.72,
+      -3.25
+     ],
+     [
+      1.178,
+      -3.23
+     ],
+     [
+      1.632,
+      -3.17
+     ],
+     [
+      2.079,
+      -3.071
+     ],
+     [
+      2.516,
+      -2.933
+     ],
+     [
+      2.939,
+      -2.758
+     ],
+     [
+      3.345,
+      -2.547
+     ],
+     [
+      3.732,
+      -2.301
+     ],
+     [
+      7.82,
+      0.613
+     ],
+     [
+      7.936,
+      0.719
+     ],
+     [
+      8.043,
+      0.836
+     ],
+     [
+      8.139,
+      0.961
+     ],
+     [
+      8.224,
+      1.094
+     ],
+     [
+      8.297,
+      1.235
+     ],
+     [
+      8.357,
+      1.381
+     ],
+     [
+      8.405,
+      1.531
+     ],
+     [
+      8.439,
+      1.686
+     ],
+     [
+      8.46,
+      1.842
+     ]
+    ],
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.72,
+    "cy": 2,
+    "r": 4.134,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "ring",
+    "cx": -5.215,
+    "cy": 2,
+    "r": 1.037,
+    "r_inner": 0.787,
+    "fill": "#555555"
+   },
+   {
+    "shape": "ring",
+    "cx": 6.656,
+    "cy": 2,
+    "r": 1.037,
+    "r_inner": 0.787,
+    "fill": "#555555"
+   },
+   {
+    "shape": "text",
+    "x": -0.55,
+    "y": 0,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -0.55,
+    "y": 4,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "generic": true
+ },
+ {
+  "name": "TO-66 (Metall, Flansch)",
+  "name_en": "TO-66 (metal, flange)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "info": "Mittelleistungstransistor im Metallgehäuse, Draufsicht. Grundplatte ca. 32 x 19 mm, Kappe ca. Ø 12,4 mm, Befestigungslöcher im Abstand 24,38 mm (Ø ca. 3,5 mm). Pinabstand 5,08 mm = genau 2 Löcher. Gehäuse = Kollektor. Die Lage der Pins (2,54 mm neben der Mitte) stammt aus Isolierscheiben-Maßen; bitte zusammen mit der Belegung B/E im Datenblatt prüfen.",
+  "info_en": "Medium-power transistor in metal case, top view. Base plate approx. 32 x 19 mm, cap approx. Ø 12.4 mm, mounting holes 24.38 mm apart (approx. Ø 3.5 mm). Lead spacing 5.08 mm = exactly 2 holes. Case = collector. The lead position (2.54 mm off centre) is taken from insulator dimensions; please check it together with the B/E pinout in the datasheet.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      7.374,
+      1.0
+     ],
+     [
+      7.368,
+      1.137
+     ],
+     [
+      7.35,
+      1.273
+     ],
+     [
+      7.32,
+      1.408
+     ],
+     [
+      7.279,
+      1.539
+     ],
+     [
+      7.226,
+      1.666
+     ],
+     [
+      7.163,
+      1.787
+     ],
+     [
+      7.089,
+      1.903
+     ],
+     [
+      7.006,
+      2.012
+     ],
+     [
+      6.913,
+      2.114
+     ],
+     [
+      6.811,
+      2.206
+     ],
+     [
+      6.702,
+      2.29
+     ],
+     [
+      6.587,
+      2.364
+     ],
+     [
+      2.581,
+      4.39
+     ],
+     [
+      2.279,
+      4.515
+     ],
+     [
+      1.968,
+      4.613
+     ],
+     [
+      1.649,
+      4.683
+     ],
+     [
+      1.326,
+      4.726
+     ],
+     [
+      1.0,
+      4.74
+     ],
+     [
+      0.674,
+      4.726
+     ],
+     [
+      0.351,
+      4.683
+     ],
+     [
+      0.032,
+      4.613
+     ],
+     [
+      -0.279,
+      4.515
+     ],
+     [
+      -0.581,
+      4.39
+     ],
+     [
+      -4.587,
+      2.364
+     ],
+     [
+      -4.702,
+      2.29
+     ],
+     [
+      -4.811,
+      2.206
+     ],
+     [
+      -4.913,
+      2.114
+     ],
+     [
+      -5.006,
+      2.012
+     ],
+     [
+      -5.089,
+      1.903
+     ],
+     [
+      -5.163,
+      1.787
+     ],
+     [
+      -5.226,
+      1.666
+     ],
+     [
+      -5.279,
+      1.539
+     ],
+     [
+      -5.32,
+      1.408
+     ],
+     [
+      -5.35,
+      1.273
+     ],
+     [
+      -5.368,
+      1.137
+     ],
+     [
+      -5.374,
+      1.0
+     ],
+     [
+      -5.368,
+      0.863
+     ],
+     [
+      -5.35,
+      0.727
+     ],
+     [
+      -5.32,
+      0.592
+     ],
+     [
+      -5.279,
+      0.461
+     ],
+     [
+      -5.226,
+      0.334
+     ],
+     [
+      -5.163,
+      0.213
+     ],
+     [
+      -5.089,
+      0.097
+     ],
+     [
+      -5.006,
+      -0.012
+     ],
+     [
+      -4.913,
+      -0.114
+     ],
+     [
+      -4.811,
+      -0.206
+     ],
+     [
+      -4.702,
+      -0.29
+     ],
+     [
+      -4.587,
+      -0.364
+     ],
+     [
+      -0.581,
+      -2.39
+     ],
+     [
+      -0.279,
+      -2.515
+     ],
+     [
+      0.032,
+      -2.613
+     ],
+     [
+      0.351,
+      -2.683
+     ],
+     [
+      0.674,
+      -2.726
+     ],
+     [
+      1.0,
+      -2.74
+     ],
+     [
+      1.326,
+      -2.726
+     ],
+     [
+      1.649,
+      -2.683
+     ],
+     [
+      1.968,
+      -2.613
+     ],
+     [
+      2.279,
+      -2.515
+     ],
+     [
+      2.581,
+      -2.39
+     ],
+     [
+      6.587,
+      -0.364
+     ],
+     [
+      6.702,
+      -0.29
+     ],
+     [
+      6.811,
+      -0.206
+     ],
+     [
+      6.913,
+      -0.114
+     ],
+     [
+      7.006,
+      -0.012
+     ],
+     [
+      7.089,
+      0.097
+     ],
+     [
+      7.163,
+      0.213
+     ],
+     [
+      7.226,
+      0.334
+     ],
+     [
+      7.279,
+      0.461
+     ],
+     [
+      7.32,
+      0.592
+     ],
+     [
+      7.35,
+      0.727
+     ],
+     [
+      7.368,
+      0.863
+     ]
+    ],
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 2.441,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "ring",
+    "cx": -3.799,
+    "cy": 1,
+    "r": 0.939,
+    "r_inner": 0.689,
+    "fill": "#555555"
+   },
+   {
+    "shape": "ring",
+    "cx": 5.799,
+    "cy": 1,
+    "r": 0.939,
+    "r_inner": 0.689,
+    "fill": "#555555"
+   },
+   {
+    "shape": "text",
+    "x": -0.55,
+    "y": 0,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -0.55,
+    "y": 2,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "generic": true
+ },
+ {
+  "name": "TO-18 (Metall, klein)",
+  "name_en": "TO-18 (metal, small)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "info": "Kleinsignaltransistor im Metallgehäuse (z. B. BC107, 2N2222A), Draufsicht. Kappe Ø 4,7 mm, Rand Ø 5,6 mm. Echte Pins auf einem Kreis von Ø 2,54 mm; auf dem Raster liegen sie im Dreieck E, B, C (je 1,27 mm weiter außen), die Beinchen werden leicht aufgebogen. Nase neben E. Belegung im Datenblatt prüfen.",
+  "info_en": "Small-signal transistor in metal can (e.g. BC107, 2N2222A), top view. Cap Ø 4.7 mm, rim Ø 5.6 mm. Real leads on a Ø 2.54 mm circle; on the grid they form the triangle E, B, C (each 1.27 mm further out), bend the leads slightly. Tab next to E. Check the pinout in the datasheet.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 1,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "name": "C"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.171,
+      1.603
+     ],
+     [
+      -0.225,
+      1.999
+     ],
+     [
+      0.001,
+      2.225
+     ],
+     [
+      0.397,
+      1.829
+     ]
+    ],
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.102,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 0.925,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "text",
+    "x": -0.549,
+    "y": 0.964,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.032,
+    "y": -0.549,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.549,
+    "y": 0.968,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "TO-39 (Metall)",
+  "name_en": "TO-39 (metal)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "info": "Transistor im Metallgehäuse (z. B. 2N3053, BFY50), Draufsicht. Kappe Ø 8,5 mm, Rand Ø 9,1 mm. Pins auf einem Kreis von Ø 5,08 mm im Abstand von 90° – das passt genau aufs 2,54-mm-Raster. Nase neben E. Gehäuse meist = Kollektor. Belegung im Datenblatt prüfen.",
+  "info_en": "Transistor in metal can (e.g. 2N3053, BFY50), top view. Cap Ø 8.5 mm, rim Ø 9.1 mm. Leads on a Ø 5.08 mm circle, 90° apart – this fits the 2.54 mm grid exactly. Tab next to E. Case usually = collector. Check the pinout in the datasheet.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 1,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "name": "C"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.316,
+      2.09
+     ],
+     [
+      -0.712,
+      2.486
+     ],
+     [
+      -0.486,
+      2.712
+     ],
+     [
+      -0.09,
+      2.316
+     ]
+    ],
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.791,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.673,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "text",
+    "x": -0.55,
+    "y": 1,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.55,
+    "y": 1,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "TO-77 (Metall, 8 Pins)",
+  "name_en": "TO-77 (metal, 8 leads)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "info": "TO-77: Metallgehäuse mit 8 Pins auf einem Kreis von Ø 5,08 mm (Angabe JEDEC), z. B. für Doppeltransistoren. Draufsicht, Kappe ca. Ø 8,5 mm, Rand Ø 9,4 mm. Die vier geraden Pins liegen genau im Raster, die vier schrägen 1,05 mm weiter außen auf den Eckpunkten – Beinchen leicht aufbiegen. Nummerierung und Nase angenommen wie TO-99 (Nase bei Pin 8, gegen den Uhrzeigersinn von oben). Bitte mit dem Datenblatt prüfen.",
+  "info_en": "TO-77: metal can with 8 leads on a Ø 5.08 mm circle (per JEDEC), e.g. for dual transistors. Top view, cap approx. Ø 8.5 mm, rim Ø 9.4 mm. The four straight leads sit exactly on the grid, the four diagonal ones 1.05 mm further out on the corners – bend the leads slightly. Numbering and tab assumed as for TO-99 (tab at pin 8, counter-clockwise seen from the top). Please check against the datasheet.",
+  "pins": [
+   {
+    "x": 2,
+    "y": 3,
+    "name": "1"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "2"
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "name": "3"
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "name": "4"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "name": "5"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "name": "6"
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "name": "7"
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "name": "8"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.179,
+      3.565
+     ],
+     [
+      0.964,
+      4.083
+     ],
+     [
+      1.26,
+      4.205
+     ],
+     [
+      1.474,
+      3.688
+     ]
+    ],
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 2,
+    "r": 1.85,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 2,
+    "r": 1.673,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 3.55,
+    "text": "1",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.425,
+    "y": 3.349,
+    "text": "2",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.542,
+    "y": 1.904,
+    "text": "3",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.356,
+    "y": 0.581,
+    "text": "4",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.45,
+    "text": "5",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0.644,
+    "y": 0.581,
+    "text": "6",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0.458,
+    "y": 1.904,
+    "text": "7",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0.575,
+    "y": 3.349,
+    "text": "8",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "TO-78 (Metall, 8 Pins)",
+  "name_en": "TO-78 (metal, 8 leads)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "info": "TO-78: Metallgehäuse mit 8 Pins auf einem Kreis von Ø 5,08 mm (Angabe JEDEC), z. B. für Doppeltransistoren. Draufsicht, Kappe ca. Ø 8,5 mm, Rand Ø 9,4 mm. Die vier geraden Pins liegen genau im Raster, die vier schrägen 1,05 mm weiter außen auf den Eckpunkten – Beinchen leicht aufbiegen. Nummerierung und Nase angenommen wie TO-99 (Nase bei Pin 8, gegen den Uhrzeigersinn von oben). Bitte mit dem Datenblatt prüfen.",
+  "info_en": "TO-78: metal can with 8 leads on a Ø 5.08 mm circle (per JEDEC), e.g. for dual transistors. Top view, cap approx. Ø 8.5 mm, rim Ø 9.4 mm. The four straight leads sit exactly on the grid, the four diagonal ones 1.05 mm further out on the corners – bend the leads slightly. Numbering and tab assumed as for TO-99 (tab at pin 8, counter-clockwise seen from the top). Please check against the datasheet.",
+  "pins": [
+   {
+    "x": 2,
+    "y": 3,
+    "name": "1"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "2"
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "name": "3"
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "name": "4"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "name": "5"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "name": "6"
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "name": "7"
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "name": "8"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.179,
+      3.565
+     ],
+     [
+      0.964,
+      4.083
+     ],
+     [
+      1.26,
+      4.205
+     ],
+     [
+      1.474,
+      3.688
+     ]
+    ],
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 2,
+    "r": 1.85,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 2,
+    "r": 1.673,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 3.55,
+    "text": "1",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.425,
+    "y": 3.349,
+    "text": "2",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.542,
+    "y": 1.904,
+    "text": "3",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.356,
+    "y": 0.581,
+    "text": "4",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.45,
+    "text": "5",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0.644,
+    "y": 0.581,
+    "text": "6",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0.458,
+    "y": 1.904,
+    "text": "7",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0.575,
+    "y": 3.349,
+    "text": "8",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "TO-92 (E-B-C)",
+  "name_en": "TO-92 (E-B-C)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "info": "Kunststoffgehäuse TO-92, Draufsicht (flache Seite unten). Körper ca. 4,8 x 3,8 mm. Pins 1,27 mm werden aufs 2,54-mm-Raster aufgebogen. Belegung E-B-C, z. B. 2N2222A, 2N3904.",
+  "info_en": "Plastic TO-92 package, top view (flat side at the bottom). Body approx. 4.8 x 3.8 mm. 1.27 mm leads are bent out to the 2.54 mm grid. Pinout E-B-C, e.g. 2N2222A, 2N3904.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "C"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "TO-92 (C-B-E)",
+  "name_en": "TO-92 (C-B-E)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "info": "Kunststoffgehäuse TO-92, Draufsicht (flache Seite unten). Körper ca. 4,8 x 3,8 mm. Pins 1,27 mm werden aufs 2,54-mm-Raster aufgebogen. Belegung C-B-E, z. B. BC547, BC557.",
+  "info_en": "Plastic TO-92 package, top view (flat side at the bottom). Body approx. 4.8 x 3.8 mm. 1.27 mm leads are bent out to the 2.54 mm grid. Pinout C-B-E, e.g. BC547, BC557.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "TO-220 Transistor (stehend, B-C-E)",
+  "name_en": "TO-220 transistor (upright, B-C-E)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "info": "Stehend eingebaut, Draufsicht; Metallfahne hinten (= Kollektor). Breite 10,2 mm, Dicke ca. 4,5 mm, Pins 2,54 mm (genau im Raster). Belegung B-C-E (z. B. TIP31, BD243); MOSFETs meist G-D-S an denselben Stellen. Bitte im Datenblatt prüfen.",
+  "info_en": "Mounted upright, top view; metal tab at the back (= collector). Width 10.2 mm, thickness approx. 4.5 mm, leads 2.54 mm (exactly on the grid). Pinout B-C-E (e.g. TIP31, BD243); MOSFETs usually G-D-S in the same positions. Please check the datasheet.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -1.26,
+    "w": 4.0,
+    "h": 0.512,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -0.748,
+    "w": 4.0,
+    "h": 1.535,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "TO-218 (stehend, B-C-E)",
+  "name_en": "TO-218 (upright, B-C-E)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "info": "Leistungsgehäuse, stehend eingebaut, Draufsicht; Metallrücken hinten (= Kollektor). Breite ca. 15,5 mm, Dicke ca. 4,8 mm. Pinabstand 5,45 mm liegt hier auf 2 Löchern (5,08 mm): Die äußeren Pins weichen je 0,37 mm ab, Beinchen leicht biegen. Belegung im Datenblatt prüfen.",
+  "info_en": "Power package, mounted upright, top view; metal back (= collector). Width approx. 15.5 mm, thickness approx. 4.8 mm. The 5.45 mm lead pitch is placed on 2 holes (5.08 mm): the outer leads are 0.37 mm off each, bend slightly. Check the pinout in the datasheet.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.051,
+    "y": -0.984,
+    "w": 6.102,
+    "h": 0.591,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.051,
+    "y": -0.394,
+    "w": 6.102,
+    "h": 1.299,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": 0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "TO-264 (stehend, B-C-E)",
+  "name_en": "TO-264 (upright, B-C-E)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "info": "Großes Leistungsgehäuse (z. B. für Audio-Endstufen-Transistoren), stehend eingebaut, Draufsicht; Metallrücken hinten. Breite ca. 20 mm, Dicke ca. 5 mm. Pinabstand 5,45 mm liegt auf 2 Löchern (5,08 mm): Die äußeren Pins weichen je 0,37 mm ab. Belegung (B-C-E bzw. G-D-S) im Datenblatt prüfen.",
+  "info_en": "Large power package (e.g. audio output transistors), mounted upright, top view; metal back. Width approx. 20 mm, thickness approx. 5 mm. The 5.45 mm lead pitch is placed on 2 holes (5.08 mm): the outer leads are 0.37 mm off each. Check the pinout (B-C-E or G-D-S) in the datasheet.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.937,
+    "y": -0.984,
+    "w": 7.874,
+    "h": 0.591,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.937,
+    "y": -0.394,
+    "w": 7.874,
+    "h": 1.378,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": 0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "TO-220 Transistor (liegend, B-C-E)",
+  "name_en": "TO-220 transistor (lying, B-C-E)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "info": "Liegend montiert, Metallfahne unten auf der Platine, Draufsicht. Kunststoffkörper ca. 10,2 x 9,2 mm, Fahne bis ca. 15,5 mm Gesamtlänge, Loch Ø 3,6 mm für M3. Beinchen 2,54 mm hinter dem Körper abgewinkelt; dann liegt das Befestigungsloch genau 6 Löcher über den Pins. Belegung B-C-E (MOSFETs meist G-D-S), bitte im Datenblatt prüfen.",
+  "info_en": "Mounted lying flat, metal tab down on the board, top view. Plastic body approx. 10.2 x 9.2 mm, tab up to approx. 15.5 mm overall length, hole Ø 3.6 mm for M3. Leads bent 2.54 mm behind the body; the mounting hole then sits exactly 6 holes above the pins. Pinout B-C-E (MOSFETs usually G-D-S), please check the datasheet.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.102,
+    "w": 4.0,
+    "h": 6.102,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.622,
+    "w": 4.0,
+    "h": 3.622,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6.0,
+    "r": 0.959,
+    "r_inner": 0.709,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "generic": true
+ },
+ {
+  "name": "TO-218 (liegend, B-C-E)",
+  "name_en": "TO-218 (lying, B-C-E)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "info": "Liegend montiert, Metallrücken unten, Draufsicht. Gehäuse ca. 15,5 x 20,3 mm mit Loch Ø 4 mm etwa 4,3 mm unter der Oberkante (Werte ca., bitte am Bauteil nachmessen). Beinchen 5,08 mm hinter dem Körper abgewinkelt. Pinabstand 5,45 mm auf 2 Löchern, äußere Pins je 0,37 mm daneben. Belegung im Datenblatt prüfen.",
+  "info_en": "Mounted lying flat, metal back down, top view. Case approx. 15.5 x 20.3 mm with a Ø 4 mm hole about 4.3 mm below the top edge (approximate, please measure your part). Leads bent 5.08 mm behind the body. 5.45 mm lead pitch on 2 holes, outer leads 0.37 mm off each. Check the pinout in the datasheet.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.051,
+    "y": -9.992,
+    "w": 6.102,
+    "h": 7.992,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.051,
+    "y": -9.992,
+    "w": 6.102,
+    "h": 7.992,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 2.0,
+    "cy": -8.299,
+    "r": 1.037,
+    "r_inner": 0.787,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -2.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -2.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 4,
+    "y1": 0,
+    "x2": 4,
+    "y2": -2.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": 0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "generic": true
+ },
+ {
+  "name": "TO-264 (liegend, B-C-E)",
+  "name_en": "TO-264 (lying, B-C-E)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "info": "Liegend montiert, Metallrücken unten, Draufsicht. Gehäuse ca. 20 x 26 mm mit Loch Ø 3,5 mm etwa 5 mm unter der Oberkante (Werte ca., bitte am Bauteil nachmessen). Beinchen 5,08 mm hinter dem Körper abgewinkelt. Pinabstand 5,45 mm auf 2 Löchern, äußere Pins je 0,37 mm daneben. Belegung (B-C-E bzw. G-D-S) im Datenblatt prüfen.",
+  "info_en": "Mounted lying flat, metal back down, top view. Case approx. 20 x 26 mm with a Ø 3.5 mm hole about 5 mm below the top edge (approximate, please measure your part). Leads bent 5.08 mm behind the body. 5.45 mm lead pitch on 2 holes, outer leads 0.37 mm off each. Check the pinout (B-C-E or G-D-S) in the datasheet.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.937,
+    "y": -12.236,
+    "w": 7.874,
+    "h": 10.236,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.937,
+    "y": -12.236,
+    "w": 7.874,
+    "h": 10.236,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 2.0,
+    "cy": -10.268,
+    "r": 0.939,
+    "r_inner": 0.689,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -2.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -2.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 4,
+    "y1": 0,
+    "x2": 4,
+    "y2": -2.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": 0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "generic": true
+ },
+ {
+  "name": "TO-126 (stehend, E-C-B)",
+  "name_en": "TO-126 (upright, E-C-B)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "info": "Kunststoffgehäuse TO-126 (SOT-32), stehend eingebaut, Draufsicht; Metallplatte hinten (= Kollektor), Beschriftung vorn. Breite 7,8 mm, Dicke ca. 2,8 mm. Pinabstand 2,28 mm liegt auf 2,54 mm: äußere Pins je 0,26 mm daneben, Beinchen leicht aufbiegen. Belegung E-C-B (z. B. BD135…BD140), im Datenblatt prüfen.",
+  "info_en": "Plastic TO-126 (SOT-32) package, mounted upright, top view; metal plate at the back (= collector), marking at the front. Width 7.8 mm, thickness approx. 2.8 mm. The 2.28 mm lead pitch is placed on 2.54 mm: outer leads 0.26 mm off each, bend slightly. Pinout E-C-B (e.g. BD135…BD140), check the datasheet.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "B"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.535,
+    "y": -0.591,
+    "w": 3.071,
+    "h": 0.197,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -0.535,
+    "y": -0.394,
+    "w": 3.071,
+    "h": 0.906,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "TO-126 (liegend, E-C-B)",
+  "name_en": "TO-126 (lying, E-C-B)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "info": "Kunststoffgehäuse TO-126 (SOT-32), liegend montiert, Metallplatte unten (= Kollektor), Draufsicht. Körper 7,8 x 11 mm mit Loch Ø 3,2 mm etwa 3,9 mm unter der Oberkante. Beinchen 2,54 mm hinter dem Körper abgewinkelt. Pinabstand 2,28 mm auf 2,54 mm, äußere Pins je 0,26 mm daneben. Belegung E-C-B im Datenblatt prüfen.",
+  "info_en": "Plastic TO-126 (SOT-32) package, mounted lying flat, metal plate down (= collector), top view. Body 7.8 x 11 mm with a Ø 3.2 mm hole about 3.9 mm below the top edge. Leads bent 2.54 mm behind the body. 2.28 mm lead pitch on 2.54 mm, outer leads 0.26 mm off each. Check the E-C-B pinout in the datasheet.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "B"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.535,
+    "y": -5.331,
+    "w": 3.071,
+    "h": 4.331,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -0.535,
+    "y": -5.331,
+    "w": 3.071,
+    "h": 4.331,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -3.795,
+    "r": 0.88,
+    "r_inner": 0.63,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "generic": true
+ },
+ {
+  "name": "TO-72 (Metall, 4 Pins)",
+  "name_en": "TO-72 (metal, 4 leads)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "info": "HF-Transistor im Metallgehäuse TO-72 (z. B. BFX89, BFY90), Draufsicht. Kappe Ø 4,7 mm, Rand Ø 5,6 mm. Vier Pins auf einem Kreis von Ø 2,54 mm im Abstand von 90°; auf dem Raster liegen sie in einer Raute (je 1,27 mm weiter außen), Beinchen leicht aufbiegen. Nase neben E, gegenüber von B der vierte Pin (Gehäuse/Abschirmung, an Masse legen). Belegung im Datenblatt prüfen.",
+  "info_en": "RF transistor in metal TO-72 can (e.g. BFX89, BFY90), top view. Cap Ø 4.7 mm, rim Ø 5.6 mm. Four leads on a Ø 2.54 mm circle, 90° apart; on the grid they form a diamond (each 1.27 mm further out), bend the leads slightly. Tab next to E, the fourth lead (case/shield, connect to ground) opposite B. Check the pinout in the datasheet.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 1,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "name": "C"
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "name": "Gehäuse"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.171,
+      1.603
+     ],
+     [
+      -0.225,
+      1.999
+     ],
+     [
+      0.001,
+      2.225
+     ],
+     [
+      0.397,
+      1.829
+     ]
+    ],
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.102,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 0.925,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "text",
+    "x": -0.549,
+    "y": 0.964,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.032,
+    "y": -0.549,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.549,
+    "y": 0.968,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.036,
+    "y": 2.549,
+    "text": "Geh.",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "TO-50 (Dual-Gate-MOSFET, 4 Anschlüsse im Kreuz)",
+  "name_en": "TO-50 (dual-gate MOSFET, 4 leads in a cross)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "info": "Kunststoffgehäuse TO-50 (z. B. BF961, BF981), Draufsicht (Beschriftung oben). Scheibe Ø 4,8 mm mit vier flachen Anschlüssen im Kreuz: D unten (langer Anschluss), S links (breit, abgeschrägt), G1 oben, G2 rechts. Die Anschlüsse werden 5,08 mm von der Mitte nach unten gebogen und durch die Löcher gesteckt; kurze Wege und eine Masseinsel um S sind bei HF wichtig. Belegung im Datenblatt prüfen.",
+  "info_en": "Plastic TO-50 package (e.g. BF961, BF981), top view (marking up). Ø 4.8 mm disc with four flat leads in a cross: D at the bottom (long lead), S left (wide, bevelled), G1 top, G2 right. The leads are bent down 5.08 mm from the centre and pushed through the holes; short paths and a ground area around S matter at RF. Check the pinout in the datasheet.",
+  "pins": [
+   {
+    "x": 2,
+    "y": 4,
+    "name": "D"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "G1"
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "name": "G2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": 1.823,
+    "y": 2,
+    "w": 0.354,
+    "h": 2.0,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.0,
+    "y": 1.754,
+    "w": 2.0,
+    "h": 0.492,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.823,
+    "y": 0.0,
+    "w": 0.354,
+    "h": 2.0,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 2,
+    "y": 1.823,
+    "w": 2.0,
+    "h": 0.354,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 2,
+    "r": 0.945,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 4.55,
+    "text": "D",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -0.55,
+    "y": 2,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.55,
+    "text": "G1",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4.55,
+    "y": 2,
+    "text": "G2",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "HF-Flansch M168 (8 Bandanschlüsse, liegend)",
+  "name_en": "RF flange M168 (8 strip leads, lying)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "info": "HF-Leistungsgehäuse .400 x .425 8LFL (M168) für Gegentakt-Transistoren (z. B. SD1456), Draufsicht. Flansch ca. 22,9 x 10 mm mit zwei Langlöchern (Abstand ca. 16,5 mm, auf den Kühlkörper schrauben), Körper ca. 10,2 x 10,8 mm. Je vier flache Bandanschlüsse oben (E, C1, C2, E) und unten (E, B1, B2, E) im Raster 3,3 mm – sie passen nicht in Löcher: flach auf Kupferflächen löten oder mit kurzen breiten Bändern zu den markierten Löchern führen. Maße aus der Gehäusezeichnung abgeschätzt, bitte am Bauteil prüfen.",
+  "info_en": "RF power package .400 x .425 8LFL (M168) for push-pull transistors (e.g. SD1456), top view. Flange approx. 22.9 x 10 mm with two slots (approx. 16.5 mm apart, screw onto the heat sink), body approx. 10.2 x 10.8 mm. Four flat strip leads each at the top (E, C1, C2, E) and bottom (E, B1, B2, E) on a 3.3 mm pitch – they do not fit into holes: solder them flat onto copper areas or run short wide straps to the marked holes. Dimensions estimated from the package drawing, please check your part.",
+  "pins": [
+   {
+    "x": -2,
+    "y": -4,
+    "name": "E"
+   },
+   {
+    "x": -1,
+    "y": -4,
+    "name": "C1"
+   },
+   {
+    "x": 1,
+    "y": -4,
+    "name": "C2"
+   },
+   {
+    "x": 2,
+    "y": -4,
+    "name": "E"
+   },
+   {
+    "x": -2,
+    "y": 4,
+    "name": "E"
+   },
+   {
+    "x": -1,
+    "y": 4,
+    "name": "B1"
+   },
+   {
+    "x": 1,
+    "y": 4,
+    "name": "B2"
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -4.508,
+    "y": -1.969,
+    "w": 9.016,
+    "h": 3.937,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "ring",
+    "cx": -3.248,
+    "cy": 0,
+    "r": 0.83,
+    "r_inner": 0.63,
+    "fill": "#555555"
+   },
+   {
+    "shape": "ring",
+    "cx": 3.248,
+    "cy": 0,
+    "r": 0.83,
+    "r_inner": 0.63,
+    "fill": "#555555"
+   },
+   {
+    "shape": "rect",
+    "x": -2.276,
+    "y": -3.74,
+    "w": 0.65,
+    "h": 2.165,
+    "fill": "#d9c27a"
+   },
+   {
+    "shape": "rect",
+    "x": -0.976,
+    "y": -3.74,
+    "w": 0.65,
+    "h": 2.165,
+    "fill": "#d9c27a"
+   },
+   {
+    "shape": "rect",
+    "x": 0.323,
+    "y": -3.74,
+    "w": 0.65,
+    "h": 2.165,
+    "fill": "#d9c27a"
+   },
+   {
+    "shape": "rect",
+    "x": 1.622,
+    "y": -3.74,
+    "w": 0.65,
+    "h": 2.165,
+    "fill": "#d9c27a"
+   },
+   {
+    "shape": "rect",
+    "x": -2.276,
+    "y": 1.575,
+    "w": 0.65,
+    "h": 2.165,
+    "fill": "#d9c27a"
+   },
+   {
+    "shape": "rect",
+    "x": -0.976,
+    "y": 1.575,
+    "w": 0.65,
+    "h": 2.165,
+    "fill": "#d9c27a"
+   },
+   {
+    "shape": "rect",
+    "x": 0.323,
+    "y": 1.575,
+    "w": 0.65,
+    "h": 2.165,
+    "fill": "#d9c27a"
+   },
+   {
+    "shape": "rect",
+    "x": 1.622,
+    "y": 1.575,
+    "w": 0.65,
+    "h": 2.165,
+    "fill": "#d9c27a"
+   },
+   {
+    "shape": "rect",
+    "x": -2.008,
+    "y": -2.126,
+    "w": 4.016,
+    "h": 4.252,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": -2.246,
+    "y": -4.492,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -1.133,
+    "y": -4.534,
+    "text": "C1",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.133,
+    "y": -4.534,
+    "text": "C2",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.246,
+    "y": -4.492,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -2.246,
+    "y": 4.492,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -1.133,
+    "y": 4.534,
+    "text": "B1",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.133,
+    "y": 4.534,
+    "text": "B2",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.246,
+    "y": 4.492,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "generic": true
+ }
+]

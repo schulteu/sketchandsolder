@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "zementwiderstand_5_w_sqp",
+  "name": "Zementwiderstand 5 W (SQP) liegend",
+  "name_en": "Cement resistor 5 W (SQP) horizontal",
+  "prefix": "R",
+  "category": "Resistors",
+  "group": "Zementwiderstände liegend",
+  "group_en": "Cement resistors horizontal",
+  "info": "Axialer Hochlast-Zementwiderstand im Keramikgehäuse, WEET SQP 5 W: Körper 23 × 9 mm, 9,5 mm hoch, Drähte Ø 0,8 mm. Drahtwiderstand 0,1–47 Ω, Metalloxid 50 Ω – 100 kΩ, ±5 %, max. 350 V. Liegend, Anschlussabstand einstellbar (mindestens 11 Löcher). Wird heiß: mit Abstand zur Platine und zu anderen Bauteilen montieren. Ein eingetragener Wert (z. B. 10 oder 4k7) steht mit der Leistung auf dem Körper.",
+  "info_en": "Axial high-power cement resistor in a ceramic case, WEET SQP 5 W: body 23 × 9 mm, 9.5 mm high, leads Ø 0.8 mm. Wire-wound 0.1–47 Ω, metal oxide 50 Ω – 100 kΩ, ±5 %, max. 350 V. Horizontal, adjustable lead spacing (at least 11 holes). Gets hot: mount with clearance from the board and other parts. A value you enter (e.g. 10 or 4k7) is printed on the body together with the power rating.",
+  "params": {
+   "span": {
+    "label": "Rastermaß (Löcher)",
+    "label_en": "Pitch (holes)",
+    "default": 11,
+    "min": 11,
+    "max": 40
+   }
+  },
+  "pins": [
+   [
+    0,
+    0
+   ],
+   [
+    "span",
+    0
+   ]
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": "span",
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.14
+   },
+   {
+    "shape": "rect",
+    "x": "span/2-4.528",
+    "y": -1.772,
+    "w": 9.055,
+    "h": 3.543,
+    "fill": "#efefed",
+    "solid": true
+   },
+   {
+    "shape": "text",
+    "x": "span/2",
+    "y": 0,
+    "text": "5 W",
+    "size": 0.75,
+    "color": "#222222",
+    "mark": [
+     8.455,
+     2.943
+    ]
+   }
+  ],
+  "specs": [
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "5",
+    "cond": "70 °C",
+    "cond_en": "70 °C"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "350"
+   },
+   {
+    "name": "Überlastspannung",
+    "name_en": "Overload voltage",
+    "unit": "V",
+    "max": "700"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "700",
+    "cond": "Wechselspannung",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "Ω",
+    "min": "0.1",
+    "max": "47",
+    "cond": "Draht",
+    "cond_en": "wire-wound"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "0.05",
+    "max": "100",
+    "cond": "Metalloxid",
+    "cond_en": "metal oxide"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±5"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "max": "±300"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-55",
+    "max": "155"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Quelle: WEET SQP.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Source: WEET SQP."
+ },
+ {
+  "id": "zementwiderstand_7_w_sqp",
+  "name": "Zementwiderstand 7 W (SQP) liegend",
+  "name_en": "Cement resistor 7 W (SQP) horizontal",
+  "prefix": "R",
+  "category": "Resistors",
+  "group": "Zementwiderstände liegend",
+  "group_en": "Cement resistors horizontal",
+  "info": "Axialer Hochlast-Zementwiderstand im Keramikgehäuse, WEET SQP 7 W: Körper 35 × 9 mm, 9,5 mm hoch, Drähte Ø 0,8 mm. Drahtwiderstand 0,5–990 Ω, Metalloxid 1–20 kΩ, ±5 %, max. 500 V. Liegend, Anschlussabstand einstellbar (mindestens 16 Löcher). Wird heiß: mit Abstand zur Platine und zu anderen Bauteilen montieren. Ein eingetragener Wert (z. B. 10 oder 4k7) steht mit der Leistung auf dem Körper.",
+  "info_en": "Axial high-power cement resistor in a ceramic case, WEET SQP 7 W: body 35 × 9 mm, 9.5 mm high, leads Ø 0.8 mm. Wire-wound 0.5–990 Ω, metal oxide 1–20 kΩ, ±5 %, max. 500 V. Horizontal, adjustable lead spacing (at least 16 holes). Gets hot: mount with clearance from the board and other parts. A value you enter (e.g. 10 or 4k7) is printed on the body together with the power rating.",
+  "params": {
+   "span": {
+    "label": "Rastermaß (Löcher)",
+    "label_en": "Pitch (holes)",
+    "default": 16,
+    "min": 16,
+    "max": 40
+   }
+  },
+  "pins": [
+   [
+    0,
+    0
+   ],
+   [
+    "span",
+    0
+   ]
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": "span",
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.14
+   },
+   {
+    "shape": "rect",
+    "x": "span/2-6.89",
+    "y": -1.772,
+    "w": 13.78,
+    "h": 3.543,
+    "fill": "#efefed",
+    "solid": true
+   },
+   {
+    "shape": "text",
+    "x": "span/2",
+    "y": 0,
+    "text": "7 W",
+    "size": 0.75,
+    "color": "#222222",
+    "mark": [
+     13.18,
+     2.943
+    ]
+   }
+  ],
+  "specs": [
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "7",
+    "cond": "70 °C",
+    "cond_en": "70 °C"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "500"
+   },
+   {
+    "name": "Überlastspannung",
+    "name_en": "Overload voltage",
+    "unit": "V",
+    "max": "1000"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "1000",
+    "cond": "Wechselspannung",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "Ω",
+    "min": "0.5",
+    "max": "990",
+    "cond": "Draht",
+    "cond_en": "wire-wound"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "20",
+    "cond": "Metalloxid",
+    "cond_en": "metal oxide"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±5"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "max": "±300"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-55",
+    "max": "155"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Quelle: WEET SQP.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Source: WEET SQP."
+ },
+ {
+  "id": "zementwiderstand_10_w_sqp",
+  "name": "Zementwiderstand 10 W (SQP) liegend",
+  "name_en": "Cement resistor 10 W (SQP) horizontal",
+  "prefix": "R",
+  "category": "Resistors",
+  "group": "Zementwiderstände liegend",
+  "group_en": "Cement resistors horizontal",
+  "info": "Axialer Hochlast-Zementwiderstand im Keramikgehäuse, WEET SQP 10 W: Körper 48 × 9 mm, 9,5 mm hoch, Drähte Ø 0,8 mm. Drahtwiderstand 0,1–990 Ω, Metalloxid 1–50 kΩ, ±5 %, max. 500 V. Liegend, Anschlussabstand einstellbar (mindestens 21 Löcher). Wird heiß: mit Abstand zur Platine und zu anderen Bauteilen montieren. Ein eingetragener Wert (z. B. 10 oder 4k7) steht mit der Leistung auf dem Körper.",
+  "info_en": "Axial high-power cement resistor in a ceramic case, WEET SQP 10 W: body 48 × 9 mm, 9.5 mm high, leads Ø 0.8 mm. Wire-wound 0.1–990 Ω, metal oxide 1–50 kΩ, ±5 %, max. 500 V. Horizontal, adjustable lead spacing (at least 21 holes). Gets hot: mount with clearance from the board and other parts. A value you enter (e.g. 10 or 4k7) is printed on the body together with the power rating.",
+  "params": {
+   "span": {
+    "label": "Rastermaß (Löcher)",
+    "label_en": "Pitch (holes)",
+    "default": 21,
+    "min": 21,
+    "max": 40
+   }
+  },
+  "pins": [
+   [
+    0,
+    0
+   ],
+   [
+    "span",
+    0
+   ]
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": "span",
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.14
+   },
+   {
+    "shape": "rect",
+    "x": "span/2-9.449",
+    "y": -1.772,
+    "w": 18.898,
+    "h": 3.543,
+    "fill": "#efefed",
+    "solid": true
+   },
+   {
+    "shape": "text",
+    "x": "span/2",
+    "y": 0,
+    "text": "10 W",
+    "size": 0.75,
+    "color": "#222222",
+    "mark": [
+     18.298,
+     2.943
+    ]
+   }
+  ],
+  "specs": [
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "10",
+    "cond": "70 °C",
+    "cond_en": "70 °C"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "500"
+   },
+   {
+    "name": "Überlastspannung",
+    "name_en": "Overload voltage",
+    "unit": "V",
+    "max": "1000"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "1000",
+    "cond": "Wechselspannung",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "Ω",
+    "min": "0.1",
+    "max": "990",
+    "cond": "Draht",
+    "cond_en": "wire-wound"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "50",
+    "cond": "Metalloxid",
+    "cond_en": "metal oxide"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±5"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "max": "±300"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-55",
+    "max": "155"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Quelle: WEET SQP.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Source: WEET SQP."
+ },
+ {
+  "id": "zementwiderstand_15_w_sqp",
+  "name": "Zementwiderstand 15 W (SQP) liegend",
+  "name_en": "Cement resistor 15 W (SQP) horizontal",
+  "prefix": "R",
+  "category": "Resistors",
+  "group": "Zementwiderstände liegend",
+  "group_en": "Cement resistors horizontal",
+  "info": "Axialer Hochlast-Zementwiderstand im Keramikgehäuse, WEET SQP 15 W: Körper 48 × 12,5 mm, 12,5 mm hoch, Drähte Ø 0,8 mm. Drahtwiderstand 0,1–990 Ω, Metalloxid 1–20 kΩ, ±5 %, max. 500 V. Liegend, Anschlussabstand einstellbar (mindestens 21 Löcher). Wird heiß: mit Abstand zur Platine und zu anderen Bauteilen montieren. Ein eingetragener Wert (z. B. 10 oder 4k7) steht mit der Leistung auf dem Körper.",
+  "info_en": "Axial high-power cement resistor in a ceramic case, WEET SQP 15 W: body 48 × 12.5 mm, 12.5 mm high, leads Ø 0.8 mm. Wire-wound 0.1–990 Ω, metal oxide 1–20 kΩ, ±5 %, max. 500 V. Horizontal, adjustable lead spacing (at least 21 holes). Gets hot: mount with clearance from the board and other parts. A value you enter (e.g. 10 or 4k7) is printed on the body together with the power rating.",
+  "params": {
+   "span": {
+    "label": "Rastermaß (Löcher)",
+    "label_en": "Pitch (holes)",
+    "default": 21,
+    "min": 21,
+    "max": 40
+   }
+  },
+  "pins": [
+   [
+    0,
+    0
+   ],
+   [
+    "span",
+    0
+   ]
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": "span",
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.14
+   },
+   {
+    "shape": "rect",
+    "x": "span/2-9.449",
+    "y": -2.461,
+    "w": 18.898,
+    "h": 4.921,
+    "fill": "#efefed",
+    "solid": true
+   },
+   {
+    "shape": "text",
+    "x": "span/2",
+    "y": 0,
+    "text": "15 W",
+    "size": 0.9,
+    "color": "#222222",
+    "mark": [
+     18.298,
+     4.321
+    ]
+   }
+  ],
+  "specs": [
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "15",
+    "cond": "70 °C",
+    "cond_en": "70 °C"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "500"
+   },
+   {
+    "name": "Überlastspannung",
+    "name_en": "Overload voltage",
+    "unit": "V",
+    "max": "1000"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "1000",
+    "cond": "Wechselspannung",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "Ω",
+    "min": "0.1",
+    "max": "990",
+    "cond": "Draht",
+    "cond_en": "wire-wound"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "20",
+    "cond": "Metalloxid",
+    "cond_en": "metal oxide"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±5"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-55",
+    "max": "155"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Die Lastkurve des Blatts erlaubt die volle Leistung bei 15 W nur bis 25 °C, danach sinkt sie bis 275 °C auf null. Quelle: WEET SQP.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. The derating curve of the datasheet allows full power for 15 W only up to 25 °C, falling to zero at 275 °C. Source: WEET SQP."
+ },
+ {
+  "name": "Zementwiderstand 5 W (SQP) stehend",
+  "name_en": "Cement resistor 5 W (SQP) vertical",
+  "prefix": "R",
+  "category": "Resistors",
+  "group": "Zementwiderstände stehend",
+  "group_en": "Cement resistors vertical",
+  "info": "Axialer Hochlast-Zementwiderstand WEET SQP 5 W, stehend montiert: Körper 9 × 9,5 mm in der Draufsicht, 23 mm hoch, Drähte Ø 0,8 mm. Drahtwiderstand 0,1–47 Ω, Metalloxid 50 Ω – 100 kΩ, ±5 %, max. 350 V. Körper steht über Pin 1, der obere Draht ist neben dem Körper zum Loch 3 Löcher daneben zurückgebogen (7,62 mm). Spart Platz, aber die Wärme steigt am Draht hoch: für die volle Leistung lieber liegend mit Abstand montieren. Ein eingetragener Wert (z. B. 10 oder 4k7) steht mit der Leistung auf dem Körper.",
+  "info_en": "Axial high-power cement resistor WEET SQP 5 W, mounted upright: body 9 × 9.5 mm in the top view, 23 mm high, leads Ø 0.8 mm. Wire-wound 0.1–47 Ω, metal oxide 50 Ω – 100 kΩ, ±5 %, max. 350 V. The body stands above pin 1, the top lead is bent back beside the body to the hole 3 holes away (7.62 mm). Saves space, but heat rises along the lead: for full power better mount it horizontally with clearance. A value you enter (e.g. 10 or 4k7) is printed on the body together with the power rating.",
+  "pins": [
+   [
+    0,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 3,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.14
+   },
+   {
+    "shape": "rect",
+    "x": -1.772,
+    "y": -1.87,
+    "w": 3.543,
+    "h": 3.74,
+    "fill": "#efefed",
+    "solid": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0,
+    "text": "5 W",
+    "size": 0.5,
+    "color": "#222222",
+    "mark": [
+     3.243,
+     3.44
+    ],
+    "gap": 0.7
+   }
+  ],
+  "specs": [
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "5",
+    "cond": "70 °C",
+    "cond_en": "70 °C"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "350"
+   },
+   {
+    "name": "Überlastspannung",
+    "name_en": "Overload voltage",
+    "unit": "V",
+    "max": "700"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "700",
+    "cond": "Wechselspannung",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "Ω",
+    "min": "0.1",
+    "max": "47",
+    "cond": "Draht",
+    "cond_en": "wire-wound"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "0.05",
+    "max": "100",
+    "cond": "Metalloxid",
+    "cond_en": "metal oxide"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±5"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "max": "±300"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-55",
+    "max": "155"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Quelle: WEET SQP.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Source: WEET SQP."
+ },
+ {
+  "name": "Zementwiderstand 7 W (SQP) stehend",
+  "name_en": "Cement resistor 7 W (SQP) vertical",
+  "prefix": "R",
+  "category": "Resistors",
+  "group": "Zementwiderstände stehend",
+  "group_en": "Cement resistors vertical",
+  "info": "Axialer Hochlast-Zementwiderstand WEET SQP 7 W, stehend montiert: Körper 9 × 9,5 mm in der Draufsicht, 35 mm hoch, Drähte Ø 0,8 mm. Drahtwiderstand 0,5–990 Ω, Metalloxid 1–20 kΩ, ±5 %, max. 500 V. Körper steht über Pin 1, der obere Draht ist neben dem Körper zum Loch 3 Löcher daneben zurückgebogen (7,62 mm). Spart Platz, aber die Wärme steigt am Draht hoch: für die volle Leistung lieber liegend mit Abstand montieren. Ein eingetragener Wert (z. B. 10 oder 4k7) steht mit der Leistung auf dem Körper.",
+  "info_en": "Axial high-power cement resistor WEET SQP 7 W, mounted upright: body 9 × 9.5 mm in the top view, 35 mm high, leads Ø 0.8 mm. Wire-wound 0.5–990 Ω, metal oxide 1–20 kΩ, ±5 %, max. 500 V. The body stands above pin 1, the top lead is bent back beside the body to the hole 3 holes away (7.62 mm). Saves space, but heat rises along the lead: for full power better mount it horizontally with clearance. A value you enter (e.g. 10 or 4k7) is printed on the body together with the power rating.",
+  "pins": [
+   [
+    0,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 3,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.14
+   },
+   {
+    "shape": "rect",
+    "x": -1.772,
+    "y": -1.87,
+    "w": 3.543,
+    "h": 3.74,
+    "fill": "#efefed",
+    "solid": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0,
+    "text": "7 W",
+    "size": 0.5,
+    "color": "#222222",
+    "mark": [
+     3.243,
+     3.44
+    ],
+    "gap": 0.7
+   }
+  ],
+  "specs": [
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "7",
+    "cond": "70 °C",
+    "cond_en": "70 °C"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "500"
+   },
+   {
+    "name": "Überlastspannung",
+    "name_en": "Overload voltage",
+    "unit": "V",
+    "max": "1000"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "1000",
+    "cond": "Wechselspannung",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "Ω",
+    "min": "0.5",
+    "max": "990",
+    "cond": "Draht",
+    "cond_en": "wire-wound"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "20",
+    "cond": "Metalloxid",
+    "cond_en": "metal oxide"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±5"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "max": "±300"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-55",
+    "max": "155"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Quelle: WEET SQP.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Source: WEET SQP."
+ },
+ {
+  "name": "Zementwiderstand 10 W (SQP) stehend",
+  "name_en": "Cement resistor 10 W (SQP) vertical",
+  "prefix": "R",
+  "category": "Resistors",
+  "group": "Zementwiderstände stehend",
+  "group_en": "Cement resistors vertical",
+  "info": "Axialer Hochlast-Zementwiderstand WEET SQP 10 W, stehend montiert: Körper 9 × 9,5 mm in der Draufsicht, 48 mm hoch, Drähte Ø 0,8 mm. Drahtwiderstand 0,1–990 Ω, Metalloxid 1–50 kΩ, ±5 %, max. 500 V. Körper steht über Pin 1, der obere Draht ist neben dem Körper zum Loch 3 Löcher daneben zurückgebogen (7,62 mm). Spart Platz, aber die Wärme steigt am Draht hoch: für die volle Leistung lieber liegend mit Abstand montieren. Ein eingetragener Wert (z. B. 10 oder 4k7) steht mit der Leistung auf dem Körper.",
+  "info_en": "Axial high-power cement resistor WEET SQP 10 W, mounted upright: body 9 × 9.5 mm in the top view, 48 mm high, leads Ø 0.8 mm. Wire-wound 0.1–990 Ω, metal oxide 1–50 kΩ, ±5 %, max. 500 V. The body stands above pin 1, the top lead is bent back beside the body to the hole 3 holes away (7.62 mm). Saves space, but heat rises along the lead: for full power better mount it horizontally with clearance. A value you enter (e.g. 10 or 4k7) is printed on the body together with the power rating.",
+  "pins": [
+   [
+    0,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 3,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.14
+   },
+   {
+    "shape": "rect",
+    "x": -1.772,
+    "y": -1.87,
+    "w": 3.543,
+    "h": 3.74,
+    "fill": "#efefed",
+    "solid": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0,
+    "text": "10 W",
+    "size": 0.5,
+    "color": "#222222",
+    "mark": [
+     3.243,
+     3.44
+    ],
+    "gap": 0.7
+   }
+  ],
+  "specs": [
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "10",
+    "cond": "70 °C",
+    "cond_en": "70 °C"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "500"
+   },
+   {
+    "name": "Überlastspannung",
+    "name_en": "Overload voltage",
+    "unit": "V",
+    "max": "1000"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "1000",
+    "cond": "Wechselspannung",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "Ω",
+    "min": "0.1",
+    "max": "990",
+    "cond": "Draht",
+    "cond_en": "wire-wound"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "50",
+    "cond": "Metalloxid",
+    "cond_en": "metal oxide"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±5"
+   },
+   {
+    "name": "Temperaturbeiwert",
+    "name_en": "Temperature coefficient",
+    "unit": "ppm/K",
+    "max": "±300"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-55",
+    "max": "155"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Quelle: WEET SQP.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Source: WEET SQP."
+ },
+ {
+  "name": "Zementwiderstand 15 W (SQP) stehend",
+  "name_en": "Cement resistor 15 W (SQP) vertical",
+  "prefix": "R",
+  "category": "Resistors",
+  "group": "Zementwiderstände stehend",
+  "group_en": "Cement resistors vertical",
+  "info": "Axialer Hochlast-Zementwiderstand WEET SQP 15 W, stehend montiert: Körper 12,5 × 12,5 mm in der Draufsicht, 48 mm hoch, Drähte Ø 0,8 mm. Drahtwiderstand 0,1–990 Ω, Metalloxid 1–20 kΩ, ±5 %, max. 500 V. Körper steht über Pin 1, der obere Draht ist neben dem Körper zum Loch 3 Löcher daneben zurückgebogen (7,62 mm). Spart Platz, aber die Wärme steigt am Draht hoch: für die volle Leistung lieber liegend mit Abstand montieren. Ein eingetragener Wert (z. B. 10 oder 4k7) steht mit der Leistung auf dem Körper.",
+  "info_en": "Axial high-power cement resistor WEET SQP 15 W, mounted upright: body 12.5 × 12.5 mm in the top view, 48 mm high, leads Ø 0.8 mm. Wire-wound 0.1–990 Ω, metal oxide 1–20 kΩ, ±5 %, max. 500 V. The body stands above pin 1, the top lead is bent back beside the body to the hole 3 holes away (7.62 mm). Saves space, but heat rises along the lead: for full power better mount it horizontally with clearance. A value you enter (e.g. 10 or 4k7) is printed on the body together with the power rating.",
+  "pins": [
+   [
+    0,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 3,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.14
+   },
+   {
+    "shape": "rect",
+    "x": -2.461,
+    "y": -2.461,
+    "w": 4.921,
+    "h": 4.921,
+    "fill": "#efefed",
+    "solid": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0,
+    "text": "15 W",
+    "size": 0.6,
+    "color": "#222222",
+    "mark": [
+     4.621,
+     4.621
+    ],
+    "gap": 0.7
+   }
+  ],
+  "specs": [
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "15",
+    "cond": "70 °C",
+    "cond_en": "70 °C"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "500"
+   },
+   {
+    "name": "Überlastspannung",
+    "name_en": "Overload voltage",
+    "unit": "V",
+    "max": "1000"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Withstanding voltage",
+    "unit": "V",
+    "max": "1000",
+    "cond": "Wechselspannung",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "Ω",
+    "min": "0.1",
+    "max": "990",
+    "cond": "Draht",
+    "cond_en": "wire-wound"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "20",
+    "cond": "Metalloxid",
+    "cond_en": "metal oxide"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±5"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-55",
+    "max": "155"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Die Lastkurve des Blatts erlaubt die volle Leistung bei 15 W nur bis 25 °C, danach sinkt sie bis 275 °C auf null. Quelle: WEET SQP.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. The derating curve of the datasheet allows full power for 15 W only up to 25 °C, falling to zero at 275 °C. Source: WEET SQP."
+ }
+]

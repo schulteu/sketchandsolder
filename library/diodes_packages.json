@@ -1,0 +1,574 @@
+[
+ {
+  "name": "Diode DO-35 liegend",
+  "name_en": "Diode DO-35 horizontal",
+  "prefix": "D",
+  "category": "Diodes",
+  "info": "DO-35: Kleinsignaldiode, Glas (z. B. 1N4148, 1N914, Z-Dioden 0,5 W). Körper ca. 3,8 mm lang, Ø 1,9 mm. Liegend, Anschlussabstand einstellbar. Pin 1 = Anode (A), Pin 2 = Kathode (K, Ring).",
+  "info_en": "DO-35: small-signal diode, glass (e.g. 1N4148, 1N914, 0.5 W zeners). Body approx. 3.8 mm long, Ø 1.9 mm. Horizontal, adjustable lead spacing. Pin 1 = anode (A), pin 2 = cathode (K, band).",
+  "params": {
+   "span": {
+    "label": "Rastermaß (Löcher)",
+    "label_en": "Pitch (holes)",
+    "default": 4,
+    "min": 2,
+    "max": 20
+   }
+  },
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": "span",
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": "span",
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.14
+   },
+   {
+    "shape": "rect",
+    "x": "span/2-0.748",
+    "y": -0.374,
+    "w": 1.496,
+    "h": 0.748,
+    "fill": "#d2462e"
+   },
+   {
+    "shape": "rect",
+    "x": "span/2+0.332",
+    "y": -0.374,
+    "w": 0.236,
+    "h": 0.748,
+    "fill": "#111111"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "span",
+    "y": 0.55,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "generic": true
+ },
+ {
+  "name": "Diode DO-35 stehend",
+  "name_en": "Diode DO-35 vertical",
+  "prefix": "D",
+  "category": "Diodes",
+  "info": "DO-35: Kleinsignaldiode, Glas (z. B. 1N4148, 1N914, Z-Dioden 0,5 W). Stehend eingebaut, Körper Ø 1,9 mm über der Anode (Pin 1); der Ring zeigt nach oben, der Kathodendraht ist zum zweiten Loch (2,54 mm) zurückgebogen. Pin 1 = A, Pin 2 = K.",
+  "info_en": "DO-35: small-signal diode, glass (e.g. 1N4148, 1N914, 0.5 W zeners). Mounted upright, body Ø 1.9 mm above the anode (pin 1); the band faces up, the cathode lead is bent back to the second hole (2.54 mm). Pin 1 = A, pin 2 = K.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 1,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.14
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.374,
+    "fill": "#111111"
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.269,
+    "fill": "#d2462e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.55,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "Diode DO-41 liegend",
+  "name_en": "Diode DO-41 horizontal",
+  "prefix": "D",
+  "category": "Diodes",
+  "info": "DO-41: Gleichrichterdiode 1 A (z. B. 1N4001 … 1N4007, 1N5819). Körper ca. 5,2 mm lang, Ø 2,7 mm. Liegend, Anschlussabstand einstellbar. Pin 1 = Anode (A), Pin 2 = Kathode (K, Ring).",
+  "info_en": "DO-41: 1 A rectifier (e.g. 1N4001 … 1N4007, 1N5819). Body approx. 5.2 mm long, Ø 2.7 mm. Horizontal, adjustable lead spacing. Pin 1 = anode (A), pin 2 = cathode (K, band).",
+  "params": {
+   "span": {
+    "label": "Rastermaß (Löcher)",
+    "label_en": "Pitch (holes)",
+    "default": 4,
+    "min": 3,
+    "max": 20
+   }
+  },
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": "span",
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": "span",
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.14
+   },
+   {
+    "shape": "rect",
+    "x": "span/2-1.024",
+    "y": -0.531,
+    "w": 2.047,
+    "h": 1.063,
+    "fill": "#1c1c1c"
+   },
+   {
+    "shape": "rect",
+    "x": "span/2+0.463",
+    "y": -0.531,
+    "w": 0.315,
+    "h": 1.063,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.55,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "span",
+    "y": -0.55,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "generic": true
+ },
+ {
+  "name": "Diode DO-41 stehend",
+  "name_en": "Diode DO-41 vertical",
+  "prefix": "D",
+  "category": "Diodes",
+  "info": "DO-41: Gleichrichterdiode 1 A (z. B. 1N4001 … 1N4007, 1N5819). Stehend eingebaut, Körper Ø 2,7 mm über der Anode (Pin 1); der Ring zeigt nach oben, der Kathodendraht ist zum zweiten Loch (2,54 mm) zurückgebogen. Pin 1 = A, Pin 2 = K.",
+  "info_en": "DO-41: 1 A rectifier (e.g. 1N4001 … 1N4007, 1N5819). Mounted upright, body Ø 2.7 mm above the anode (pin 1); the band faces up, the cathode lead is bent back to the second hole (2.54 mm). Pin 1 = A, pin 2 = K.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 1,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.14
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.531,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.383,
+    "fill": "#1c1c1c"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.55,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "Diode DO-15 liegend",
+  "name_en": "Diode DO-15 horizontal",
+  "prefix": "D",
+  "category": "Diodes",
+  "info": "DO-15: Gleichrichterdiode 1,5–2 A (z. B. 1N5391 … 1N5399, P6KE). Körper ca. 7 mm lang, Ø 3,5 mm. Liegend, Anschlussabstand einstellbar. Pin 1 = Anode (A), Pin 2 = Kathode (K, Ring).",
+  "info_en": "DO-15: 1.5–2 A rectifier (e.g. 1N5391 … 1N5399, P6KE). Body approx. 7 mm long, Ø 3.5 mm. Horizontal, adjustable lead spacing. Pin 1 = anode (A), pin 2 = cathode (K, band).",
+  "params": {
+   "span": {
+    "label": "Rastermaß (Löcher)",
+    "label_en": "Pitch (holes)",
+    "default": 5,
+    "min": 4,
+    "max": 20
+   }
+  },
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": "span",
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": "span",
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.14
+   },
+   {
+    "shape": "rect",
+    "x": "span/2-1.378",
+    "y": -0.689,
+    "w": 2.756,
+    "h": 1.378,
+    "fill": "#1c1c1c"
+   },
+   {
+    "shape": "rect",
+    "x": "span/2+0.654",
+    "y": -0.689,
+    "w": 0.394,
+    "h": 1.378,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "span",
+    "y": 0.55,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "generic": true
+ },
+ {
+  "name": "Diode DO-15 stehend",
+  "name_en": "Diode DO-15 vertical",
+  "prefix": "D",
+  "category": "Diodes",
+  "info": "DO-15: Gleichrichterdiode 1,5–2 A (z. B. 1N5391 … 1N5399, P6KE). Stehend eingebaut, Körper Ø 3,5 mm über der Anode (Pin 1); der Ring zeigt nach oben, der Kathodendraht ist zum zweiten Loch (5,08 mm) zurückgebogen. Pin 1 = A, Pin 2 = K.",
+  "info_en": "DO-15: 1.5–2 A rectifier (e.g. 1N5391 … 1N5399, P6KE). Mounted upright, body Ø 3.5 mm above the anode (pin 1); the band faces up, the cathode lead is bent back to the second hole (5.08 mm). Pin 1 = A, pin 2 = K.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 2,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.14
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.689,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.496,
+    "fill": "#1c1c1c"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ },
+ {
+  "name": "Diode DO-201 liegend",
+  "name_en": "Diode DO-201 horizontal",
+  "prefix": "D",
+  "category": "Diodes",
+  "info": "DO-201: Leistungsdiode 3 A (z. B. 1N5400 … 1N5408, 1N5822; DO-201AD). Körper ca. 9,5 mm lang, Ø 5,3 mm. Liegend, Anschlussabstand einstellbar. Pin 1 = Anode (A), Pin 2 = Kathode (K, Ring).",
+  "info_en": "DO-201: 3 A power diode (e.g. 1N5400 … 1N5408, 1N5822; DO-201AD). Body approx. 9.5 mm long, Ø 5.3 mm. Horizontal, adjustable lead spacing. Pin 1 = anode (A), pin 2 = cathode (K, band).",
+  "params": {
+   "span": {
+    "label": "Rastermaß (Löcher)",
+    "label_en": "Pitch (holes)",
+    "default": 6,
+    "min": 5,
+    "max": 20
+   }
+  },
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": "span",
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": "span",
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.14
+   },
+   {
+    "shape": "rect",
+    "x": "span/2-1.87",
+    "y": -1.043,
+    "w": 3.74,
+    "h": 2.087,
+    "fill": "#1c1c1c"
+   },
+   {
+    "shape": "rect",
+    "x": "span/2+0.909",
+    "y": -1.043,
+    "w": 0.512,
+    "h": 2.087,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.55,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": "span",
+    "y": -0.55,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "generic": true
+ },
+ {
+  "name": "Diode DO-201 stehend",
+  "name_en": "Diode DO-201 vertical",
+  "prefix": "D",
+  "category": "Diodes",
+  "info": "DO-201: Leistungsdiode 3 A (z. B. 1N5400 … 1N5408, 1N5822; DO-201AD). Stehend eingebaut, Körper Ø 5,3 mm über der Anode (Pin 1); der Ring zeigt nach oben, der Kathodendraht ist zum zweiten Loch (5,08 mm) zurückgebogen. Pin 1 = A, Pin 2 = K.",
+  "info_en": "DO-201: 3 A power diode (e.g. 1N5400 … 1N5408, 1N5822; DO-201AD). Mounted upright, body Ø 5.3 mm above the anode (pin 1); the band faces up, the cathode lead is bent back to the second hole (5.08 mm). Pin 1 = A, pin 2 = K.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 2,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.14
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 1.043,
+    "fill": "#d0d0d0"
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.751,
+    "fill": "#1c1c1c"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "generic": true
+ }
+]

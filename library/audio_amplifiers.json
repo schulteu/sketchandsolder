@@ -1,0 +1,2263 @@
+[
+ {
+  "id": "audio_lm386_dip8",
+  "name": "LM386 (DIP-8)",
+  "name_en": "LM386 (DIP-8)",
+  "prefix": "IC",
+  "category": "Audio amplifiers",
+  "info": "NF-Kleinleistungsverstärker, 4–12 V (LM386N-4: 5–18 V), Lautsprecher ab 4 Ω, Ruhestrom typ. 4 mA. Verstärkung 20 ohne Außenbeschaltung, bis 200 mit 10 µF zwischen Pin 1 und Pin 8 (+ an Pin 1). Pin 1 unten links (Kerbe links, Punkt an Pin 1), Zählung gegen den Uhrzeigersinn.",
+  "info_en": "Low-power audio amplifier, 4–12 V (LM386N-4: 5–18 V), speaker from 4 Ω, quiescent current typ. 4 mA. Gain 20 without external parts, up to 200 with 10 µF between pin 1 and pin 8 (+ at pin 1). Pin 1 bottom left (notch left, dot at pin 1), numbered counter-clockwise.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 3,
+    "name": "GAIN"
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "name": "−IN"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "name": "+IN"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "GND"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "VS"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "BYPASS"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "GAIN"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.4,
+    "y": 0.25,
+    "w": 3.8,
+    "h": 2.5,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.4,
+    "cy": 1.5,
+    "r": 0.3,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": 1.9,
+    "r": 0.12,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 2.3,
+    "text": "GAIN",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 2.3,
+    "text": "−IN",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 2.3,
+    "text": "+IN",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 2.3,
+    "text": "GND",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 0.7,
+    "text": "OUT",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.7,
+    "text": "VS",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.7,
+    "text": "BYP",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.7,
+    "text": "GAIN",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "GAIN",
+    "func": "Verstärkung einstellen",
+    "func_en": "Gain setting",
+    "note": "offen: Verstärkung 20; 10 µF nach Pin 8: 200",
+    "note_en": "open: gain 20; 10 µF to pin 8: 200"
+   },
+   {
+    "pin": "2",
+    "name": "−IN",
+    "func": "Invertierender Eingang",
+    "func_en": "Inverting input"
+   },
+   {
+    "pin": "3",
+    "name": "+IN",
+    "func": "Nichtinvertierender Eingang",
+    "func_en": "Non-inverting input"
+   },
+   {
+    "pin": "4",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "5",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "6",
+    "name": "VS",
+    "func": "Versorgungsspannung",
+    "func_en": "Supply voltage"
+   },
+   {
+    "pin": "7",
+    "name": "BYPASS",
+    "func": "Entkopplung (Kondensator nach Masse)",
+    "func_en": "Bypass (decoupling capacitor to ground)"
+   },
+   {
+    "pin": "8",
+    "name": "GAIN",
+    "func": "Verstärkung einstellen",
+    "func_en": "Gain setting",
+    "note": "siehe Pin 1",
+    "note_en": "see pin 1"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "min": "4",
+    "max": "12",
+    "cond": "LM386N-1, -3",
+    "cond_en": "LM386N-1, -3"
+   },
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "min": "5",
+    "max": "18",
+    "cond": "LM386N-4",
+    "cond_en": "LM386N-4"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "4",
+    "max": "8"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "mW",
+    "min": "250",
+    "typ": "325",
+    "cond": "LM386N-1, 6 V, 8 Ω",
+    "cond_en": "LM386N-1, 6 V, 8 Ω"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "mW",
+    "min": "500",
+    "typ": "700",
+    "cond": "LM386N-3, 9 V, 8 Ω",
+    "cond_en": "LM386N-3, 9 V, 8 Ω"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "mW",
+    "min": "700",
+    "typ": "1000",
+    "cond": "LM386N-4, 16 V, 32 Ω",
+    "cond_en": "LM386N-4, 16 V, 32 Ω"
+   },
+   {
+    "name": "Verstärkung",
+    "name_en": "Voltage gain",
+    "unit": "dB",
+    "typ": "26",
+    "cond": "Pin 1 und 8 offen",
+    "cond_en": "pins 1 and 8 open"
+   },
+   {
+    "name": "Verstärkung",
+    "name_en": "Voltage gain",
+    "unit": "dB",
+    "typ": "46",
+    "cond": "10 µF von Pin 1 nach 8",
+    "cond_en": "10 µF from pin 1 to 8"
+   },
+   {
+    "name": "Bandbreite",
+    "name_en": "Bandwidth",
+    "unit": "kHz",
+    "typ": "300",
+    "cond": "Pin 1 und 8 offen",
+    "cond_en": "pins 1 and 8 open"
+   },
+   {
+    "name": "Klirrfaktor",
+    "name_en": "Total harmonic distortion",
+    "unit": "%",
+    "typ": "0.2",
+    "cond": "125 mW, 8 Ω, 1 kHz",
+    "cond_en": "125 mW, 8 Ω, 1 kHz"
+   },
+   {
+    "name": "Störunterdrückung der Versorgung",
+    "name_en": "Supply voltage rejection",
+    "unit": "dB",
+    "typ": "50",
+    "cond": "1 kHz, 10 µF an Pin 7",
+    "cond_en": "1 kHz, 10 µF at pin 7"
+   },
+   {
+    "name": "Eingangswiderstand",
+    "name_en": "Input resistance",
+    "unit": "kΩ",
+    "typ": "50"
+   },
+   {
+    "name": "Eingangsstrom",
+    "name_en": "Input bias current",
+    "unit": "nA",
+    "typ": "250"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "1.25",
+    "cond": "DIP-8",
+    "cond_en": "DIP-8"
+   }
+  ],
+  "specs_note": "Bei 6 V, soweit nicht anders angegeben; Ausgangsleistung bei 10 % Klirrfaktor. Die Endung (-1, -3, -4) gehört zur Typbezeichnung. Quelle: TI LM386, SNAS545D.",
+  "specs_note_en": "At 6 V unless noted otherwise; output power at 10% distortion. The suffix (-1, -3, -4) is part of the type name. Source: TI LM386, SNAS545D."
+ },
+ {
+  "id": "audio_tda2003_v",
+  "name": "TDA2003 (Pentawatt), stehend",
+  "name_en": "TDA2003 (Pentawatt), upright",
+  "prefix": "IC",
+  "category": "Audio amplifiers",
+  "info": "NF-Endstufe, 8–18 V, typ. 10 W an 2 Ω bzw. 6 W an 4 Ω (14,4 V), Ausgangsstrom bis 3,5 A. Belegung und Maße aus dem ST-Datenblatt TDA2003A. Stehend, Kühlfahne hinten; von vorn (Schrift lesbar) Pin 1 links. Die Beinchen (Abstand 1,7 mm) passen nicht ins 2,54-mm-Raster: vorn 1-3-5, hinten 2-4, jedes bis etwa 1,0 mm biegen. Kühlfahne = Masse (Pin 3), Kühlkörper nötig.",
+  "info_en": "Audio power amplifier, 8–18 V, typ. 10 W into 2 Ω or 6 W into 4 Ω (14.4 V), output current up to 3.5 A. Pinout and dimensions from the ST datasheet TDA2003A. Upright, tab at the back; seen from the front (marking readable) pin 1 is on the left. The leads (1.7 mm pitch) do not fit the 2.54 mm grid: front row 1-3-5, back row 2-4, bend each by up to about 1.0 mm. Tab = ground (pin 3), heat sink required.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "+IN"
+   },
+   {
+    "x": 0,
+    "y": -2,
+    "name": "−IN"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": -2,
+    "name": "OUT"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "VS"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": -0.339,
+    "y1": -1.669,
+    "x2": 0,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1.0,
+    "y1": -1.669,
+    "x2": 1,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.339,
+    "y1": -1.669,
+    "x2": 2,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "rect",
+    "x": -1.047,
+    "y": -3.559,
+    "w": 4.094,
+    "h": 0.539,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.047,
+    "y": -3.02,
+    "w": 4.094,
+    "h": 1.35,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -2.68,
+    "text": "−IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -2.68,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.65,
+    "text": "+IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.65,
+    "text": "VS",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "+IN",
+    "func": "Nichtinvertierender Eingang",
+    "func_en": "Non-inverting input"
+   },
+   {
+    "pin": "2",
+    "name": "−IN",
+    "func": "Invertierender Eingang",
+    "func_en": "Inverting input"
+   },
+   {
+    "pin": "3",
+    "name": "GND",
+    "func": "Masse, mit der Kühlfahne verbunden",
+    "func_en": "Ground, connected to the tab"
+   },
+   {
+    "pin": "4",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "5",
+    "name": "VS",
+    "func": "Versorgungsspannung",
+    "func_en": "Supply voltage"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "min": "8",
+    "max": "18"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "44",
+    "max": "50"
+   },
+   {
+    "name": "Ruhespannung am Ausgang",
+    "name_en": "Quiescent output voltage",
+    "unit": "V",
+    "min": "6.1",
+    "typ": "6.9",
+    "max": "7.7"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "min": "5.5",
+    "typ": "6",
+    "cond": "4 Ω",
+    "cond_en": "4 Ω"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "typ": "7.5",
+    "cond": "3,2 Ω",
+    "cond_en": "3.2 Ω"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "min": "9",
+    "typ": "10",
+    "cond": "2 Ω",
+    "cond_en": "2 Ω"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "typ": "12",
+    "cond": "1,6 Ω",
+    "cond_en": "1.6 Ω"
+   },
+   {
+    "name": "Klirrfaktor",
+    "name_en": "Total harmonic distortion",
+    "unit": "%",
+    "typ": "0.15",
+    "cond": "0,05–4,5 W, 4 Ω",
+    "cond_en": "0.05–4.5 W, 4 Ω"
+   },
+   {
+    "name": "Verstärkung",
+    "name_en": "Closed-loop gain",
+    "unit": "dB",
+    "min": "39.3",
+    "typ": "40",
+    "max": "40.3",
+    "cond": "Testschaltung",
+    "cond_en": "test circuit"
+   },
+   {
+    "name": "Leerlaufverstärkung",
+    "name_en": "Open-loop gain",
+    "unit": "dB",
+    "typ": "80",
+    "cond": "1 kHz",
+    "cond_en": "1 kHz"
+   },
+   {
+    "name": "Eingangswiderstand",
+    "name_en": "Input resistance",
+    "unit": "kΩ",
+    "min": "70",
+    "typ": "150"
+   },
+   {
+    "name": "Wirkungsgrad",
+    "name_en": "Efficiency",
+    "unit": "%",
+    "typ": "69",
+    "cond": "6 W, 4 Ω",
+    "cond_en": "6 W, 4 Ω"
+   },
+   {
+    "name": "Störunterdrückung der Versorgung",
+    "name_en": "Supply voltage rejection",
+    "unit": "dB",
+    "min": "30",
+    "typ": "36",
+    "cond": "100 Hz",
+    "cond_en": "100 Hz"
+   },
+   {
+    "name": "Ausgangsspitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "max": "3.5",
+    "cond": "wiederholt",
+    "cond_en": "repetitive"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "20",
+    "cond": "Gehäuse 90 °C",
+    "cond_en": "case 90 °C"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "3"
+   }
+  ],
+  "specs_note": "Bei 14,4 V und 25 °C, soweit nicht anders angegeben; Ausgangsleistung bei 10 % Klirrfaktor, 1 kHz; Frequenzgang 40 Hz–15 kHz (−3 dB). Quelle: ST TDA2003A, Doc ID 018796 Rev 4 (abgekündigt).",
+  "specs_note_en": "At 14.4 V and 25 °C unless noted otherwise; output power at 10% distortion, 1 kHz; frequency response 40 Hz–15 kHz (−3 dB). Source: ST TDA2003A, Doc ID 018796 Rev 4 (obsolete)."
+ },
+ {
+  "id": "audio_tda2003_h",
+  "name": "TDA2003 (Pentawatt), liegend",
+  "name_en": "TDA2003 (Pentawatt), lying",
+  "prefix": "IC",
+  "category": "Audio amplifiers",
+  "info": "NF-Endstufe, 8–18 V, typ. 10 W an 2 Ω bzw. 6 W an 4 Ω (14,4 V), Ausgangsstrom bis 3,5 A. Belegung und Maße aus dem ST-Datenblatt TDA2003A. Liegend, Kühlfahne unten; auf die Schrift gesehen Pin 1 links. Die Beinchen (Abstand 1,7 mm) passen nicht ins 2,54-mm-Raster: vorn 1-3-5, hinten 2-4, jedes bis etwa 1,1 mm biegen. Kühlfahne = Masse (Pin 3), Kühlkörper nötig.",
+  "info_en": "Audio power amplifier, 8–18 V, typ. 10 W into 2 Ω or 6 W into 4 Ω (14.4 V), output current up to 3.5 A. Pinout and dimensions from the ST datasheet TDA2003A. Lying flat, tab down; looking at the marking pin 1 is on the left. The leads (1.7 mm pitch) do not fit the 2.54 mm grid: front row 1-3-5, back row 2-4, bend each by up to about 1.1 mm. Tab = ground (pin 3), heat sink required.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "+IN"
+   },
+   {
+    "x": 0,
+    "y": -2,
+    "name": "−IN"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": -2,
+    "name": "OUT"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "VS"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": -0.589,
+    "y1": -2.634,
+    "x2": -0.589,
+    "y2": -0.9,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": -0.589,
+    "y1": -0.9,
+    "x2": 0,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 0.331,
+    "y1": -2.634,
+    "x2": 0,
+    "y2": -2,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1.0,
+    "y1": -2.634,
+    "x2": 1.0,
+    "y2": -0.9,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1.0,
+    "y1": -0.9,
+    "x2": 1,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1.669,
+    "y1": -2.634,
+    "x2": 2,
+    "y2": -2,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.589,
+    "y1": -2.634,
+    "x2": 2.589,
+    "y2": -0.9,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.589,
+    "y1": -0.9,
+    "x2": 2,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "rect",
+    "x": -1.047,
+    "y": -8.717,
+    "w": 4.094,
+    "h": 2.48,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.047,
+    "y": -6.236,
+    "w": 4.094,
+    "h": 3.602,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1,
+    "cy": -7.614,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "text",
+    "x": -1.15,
+    "y": -1.75,
+    "text": "−IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.15,
+    "y": -1.75,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.65,
+    "text": "+IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.65,
+    "text": "VS",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "+IN",
+    "func": "Nichtinvertierender Eingang",
+    "func_en": "Non-inverting input"
+   },
+   {
+    "pin": "2",
+    "name": "−IN",
+    "func": "Invertierender Eingang",
+    "func_en": "Inverting input"
+   },
+   {
+    "pin": "3",
+    "name": "GND",
+    "func": "Masse, mit der Kühlfahne verbunden",
+    "func_en": "Ground, connected to the tab"
+   },
+   {
+    "pin": "4",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "5",
+    "name": "VS",
+    "func": "Versorgungsspannung",
+    "func_en": "Supply voltage"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "min": "8",
+    "max": "18"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "44",
+    "max": "50"
+   },
+   {
+    "name": "Ruhespannung am Ausgang",
+    "name_en": "Quiescent output voltage",
+    "unit": "V",
+    "min": "6.1",
+    "typ": "6.9",
+    "max": "7.7"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "min": "5.5",
+    "typ": "6",
+    "cond": "4 Ω",
+    "cond_en": "4 Ω"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "typ": "7.5",
+    "cond": "3,2 Ω",
+    "cond_en": "3.2 Ω"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "min": "9",
+    "typ": "10",
+    "cond": "2 Ω",
+    "cond_en": "2 Ω"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "typ": "12",
+    "cond": "1,6 Ω",
+    "cond_en": "1.6 Ω"
+   },
+   {
+    "name": "Klirrfaktor",
+    "name_en": "Total harmonic distortion",
+    "unit": "%",
+    "typ": "0.15",
+    "cond": "0,05–4,5 W, 4 Ω",
+    "cond_en": "0.05–4.5 W, 4 Ω"
+   },
+   {
+    "name": "Verstärkung",
+    "name_en": "Closed-loop gain",
+    "unit": "dB",
+    "min": "39.3",
+    "typ": "40",
+    "max": "40.3",
+    "cond": "Testschaltung",
+    "cond_en": "test circuit"
+   },
+   {
+    "name": "Leerlaufverstärkung",
+    "name_en": "Open-loop gain",
+    "unit": "dB",
+    "typ": "80",
+    "cond": "1 kHz",
+    "cond_en": "1 kHz"
+   },
+   {
+    "name": "Eingangswiderstand",
+    "name_en": "Input resistance",
+    "unit": "kΩ",
+    "min": "70",
+    "typ": "150"
+   },
+   {
+    "name": "Wirkungsgrad",
+    "name_en": "Efficiency",
+    "unit": "%",
+    "typ": "69",
+    "cond": "6 W, 4 Ω",
+    "cond_en": "6 W, 4 Ω"
+   },
+   {
+    "name": "Störunterdrückung der Versorgung",
+    "name_en": "Supply voltage rejection",
+    "unit": "dB",
+    "min": "30",
+    "typ": "36",
+    "cond": "100 Hz",
+    "cond_en": "100 Hz"
+   },
+   {
+    "name": "Ausgangsspitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "max": "3.5",
+    "cond": "wiederholt",
+    "cond_en": "repetitive"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "20",
+    "cond": "Gehäuse 90 °C",
+    "cond_en": "case 90 °C"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "3"
+   }
+  ],
+  "specs_note": "Bei 14,4 V und 25 °C, soweit nicht anders angegeben; Ausgangsleistung bei 10 % Klirrfaktor, 1 kHz; Frequenzgang 40 Hz–15 kHz (−3 dB). Quelle: ST TDA2003A, Doc ID 018796 Rev 4 (abgekündigt).",
+  "specs_note_en": "At 14.4 V and 25 °C unless noted otherwise; output power at 10% distortion, 1 kHz; frequency response 40 Hz–15 kHz (−3 dB). Source: ST TDA2003A, Doc ID 018796 Rev 4 (obsolete)."
+ },
+ {
+  "id": "audio_tda2030a_v",
+  "name": "TDA2030A (Pentawatt), stehend",
+  "name_en": "TDA2030A (Pentawatt), upright",
+  "prefix": "IC",
+  "category": "Audio amplifiers",
+  "info": "NF-Endstufe für symmetrische Versorgung ±6 bis ±22 V (oder einfach 12–44 V), typ. 18 W an 4 Ω bei ±16 V, Ausgangsstrom bis 3,5 A. Achtung: Die Kühlfahne liegt an −VS (Pin 3), nicht an Masse; Kühlkörper bei symmetrischer Versorgung isoliert montieren. Stehend, Kühlfahne hinten; von vorn (Schrift lesbar) Pin 1 links. Die Beinchen (Abstand 1,7 mm) passen nicht ins 2,54-mm-Raster: vorn 1-3-5, hinten 2-4, jedes bis etwa 1,0 mm biegen. Kühlkörper nötig.",
+  "info_en": "Audio power amplifier for a split supply of ±6 to ±22 V (or single 12–44 V), typ. 18 W into 4 Ω at ±16 V, output current up to 3.5 A. Caution: the tab is connected to −VS (pin 3), not to ground; mount the heat sink insulated with a split supply. Upright, tab at the back; seen from the front (marking readable) pin 1 is on the left. The leads (1.7 mm pitch) do not fit the 2.54 mm grid: front row 1-3-5, back row 2-4, bend each by up to about 1.0 mm. Heat sink required.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "+IN"
+   },
+   {
+    "x": 0,
+    "y": -2,
+    "name": "−IN"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "−VS"
+   },
+   {
+    "x": 2,
+    "y": -2,
+    "name": "OUT"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "+VS"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": -0.339,
+    "y1": -1.669,
+    "x2": 0,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1.0,
+    "y1": -1.669,
+    "x2": 1,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.339,
+    "y1": -1.669,
+    "x2": 2,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "rect",
+    "x": -1.047,
+    "y": -3.559,
+    "w": 4.094,
+    "h": 0.539,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.047,
+    "y": -3.02,
+    "w": 4.094,
+    "h": 1.35,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -2.68,
+    "text": "−IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -2.68,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.65,
+    "text": "+IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "−VS",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.65,
+    "text": "+VS",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "+IN",
+    "func": "Nichtinvertierender Eingang",
+    "func_en": "Non-inverting input"
+   },
+   {
+    "pin": "2",
+    "name": "−IN",
+    "func": "Invertierender Eingang",
+    "func_en": "Inverting input"
+   },
+   {
+    "pin": "3",
+    "name": "−VS",
+    "func": "Negative Versorgung",
+    "func_en": "Negative supply",
+    "note": "mit der Kühlfahne verbunden; bei einfacher Versorgung Masse",
+    "note_en": "connected to the tab; ground with a single supply"
+   },
+   {
+    "pin": "4",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "5",
+    "name": "+VS",
+    "func": "Positive Versorgung",
+    "func_en": "Positive supply"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "min": "±6",
+    "max": "±22"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "50",
+    "max": "80"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "min": "15",
+    "typ": "18",
+    "cond": "4 Ω",
+    "cond_en": "4 Ω"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "min": "10",
+    "typ": "12",
+    "cond": "8 Ω",
+    "cond_en": "8 Ω"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "min": "13",
+    "typ": "16",
+    "cond": "8 Ω, ±19 V",
+    "cond_en": "8 Ω, ±19 V"
+   },
+   {
+    "name": "Klirrfaktor",
+    "name_en": "Total harmonic distortion",
+    "unit": "%",
+    "typ": "0.08",
+    "cond": "0,1–14 W, 4 Ω, 40 Hz–15 kHz",
+    "cond_en": "0.1–14 W, 4 Ω, 40 Hz–15 kHz"
+   },
+   {
+    "name": "Leistungsbandbreite",
+    "name_en": "Power bandwidth",
+    "unit": "kHz",
+    "typ": "100",
+    "cond": "15 W, 4 Ω",
+    "cond_en": "15 W, 4 Ω"
+   },
+   {
+    "name": "Anstiegsrate",
+    "name_en": "Slew rate",
+    "unit": "V/µs",
+    "typ": "8"
+   },
+   {
+    "name": "Leerlaufverstärkung",
+    "name_en": "Open-loop gain",
+    "unit": "dB",
+    "typ": "80",
+    "cond": "1 kHz",
+    "cond_en": "1 kHz"
+   },
+   {
+    "name": "Offsetspannung",
+    "name_en": "Offset voltage",
+    "unit": "mV",
+    "typ": "±2",
+    "max": "±20"
+   },
+   {
+    "name": "Eingangsstrom",
+    "name_en": "Input bias current",
+    "unit": "µA",
+    "typ": "0.2",
+    "max": "2"
+   },
+   {
+    "name": "Eingangswiderstand",
+    "name_en": "Input resistance",
+    "unit": "MΩ",
+    "min": "0.5",
+    "typ": "5"
+   },
+   {
+    "name": "Ausgangsspitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "max": "3.5"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "20",
+    "cond": "Gehäuse 90 °C",
+    "cond_en": "case 90 °C"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "3"
+   }
+  ],
+  "specs_note": "Bei ±16 V und 25 °C, soweit nicht anders angegeben; Ausgangsleistung bei 0,5 % Klirrfaktor, 40 Hz–15 kHz, Verstärkung 26 dB. Offsetspannung und Eingangsstrom bei ±22 V. Quelle: ST TDA2030A, Doc ID 1459 Rev 2 (abgekündigt).",
+  "specs_note_en": "At ±16 V and 25 °C unless noted otherwise; output power at 0.5% distortion, 40 Hz–15 kHz, gain 26 dB. Offset voltage and input bias current at ±22 V. Source: ST TDA2030A, Doc ID 1459 Rev 2 (obsolete)."
+ },
+ {
+  "id": "audio_tda2002_v",
+  "name": "TDA2002 (Pentawatt), stehend",
+  "name_en": "TDA2002 (Pentawatt), upright",
+  "prefix": "IC",
+  "category": "Audio amplifiers",
+  "info": "NF-Endstufe, 8–18 V, typ. 8 W an 2 Ω bzw. 5,2 W an 4 Ω (14,4 V), Ausgangsstrom bis 3,5 A. Belegung wie TDA2003. Stehend, Kühlfahne hinten; von vorn (Schrift lesbar) Pin 1 links. Die Beinchen (Abstand 1,7 mm) passen nicht ins 2,54-mm-Raster: vorn 1-3-5, hinten 2-4, jedes bis etwa 1,0 mm biegen. Kühlfahne = Masse (Pin 3), Kühlkörper nötig. Maße vom Pentawatt-Gehäuse des TDA2003 übernommen, weil das Datenblatt keine nennt.",
+  "info_en": "Audio power amplifier, 8–18 V, typ. 8 W into 2 Ω or 5.2 W into 4 Ω (14.4 V), output current up to 3.5 A. Same pinout as the TDA2003. Upright, tab at the back; seen from the front (marking readable) pin 1 is on the left. The leads (1.7 mm pitch) do not fit the 2.54 mm grid: front row 1-3-5, back row 2-4, bend each by up to about 1.0 mm. Tab = ground (pin 3), heat sink required. Dimensions taken from the Pentawatt package of the TDA2003, as the datasheet gives none.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "+IN"
+   },
+   {
+    "x": 0,
+    "y": -2,
+    "name": "−IN"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": -2,
+    "name": "OUT"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "VS"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": -0.339,
+    "y1": -1.669,
+    "x2": 0,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1.0,
+    "y1": -1.669,
+    "x2": 1,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.339,
+    "y1": -1.669,
+    "x2": 2,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "rect",
+    "x": -1.047,
+    "y": -3.559,
+    "w": 4.094,
+    "h": 0.539,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.047,
+    "y": -3.02,
+    "w": 4.094,
+    "h": 1.35,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -2.68,
+    "text": "−IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -2.68,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.65,
+    "text": "+IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.65,
+    "text": "VS",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "+IN",
+    "func": "Nichtinvertierender Eingang",
+    "func_en": "Non-inverting input"
+   },
+   {
+    "pin": "2",
+    "name": "−IN",
+    "func": "Invertierender Eingang",
+    "func_en": "Inverting input"
+   },
+   {
+    "pin": "3",
+    "name": "GND",
+    "func": "Masse, mit der Kühlfahne verbunden",
+    "func_en": "Ground, connected to the tab"
+   },
+   {
+    "pin": "4",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "5",
+    "name": "VS",
+    "func": "Versorgungsspannung",
+    "func_en": "Supply voltage"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "min": "8",
+    "max": "18"
+   },
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "max": "28",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "45",
+    "max": "80"
+   },
+   {
+    "name": "Ruhespannung am Ausgang",
+    "name_en": "Quiescent output voltage",
+    "unit": "V",
+    "min": "6.4",
+    "typ": "7.2",
+    "max": "8.0"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "min": "4.8",
+    "typ": "5.2",
+    "cond": "4 Ω",
+    "cond_en": "4 Ω"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "min": "7",
+    "typ": "8",
+    "cond": "2 Ω",
+    "cond_en": "2 Ω"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "typ": "6.5",
+    "cond": "4 Ω, 16 V",
+    "cond_en": "4 Ω, 16 V"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "typ": "10",
+    "cond": "2 Ω, 16 V",
+    "cond_en": "2 Ω, 16 V"
+   },
+   {
+    "name": "Klirrfaktor",
+    "name_en": "Total harmonic distortion",
+    "unit": "%",
+    "typ": "0.2",
+    "cond": "0,05–3,5 W, 4 Ω",
+    "cond_en": "0.05–3.5 W, 4 Ω"
+   },
+   {
+    "name": "Verstärkung",
+    "name_en": "Closed-loop gain",
+    "unit": "dB",
+    "min": "39.5",
+    "typ": "40",
+    "max": "40.5",
+    "cond": "Testschaltung",
+    "cond_en": "test circuit"
+   },
+   {
+    "name": "Leerlaufverstärkung",
+    "name_en": "Open-loop gain",
+    "unit": "dB",
+    "typ": "80",
+    "cond": "1 kHz",
+    "cond_en": "1 kHz"
+   },
+   {
+    "name": "Eingangswiderstand",
+    "name_en": "Input resistance",
+    "unit": "kΩ",
+    "min": "70",
+    "typ": "150"
+   },
+   {
+    "name": "Wirkungsgrad",
+    "name_en": "Efficiency",
+    "unit": "%",
+    "typ": "68",
+    "cond": "5,2 W, 4 Ω",
+    "cond_en": "5.2 W, 4 Ω"
+   },
+   {
+    "name": "Störunterdrückung der Versorgung",
+    "name_en": "Supply voltage rejection",
+    "unit": "dB",
+    "min": "30",
+    "typ": "35",
+    "cond": "100 Hz",
+    "cond_en": "100 Hz"
+   },
+   {
+    "name": "Ausgangsspitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "max": "3.5",
+    "cond": "wiederholt",
+    "cond_en": "repetitive"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "15",
+    "cond": "Gehäuse 90 °C",
+    "cond_en": "case 90 °C"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "4"
+   }
+  ],
+  "specs_note": "Bei 14,4 V und 25 °C, soweit nicht anders angegeben; Ausgangsleistung bei 10 % Klirrfaktor, 1 kHz; Frequenzgang 40 Hz–15 kHz (−3 dB). Dem TDA2002A fehlt der Schutz gegen Überspannung. Quelle: Fairchild TDA2002/TDA2002A.",
+  "specs_note_en": "At 14.4 V and 25 °C unless noted otherwise; output power at 10% distortion, 1 kHz; frequency response 40 Hz–15 kHz (−3 dB). The TDA2002A lacks the overvoltage protection. Source: Fairchild TDA2002/TDA2002A."
+ },
+ {
+  "id": "audio_tda2002_h",
+  "name": "TDA2002 (Pentawatt), liegend",
+  "name_en": "TDA2002 (Pentawatt), lying",
+  "prefix": "IC",
+  "category": "Audio amplifiers",
+  "info": "NF-Endstufe, 8–18 V, typ. 8 W an 2 Ω bzw. 5,2 W an 4 Ω (14,4 V), Ausgangsstrom bis 3,5 A. Belegung wie TDA2003. Liegend, Kühlfahne unten; auf die Schrift gesehen Pin 1 links. Die Beinchen (Abstand 1,7 mm) passen nicht ins 2,54-mm-Raster: vorn 1-3-5, hinten 2-4, jedes bis etwa 1,1 mm biegen. Kühlfahne = Masse (Pin 3), Kühlkörper nötig. Maße vom Pentawatt-Gehäuse des TDA2003 übernommen, weil das Datenblatt keine nennt.",
+  "info_en": "Audio power amplifier, 8–18 V, typ. 8 W into 2 Ω or 5.2 W into 4 Ω (14.4 V), output current up to 3.5 A. Same pinout as the TDA2003. Lying flat, tab down; looking at the marking pin 1 is on the left. The leads (1.7 mm pitch) do not fit the 2.54 mm grid: front row 1-3-5, back row 2-4, bend each by up to about 1.1 mm. Tab = ground (pin 3), heat sink required. Dimensions taken from the Pentawatt package of the TDA2003, as the datasheet gives none.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "+IN"
+   },
+   {
+    "x": 0,
+    "y": -2,
+    "name": "−IN"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": -2,
+    "name": "OUT"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "VS"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "line",
+    "x1": -0.589,
+    "y1": -2.634,
+    "x2": -0.589,
+    "y2": -0.9,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": -0.589,
+    "y1": -0.9,
+    "x2": 0,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 0.331,
+    "y1": -2.634,
+    "x2": 0,
+    "y2": -2,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1.0,
+    "y1": -2.634,
+    "x2": 1.0,
+    "y2": -0.9,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1.0,
+    "y1": -0.9,
+    "x2": 1,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1.669,
+    "y1": -2.634,
+    "x2": 2,
+    "y2": -2,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.589,
+    "y1": -2.634,
+    "x2": 2.589,
+    "y2": -0.9,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2.589,
+    "y1": -0.9,
+    "x2": 2,
+    "y2": 0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "rect",
+    "x": -1.047,
+    "y": -8.717,
+    "w": 4.094,
+    "h": 2.48,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.047,
+    "y": -6.236,
+    "w": 4.094,
+    "h": 3.602,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1,
+    "cy": -7.614,
+    "r": 0.988,
+    "r_inner": 0.738,
+    "fill": "#555555"
+   },
+   {
+    "shape": "text",
+    "x": -1.15,
+    "y": -1.75,
+    "text": "−IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.15,
+    "y": -1.75,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.65,
+    "text": "+IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.55,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.65,
+    "text": "VS",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "+IN",
+    "func": "Nichtinvertierender Eingang",
+    "func_en": "Non-inverting input"
+   },
+   {
+    "pin": "2",
+    "name": "−IN",
+    "func": "Invertierender Eingang",
+    "func_en": "Inverting input"
+   },
+   {
+    "pin": "3",
+    "name": "GND",
+    "func": "Masse, mit der Kühlfahne verbunden",
+    "func_en": "Ground, connected to the tab"
+   },
+   {
+    "pin": "4",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "5",
+    "name": "VS",
+    "func": "Versorgungsspannung",
+    "func_en": "Supply voltage"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "min": "8",
+    "max": "18"
+   },
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "max": "28",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "45",
+    "max": "80"
+   },
+   {
+    "name": "Ruhespannung am Ausgang",
+    "name_en": "Quiescent output voltage",
+    "unit": "V",
+    "min": "6.4",
+    "typ": "7.2",
+    "max": "8.0"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "min": "4.8",
+    "typ": "5.2",
+    "cond": "4 Ω",
+    "cond_en": "4 Ω"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "min": "7",
+    "typ": "8",
+    "cond": "2 Ω",
+    "cond_en": "2 Ω"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "typ": "6.5",
+    "cond": "4 Ω, 16 V",
+    "cond_en": "4 Ω, 16 V"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "typ": "10",
+    "cond": "2 Ω, 16 V",
+    "cond_en": "2 Ω, 16 V"
+   },
+   {
+    "name": "Klirrfaktor",
+    "name_en": "Total harmonic distortion",
+    "unit": "%",
+    "typ": "0.2",
+    "cond": "0,05–3,5 W, 4 Ω",
+    "cond_en": "0.05–3.5 W, 4 Ω"
+   },
+   {
+    "name": "Verstärkung",
+    "name_en": "Closed-loop gain",
+    "unit": "dB",
+    "min": "39.5",
+    "typ": "40",
+    "max": "40.5",
+    "cond": "Testschaltung",
+    "cond_en": "test circuit"
+   },
+   {
+    "name": "Leerlaufverstärkung",
+    "name_en": "Open-loop gain",
+    "unit": "dB",
+    "typ": "80",
+    "cond": "1 kHz",
+    "cond_en": "1 kHz"
+   },
+   {
+    "name": "Eingangswiderstand",
+    "name_en": "Input resistance",
+    "unit": "kΩ",
+    "min": "70",
+    "typ": "150"
+   },
+   {
+    "name": "Wirkungsgrad",
+    "name_en": "Efficiency",
+    "unit": "%",
+    "typ": "68",
+    "cond": "5,2 W, 4 Ω",
+    "cond_en": "5.2 W, 4 Ω"
+   },
+   {
+    "name": "Störunterdrückung der Versorgung",
+    "name_en": "Supply voltage rejection",
+    "unit": "dB",
+    "min": "30",
+    "typ": "35",
+    "cond": "100 Hz",
+    "cond_en": "100 Hz"
+   },
+   {
+    "name": "Ausgangsspitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "max": "3.5",
+    "cond": "wiederholt",
+    "cond_en": "repetitive"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "15",
+    "cond": "Gehäuse 90 °C",
+    "cond_en": "case 90 °C"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "4"
+   }
+  ],
+  "specs_note": "Bei 14,4 V und 25 °C, soweit nicht anders angegeben; Ausgangsleistung bei 10 % Klirrfaktor, 1 kHz; Frequenzgang 40 Hz–15 kHz (−3 dB). Dem TDA2002A fehlt der Schutz gegen Überspannung. Quelle: Fairchild TDA2002/TDA2002A.",
+  "specs_note_en": "At 14.4 V and 25 °C unless noted otherwise; output power at 10% distortion, 1 kHz; frequency response 40 Hz–15 kHz (−3 dB). The TDA2002A lacks the overvoltage protection. Source: Fairchild TDA2002/TDA2002A."
+ },
+ {
+  "id": "audio_tda1519c_sil9p",
+  "name": "TDA1519C (SIL9P), stehend",
+  "name_en": "TDA1519C (SIL9P), upright",
+  "prefix": "IC",
+  "category": "Audio amplifiers",
+  "info": "Stereo-NF-Endstufe 2 × 11 W an 2 Ω bzw. 2 × 6 W an 4 Ω, als Brücke 22 W an 4 Ω (14,4 V, 10 % Klirrfaktor), 6–17,5 V. Verstärkung fest 40 dB (Brücke 46 dB). Gehäuse SOT131-2, die neun Beinchen passen genau ins Raster 2,54 mm. Stehend, Metallfläche hinten; von vorn (Schrift lesbar) Pin 1 links. Kühlkörper nötig, er wird hinten angeschraubt.",
+  "info_en": "Stereo audio power amplifier 2 × 11 W into 2 Ω or 2 × 6 W into 4 Ω, bridged 22 W into 4 Ω (14.4 V, 10% distortion), 6–17.5 V. Fixed gain 40 dB (bridge 46 dB). Package SOT131-2, the nine leads fit the 2.54 mm grid exactly. Upright, metal base at the back; seen from the front (marking readable) pin 1 is on the left. Heat sink required, it is screwed on at the back.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "NINV"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "RR"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "OUT1"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "GND2"
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "name": "OUT2"
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "name": "VP"
+   },
+   {
+    "x": 7,
+    "y": 0,
+    "name": "M/SS"
+   },
+   {
+    "x": 8,
+    "y": 0,
+    "name": "INV"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.685,
+    "y": -0.768,
+    "w": 9.37,
+    "h": 1.772,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "rect",
+    "x": 2.031,
+    "y": -0.768,
+    "w": 3.937,
+    "h": 0.197,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.42,
+    "cy": 0.75,
+    "r": 0.12,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.4,
+    "text": "NINV",
+    "size": 0.42,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 1.9,
+    "text": "GND1",
+    "size": 0.42,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.4,
+    "text": "RR",
+    "size": 0.42,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 1.9,
+    "text": "OUT1",
+    "size": 0.42,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": 1.4,
+    "text": "GND2",
+    "size": 0.42,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 5,
+    "y": 1.9,
+    "text": "OUT2",
+    "size": 0.42,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 6,
+    "y": 1.4,
+    "text": "VP",
+    "size": 0.42,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 7,
+    "y": 1.9,
+    "text": "M/SS",
+    "size": 0.42,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 8,
+    "y": 1.4,
+    "text": "INV",
+    "size": 0.42,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "NINV",
+    "func": "Nichtinvertierender Eingang",
+    "func_en": "Non-inverting input"
+   },
+   {
+    "pin": "2",
+    "name": "GND1",
+    "func": "Signalmasse",
+    "func_en": "Signal ground"
+   },
+   {
+    "pin": "3",
+    "name": "RR",
+    "func": "Brummunterdrückung (Elko 100 µF nach Masse)",
+    "func_en": "Ripple rejection (100 µF to ground)"
+   },
+   {
+    "pin": "4",
+    "name": "OUT1",
+    "func": "Ausgang 1",
+    "func_en": "Output 1"
+   },
+   {
+    "pin": "5",
+    "name": "GND2",
+    "func": "Leistungsmasse",
+    "func_en": "Power ground"
+   },
+   {
+    "pin": "6",
+    "name": "OUT2",
+    "func": "Ausgang 2",
+    "func_en": "Output 2"
+   },
+   {
+    "pin": "7",
+    "name": "VP",
+    "func": "Versorgungsspannung",
+    "func_en": "Supply voltage"
+   },
+   {
+    "pin": "8",
+    "name": "M/SS",
+    "func": "Schalteingang Stumm/Standby",
+    "func_en": "Mute/standby switch input",
+    "note": "über 8,5 V: ein; 3,3–6,4 V: stumm; unter 2 V: Standby",
+    "note_en": "above 8.5 V: on; 3.3–6.4 V: mute; below 2 V: standby"
+   },
+   {
+    "pin": "9",
+    "name": "INV",
+    "func": "Invertierender Eingang",
+    "func_en": "Inverting input"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "min": "6",
+    "typ": "14.4",
+    "max": "17.5"
+   },
+   {
+    "name": "Versorgung",
+    "name_en": "Supply",
+    "unit": "V",
+    "max": "30",
+    "cond": "nicht in Betrieb",
+    "cond_en": "not operating"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "40",
+    "max": "80"
+   },
+   {
+    "name": "Standby-Strom",
+    "name_en": "Standby current",
+    "unit": "µA",
+    "max": "100"
+   },
+   {
+    "name": "Ausgangsleistung je Kanal",
+    "name_en": "Output power per channel",
+    "unit": "W",
+    "min": "5.5",
+    "typ": "6",
+    "cond": "Stereo, 4 Ω",
+    "cond_en": "stereo, 4 Ω"
+   },
+   {
+    "name": "Ausgangsleistung je Kanal",
+    "name_en": "Output power per channel",
+    "unit": "W",
+    "min": "10",
+    "typ": "11",
+    "cond": "Stereo, 2 Ω",
+    "cond_en": "stereo, 2 Ω"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "min": "20",
+    "typ": "22",
+    "cond": "Brücke, 4 Ω",
+    "cond_en": "bridge, 4 Ω"
+   },
+   {
+    "name": "Klirrfaktor",
+    "name_en": "Total harmonic distortion",
+    "unit": "%",
+    "typ": "0.1",
+    "cond": "1 W",
+    "cond_en": "1 W"
+   },
+   {
+    "name": "Verstärkung",
+    "name_en": "Voltage gain",
+    "unit": "dB",
+    "min": "39",
+    "typ": "40",
+    "max": "41",
+    "cond": "Stereo",
+    "cond_en": "stereo"
+   },
+   {
+    "name": "Verstärkung",
+    "name_en": "Voltage gain",
+    "unit": "dB",
+    "min": "45",
+    "typ": "46",
+    "max": "47",
+    "cond": "Brücke",
+    "cond_en": "bridge"
+   },
+   {
+    "name": "Kanaltrennung",
+    "name_en": "Channel separation",
+    "unit": "dB",
+    "min": "40"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "40",
+    "cond": "Stereo, 100 Hz",
+    "cond_en": "stereo, 100 Hz"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "34",
+    "cond": "Brücke, 100 Hz",
+    "cond_en": "bridge, 100 Hz"
+   },
+   {
+    "name": "Eingangswiderstand",
+    "name_en": "Input impedance",
+    "unit": "kΩ",
+    "min": "50",
+    "typ": "60",
+    "max": "75",
+    "cond": "Stereo",
+    "cond_en": "stereo"
+   },
+   {
+    "name": "Eingangswiderstand",
+    "name_en": "Input impedance",
+    "unit": "kΩ",
+    "min": "25",
+    "typ": "30",
+    "max": "38",
+    "cond": "Brücke",
+    "cond_en": "bridge"
+   },
+   {
+    "name": "Offsetspannung am Ausgang",
+    "name_en": "Output offset voltage",
+    "unit": "mV",
+    "max": "250"
+   },
+   {
+    "name": "Ausgangsspitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "A",
+    "max": "4",
+    "cond": "wiederholt",
+    "cond_en": "repetitive"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "25",
+    "cond": "idealer Kühlkörper",
+    "cond_en": "infinite heat sink"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "typ": "3"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "typ": "40",
+    "cond": "ohne Kühlkörper",
+    "cond_en": "no heat sink"
+   }
+  ],
+  "specs_note": "Bei 14,4 V, 25 °C und 1 kHz, soweit nicht anders angegeben; Ausgangsleistung bei 10 % Klirrfaktor. Volle Funktion mit Tonsignal ab 8,5 V. Quelle: NXP TDA1519C, 28.01.2004.",
+  "specs_note_en": "At 14.4 V, 25 °C and 1 kHz unless noted otherwise; output power at 10% distortion. AC operation from 8.5 V. Source: NXP TDA1519C, 2004 Jan 28."
+ }
+]

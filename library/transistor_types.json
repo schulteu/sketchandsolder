@@ -1,0 +1,8344 @@
+[
+ {
+  "name": "BC546/7/8 (NPN)",
+  "name_en": "BC546/7/8 (NPN)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "NPN-Transistoren",
+  "group_en": "NPN transistors",
+  "info": "BC546/7/8, NPN. Gehäuse TO-92 (C-B-E), Belegung C-B-E. Universal-Kleinsignaltransistor, UCEO 65/45/30 V (BC546/547/548), IC 100 mA. Verstärkungsgruppen A, B, C. Von der flachen Seite gesehen C-B-E.",
+  "info_en": "BC546/7/8, NPN. Package TO-92 (C-B-E), pinout C-B-E. General-purpose small-signal transistor, VCEO 65/45/30 V (BC546/547/548), IC 100 mA. Gain groups A, B, C. Seen from the flat side C-B-E.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   },
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "65",
+    "cond": "BC546",
+    "cond_en": "BC546"
+   },
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "45",
+    "cond": "BC547",
+    "cond_en": "BC547"
+   },
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "30",
+    "cond": "BC548",
+    "cond_en": "BC548"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "80",
+    "cond": "BC546",
+    "cond_en": "BC546"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "50",
+    "cond": "BC547",
+    "cond_en": "BC547"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "30",
+    "cond": "BC548",
+    "cond_en": "BC548"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "6",
+    "cond": "BC546/547",
+    "cond_en": "BC546/547"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "5",
+    "cond": "BC548",
+    "cond_en": "BC548"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "100"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "200",
+    "cond": "Spitze",
+    "cond_en": "peak"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "500",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "110",
+    "max": "450",
+    "cond": "2 mA, BC546",
+    "cond_en": "2 mA, BC546"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "110",
+    "max": "800",
+    "cond": "2 mA, BC547/548",
+    "cond_en": "2 mA, BC547/548"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "110",
+    "max": "220",
+    "cond": "2 mA, Gruppe A",
+    "cond_en": "2 mA, group A"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "200",
+    "max": "450",
+    "cond": "2 mA, Gruppe B",
+    "cond_en": "2 mA, group B"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "420",
+    "max": "800",
+    "cond": "2 mA, Gruppe C",
+    "cond_en": "2 mA, group C"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.25",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.60",
+    "cond": "100 mA",
+    "cond_en": "100 mA"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "min": "0.55",
+    "max": "0.70",
+    "cond": "2 mA",
+    "cond_en": "2 mA"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "max": "0.77",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "typ": "300",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "max": "4.5",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "max": "10",
+    "cond": "0,2 mA, 1 kHz",
+    "cond_en": "0.2 mA, 1 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "250"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Die Gruppe steht als Buchstabe hinter dem Typ (z. B. BC547B). Quelle: CDIL BC546–548, Rev. 3.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. The group is the letter after the type (e.g. BC547B). Source: CDIL BC546–548, Rev. 3."
+ },
+ {
+  "name": "BC549/550 (NPN)",
+  "name_en": "BC549/550 (NPN)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "NPN-Transistoren",
+  "group_en": "NPN transistors",
+  "info": "BC549/550, NPN. Gehäuse TO-92 (C-B-E), Belegung C-B-E. Rauscharmer Kleinsignaltransistor, UCEO 30/45 V (BC549/550), IC 100 mA. Verstärkungsgruppen B, C.",
+  "info_en": "BC549/550, NPN. Package TO-92 (C-B-E), pinout C-B-E. Low-noise small-signal transistor, VCEO 30/45 V (BC549/550), IC 100 mA. Gain groups B, C.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   },
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "30",
+    "cond": "BC549",
+    "cond_en": "BC549"
+   },
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "45",
+    "cond": "BC550",
+    "cond_en": "BC550"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "30",
+    "cond": "BC549",
+    "cond_en": "BC549"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "50",
+    "cond": "BC550",
+    "cond_en": "BC550"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "100"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "625",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "100",
+    "cond": "10 µA, Gruppe B/C",
+    "cond_en": "10 µA, group B/C"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "110",
+    "max": "220",
+    "cond": "2 mA, Gruppe A",
+    "cond_en": "2 mA, group A"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "200",
+    "max": "450",
+    "cond": "2 mA, Gruppe B",
+    "cond_en": "2 mA, group B"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "420",
+    "max": "800",
+    "cond": "2 mA, Gruppe C",
+    "cond_en": "2 mA, group C"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.25",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.60",
+    "cond": "100 mA",
+    "cond_en": "100 mA"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "min": "0.55",
+    "max": "0.70",
+    "cond": "2 mA",
+    "cond_en": "2 mA"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "typ": "250",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "typ": "2.5",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "max": "2.5",
+    "cond": "0,2 mA, 2 kΩ, 30 Hz–15 kHz",
+    "cond_en": "0.2 mA, 2 kΩ, 30 Hz–15 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "83.3"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "200"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Die Gruppe steht als Buchstabe hinter dem Typ (z. B. BC550B). Quelle: CDIL BC549/550, Rev. 1.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. The group is the letter after the type (e.g. BC550B). Source: CDIL BC549/550, Rev. 1."
+ },
+ {
+  "name": "2N3903/3904 (NPN)",
+  "name_en": "2N3903/3904 (NPN)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "NPN-Transistoren",
+  "group_en": "NPN transistors",
+  "info": "2N3903/3904, NPN. Gehäuse TO-92 (E-B-C), Belegung E-B-C. Schalt- und Kleinsignaltransistor, UCEO 40 V, IC 200 mA. Von der flachen Seite gesehen E-B-C.",
+  "info_en": "2N3903/3904, NPN. Package TO-92 (E-B-C), pinout E-B-C. Switching and small-signal transistor, VCEO 40 V, IC 200 mA. Seen from the flat side E-B-C.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "C"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   },
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "40"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "60"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "6"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "200"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "625",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "20",
+    "cond": "0,1 mA, 2N3903",
+    "cond_en": "0.1 mA, 2N3903"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "35",
+    "cond": "1 mA, 2N3903",
+    "cond_en": "1 mA, 2N3903"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "50",
+    "max": "150",
+    "cond": "10 mA, 2N3903",
+    "cond_en": "10 mA, 2N3903"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "15",
+    "cond": "100 mA, 2N3903",
+    "cond_en": "100 mA, 2N3903"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "40",
+    "cond": "0,1 mA, 2N3904",
+    "cond_en": "0.1 mA, 2N3904"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "70",
+    "cond": "1 mA, 2N3904",
+    "cond_en": "1 mA, 2N3904"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "100",
+    "max": "300",
+    "cond": "10 mA, 2N3904",
+    "cond_en": "10 mA, 2N3904"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "30",
+    "cond": "100 mA, 2N3904",
+    "cond_en": "100 mA, 2N3904"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.20",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.30",
+    "cond": "50 mA",
+    "cond_en": "50 mA"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "min": "0.65",
+    "max": "0.85",
+    "cond": "Sättigung, 10 mA",
+    "cond_en": "saturated, 10 mA"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "min": "250",
+    "cond": "10 mA, 2N3903",
+    "cond_en": "10 mA, 2N3903"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "min": "300",
+    "cond": "10 mA, 2N3904",
+    "cond_en": "10 mA, 2N3904"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "max": "4.0",
+    "cond": "5 V",
+    "cond_en": "5 V"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "max": "6",
+    "cond": "2N3903",
+    "cond_en": "2N3903"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "max": "5",
+    "cond": "2N3904",
+    "cond_en": "2N3904"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "83.3"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "200"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Quelle: CDIL 2N3903/3904.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. Source: CDIL 2N3903/3904."
+ },
+ {
+  "name": "2N2221/2222 (NPN)",
+  "name_en": "2N2221/2222 (NPN)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "NPN-Transistoren",
+  "group_en": "NPN transistors",
+  "info": "2N2221/2222, NPN. Gehäuse TO-18 (Metall, klein), Belegung E-B-C. Schalttransistor im Metallgehäuse, UCEO 30 V, IC 800 mA (CDIL-Datenblatt; die A-Typen haben höhere Spannungen).",
+  "info_en": "2N2221/2222, NPN. Package TO-18 (metal, small), pinout E-B-C. Switching transistor in metal can, VCEO 30 V, IC 800 mA (CDIL datasheet; the A types have higher voltages).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 1,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "name": "C"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.171,
+      1.603
+     ],
+     [
+      -0.225,
+      1.999
+     ],
+     [
+      0.001,
+      2.225
+     ],
+     [
+      0.397,
+      1.829
+     ]
+    ],
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.102,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 0.925,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "text",
+    "x": -0.549,
+    "y": 0.964,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.032,
+    "y": -0.549,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.549,
+    "y": 0.968,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   },
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "30"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "60"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "800"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "500",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "1.2",
+    "cond": "25 °C am Gehäuse",
+    "cond_en": "25 °C case"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "35",
+    "cond": "10 mA, 2N2221",
+    "cond_en": "10 mA, 2N2221"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "40",
+    "max": "120",
+    "cond": "150 mA, 2N2221",
+    "cond_en": "150 mA, 2N2221"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "20",
+    "cond": "500 mA, 2N2221",
+    "cond_en": "500 mA, 2N2221"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "75",
+    "cond": "10 mA, 2N2222",
+    "cond_en": "10 mA, 2N2222"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "100",
+    "max": "300",
+    "cond": "150 mA, 2N2222",
+    "cond_en": "150 mA, 2N2222"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "30",
+    "cond": "500 mA, 2N2222",
+    "cond_en": "500 mA, 2N2222"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.4",
+    "cond": "150 mA",
+    "cond_en": "150 mA"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "1.6",
+    "cond": "500 mA",
+    "cond_en": "500 mA"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "min": "0.6",
+    "max": "1.3",
+    "cond": "Sättigung, 150 mA",
+    "cond_en": "saturated, 150 mA"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "min": "250",
+    "cond": "20 mA",
+    "cond_en": "20 mA"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "max": "8",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Die A-Typen vertragen höhere Spannungen. Quelle: CDIL 2N2221/2222.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. The A types withstand higher voltages. Source: CDIL 2N2221/2222."
+ },
+ {
+  "name": "2N2369/2369A (NPN)",
+  "name_en": "2N2369/2369A (NPN)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "NPN-Transistoren",
+  "group_en": "NPN transistors",
+  "info": "2N2369/2369A, NPN. Gehäuse TO-18 (Metall, klein), Belegung E-B-C. Schneller Schalttransistor, UCEO 15 V, IC 200 mA. Kollektor liegt am Gehäuse.",
+  "info_en": "2N2369/2369A, NPN. Package TO-18 (metal, small), pinout E-B-C. Fast switching transistor, VCEO 15 V, IC 200 mA. Collector connected to the case.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 1,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "name": "C"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.171,
+      1.603
+     ],
+     [
+      -0.225,
+      1.999
+     ],
+     [
+      0.001,
+      2.225
+     ],
+     [
+      0.397,
+      1.829
+     ]
+    ],
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.102,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 0.925,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "text",
+    "x": -0.549,
+    "y": 0.964,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.032,
+    "y": -0.549,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.549,
+    "y": 0.968,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   },
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "15"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "40"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "4.5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "200"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "500",
+    "cond": "Spitze, 10 ms",
+    "cond_en": "peak, 10 ms"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "360",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "1.2",
+    "cond": "25 °C am Gehäuse",
+    "cond_en": "25 °C case"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "40",
+    "max": "120",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "20",
+    "cond": "100 mA",
+    "cond_en": "100 mA"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "typ": "0.2",
+    "max": "0.25",
+    "cond": "10 mA, 2N2369",
+    "cond_en": "10 mA, 2N2369"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "typ": "0.14",
+    "max": "0.2",
+    "cond": "10 mA, 2N2369A",
+    "cond_en": "10 mA, 2N2369A"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "min": "0.7",
+    "max": "0.85",
+    "cond": "Sättigung, 10 mA",
+    "cond_en": "saturated, 10 mA"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "min": "500",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "146"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "486"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Quelle: Comset 2N2369/2369A.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. Source: Comset 2N2369/2369A."
+ },
+ {
+  "name": "2N5109 (NPN)",
+  "name_en": "2N5109 (NPN)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "NPN-Transistoren",
+  "group_en": "NPN transistors",
+  "info": "2N5109, NPN. Gehäuse TO-39 (Metall), Belegung E-B-C. VHF/UHF-Transistor, UCEO 20 V, IC 400 mA. Kollektor am Gehäuse; kurze Leitungen, ggf. Kühlstern.",
+  "info_en": "2N5109, NPN. Package TO-39 (metal), pinout E-B-C. VHF/UHF transistor, VCEO 20 V, IC 400 mA. Collector on the case; short leads, heat sink star if needed.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 1,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "name": "C"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.316,
+      2.09
+     ],
+     [
+      -0.712,
+      2.486
+     ],
+     [
+      -0.486,
+      2.712
+     ],
+     [
+      -0.09,
+      2.316
+     ]
+    ],
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.791,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.673,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "text",
+    "x": -0.55,
+    "y": 1,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.55,
+    "y": 1,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   },
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "20"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "40"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "3"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "400"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "1",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "2.5",
+    "cond": "75 °C am Gehäuse",
+    "cond_en": "75 °C case"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "40",
+    "max": "120",
+    "cond": "50 mA",
+    "cond_en": "50 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "5",
+    "cond": "360 mA",
+    "cond_en": "360 mA"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "typ": "1200",
+    "cond": "50 mA",
+    "cond_en": "50 mA"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "typ": "3.5"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "typ": "3",
+    "cond": "10 mA, 200 MHz",
+    "cond_en": "10 mA, 200 MHz"
+   },
+   {
+    "name": "Leistungsverstärkung",
+    "name_en": "Power gain",
+    "unit": "dB",
+    "typ": "11.2",
+    "cond": "50 mA, 200 MHz, angepasst",
+    "cond_en": "50 mA, 200 MHz, matched"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Quelle: Advanced Power Technology 2N5109.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. Source: Advanced Power Technology 2N5109."
+ },
+ {
+  "name": "BFX89/BFY90 (NPN)",
+  "name_en": "BFX89/BFY90 (NPN)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "NPN-Transistoren",
+  "group_en": "NPN transistors",
+  "info": "BFX89/BFY90, NPN. Gehäuse TO-72 (Metall, 4 Pins), Belegung E-B-C-Gehäuse. Breitband-HF-Transistor bis ca. 1 GHz, UCEO 15 V, IC 25 mA. Vierter Pin = Gehäuse/Abschirmung, an Masse legen.",
+  "info_en": "BFX89/BFY90, NPN. Package TO-72 (metal, 4 leads), pinout E-B-C-Gehäuse. Wideband RF transistor up to about 1 GHz, VCEO 15 V, IC 25 mA. Fourth lead = case/shield, connect to ground.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 1,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "name": "C"
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "name": "Gehäuse"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.171,
+      1.603
+     ],
+     [
+      -0.225,
+      1.999
+     ],
+     [
+      0.001,
+      2.225
+     ],
+     [
+      0.397,
+      1.829
+     ]
+    ],
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 1.102,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 1,
+    "cy": 1,
+    "r": 0.925,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "text",
+    "x": -0.549,
+    "y": 0.964,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.032,
+    "y": -0.549,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.549,
+    "y": 0.968,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.036,
+    "y": 2.549,
+    "text": "Geh.",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   },
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   },
+   {
+    "name": "Gehäuse",
+    "func": "Gehäuse / Abschirmung",
+    "func_en": "Case / shield"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "15"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "30"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "2.5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "25"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "50",
+    "cond": "Spitze",
+    "cond_en": "peak"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "200",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "20",
+    "max": "150",
+    "cond": "2 mA, BFX89",
+    "cond_en": "2 mA, BFX89"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "25",
+    "max": "150",
+    "cond": "2 mA, BFY90",
+    "cond_en": "2 mA, BFY90"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "20",
+    "max": "125",
+    "cond": "25 mA, BFX89",
+    "cond_en": "25 mA, BFX89"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "25",
+    "max": "125",
+    "cond": "25 mA, BFY90",
+    "cond_en": "25 mA, BFY90"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "typ": "1200",
+    "cond": "25 mA, BFX89",
+    "cond_en": "25 mA, BFX89"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "min": "1300",
+    "typ": "1400",
+    "cond": "25 mA, BFY90",
+    "cond_en": "25 mA, BFY90"
+   },
+   {
+    "name": "Rückwirkungskapazität",
+    "name_en": "Feedback capacitance",
+    "unit": "pF",
+    "typ": "0.6",
+    "cond": "2 mA, BFX89",
+    "cond_en": "2 mA, BFX89"
+   },
+   {
+    "name": "Rückwirkungskapazität",
+    "name_en": "Feedback capacitance",
+    "unit": "pF",
+    "typ": "0.6",
+    "max": "0.8",
+    "cond": "2 mA, BFY90",
+    "cond_en": "2 mA, BFY90"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "typ": "3.3",
+    "max": "4",
+    "cond": "200 MHz, BFX89",
+    "cond_en": "200 MHz, BFX89"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "typ": "2.5",
+    "max": "3.5",
+    "cond": "200 MHz, BFY90",
+    "cond_en": "200 MHz, BFY90"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "max": "6.5",
+    "cond": "500 MHz, BFX89",
+    "cond_en": "500 MHz, BFX89"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "max": "5",
+    "cond": "500 MHz, BFY90",
+    "cond_en": "500 MHz, BFY90"
+   },
+   {
+    "name": "Leistungsverstärkung",
+    "name_en": "Power gain",
+    "unit": "dB",
+    "min": "19",
+    "typ": "22",
+    "cond": "200 MHz, BFX89",
+    "cond_en": "200 MHz, BFX89"
+   },
+   {
+    "name": "Leistungsverstärkung",
+    "name_en": "Power gain",
+    "unit": "dB",
+    "min": "21",
+    "typ": "23",
+    "cond": "200 MHz, BFY90",
+    "cond_en": "200 MHz, BFY90"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "580"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "880"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Quelle: Comset BFX89/BFY90.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. Source: Comset BFX89/BFY90."
+ },
+ {
+  "name": "MPSH10 (NPN)",
+  "name_en": "MPSH10 (NPN)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "NPN-Transistoren",
+  "group_en": "NPN transistors",
+  "info": "MPSH10, NPN. Gehäuse TO-92 (E-B-C), Belegung B-E-C. HF-Transistor (UHF/VHF-Verstärker und -Oszillatoren), UCEO 25 V, IC 50 mA. Belegung B-E-C von der flachen Seite (Fairchild-Bild nennt C-E-B von der Rückseite gesehen) – bitte am Bauteil prüfen.",
+  "info_en": "MPSH10, NPN. Package TO-92 (E-B-C), pinout B-E-C. RF transistor (UHF/VHF amplifiers and oscillators), VCEO 25 V, IC 50 mA. Pinout B-E-C seen from the flat side (the Fairchild picture shows C-E-B seen from the back) – please check your part.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "E"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "C"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   },
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   }
+  ],
+  "pinout_note": "Unsicher: Das Datenblatt zeigt die Belegung nur als Bild. Bitte am Bauteil prüfen.",
+  "pinout_note_en": "Uncertain: the datasheet shows the pinout only as a picture. Please check your part.",
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "25"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "30"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "3"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "50"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "350",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "60",
+    "cond": "4 mA",
+    "cond_en": "4 mA"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.5",
+    "cond": "4 mA",
+    "cond_en": "4 mA"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "max": "0.95",
+    "cond": "4 mA",
+    "cond_en": "4 mA"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "min": "650",
+    "cond": "4 mA",
+    "cond_en": "4 mA"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "max": "0.7",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   },
+   {
+    "name": "Rückwirkungskapazität",
+    "name_en": "Feedback capacitance",
+    "unit": "pF",
+    "min": "0.35",
+    "max": "0.65",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "125"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "357"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Quelle: Fairchild MPSH10/MMBTH10.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. Source: Fairchild MPSH10/MMBTH10."
+ },
+ {
+  "name": "BD135/137/139 (NPN), stehend",
+  "name_en": "BD135/137/139 (NPN), upright",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "NPN-Transistoren",
+  "group_en": "NPN transistors",
+  "info": "BD135/137/139, NPN. Gehäuse TO-126 (stehend, E-C-B), Belegung E-C-B. Mittelleistungstransistor, UCEO 45/60/80 V (BD135/137/139), IC 1,5 A. Komplementär zu BD136/138/140. Metallplatte = Kollektor.",
+  "info_en": "BD135/137/139, NPN. Package TO-126 (upright, E-C-B), pinout E-C-B. Medium-power transistor, VCEO 45/60/80 V (BD135/137/139), IC 1.5 A. Complementary to BD136/138/140. Metal plate = collector.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "B"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.535,
+    "y": -0.591,
+    "w": 3.071,
+    "h": 0.197,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -0.535,
+    "y": -0.394,
+    "w": 3.071,
+    "h": 0.906,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   },
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   },
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "45",
+    "cond": "BD135",
+    "cond_en": "BD135"
+   },
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "60",
+    "cond": "BD137",
+    "cond_en": "BD137"
+   },
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "80",
+    "cond": "BD139",
+    "cond_en": "BD139"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "45",
+    "cond": "BD135",
+    "cond_en": "BD135"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "60",
+    "cond": "BD137",
+    "cond_en": "BD137"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "100",
+    "cond": "BD139",
+    "cond_en": "BD139"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "A",
+    "max": "1.5"
+   },
+   {
+    "name": "Basisstrom",
+    "name_en": "Base current",
+    "unit": "A",
+    "max": "0.5"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "1.25",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "12.5",
+    "cond": "25 °C am Gehäuse",
+    "cond_en": "25 °C case"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "25",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "40",
+    "max": "250",
+    "cond": "150 mA",
+    "cond_en": "150 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "25",
+    "cond": "500 mA",
+    "cond_en": "500 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "40",
+    "max": "100",
+    "cond": "150 mA, Gruppe -6",
+    "cond_en": "150 mA, group -6"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "63",
+    "max": "160",
+    "cond": "150 mA, Gruppe -10",
+    "cond_en": "150 mA, group -10"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "100",
+    "max": "250",
+    "cond": "150 mA, Gruppe -16",
+    "cond_en": "150 mA, group -16"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.5",
+    "cond": "0,5 A",
+    "cond_en": "0.5 A"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "max": "1.0",
+    "cond": "0,5 A",
+    "cond_en": "0.5 A"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "10"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "100"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Die Gruppe steht hinter dem Typ (z. B. BD139-10). Quelle: CDIL BD135/137/139.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. The group follows the type (e.g. BD139-10). Source: CDIL BD135/137/139."
+ },
+ {
+  "name": "BD135/137/139 (NPN), liegend",
+  "name_en": "BD135/137/139 (NPN), lying",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "NPN-Transistoren",
+  "group_en": "NPN transistors",
+  "info": "BD135/137/139, NPN. Gehäuse TO-126 (liegend, E-C-B), Belegung E-C-B. Mittelleistungstransistor, UCEO 45/60/80 V (BD135/137/139), IC 1,5 A. Komplementär zu BD136/138/140. Metallplatte = Kollektor.",
+  "info_en": "BD135/137/139, NPN. Package TO-126 (lying, E-C-B), pinout E-C-B. Medium-power transistor, VCEO 45/60/80 V (BD135/137/139), IC 1.5 A. Complementary to BD136/138/140. Metal plate = collector.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "B"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.535,
+    "y": -5.331,
+    "w": 3.071,
+    "h": 4.331,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -0.535,
+    "y": -5.331,
+    "w": 3.071,
+    "h": 4.331,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -3.795,
+    "r": 0.88,
+    "r_inner": 0.63,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   },
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   },
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "45",
+    "cond": "BD135",
+    "cond_en": "BD135"
+   },
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "60",
+    "cond": "BD137",
+    "cond_en": "BD137"
+   },
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "80",
+    "cond": "BD139",
+    "cond_en": "BD139"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "45",
+    "cond": "BD135",
+    "cond_en": "BD135"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "60",
+    "cond": "BD137",
+    "cond_en": "BD137"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "100",
+    "cond": "BD139",
+    "cond_en": "BD139"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "A",
+    "max": "1.5"
+   },
+   {
+    "name": "Basisstrom",
+    "name_en": "Base current",
+    "unit": "A",
+    "max": "0.5"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "1.25",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "12.5",
+    "cond": "25 °C am Gehäuse",
+    "cond_en": "25 °C case"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "25",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "40",
+    "max": "250",
+    "cond": "150 mA",
+    "cond_en": "150 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "25",
+    "cond": "500 mA",
+    "cond_en": "500 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "40",
+    "max": "100",
+    "cond": "150 mA, Gruppe -6",
+    "cond_en": "150 mA, group -6"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "63",
+    "max": "160",
+    "cond": "150 mA, Gruppe -10",
+    "cond_en": "150 mA, group -10"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "100",
+    "max": "250",
+    "cond": "150 mA, Gruppe -16",
+    "cond_en": "150 mA, group -16"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.5",
+    "cond": "0,5 A",
+    "cond_en": "0.5 A"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "max": "1.0",
+    "cond": "0,5 A",
+    "cond_en": "0.5 A"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "10"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "100"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Die Gruppe steht hinter dem Typ (z. B. BD139-10). Quelle: CDIL BD135/137/139.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. The group follows the type (e.g. BD139-10). Source: CDIL BD135/137/139."
+ },
+ {
+  "name": "2SC2078 (NPN), stehend",
+  "name_en": "2SC2078 (NPN), upright",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "NPN-Transistoren",
+  "group_en": "NPN transistors",
+  "info": "2SC2078, NPN. Gehäuse TO-220 Transistor (stehend, B-C-E), Belegung B-C-E. HF-Leistungstransistor (CB-Funk-Endstufen), UCBO 80 V, UCER 75 V, IC 3 A. Kühlfahne = Kollektor.",
+  "info_en": "2SC2078, NPN. Package TO-220 transistor (upright, B-C-E), pinout B-C-E. RF power transistor (CB radio output stages), VCBO 80 V, VCER 75 V, IC 3 A. Tab = collector.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -1.26,
+    "w": 4.0,
+    "h": 0.512,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -0.748,
+    "w": 4.0,
+    "h": 1.535,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   },
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCER",
+    "name_en": "Voltage VCER",
+    "unit": "V",
+    "max": "75",
+    "cond": "150 Ω",
+    "cond_en": "150 Ω"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "80"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "A",
+    "max": "3"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "A",
+    "max": "5",
+    "cond": "Impuls",
+    "cond_en": "pulse"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "1.2",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "10",
+    "cond": "50 °C am Gehäuse",
+    "cond_en": "50 °C case"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "25",
+    "max": "200",
+    "cond": "0,5 A",
+    "cond_en": "0.5 A"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "25",
+    "max": "50",
+    "cond": "0,5 A, Gruppe B",
+    "cond_en": "0.5 A, group B"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "40",
+    "max": "80",
+    "cond": "0,5 A, Gruppe C",
+    "cond_en": "0.5 A, group C"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "60",
+    "max": "120",
+    "cond": "0,5 A, Gruppe D",
+    "cond_en": "0.5 A, group D"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "100",
+    "max": "200",
+    "cond": "0,5 A, Gruppe E",
+    "cond_en": "0.5 A, group E"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "typ": "0.15",
+    "max": "0.6",
+    "cond": "1 A",
+    "cond_en": "1 A"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "min": "100",
+    "typ": "150",
+    "cond": "0,1 A",
+    "cond_en": "0.1 A"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "typ": "45",
+    "max": "60",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "min": "4.0",
+    "cond": "12 V, 27 MHz, 0,2 W Eingang",
+    "cond_en": "12 V, 27 MHz, 0.2 W input"
+   },
+   {
+    "name": "Wirkungsgrad",
+    "name_en": "Efficiency",
+    "unit": "%",
+    "min": "60",
+    "cond": "12 V, 27 MHz",
+    "cond_en": "12 V, 27 MHz"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Quelle: Sanyo 2SC2078, ENN462E.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. Source: Sanyo 2SC2078, ENN462E."
+ },
+ {
+  "name": "2SC2078 (NPN), liegend",
+  "name_en": "2SC2078 (NPN), lying",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "NPN-Transistoren",
+  "group_en": "NPN transistors",
+  "info": "2SC2078, NPN. Gehäuse TO-220 Transistor (liegend, B-C-E), Belegung B-C-E. HF-Leistungstransistor (CB-Funk-Endstufen), UCBO 80 V, UCER 75 V, IC 3 A. Kühlfahne = Kollektor.",
+  "info_en": "2SC2078, NPN. Package TO-220 transistor (lying, B-C-E), pinout B-C-E. RF power transistor (CB radio output stages), VCBO 80 V, VCER 75 V, IC 3 A. Tab = collector.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -7.102,
+    "w": 4.0,
+    "h": 6.102,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.0,
+    "y": -4.622,
+    "w": 4.0,
+    "h": 3.622,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -6.0,
+    "r": 0.959,
+    "r_inner": 0.709,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   },
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCER",
+    "name_en": "Voltage VCER",
+    "unit": "V",
+    "max": "75",
+    "cond": "150 Ω",
+    "cond_en": "150 Ω"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "80"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "A",
+    "max": "3"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "A",
+    "max": "5",
+    "cond": "Impuls",
+    "cond_en": "pulse"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "1.2",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "10",
+    "cond": "50 °C am Gehäuse",
+    "cond_en": "50 °C case"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "25",
+    "max": "200",
+    "cond": "0,5 A",
+    "cond_en": "0.5 A"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "25",
+    "max": "50",
+    "cond": "0,5 A, Gruppe B",
+    "cond_en": "0.5 A, group B"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "40",
+    "max": "80",
+    "cond": "0,5 A, Gruppe C",
+    "cond_en": "0.5 A, group C"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "60",
+    "max": "120",
+    "cond": "0,5 A, Gruppe D",
+    "cond_en": "0.5 A, group D"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "100",
+    "max": "200",
+    "cond": "0,5 A, Gruppe E",
+    "cond_en": "0.5 A, group E"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "typ": "0.15",
+    "max": "0.6",
+    "cond": "1 A",
+    "cond_en": "1 A"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "min": "100",
+    "typ": "150",
+    "cond": "0,1 A",
+    "cond_en": "0.1 A"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "typ": "45",
+    "max": "60",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "min": "4.0",
+    "cond": "12 V, 27 MHz, 0,2 W Eingang",
+    "cond_en": "12 V, 27 MHz, 0.2 W input"
+   },
+   {
+    "name": "Wirkungsgrad",
+    "name_en": "Efficiency",
+    "unit": "%",
+    "min": "60",
+    "cond": "12 V, 27 MHz",
+    "cond_en": "12 V, 27 MHz"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Quelle: Sanyo 2SC2078, ENN462E.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. Source: Sanyo 2SC2078, ENN462E."
+ },
+ {
+  "name": "2SD718 (NPN), stehend",
+  "name_en": "2SD718 (NPN), upright",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "NPN-Transistoren",
+  "group_en": "NPN transistors",
+  "info": "2SD718, NPN. Gehäuse TO-218 (stehend, B-C-E), Belegung B-C-E. NF-Leistungstransistor für 45–50-W-Endstufen, UCEO 120 V, IC 8 A, 80 W. Gehäuse TO-3P (Toshiba 2-16B1A, 15,9 mm breit, Pinabstand 5,45 mm), hier mit der Form TO-218 gezeichnet. Komplementär zu 2SB688. Kühlfahne = Kollektor.",
+  "info_en": "2SD718, NPN. Package TO-218 (upright, B-C-E), pinout B-C-E. Audio power transistor for 45–50 W output stages, VCEO 120 V, IC 8 A, 80 W. Package TO-3P (Toshiba 2-16B1A, 15.9 mm wide, 5.45 mm pitch), drawn here with the TO-218 shape. Complementary to 2SB688. Tab = collector.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.051,
+    "y": -0.984,
+    "w": 6.102,
+    "h": 0.591,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.051,
+    "y": -0.394,
+    "w": 6.102,
+    "h": 1.299,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": 0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   },
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "120"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "120"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "A",
+    "max": "8"
+   },
+   {
+    "name": "Basisstrom",
+    "name_en": "Base current",
+    "unit": "A",
+    "max": "0.8"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "80",
+    "cond": "25 °C am Gehäuse",
+    "cond_en": "25 °C case"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "55",
+    "max": "160",
+    "cond": "1 A",
+    "cond_en": "1 A"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "55",
+    "max": "110",
+    "cond": "1 A, Gruppe R",
+    "cond_en": "1 A, group R"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "80",
+    "max": "160",
+    "cond": "1 A, Gruppe O",
+    "cond_en": "1 A, group O"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "2.5",
+    "cond": "5 A",
+    "cond_en": "5 A"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "max": "1.5",
+    "cond": "5 A",
+    "cond_en": "5 A"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "typ": "12",
+    "cond": "1 A",
+    "cond_en": "1 A"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "typ": "170",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Quelle: Toshiba 2SD718.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. Source: Toshiba 2SD718."
+ },
+ {
+  "name": "2SD718 (NPN), liegend",
+  "name_en": "2SD718 (NPN), lying",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "NPN-Transistoren",
+  "group_en": "NPN transistors",
+  "info": "2SD718, NPN. Gehäuse TO-218 (liegend, B-C-E), Belegung B-C-E. NF-Leistungstransistor für 45–50-W-Endstufen, UCEO 120 V, IC 8 A, 80 W. Gehäuse TO-3P (Toshiba 2-16B1A, 15,9 mm breit, Pinabstand 5,45 mm), hier mit der Form TO-218 gezeichnet. Komplementär zu 2SB688. Kühlfahne = Kollektor.",
+  "info_en": "2SD718, NPN. Package TO-218 (lying, B-C-E), pinout B-C-E. Audio power transistor for 45–50 W output stages, VCEO 120 V, IC 8 A, 80 W. Package TO-3P (Toshiba 2-16B1A, 15.9 mm wide, 5.45 mm pitch), drawn here with the TO-218 shape. Complementary to 2SB688. Tab = collector.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.051,
+    "y": -9.992,
+    "w": 6.102,
+    "h": 7.992,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.051,
+    "y": -9.992,
+    "w": 6.102,
+    "h": 7.992,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 2.0,
+    "cy": -8.299,
+    "r": 1.037,
+    "r_inner": 0.787,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -2.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -2.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 4,
+    "y1": 0,
+    "x2": 4,
+    "y2": -2.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": 0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   },
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "120"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "120"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "A",
+    "max": "8"
+   },
+   {
+    "name": "Basisstrom",
+    "name_en": "Base current",
+    "unit": "A",
+    "max": "0.8"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "80",
+    "cond": "25 °C am Gehäuse",
+    "cond_en": "25 °C case"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "55",
+    "max": "160",
+    "cond": "1 A",
+    "cond_en": "1 A"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "55",
+    "max": "110",
+    "cond": "1 A, Gruppe R",
+    "cond_en": "1 A, group R"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "80",
+    "max": "160",
+    "cond": "1 A, Gruppe O",
+    "cond_en": "1 A, group O"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "2.5",
+    "cond": "5 A",
+    "cond_en": "5 A"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "max": "1.5",
+    "cond": "5 A",
+    "cond_en": "5 A"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "typ": "12",
+    "cond": "1 A",
+    "cond_en": "1 A"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "typ": "170",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Quelle: Toshiba 2SD718.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. Source: Toshiba 2SD718."
+ },
+ {
+  "name": "SD1456/TCC3100 (NPN)",
+  "name_en": "SD1456/TCC3100 (NPN)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "NPN-Transistoren",
+  "group_en": "NPN transistors",
+  "info": "SD1456/TCC3100, NPN. Gehäuse HF-Flansch M168 (8 Bandanschlüsse, liegend), Belegung E-C1-C2-E-E-B1-B2-E. HF-Leistungstransistor in Gegentakt-Ausführung für 170–230 MHz (Band III), 28 V, 100 W, Klasse AB. Zwei Systeme: C1/B1 und C2/B2, Emitter gemeinsam (4 Anschlüsse). Bandanschlüsse flach auflöten, Flansch auf einen Kühlkörper schrauben.",
+  "info_en": "SD1456/TCC3100, NPN. Package RF flange M168 (8 strip leads, lying), pinout E-C1-C2-E-E-B1-B2-E. RF push-pull power transistor for 170–230 MHz (band III), 28 V, 100 W, class AB. Two sections: C1/B1 and C2/B2, common emitter (4 leads). Solder the strip leads flat, screw the flange onto a heat sink.",
+  "pins": [
+   {
+    "x": -2,
+    "y": -4,
+    "name": "E"
+   },
+   {
+    "x": -1,
+    "y": -4,
+    "name": "C1"
+   },
+   {
+    "x": 1,
+    "y": -4,
+    "name": "C2"
+   },
+   {
+    "x": 2,
+    "y": -4,
+    "name": "E"
+   },
+   {
+    "x": -2,
+    "y": 4,
+    "name": "E"
+   },
+   {
+    "x": -1,
+    "y": 4,
+    "name": "B1"
+   },
+   {
+    "x": 1,
+    "y": 4,
+    "name": "B2"
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -4.508,
+    "y": -1.969,
+    "w": 9.016,
+    "h": 3.937,
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "ring",
+    "cx": -3.248,
+    "cy": 0,
+    "r": 0.83,
+    "r_inner": 0.63,
+    "fill": "#555555"
+   },
+   {
+    "shape": "ring",
+    "cx": 3.248,
+    "cy": 0,
+    "r": 0.83,
+    "r_inner": 0.63,
+    "fill": "#555555"
+   },
+   {
+    "shape": "rect",
+    "x": -2.276,
+    "y": -3.74,
+    "w": 0.65,
+    "h": 2.165,
+    "fill": "#d9c27a"
+   },
+   {
+    "shape": "rect",
+    "x": -0.976,
+    "y": -3.74,
+    "w": 0.65,
+    "h": 2.165,
+    "fill": "#d9c27a"
+   },
+   {
+    "shape": "rect",
+    "x": 0.323,
+    "y": -3.74,
+    "w": 0.65,
+    "h": 2.165,
+    "fill": "#d9c27a"
+   },
+   {
+    "shape": "rect",
+    "x": 1.622,
+    "y": -3.74,
+    "w": 0.65,
+    "h": 2.165,
+    "fill": "#d9c27a"
+   },
+   {
+    "shape": "rect",
+    "x": -2.276,
+    "y": 1.575,
+    "w": 0.65,
+    "h": 2.165,
+    "fill": "#d9c27a"
+   },
+   {
+    "shape": "rect",
+    "x": -0.976,
+    "y": 1.575,
+    "w": 0.65,
+    "h": 2.165,
+    "fill": "#d9c27a"
+   },
+   {
+    "shape": "rect",
+    "x": 0.323,
+    "y": 1.575,
+    "w": 0.65,
+    "h": 2.165,
+    "fill": "#d9c27a"
+   },
+   {
+    "shape": "rect",
+    "x": 1.622,
+    "y": 1.575,
+    "w": 0.65,
+    "h": 2.165,
+    "fill": "#d9c27a"
+   },
+   {
+    "shape": "rect",
+    "x": -2.008,
+    "y": -2.126,
+    "w": 4.016,
+    "h": 4.252,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": -2.246,
+    "y": -4.492,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -1.133,
+    "y": -4.534,
+    "text": "C1",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.133,
+    "y": -4.534,
+    "text": "C2",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.246,
+    "y": -4.492,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -2.246,
+    "y": 4.492,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -1.133,
+    "y": 4.534,
+    "text": "B1",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.133,
+    "y": 4.534,
+    "text": "B2",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.246,
+    "y": 4.492,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "E",
+    "func": "Emitter, 4 Anschlüsse",
+    "func_en": "Emitter, 4 leads"
+   },
+   {
+    "name": "C1",
+    "func": "Kollektor System 1",
+    "func_en": "Collector, side 1"
+   },
+   {
+    "name": "C2",
+    "func": "Kollektor System 2",
+    "func_en": "Collector, side 2"
+   },
+   {
+    "name": "B1",
+    "func": "Basis System 1",
+    "func_en": "Base, side 1"
+   },
+   {
+    "name": "B2",
+    "func": "Basis System 2",
+    "func_en": "Base, side 2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "33"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "65"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "3.5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "A",
+    "max": "16"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "150",
+    "cond": "25 °C am Gehäuse",
+    "cond_en": "25 °C case"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "20",
+    "max": "150",
+    "cond": "0,5 A",
+    "cond_en": "0.5 A"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "typ": "60",
+    "cond": "28 V",
+    "cond_en": "28 V"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "min": "100",
+    "cond": "28 V, 225 MHz, Klasse AB",
+    "cond_en": "28 V, 225 MHz, class AB"
+   },
+   {
+    "name": "Leistungsverstärkung",
+    "name_en": "Power gain",
+    "unit": "dB",
+    "min": "11",
+    "cond": "100 W, Klasse AB",
+    "cond_en": "100 W, class AB"
+   },
+   {
+    "name": "Wirkungsgrad",
+    "name_en": "Efficiency",
+    "unit": "%",
+    "min": "70",
+    "cond": "100 W, Klasse AB",
+    "cond_en": "100 W, class AB"
+   },
+   {
+    "name": "Ausgangsleistung",
+    "name_en": "Output power",
+    "unit": "W",
+    "min": "28",
+    "typ": "32",
+    "cond": "28 V, 225 MHz, Klasse A",
+    "cond_en": "28 V, 225 MHz, class A"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "1.2"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Quelle: ST SD1456 (TCC3100), November 1992.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. Source: ST SD1456 (TCC3100), November 1992."
+ },
+ {
+  "name": "2N3055 (NPN)",
+  "name_en": "2N3055 (NPN)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "NPN-Transistoren",
+  "group_en": "NPN transistors",
+  "info": "2N3055, NPN. Gehäuse TO-3 (Metall, Flansch), Belegung B-E. NF- und Schalt-Leistungstransistor, UCEO 60 V, IC 15 A, 115 W, hFE 20–70 bei 4 A. Komplementär zu MJ2955. Gehäuse = Kollektor (Anschluss über die Befestigungsschraube), Pin 1 = Basis, Pin 2 = Emitter.",
+  "info_en": "2N3055, NPN. Package TO-3 (metal, flange), pinout B-E. Audio and switching power transistor, VCEO 60 V, IC 15 A, 115 W, hFE 20–70 at 4 A. Complementary to MJ2955. Case = collector (connection via the mounting screw), pin 1 = base, pin 2 = emitter.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      8.467,
+      2.0
+     ],
+     [
+      8.46,
+      2.158
+     ],
+     [
+      8.439,
+      2.314
+     ],
+     [
+      8.405,
+      2.469
+     ],
+     [
+      8.357,
+      2.619
+     ],
+     [
+      8.297,
+      2.765
+     ],
+     [
+      8.224,
+      2.906
+     ],
+     [
+      8.139,
+      3.039
+     ],
+     [
+      8.043,
+      3.164
+     ],
+     [
+      7.936,
+      3.281
+     ],
+     [
+      7.82,
+      3.387
+     ],
+     [
+      3.732,
+      6.301
+     ],
+     [
+      3.345,
+      6.547
+     ],
+     [
+      2.939,
+      6.758
+     ],
+     [
+      2.516,
+      6.933
+     ],
+     [
+      2.079,
+      7.071
+     ],
+     [
+      1.632,
+      7.17
+     ],
+     [
+      1.178,
+      7.23
+     ],
+     [
+      0.72,
+      7.25
+     ],
+     [
+      0.263,
+      7.23
+     ],
+     [
+      -0.191,
+      7.17
+     ],
+     [
+      -0.638,
+      7.071
+     ],
+     [
+      -1.075,
+      6.933
+     ],
+     [
+      -1.498,
+      6.758
+     ],
+     [
+      -1.905,
+      6.547
+     ],
+     [
+      -2.291,
+      6.301
+     ],
+     [
+      -6.379,
+      3.387
+     ],
+     [
+      -6.495,
+      3.281
+     ],
+     [
+      -6.602,
+      3.164
+     ],
+     [
+      -6.698,
+      3.039
+     ],
+     [
+      -6.783,
+      2.906
+     ],
+     [
+      -6.856,
+      2.765
+     ],
+     [
+      -6.916,
+      2.619
+     ],
+     [
+      -6.964,
+      2.469
+     ],
+     [
+      -6.998,
+      2.314
+     ],
+     [
+      -7.019,
+      2.158
+     ],
+     [
+      -7.026,
+      2.0
+     ],
+     [
+      -7.019,
+      1.842
+     ],
+     [
+      -6.998,
+      1.686
+     ],
+     [
+      -6.964,
+      1.531
+     ],
+     [
+      -6.916,
+      1.381
+     ],
+     [
+      -6.856,
+      1.235
+     ],
+     [
+      -6.783,
+      1.094
+     ],
+     [
+      -6.698,
+      0.961
+     ],
+     [
+      -6.602,
+      0.836
+     ],
+     [
+      -6.495,
+      0.719
+     ],
+     [
+      -6.379,
+      0.613
+     ],
+     [
+      -2.291,
+      -2.301
+     ],
+     [
+      -1.905,
+      -2.547
+     ],
+     [
+      -1.498,
+      -2.758
+     ],
+     [
+      -1.075,
+      -2.933
+     ],
+     [
+      -0.638,
+      -3.071
+     ],
+     [
+      -0.191,
+      -3.17
+     ],
+     [
+      0.263,
+      -3.23
+     ],
+     [
+      0.72,
+      -3.25
+     ],
+     [
+      1.178,
+      -3.23
+     ],
+     [
+      1.632,
+      -3.17
+     ],
+     [
+      2.079,
+      -3.071
+     ],
+     [
+      2.516,
+      -2.933
+     ],
+     [
+      2.939,
+      -2.758
+     ],
+     [
+      3.345,
+      -2.547
+     ],
+     [
+      3.732,
+      -2.301
+     ],
+     [
+      7.82,
+      0.613
+     ],
+     [
+      7.936,
+      0.719
+     ],
+     [
+      8.043,
+      0.836
+     ],
+     [
+      8.139,
+      0.961
+     ],
+     [
+      8.224,
+      1.094
+     ],
+     [
+      8.297,
+      1.235
+     ],
+     [
+      8.357,
+      1.381
+     ],
+     [
+      8.405,
+      1.531
+     ],
+     [
+      8.439,
+      1.686
+     ],
+     [
+      8.46,
+      1.842
+     ]
+    ],
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.72,
+    "cy": 2,
+    "r": 4.134,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "ring",
+    "cx": -5.215,
+    "cy": 2,
+    "r": 1.037,
+    "r_inner": 0.787,
+    "fill": "#555555"
+   },
+   {
+    "shape": "ring",
+    "cx": 6.656,
+    "cy": 2,
+    "r": 1.037,
+    "r_inner": 0.787,
+    "fill": "#555555"
+   },
+   {
+    "shape": "text",
+    "x": -0.55,
+    "y": 0,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -0.55,
+    "y": 4,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "60"
+   },
+   {
+    "name": "Spannung UCER",
+    "name_en": "Voltage VCER",
+    "unit": "V",
+    "max": "70",
+    "cond": "100 Ω",
+    "cond_en": "100 Ω"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "100"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "7"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "A",
+    "max": "15"
+   },
+   {
+    "name": "Basisstrom",
+    "name_en": "Base current",
+    "unit": "A",
+    "max": "7"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "115",
+    "cond": "25 °C am Gehäuse",
+    "cond_en": "25 °C case"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "20",
+    "max": "70",
+    "cond": "4 A",
+    "cond_en": "4 A"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "5",
+    "cond": "10 A",
+    "cond_en": "10 A"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "1.1",
+    "cond": "4 A",
+    "cond_en": "4 A"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "3.0",
+    "cond": "10 A",
+    "cond_en": "10 A"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "max": "1.5",
+    "cond": "4 A",
+    "cond_en": "4 A"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "min": "2.5",
+    "cond": "0,5 A",
+    "cond_en": "0.5 A"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "1.52"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Quelle: onsemi 2N3055/D, Rev. 7.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. Source: onsemi 2N3055/D, Rev. 7."
+ },
+ {
+  "name": "MJ2955 (PNP)",
+  "name_en": "MJ2955 (PNP)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "PNP-Transistoren",
+  "group_en": "PNP transistors",
+  "info": "MJ2955, PNP. Gehäuse TO-3 (Metall, Flansch), Belegung B-E. NF- und Schalt-Leistungstransistor, UCEO −60 V, IC −15 A, 115 W. Komplementär zu 2N3055. Gehäuse = Kollektor (Anschluss über die Befestigungsschraube), Pin 1 = Basis, Pin 2 = Emitter.",
+  "info_en": "MJ2955, PNP. Package TO-3 (metal, flange), pinout B-E. Audio and switching power transistor, VCEO −60 V, IC −15 A, 115 W. Complementary to 2N3055. Case = collector (connection via the mounting screw), pin 1 = base, pin 2 = emitter.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 0,
+    "y": 4,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      8.467,
+      2.0
+     ],
+     [
+      8.46,
+      2.158
+     ],
+     [
+      8.439,
+      2.314
+     ],
+     [
+      8.405,
+      2.469
+     ],
+     [
+      8.357,
+      2.619
+     ],
+     [
+      8.297,
+      2.765
+     ],
+     [
+      8.224,
+      2.906
+     ],
+     [
+      8.139,
+      3.039
+     ],
+     [
+      8.043,
+      3.164
+     ],
+     [
+      7.936,
+      3.281
+     ],
+     [
+      7.82,
+      3.387
+     ],
+     [
+      3.732,
+      6.301
+     ],
+     [
+      3.345,
+      6.547
+     ],
+     [
+      2.939,
+      6.758
+     ],
+     [
+      2.516,
+      6.933
+     ],
+     [
+      2.079,
+      7.071
+     ],
+     [
+      1.632,
+      7.17
+     ],
+     [
+      1.178,
+      7.23
+     ],
+     [
+      0.72,
+      7.25
+     ],
+     [
+      0.263,
+      7.23
+     ],
+     [
+      -0.191,
+      7.17
+     ],
+     [
+      -0.638,
+      7.071
+     ],
+     [
+      -1.075,
+      6.933
+     ],
+     [
+      -1.498,
+      6.758
+     ],
+     [
+      -1.905,
+      6.547
+     ],
+     [
+      -2.291,
+      6.301
+     ],
+     [
+      -6.379,
+      3.387
+     ],
+     [
+      -6.495,
+      3.281
+     ],
+     [
+      -6.602,
+      3.164
+     ],
+     [
+      -6.698,
+      3.039
+     ],
+     [
+      -6.783,
+      2.906
+     ],
+     [
+      -6.856,
+      2.765
+     ],
+     [
+      -6.916,
+      2.619
+     ],
+     [
+      -6.964,
+      2.469
+     ],
+     [
+      -6.998,
+      2.314
+     ],
+     [
+      -7.019,
+      2.158
+     ],
+     [
+      -7.026,
+      2.0
+     ],
+     [
+      -7.019,
+      1.842
+     ],
+     [
+      -6.998,
+      1.686
+     ],
+     [
+      -6.964,
+      1.531
+     ],
+     [
+      -6.916,
+      1.381
+     ],
+     [
+      -6.856,
+      1.235
+     ],
+     [
+      -6.783,
+      1.094
+     ],
+     [
+      -6.698,
+      0.961
+     ],
+     [
+      -6.602,
+      0.836
+     ],
+     [
+      -6.495,
+      0.719
+     ],
+     [
+      -6.379,
+      0.613
+     ],
+     [
+      -2.291,
+      -2.301
+     ],
+     [
+      -1.905,
+      -2.547
+     ],
+     [
+      -1.498,
+      -2.758
+     ],
+     [
+      -1.075,
+      -2.933
+     ],
+     [
+      -0.638,
+      -3.071
+     ],
+     [
+      -0.191,
+      -3.17
+     ],
+     [
+      0.263,
+      -3.23
+     ],
+     [
+      0.72,
+      -3.25
+     ],
+     [
+      1.178,
+      -3.23
+     ],
+     [
+      1.632,
+      -3.17
+     ],
+     [
+      2.079,
+      -3.071
+     ],
+     [
+      2.516,
+      -2.933
+     ],
+     [
+      2.939,
+      -2.758
+     ],
+     [
+      3.345,
+      -2.547
+     ],
+     [
+      3.732,
+      -2.301
+     ],
+     [
+      7.82,
+      0.613
+     ],
+     [
+      7.936,
+      0.719
+     ],
+     [
+      8.043,
+      0.836
+     ],
+     [
+      8.139,
+      0.961
+     ],
+     [
+      8.224,
+      1.094
+     ],
+     [
+      8.297,
+      1.235
+     ],
+     [
+      8.357,
+      1.381
+     ],
+     [
+      8.405,
+      1.531
+     ],
+     [
+      8.439,
+      1.686
+     ],
+     [
+      8.46,
+      1.842
+     ]
+    ],
+    "fill": "#8d9299"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.72,
+    "cy": 2,
+    "r": 4.134,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "ring",
+    "cx": -5.215,
+    "cy": 2,
+    "r": 1.037,
+    "r_inner": 0.787,
+    "fill": "#555555"
+   },
+   {
+    "shape": "ring",
+    "cx": 6.656,
+    "cy": 2,
+    "r": 1.037,
+    "r_inner": 0.787,
+    "fill": "#555555"
+   },
+   {
+    "shape": "text",
+    "x": -0.55,
+    "y": 0,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -0.55,
+    "y": 4,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "60"
+   },
+   {
+    "name": "Spannung UCER",
+    "name_en": "Voltage VCER",
+    "unit": "V",
+    "max": "70",
+    "cond": "100 Ω",
+    "cond_en": "100 Ω"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "100"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "7"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "A",
+    "max": "15"
+   },
+   {
+    "name": "Basisstrom",
+    "name_en": "Base current",
+    "unit": "A",
+    "max": "7"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "115",
+    "cond": "25 °C am Gehäuse",
+    "cond_en": "25 °C case"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "20",
+    "max": "70",
+    "cond": "4 A",
+    "cond_en": "4 A"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "5",
+    "cond": "10 A",
+    "cond_en": "10 A"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "1.1",
+    "cond": "4 A",
+    "cond_en": "4 A"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "3.0",
+    "cond": "10 A",
+    "cond_en": "10 A"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "max": "1.5",
+    "cond": "4 A",
+    "cond_en": "4 A"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "min": "2.5",
+    "cond": "0,5 A",
+    "cond_en": "0.5 A"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "1.52"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Beträge: Beim PNP-Typ sind Spannungen und Ströme negativ. Quelle: onsemi 2N3055/D, Rev. 7.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. Magnitudes: voltages and currents of a PNP type are negative. Source: onsemi 2N3055/D, Rev. 7."
+ },
+ {
+  "name": "BC556/7/8 (PNP)",
+  "name_en": "BC556/7/8 (PNP)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "PNP-Transistoren",
+  "group_en": "PNP transistors",
+  "info": "BC556/7/8, PNP. Gehäuse TO-92 (C-B-E), Belegung C-B-E. Universal-Kleinsignaltransistor, UCEO 65/45/30 V (BC556/557/558), IC 100 mA. Komplementär zu BC546/7/8. Von der flachen Seite gesehen C-B-E.",
+  "info_en": "BC556/7/8, PNP. Package TO-92 (C-B-E), pinout C-B-E. General-purpose small-signal transistor, VCEO 65/45/30 V (BC556/557/558), IC 100 mA. Complementary to BC546/7/8. Seen from the flat side C-B-E.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   },
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "65",
+    "cond": "BC556",
+    "cond_en": "BC556"
+   },
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "45",
+    "cond": "BC557",
+    "cond_en": "BC557"
+   },
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "30",
+    "cond": "BC558",
+    "cond_en": "BC558"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "80",
+    "cond": "BC556",
+    "cond_en": "BC556"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "50",
+    "cond": "BC557",
+    "cond_en": "BC557"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "30",
+    "cond": "BC558",
+    "cond_en": "BC558"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "100"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "200",
+    "cond": "Spitze",
+    "cond_en": "peak"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "500",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "75",
+    "max": "475",
+    "cond": "2 mA, BC556",
+    "cond_en": "2 mA, BC556"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "75",
+    "max": "800",
+    "cond": "2 mA, BC557/558",
+    "cond_en": "2 mA, BC557/558"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "110",
+    "max": "220",
+    "cond": "2 mA, Gruppe A",
+    "cond_en": "2 mA, group A"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "200",
+    "max": "450",
+    "cond": "2 mA, Gruppe B",
+    "cond_en": "2 mA, group B"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "420",
+    "max": "800",
+    "cond": "2 mA, Gruppe C",
+    "cond_en": "2 mA, group C"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.30",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.65",
+    "cond": "100 mA",
+    "cond_en": "100 mA"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "min": "0.55",
+    "max": "0.70",
+    "cond": "2 mA",
+    "cond_en": "2 mA"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "max": "0.82",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "typ": "150",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "max": "6.0",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "max": "10",
+    "cond": "0,2 mA, 1 kHz",
+    "cond_en": "0.2 mA, 1 kHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "250"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Beträge: Beim PNP-Typ sind Spannungen und Ströme negativ. Die Gruppe steht als Buchstabe hinter dem Typ (z. B. BC557B). Quelle: CDIL BC556–558, Rev. 2.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. Magnitudes: voltages and currents of a PNP type are negative. The group is the letter after the type (e.g. BC557B). Source: CDIL BC556–558, Rev. 2."
+ },
+ {
+  "name": "2N3905/3906 (PNP)",
+  "name_en": "2N3905/3906 (PNP)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "PNP-Transistoren",
+  "group_en": "PNP transistors",
+  "info": "2N3905/3906, PNP. Gehäuse TO-92 (E-B-C), Belegung E-B-C. Schalt- und Kleinsignaltransistor, UCEO 40 V, IC 200 mA. Komplementär zu 2N3903/3904.",
+  "info_en": "2N3905/3906, PNP. Package TO-92 (E-B-C), pinout E-B-C. Switching and small-signal transistor, VCEO 40 V, IC 200 mA. Complementary to 2N3903/3904.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "C"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   },
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "40"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "40"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "mA",
+    "max": "200"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "625",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "30",
+    "cond": "0,1 mA, 2N3905",
+    "cond_en": "0.1 mA, 2N3905"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "40",
+    "cond": "1 mA, 2N3905",
+    "cond_en": "1 mA, 2N3905"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "50",
+    "max": "150",
+    "cond": "10 mA, 2N3905",
+    "cond_en": "10 mA, 2N3905"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "15",
+    "cond": "100 mA, 2N3905",
+    "cond_en": "100 mA, 2N3905"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "60",
+    "cond": "0,1 mA, 2N3906",
+    "cond_en": "0.1 mA, 2N3906"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "80",
+    "cond": "1 mA, 2N3906",
+    "cond_en": "1 mA, 2N3906"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "100",
+    "max": "300",
+    "cond": "10 mA, 2N3906",
+    "cond_en": "10 mA, 2N3906"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "30",
+    "cond": "100 mA, 2N3906",
+    "cond_en": "100 mA, 2N3906"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.25",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.4",
+    "cond": "50 mA",
+    "cond_en": "50 mA"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "min": "0.65",
+    "max": "0.85",
+    "cond": "Sättigung, 10 mA",
+    "cond_en": "saturated, 10 mA"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "min": "200",
+    "cond": "10 mA, 2N3905",
+    "cond_en": "10 mA, 2N3905"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "min": "250",
+    "cond": "10 mA, 2N3906",
+    "cond_en": "10 mA, 2N3906"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "max": "4.5",
+    "cond": "5 V",
+    "cond_en": "5 V"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "max": "5",
+    "cond": "2N3905",
+    "cond_en": "2N3905"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "max": "4",
+    "cond": "2N3906",
+    "cond_en": "2N3906"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "125"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "200"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Beträge: Beim PNP-Typ sind Spannungen und Ströme negativ. Quelle: CDIL 2N3905/3906.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. Magnitudes: voltages and currents of a PNP type are negative. Source: CDIL 2N3905/3906."
+ },
+ {
+  "name": "BD136/138/140 (PNP), stehend",
+  "name_en": "BD136/138/140 (PNP), upright",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "PNP-Transistoren",
+  "group_en": "PNP transistors",
+  "info": "BD136/138/140, PNP. Gehäuse TO-126 (stehend, E-C-B), Belegung E-C-B. Mittelleistungstransistor, UCEO 45/60/80 V (BD136/138/140), IC 1,5 A. Komplementär zu BD135/137/139. Metallplatte = Kollektor.",
+  "info_en": "BD136/138/140, PNP. Package TO-126 (upright, E-C-B), pinout E-C-B. Medium-power transistor, VCEO 45/60/80 V (BD136/138/140), IC 1.5 A. Complementary to BD135/137/139. Metal plate = collector.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "B"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.535,
+    "y": -0.591,
+    "w": 3.071,
+    "h": 0.197,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -0.535,
+    "y": -0.394,
+    "w": 3.071,
+    "h": 0.906,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   },
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   },
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "45",
+    "cond": "BD136",
+    "cond_en": "BD136"
+   },
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "60",
+    "cond": "BD138",
+    "cond_en": "BD138"
+   },
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "80",
+    "cond": "BD140",
+    "cond_en": "BD140"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "45",
+    "cond": "BD136",
+    "cond_en": "BD136"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "60",
+    "cond": "BD138",
+    "cond_en": "BD138"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "100",
+    "cond": "BD140",
+    "cond_en": "BD140"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "A",
+    "max": "1.5"
+   },
+   {
+    "name": "Basisstrom",
+    "name_en": "Base current",
+    "unit": "A",
+    "max": "0.5"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "1.25",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "12.5",
+    "cond": "25 °C am Gehäuse",
+    "cond_en": "25 °C case"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "25",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "40",
+    "max": "250",
+    "cond": "150 mA",
+    "cond_en": "150 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "25",
+    "cond": "500 mA",
+    "cond_en": "500 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "40",
+    "max": "100",
+    "cond": "150 mA, Gruppe -6",
+    "cond_en": "150 mA, group -6"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "63",
+    "max": "160",
+    "cond": "150 mA, Gruppe -10",
+    "cond_en": "150 mA, group -10"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "100",
+    "max": "250",
+    "cond": "150 mA, Gruppe -16",
+    "cond_en": "150 mA, group -16"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.5",
+    "cond": "0,5 A",
+    "cond_en": "0.5 A"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "max": "1.0",
+    "cond": "0,5 A",
+    "cond_en": "0.5 A"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "10"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "100"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Beträge: Beim PNP-Typ sind Spannungen und Ströme negativ. Die Gruppe steht hinter dem Typ (z. B. BD140-10). Quelle: CDIL BD136/138/140.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. Magnitudes: voltages and currents of a PNP type are negative. The group follows the type (e.g. BD140-10). Source: CDIL BD136/138/140."
+ },
+ {
+  "name": "BD136/138/140 (PNP), liegend",
+  "name_en": "BD136/138/140 (PNP), lying",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "PNP-Transistoren",
+  "group_en": "PNP transistors",
+  "info": "BD136/138/140, PNP. Gehäuse TO-126 (liegend, E-C-B), Belegung E-C-B. Mittelleistungstransistor, UCEO 45/60/80 V (BD136/138/140), IC 1,5 A. Komplementär zu BD135/137/139. Metallplatte = Kollektor.",
+  "info_en": "BD136/138/140, PNP. Package TO-126 (lying, E-C-B), pinout E-C-B. Medium-power transistor, VCEO 45/60/80 V (BD136/138/140), IC 1.5 A. Complementary to BD135/137/139. Metal plate = collector.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "E"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "B"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.535,
+    "y": -5.331,
+    "w": 3.071,
+    "h": 4.331,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -0.535,
+    "y": -5.331,
+    "w": 3.071,
+    "h": 4.331,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.0,
+    "cy": -3.795,
+    "r": 0.88,
+    "r_inner": 0.63,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -1.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 1,
+    "y1": 0,
+    "x2": 1,
+    "y2": -1.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -1.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   },
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   },
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "45",
+    "cond": "BD136",
+    "cond_en": "BD136"
+   },
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "60",
+    "cond": "BD138",
+    "cond_en": "BD138"
+   },
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "80",
+    "cond": "BD140",
+    "cond_en": "BD140"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "45",
+    "cond": "BD136",
+    "cond_en": "BD136"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "60",
+    "cond": "BD138",
+    "cond_en": "BD138"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "100",
+    "cond": "BD140",
+    "cond_en": "BD140"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "A",
+    "max": "1.5"
+   },
+   {
+    "name": "Basisstrom",
+    "name_en": "Base current",
+    "unit": "A",
+    "max": "0.5"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "1.25",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "12.5",
+    "cond": "25 °C am Gehäuse",
+    "cond_en": "25 °C case"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "25",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "40",
+    "max": "250",
+    "cond": "150 mA",
+    "cond_en": "150 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "25",
+    "cond": "500 mA",
+    "cond_en": "500 mA"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "40",
+    "max": "100",
+    "cond": "150 mA, Gruppe -6",
+    "cond_en": "150 mA, group -6"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "63",
+    "max": "160",
+    "cond": "150 mA, Gruppe -10",
+    "cond_en": "150 mA, group -10"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "100",
+    "max": "250",
+    "cond": "150 mA, Gruppe -16",
+    "cond_en": "150 mA, group -16"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "0.5",
+    "cond": "0,5 A",
+    "cond_en": "0.5 A"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "max": "1.0",
+    "cond": "0,5 A",
+    "cond_en": "0.5 A"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "max": "10"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "100"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Beträge: Beim PNP-Typ sind Spannungen und Ströme negativ. Die Gruppe steht hinter dem Typ (z. B. BD140-10). Quelle: CDIL BD136/138/140.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. Magnitudes: voltages and currents of a PNP type are negative. The group follows the type (e.g. BD140-10). Source: CDIL BD136/138/140."
+ },
+ {
+  "name": "2SB688 (PNP), stehend",
+  "name_en": "2SB688 (PNP), upright",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "PNP-Transistoren",
+  "group_en": "PNP transistors",
+  "info": "2SB688, PNP. Gehäuse TO-218 (stehend, B-C-E), Belegung B-C-E. NF-Leistungstransistor für 45–50-W-Endstufen, UCEO −120 V, IC −8 A, 80 W. Gehäuse TO-3P (Toshiba 2-16B1A, 15,9 mm breit, Pinabstand 5,45 mm), hier mit der Form TO-218 gezeichnet. Komplementär zu 2SD718. Kühlfahne = Kollektor.",
+  "info_en": "2SB688, PNP. Package TO-218 (upright, B-C-E), pinout B-C-E. Audio power transistor for 45–50 W output stages, VCEO −120 V, IC −8 A, 80 W. Package TO-3P (Toshiba 2-16B1A, 15.9 mm wide, 5.45 mm pitch), drawn here with the TO-218 shape. Complementary to 2SD718. Tab = collector.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.051,
+    "y": -0.984,
+    "w": 6.102,
+    "h": 0.591,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.051,
+    "y": -0.394,
+    "w": 6.102,
+    "h": 1.299,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": 0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   },
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "120"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "120"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "A",
+    "max": "8"
+   },
+   {
+    "name": "Basisstrom",
+    "name_en": "Base current",
+    "unit": "A",
+    "max": "0.8"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "80",
+    "cond": "25 °C am Gehäuse",
+    "cond_en": "25 °C case"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "55",
+    "max": "160",
+    "cond": "1 A",
+    "cond_en": "1 A"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "55",
+    "max": "110",
+    "cond": "1 A, Gruppe R",
+    "cond_en": "1 A, group R"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "80",
+    "max": "160",
+    "cond": "1 A, Gruppe O",
+    "cond_en": "1 A, group O"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "2.5",
+    "cond": "5 A",
+    "cond_en": "5 A"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "max": "1.5",
+    "cond": "5 A",
+    "cond_en": "5 A"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "typ": "10",
+    "cond": "1 A",
+    "cond_en": "1 A"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "typ": "280",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Beträge: Beim PNP-Typ sind Spannungen und Ströme negativ. Quelle: Toshiba 2SB688.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. Magnitudes: voltages and currents of a PNP type are negative. Source: Toshiba 2SB688."
+ },
+ {
+  "name": "2SB688 (PNP), liegend",
+  "name_en": "2SB688 (PNP), lying",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "PNP-Transistoren",
+  "group_en": "PNP transistors",
+  "info": "2SB688, PNP. Gehäuse TO-218 (liegend, B-C-E), Belegung B-C-E. NF-Leistungstransistor für 45–50-W-Endstufen, UCEO −120 V, IC −8 A, 80 W. Gehäuse TO-3P (Toshiba 2-16B1A, 15,9 mm breit, Pinabstand 5,45 mm), hier mit der Form TO-218 gezeichnet. Komplementär zu 2SD718. Kühlfahne = Kollektor.",
+  "info_en": "2SB688, PNP. Package TO-218 (lying, B-C-E), pinout B-C-E. Audio power transistor for 45–50 W output stages, VCEO −120 V, IC −8 A, 80 W. Package TO-3P (Toshiba 2-16B1A, 15.9 mm wide, 5.45 mm pitch), drawn here with the TO-218 shape. Complementary to 2SD718. Tab = collector.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "B"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "C"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "E"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.051,
+    "y": -9.992,
+    "w": 6.102,
+    "h": 7.992,
+    "fill": "#c9c9c9"
+   },
+   {
+    "shape": "rect",
+    "x": -1.051,
+    "y": -9.992,
+    "w": 6.102,
+    "h": 7.992,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 2.0,
+    "cy": -8.299,
+    "r": 1.037,
+    "r_inner": 0.787,
+    "fill": "#555555"
+   },
+   {
+    "shape": "line",
+    "x1": 0,
+    "y1": 0,
+    "x2": 0,
+    "y2": -2.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 2,
+    "y1": 0,
+    "x2": 2,
+    "y2": -2.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "line",
+    "x1": 4,
+    "y1": 0,
+    "x2": 4,
+    "y2": -2.0,
+    "color": "#c8c8c8",
+    "width": 0.16
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.55,
+    "text": "B",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.55,
+    "text": "C",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": 0.55,
+    "text": "E",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "B",
+    "func": "Basis",
+    "func_en": "Base"
+   },
+   {
+    "name": "C",
+    "func": "Kollektor",
+    "func_en": "Collector"
+   },
+   {
+    "name": "E",
+    "func": "Emitter",
+    "func_en": "Emitter"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Spannung UCEO",
+    "name_en": "Voltage VCEO",
+    "unit": "V",
+    "max": "120"
+   },
+   {
+    "name": "Spannung UCBO",
+    "name_en": "Voltage VCBO",
+    "unit": "V",
+    "max": "120"
+   },
+   {
+    "name": "Spannung UEBO",
+    "name_en": "Voltage VEBO",
+    "unit": "V",
+    "max": "5"
+   },
+   {
+    "name": "Kollektorstrom",
+    "name_en": "Collector current",
+    "unit": "A",
+    "max": "8"
+   },
+   {
+    "name": "Basisstrom",
+    "name_en": "Base current",
+    "unit": "A",
+    "max": "0.8"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "W",
+    "max": "80",
+    "cond": "25 °C am Gehäuse",
+    "cond_en": "25 °C case"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "55",
+    "max": "160",
+    "cond": "1 A",
+    "cond_en": "1 A"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "55",
+    "max": "110",
+    "cond": "1 A, Gruppe R",
+    "cond_en": "1 A, group R"
+   },
+   {
+    "name": "Stromverstärkung hFE",
+    "name_en": "Current gain hFE",
+    "min": "80",
+    "max": "160",
+    "cond": "1 A, Gruppe O",
+    "cond_en": "1 A, group O"
+   },
+   {
+    "name": "Sättigungsspannung UCEsat",
+    "name_en": "Saturation voltage VCEsat",
+    "unit": "V",
+    "max": "2.5",
+    "cond": "5 A",
+    "cond_en": "5 A"
+   },
+   {
+    "name": "Basis-Emitter-Spannung",
+    "name_en": "Base-emitter voltage",
+    "unit": "V",
+    "max": "1.5",
+    "cond": "5 A",
+    "cond_en": "5 A"
+   },
+   {
+    "name": "Transitfrequenz",
+    "name_en": "Transition frequency",
+    "unit": "MHz",
+    "typ": "10",
+    "cond": "1 A",
+    "cond_en": "1 A"
+   },
+   {
+    "name": "Ausgangskapazität",
+    "name_en": "Output capacitance",
+    "unit": "pF",
+    "typ": "280",
+    "cond": "10 V",
+    "cond_en": "10 V"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Beträge: Beim PNP-Typ sind Spannungen und Ströme negativ. Quelle: Toshiba 2SB688.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. Magnitudes: voltages and currents of a PNP type are negative. Source: Toshiba 2SB688."
+ },
+ {
+  "name": "BF245A/B/C (N-Kanal-JFET, selbstleitend)",
+  "name_en": "BF245A/B/C (N-channel JFET, depletion)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "Feldeffekttransistoren (FET)",
+  "group_en": "Field-effect transistors (FET)",
+  "info": "BF245A/B/C, N-Kanal-JFET, selbstleitend. Gehäuse TO-92 (E-B-C), Belegung D-S-G. Universal-JFET bis 700 MHz, UDS 30 V, IDSS 2–6,5 / 6–15 / 12–25 mA (A/B/C). Drain und Source sind vertauschbar.",
+  "info_en": "BF245A/B/C, N-channel JFET, depletion. Package TO-92 (E-B-C), pinout D-S-G. General-purpose JFET up to 700 MHz, VDS 30 V, IDSS 2–6.5 / 6–15 / 12–25 mA (A/B/C). Drain and source are interchangeable.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "D"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "G"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.55,
+    "text": "D",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -0.55,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.55,
+    "text": "G",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "D",
+    "func": "Drain",
+    "func_en": "Drain"
+   },
+   {
+    "name": "S",
+    "func": "Source",
+    "func_en": "Source"
+   },
+   {
+    "name": "G",
+    "func": "Gate",
+    "func_en": "Gate"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Drain-Source-Spannung",
+    "name_en": "Drain-source voltage",
+    "unit": "V",
+    "max": "30"
+   },
+   {
+    "name": "Gate-Source-Spannung",
+    "name_en": "Gate-source voltage",
+    "unit": "V",
+    "max": "−30"
+   },
+   {
+    "name": "Drainstrom",
+    "name_en": "Drain current",
+    "unit": "mA",
+    "max": "25"
+   },
+   {
+    "name": "Gatestrom",
+    "name_en": "Gate current",
+    "unit": "mA",
+    "max": "10"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "300",
+    "cond": "bis 75 °C Umgebung",
+    "cond_en": "up to 75 °C ambient"
+   },
+   {
+    "name": "Drainstrom IDSS",
+    "name_en": "Drain current IDSS",
+    "unit": "mA",
+    "min": "2",
+    "max": "6.5",
+    "cond": "BF245A",
+    "cond_en": "BF245A"
+   },
+   {
+    "name": "Drainstrom IDSS",
+    "name_en": "Drain current IDSS",
+    "unit": "mA",
+    "min": "6",
+    "max": "15",
+    "cond": "BF245B",
+    "cond_en": "BF245B"
+   },
+   {
+    "name": "Drainstrom IDSS",
+    "name_en": "Drain current IDSS",
+    "unit": "mA",
+    "min": "12",
+    "max": "25",
+    "cond": "BF245C",
+    "cond_en": "BF245C"
+   },
+   {
+    "name": "Abschnürspannung UGSoff",
+    "name_en": "Cut-off voltage VGSoff",
+    "unit": "V",
+    "min": "−0.25",
+    "max": "−8",
+    "cond": "15 V, 10 nA",
+    "cond_en": "15 V, 10 nA"
+   },
+   {
+    "name": "Gate-Source-Spannung",
+    "name_en": "Gate-source voltage",
+    "unit": "V",
+    "min": "−0.4",
+    "max": "−2.2",
+    "cond": "0,2 mA, BF245A",
+    "cond_en": "0.2 mA, BF245A"
+   },
+   {
+    "name": "Gate-Source-Spannung",
+    "name_en": "Gate-source voltage",
+    "unit": "V",
+    "min": "−1.6",
+    "max": "−3.8",
+    "cond": "0,2 mA, BF245B",
+    "cond_en": "0.2 mA, BF245B"
+   },
+   {
+    "name": "Gate-Source-Spannung",
+    "name_en": "Gate-source voltage",
+    "unit": "V",
+    "min": "−3.2",
+    "max": "−7.5",
+    "cond": "0,2 mA, BF245C",
+    "cond_en": "0.2 mA, BF245C"
+   },
+   {
+    "name": "Steilheit",
+    "name_en": "Transconductance",
+    "unit": "mS",
+    "min": "3",
+    "max": "6.5",
+    "cond": "1 kHz",
+    "cond_en": "1 kHz"
+   },
+   {
+    "name": "Grenzfrequenz",
+    "name_en": "Cut-off frequency",
+    "unit": "MHz",
+    "typ": "700"
+   },
+   {
+    "name": "Eingangskapazität",
+    "name_en": "Input capacitance",
+    "unit": "pF",
+    "typ": "4"
+   },
+   {
+    "name": "Rückwirkungskapazität",
+    "name_en": "Reverse transfer capacitance",
+    "unit": "pF",
+    "typ": "1.1"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "typ": "1.5",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "250"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Bei negativen Werten zählt für min. und max. der Betrag. Quelle: NXP BF245A/B/C, 1996.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. For negative values min. and max. refer to the magnitude. Source: NXP BF245A/B/C, 1996."
+ },
+ {
+  "name": "BF256B (N-Kanal-JFET, selbstleitend)",
+  "name_en": "BF256B (N-channel JFET, depletion)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "Feldeffekttransistoren (FET)",
+  "group_en": "Field-effect transistors (FET)",
+  "info": "BF256B, N-Kanal-JFET, selbstleitend. Gehäuse TO-92 (E-B-C), Belegung G-S-D. HF-JFET (VHF/UHF-Verstärker), UDG 30 V, UGS(off) −0,5…−8 V. Achtung: andere Belegung als BF245.",
+  "info_en": "BF256B, N-channel JFET, depletion. Package TO-92 (E-B-C), pinout G-S-D. RF JFET (VHF/UHF amplifiers), VDG 30 V, VGS(off) −0.5…−8 V. Note: different pinout from the BF245.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "G"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "D"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.55,
+    "text": "G",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -0.55,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.55,
+    "text": "D",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "G",
+    "func": "Gate",
+    "func_en": "Gate"
+   },
+   {
+    "name": "S",
+    "func": "Source",
+    "func_en": "Source"
+   },
+   {
+    "name": "D",
+    "func": "Drain",
+    "func_en": "Drain"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Drain-Gate-Spannung",
+    "name_en": "Drain-gate voltage",
+    "unit": "V",
+    "max": "30"
+   },
+   {
+    "name": "Gate-Source-Spannung",
+    "name_en": "Gate-source voltage",
+    "unit": "V",
+    "max": "−30"
+   },
+   {
+    "name": "Gatestrom",
+    "name_en": "Gate current",
+    "unit": "mA",
+    "max": "10"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "350",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Drainstrom IDSS",
+    "name_en": "Drain current IDSS",
+    "unit": "mA",
+    "min": "6",
+    "max": "13",
+    "cond": "15 V",
+    "cond_en": "15 V"
+   },
+   {
+    "name": "Abschnürspannung UGSoff",
+    "name_en": "Cut-off voltage VGSoff",
+    "unit": "V",
+    "min": "−0.5",
+    "max": "−8",
+    "cond": "15 V, 10 nA",
+    "cond_en": "15 V, 10 nA"
+   },
+   {
+    "name": "Gate-Source-Spannung",
+    "name_en": "Gate-source voltage",
+    "unit": "V",
+    "min": "−0.5",
+    "max": "−7.5",
+    "cond": "0,2 mA",
+    "cond_en": "0.2 mA"
+   },
+   {
+    "name": "Steilheit",
+    "name_en": "Transconductance",
+    "unit": "mS",
+    "min": "4.5",
+    "cond": "1 kHz",
+    "cond_en": "1 kHz"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Bei negativen Werten zählt für min. und max. der Betrag. Quelle: Fairchild/onsemi BF256B, Rev. 1.1.0.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. For negative values min. and max. refer to the magnitude. Source: Fairchild/onsemi BF256B, Rev. 1.1.0."
+ },
+ {
+  "name": "2N3819 (N-Kanal-JFET, selbstleitend)",
+  "name_en": "2N3819 (N-channel JFET, depletion)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "Feldeffekttransistoren (FET)",
+  "group_en": "Field-effect transistors (FET)",
+  "info": "2N3819, N-Kanal-JFET, selbstleitend. Gehäuse TO-92 (E-B-C), Belegung S-G-D. Universal-JFET bis 100 MHz, UGS 25 V, IDSS 2–20 mA. Belegung aus der Vishay-Draufsicht abgeleitet (flache Seite unten: S-G-D).",
+  "info_en": "2N3819, N-channel JFET, depletion. Package TO-92 (E-B-C), pinout S-G-D. General-purpose JFET up to 100 MHz, VGS 25 V, IDSS 2–20 mA. Pinout derived from the Vishay top view (flat side down: S-G-D).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "G"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "D"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.55,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -0.55,
+    "text": "G",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.55,
+    "text": "D",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "S",
+    "func": "Source",
+    "func_en": "Source"
+   },
+   {
+    "name": "G",
+    "func": "Gate",
+    "func_en": "Gate"
+   },
+   {
+    "name": "D",
+    "func": "Drain",
+    "func_en": "Drain"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Gate-Source-Spannung",
+    "name_en": "Gate-source voltage",
+    "unit": "V",
+    "max": "−25"
+   },
+   {
+    "name": "Gatestrom",
+    "name_en": "Gate current",
+    "unit": "mA",
+    "max": "10"
+   },
+   {
+    "name": "Drainstrom IDSS",
+    "name_en": "Drain current IDSS",
+    "unit": "mA",
+    "min": "2",
+    "typ": "10",
+    "max": "20",
+    "cond": "15 V",
+    "cond_en": "15 V"
+   },
+   {
+    "name": "Abschnürspannung UGSoff",
+    "name_en": "Cut-off voltage VGSoff",
+    "unit": "V",
+    "typ": "−3",
+    "max": "−8",
+    "cond": "15 V, 2 nA",
+    "cond_en": "15 V, 2 nA"
+   },
+   {
+    "name": "Gate-Source-Spannung",
+    "name_en": "Gate-source voltage",
+    "unit": "V",
+    "min": "−0.5",
+    "typ": "−2.5",
+    "max": "−7.5",
+    "cond": "0,2 mA",
+    "cond_en": "0.2 mA"
+   },
+   {
+    "name": "Einschaltwiderstand RDSon",
+    "name_en": "On-resistance RDSon",
+    "unit": "Ω",
+    "typ": "150",
+    "cond": "UGS = 0",
+    "cond_en": "VGS = 0"
+   },
+   {
+    "name": "Steilheit",
+    "name_en": "Transconductance",
+    "unit": "mS",
+    "min": "2",
+    "typ": "5.5",
+    "max": "6.5",
+    "cond": "1 kHz",
+    "cond_en": "1 kHz"
+   },
+   {
+    "name": "Eingangskapazität",
+    "name_en": "Input capacitance",
+    "unit": "pF",
+    "typ": "2.2",
+    "max": "8"
+   },
+   {
+    "name": "Rückwirkungskapazität",
+    "name_en": "Reverse transfer capacitance",
+    "unit": "pF",
+    "typ": "0.7",
+    "max": "4"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Bei negativen Werten zählt für min. und max. der Betrag. Quelle: Vishay 2N3819, Rev. D.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. For negative values min. and max. refer to the magnitude. Source: Vishay 2N3819, Rev. D."
+ },
+ {
+  "name": "MPF102 (N-Kanal-JFET, selbstleitend)",
+  "name_en": "MPF102 (N-channel JFET, depletion)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "Feldeffekttransistoren (FET)",
+  "group_en": "Field-effect transistors (FET)",
+  "info": "MPF102, N-Kanal-JFET, selbstleitend. Gehäuse TO-92 (E-B-C), Belegung D-S-G. VHF-JFET-Verstärker, UDS 25 V, UGS −25 V (Datenblatt als abgekündigt markiert).",
+  "info_en": "MPF102, N-channel JFET, depletion. Package TO-92 (E-B-C), pinout D-S-G. VHF JFET amplifier, VDS 25 V, VGS −25 V (datasheet marked obsolete).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "D"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "G"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.55,
+    "text": "D",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -0.55,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.55,
+    "text": "G",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "D",
+    "func": "Drain",
+    "func_en": "Drain"
+   },
+   {
+    "name": "S",
+    "func": "Source",
+    "func_en": "Source"
+   },
+   {
+    "name": "G",
+    "func": "Gate",
+    "func_en": "Gate"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Drain-Source-Spannung",
+    "name_en": "Drain-source voltage",
+    "unit": "V",
+    "max": "25"
+   },
+   {
+    "name": "Drain-Gate-Spannung",
+    "name_en": "Drain-gate voltage",
+    "unit": "V",
+    "max": "25"
+   },
+   {
+    "name": "Gate-Source-Spannung",
+    "name_en": "Gate-source voltage",
+    "unit": "V",
+    "max": "−25"
+   },
+   {
+    "name": "Gatestrom",
+    "name_en": "Gate current",
+    "unit": "mA",
+    "max": "10"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "350",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Drainstrom IDSS",
+    "name_en": "Drain current IDSS",
+    "unit": "mA",
+    "min": "2",
+    "max": "20",
+    "cond": "15 V",
+    "cond_en": "15 V"
+   },
+   {
+    "name": "Abschnürspannung UGSoff",
+    "name_en": "Cut-off voltage VGSoff",
+    "unit": "V",
+    "max": "−8",
+    "cond": "15 V, 2 nA",
+    "cond_en": "15 V, 2 nA"
+   },
+   {
+    "name": "Gate-Source-Spannung",
+    "name_en": "Gate-source voltage",
+    "unit": "V",
+    "min": "−0.5",
+    "max": "−7.5",
+    "cond": "0,2 mA",
+    "cond_en": "0.2 mA"
+   },
+   {
+    "name": "Steilheit",
+    "name_en": "Transconductance",
+    "unit": "mS",
+    "min": "2",
+    "max": "7.5",
+    "cond": "1 kHz",
+    "cond_en": "1 kHz"
+   },
+   {
+    "name": "Steilheit",
+    "name_en": "Transconductance",
+    "unit": "mS",
+    "min": "1.6",
+    "cond": "100 MHz",
+    "cond_en": "100 MHz"
+   },
+   {
+    "name": "Eingangskapazität",
+    "name_en": "Input capacitance",
+    "unit": "pF",
+    "max": "7"
+   },
+   {
+    "name": "Rückwirkungskapazität",
+    "name_en": "Reverse transfer capacitance",
+    "unit": "pF",
+    "max": "3"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Bei negativen Werten zählt für min. und max. der Betrag. Quelle: onsemi MPF102/D, Rev. 3.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. For negative values min. and max. refer to the magnitude. Source: onsemi MPF102/D, Rev. 3."
+ },
+ {
+  "name": "J309/J310 (N-Kanal-JFET, selbstleitend)",
+  "name_en": "J309/J310 (N-channel JFET, depletion)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "Feldeffekttransistoren (FET)",
+  "group_en": "Field-effect transistors (FET)",
+  "info": "J309/J310, N-Kanal-JFET, selbstleitend. Gehäuse TO-92 (E-B-C), Belegung D-S-G. VHF/UHF-JFET-Verstärker, UDS 25 V, UGS 25 V, rauscharm (Gate-Schaltung).",
+  "info_en": "J309/J310, N-channel JFET, depletion. Package TO-92 (E-B-C), pinout D-S-G. VHF/UHF JFET amplifier, VDS 25 V, VGS 25 V, low noise (common gate).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "D"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "G"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.55,
+    "text": "D",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -0.55,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.55,
+    "text": "G",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "D",
+    "func": "Drain",
+    "func_en": "Drain"
+   },
+   {
+    "name": "S",
+    "func": "Source",
+    "func_en": "Source"
+   },
+   {
+    "name": "G",
+    "func": "Gate",
+    "func_en": "Gate"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Drain-Source-Spannung",
+    "name_en": "Drain-source voltage",
+    "unit": "V",
+    "max": "25"
+   },
+   {
+    "name": "Gate-Source-Spannung",
+    "name_en": "Gate-source voltage",
+    "unit": "V",
+    "max": "−25"
+   },
+   {
+    "name": "Gatestrom",
+    "name_en": "Gate current",
+    "unit": "mA",
+    "max": "10"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "350",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Drainstrom IDSS",
+    "name_en": "Drain current IDSS",
+    "unit": "mA",
+    "min": "12",
+    "max": "30",
+    "cond": "10 V, J309",
+    "cond_en": "10 V, J309"
+   },
+   {
+    "name": "Drainstrom IDSS",
+    "name_en": "Drain current IDSS",
+    "unit": "mA",
+    "min": "24",
+    "max": "60",
+    "cond": "10 V, J310",
+    "cond_en": "10 V, J310"
+   },
+   {
+    "name": "Abschnürspannung UGSoff",
+    "name_en": "Cut-off voltage VGSoff",
+    "unit": "V",
+    "min": "−1",
+    "max": "−4",
+    "cond": "10 V, 1 nA, J309",
+    "cond_en": "10 V, 1 nA, J309"
+   },
+   {
+    "name": "Abschnürspannung UGSoff",
+    "name_en": "Cut-off voltage VGSoff",
+    "unit": "V",
+    "min": "−2",
+    "max": "−6.5",
+    "cond": "10 V, 1 nA, J310",
+    "cond_en": "10 V, 1 nA, J310"
+   },
+   {
+    "name": "Steilheit",
+    "name_en": "Transconductance",
+    "unit": "mS",
+    "min": "10",
+    "max": "20",
+    "cond": "10 mA, 1 kHz, J309",
+    "cond_en": "10 mA, 1 kHz, J309"
+   },
+   {
+    "name": "Steilheit",
+    "name_en": "Transconductance",
+    "unit": "mS",
+    "min": "8",
+    "max": "18",
+    "cond": "10 mA, 1 kHz, J310",
+    "cond_en": "10 mA, 1 kHz, J310"
+   },
+   {
+    "name": "Leistungsverstärkung",
+    "name_en": "Power gain",
+    "unit": "dB",
+    "typ": "16",
+    "cond": "100 MHz, Gate-Schaltung",
+    "cond_en": "100 MHz, common gate"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Bei negativen Werten zählt für min. und max. der Betrag. Quelle: onsemi J309/D, Rev. 1.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. For negative values min. and max. refer to the magnitude. Source: onsemi J309/D, Rev. 1."
+ },
+ {
+  "name": "BS170 (N-Kanal-MOSFET, selbstsperrend)",
+  "name_en": "BS170 (N-channel MOSFET, enhancement)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "Feldeffekttransistoren (FET)",
+  "group_en": "Field-effect transistors (FET)",
+  "info": "BS170, N-Kanal-MOSFET, selbstsperrend. Gehäuse TO-92 (E-B-C), Belegung D-G-S. Kleinsignal-MOSFET, UDS 60 V, ID 0,5 A, RDS(on) max. 5 Ω, UGS(th) 0,8–3 V. Empfindlich gegen statische Aufladung.",
+  "info_en": "BS170, N-channel MOSFET, enhancement. Package TO-92 (E-B-C), pinout D-G-S. Small-signal MOSFET, VDS 60 V, ID 0.5 A, RDS(on) max. 5 Ω, VGS(th) 0.8–3 V. Sensitive to static discharge.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "D"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "G"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "S"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.55,
+    "text": "D",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -0.55,
+    "text": "G",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.55,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "D",
+    "func": "Drain",
+    "func_en": "Drain"
+   },
+   {
+    "name": "G",
+    "func": "Gate",
+    "func_en": "Gate"
+   },
+   {
+    "name": "S",
+    "func": "Source",
+    "func_en": "Source"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Drain-Source-Spannung",
+    "name_en": "Drain-source voltage",
+    "unit": "V",
+    "max": "60"
+   },
+   {
+    "name": "Gate-Source-Spannung",
+    "name_en": "Gate-source voltage",
+    "unit": "V",
+    "max": "±20"
+   },
+   {
+    "name": "Drainstrom",
+    "name_en": "Drain current",
+    "unit": "mA",
+    "max": "500"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "350",
+    "cond": "25 °C Umgebung",
+    "cond_en": "25 °C ambient"
+   },
+   {
+    "name": "Schwellenspannung UGSth",
+    "name_en": "Threshold voltage VGSth",
+    "unit": "V",
+    "min": "0.8",
+    "typ": "2.0",
+    "max": "3.0",
+    "cond": "1 mA",
+    "cond_en": "1 mA"
+   },
+   {
+    "name": "Einschaltwiderstand RDSon",
+    "name_en": "On-resistance RDSon",
+    "unit": "Ω",
+    "typ": "1.8",
+    "max": "5.0",
+    "cond": "10 V, 200 mA",
+    "cond_en": "10 V, 200 mA"
+   },
+   {
+    "name": "Steilheit",
+    "name_en": "Transconductance",
+    "unit": "mS",
+    "typ": "200",
+    "cond": "10 V, 250 mA",
+    "cond_en": "10 V, 250 mA"
+   },
+   {
+    "name": "Eingangskapazität",
+    "name_en": "Input capacitance",
+    "unit": "pF",
+    "max": "60"
+   },
+   {
+    "name": "Einschaltzeit",
+    "name_en": "Turn-on time",
+    "unit": "ns",
+    "typ": "4",
+    "max": "10",
+    "cond": "200 mA",
+    "cond_en": "200 mA"
+   },
+   {
+    "name": "Ausschaltzeit",
+    "name_en": "Turn-off time",
+    "unit": "ns",
+    "typ": "4",
+    "max": "10",
+    "cond": "200 mA",
+    "cond_en": "200 mA"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Quelle: onsemi BS170/D, Rev. 6.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. Source: onsemi BS170/D, Rev. 6."
+ },
+ {
+  "name": "BF961 (N-Kanal-Dual-Gate-MOSFET, selbstleitend)",
+  "name_en": "BF961 (N-channel dual-gate MOSFET, depletion)",
+  "prefix": "T",
+  "category": "Transistors and FETs",
+  "group": "Feldeffekttransistoren (FET)",
+  "group_en": "Field-effect transistors (FET)",
+  "info": "BF961, N-Kanal-Dual-Gate-MOSFET, selbstleitend. Gehäuse TO-50 (Dual-Gate-MOSFET, 4 Anschlüsse im Kreuz), Belegung D-S-G1-G2. Dual-Gate-MOSFET-Tetrode für FM- und VHF-Tuner bis 300 MHz, UDS 20 V, ID 30 mA, Gate-Schutzdioden integriert. G2 dient der Regelung (AGC).",
+  "info_en": "BF961, N-channel dual-gate MOSFET, depletion. Package TO-50 (dual-gate MOSFET, 4 leads in a cross), pinout D-S-G1-G2. Dual-gate MOSFET tetrode for FM and VHF tuners up to 300 MHz, VDS 20 V, ID 30 mA, integrated gate protection diodes. G2 is used for gain control (AGC).",
+  "pins": [
+   {
+    "x": 2,
+    "y": 4,
+    "name": "D"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "S"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "G1"
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "name": "G2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": 1.823,
+    "y": 2,
+    "w": 0.354,
+    "h": 2.0,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.0,
+    "y": 1.754,
+    "w": 2.0,
+    "h": 0.492,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 1.823,
+    "y": 0.0,
+    "w": 0.354,
+    "h": 2.0,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 2,
+    "y": 1.823,
+    "w": 2.0,
+    "h": 0.354,
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 2,
+    "r": 0.945,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 4.55,
+    "text": "D",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -0.55,
+    "y": 2,
+    "text": "S",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.55,
+    "text": "G1",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4.55,
+    "y": 2,
+    "text": "G2",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "D",
+    "func": "Drain",
+    "func_en": "Drain"
+   },
+   {
+    "name": "S",
+    "func": "Source",
+    "func_en": "Source"
+   },
+   {
+    "name": "G1",
+    "func": "Gate 1",
+    "func_en": "Gate 1"
+   },
+   {
+    "name": "G2",
+    "func": "Gate 2",
+    "func_en": "Gate 2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Drain-Source-Spannung",
+    "name_en": "Drain-source voltage",
+    "unit": "V",
+    "max": "20"
+   },
+   {
+    "name": "Drainstrom",
+    "name_en": "Drain current",
+    "unit": "mA",
+    "max": "30"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "200",
+    "cond": "bis 60 °C Umgebung",
+    "cond_en": "up to 60 °C ambient"
+   },
+   {
+    "name": "Drainstrom IDSS",
+    "name_en": "Drain current IDSS",
+    "unit": "mA",
+    "min": "4",
+    "max": "20",
+    "cond": "15 V, BF961",
+    "cond_en": "15 V, BF961"
+   },
+   {
+    "name": "Drainstrom IDSS",
+    "name_en": "Drain current IDSS",
+    "unit": "mA",
+    "min": "4",
+    "max": "10.5",
+    "cond": "15 V, BF961A",
+    "cond_en": "15 V, BF961A"
+   },
+   {
+    "name": "Drainstrom IDSS",
+    "name_en": "Drain current IDSS",
+    "unit": "mA",
+    "min": "9.5",
+    "max": "20",
+    "cond": "15 V, BF961B",
+    "cond_en": "15 V, BF961B"
+   },
+   {
+    "name": "Abschnürspannung UG1Soff",
+    "name_en": "Cut-off voltage VG1Soff",
+    "unit": "V",
+    "max": "−3.5"
+   },
+   {
+    "name": "Abschnürspannung UG2Soff",
+    "name_en": "Cut-off voltage VG2Soff",
+    "unit": "V",
+    "max": "−3.5"
+   },
+   {
+    "name": "Steilheit",
+    "name_en": "Transconductance",
+    "unit": "mS",
+    "min": "12",
+    "typ": "15",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Eingangskapazität",
+    "name_en": "Input capacitance",
+    "unit": "pF",
+    "typ": "3.7",
+    "cond": "Gate 1",
+    "cond_en": "Gate 1"
+   },
+   {
+    "name": "Eingangskapazität",
+    "name_en": "Input capacitance",
+    "unit": "pF",
+    "typ": "1.6",
+    "cond": "Gate 2",
+    "cond_en": "Gate 2"
+   },
+   {
+    "name": "Rückwirkungskapazität",
+    "name_en": "Reverse transfer capacitance",
+    "unit": "pF",
+    "typ": "0.025"
+   },
+   {
+    "name": "Leistungsverstärkung",
+    "name_en": "Power gain",
+    "unit": "dB",
+    "typ": "20",
+    "cond": "200 MHz",
+    "cond_en": "200 MHz"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "typ": "1.8",
+    "max": "2.5",
+    "cond": "200 MHz",
+    "cond_en": "200 MHz"
+   },
+   {
+    "name": "Regelumfang",
+    "name_en": "AGC range",
+    "unit": "dB",
+    "typ": "50",
+    "cond": "200 MHz",
+    "cond_en": "200 MHz"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "450"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte. Bei negativen Werten zählt für min. und max. der Betrag. Quelle: Vishay BF961, Rev. 1.5.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings. For negative values min. and max. refer to the magnitude. Source: Vishay BF961, Rev. 1.5."
+ }
+]

@@ -1,0 +1,34 @@
+{
+  "format": "lochraster-projektdaten",
+  "format_version": 1,
+  "name": "Example 7 Mhz Colpitts Oszillator",
+  "author": "Uwe Schultes",
+  "started": "2026-12-26",
+  "description": "Example 7 Mhz Colpitts Oszillator",
+  "history": [
+    {
+      "rev": "1",
+      "date": "2026-12-26",
+      "author": "Uwe Schultes",
+      "text": "Lötverbindungen hinzugefügt."
+    },
+    {
+      "rev": "2",
+      "date": "2026-12-26",
+      "author": "Uwe Schultes",
+      "text": "Anschlussfehler am Elko behoben"
+    }
+  ],
+  "file": "Example 7 Mhz Oszillator.lrp",
+  "board": {
+    "kind": "perfboard",
+    "width_mm": 60.0,
+    "height_mm": 40.0,
+    "columns": 23,
+    "rows": 15
+  },
+  "components": 17,
+  "wires": 22,
+  "last_saved": "2026-12-26T15:09:59",
+  "program_version": "2026-12-26n"
+}

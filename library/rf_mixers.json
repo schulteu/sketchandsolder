@@ -1,0 +1,320 @@
+[
+ {
+  "id": "mixer_ne612_dip8",
+  "name": "NE612 / SA612A (HF-Mischer, DIP-8)",
+  "name_en": "NE612 / SA612A (RF mixer, DIP-8)",
+  "prefix": "IC",
+  "category": "RF mixers",
+  "value": "NE612",
+  "info": "Doppelt balancierter Mischer (Gilbert-Zelle) mit eingebautem Oszillator und Spannungsregler. Eingang und Ausgang sind für 1500 Ω ausgelegt, für 50 Ω ist eine Anpassung nötig. Anschlussgleich mit dem NE602. 100 nF nah an Pin 8 nach Masse setzen. Pin 1 unten links (Kerbe links, Punkt an Pin 1), Zählung gegen den Uhrzeigersinn.",
+  "info_en": "Double-balanced mixer (Gilbert cell) with on-chip oscillator and voltage regulator. Input and output are designed for 1500 Ω, 50 Ω needs a matching network. Pin-compatible with the NE602. Place 100 nF close to pin 8 to ground. Pin 1 bottom left (notch left, dot at pin 1), numbered counter-clockwise.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 3,
+    "name": "IN_A"
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "name": "IN_B"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "name": "GND"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "OUT_A"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "OUT_B"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OSC_B"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "OSC_E"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "VCC"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.4,
+    "y": 0.25,
+    "w": 3.8,
+    "h": 2.5,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.4,
+    "cy": 1.5,
+    "r": 0.3,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.1,
+    "cy": 1.9,
+    "r": 0.12,
+    "fill": "#8a8a8a"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 2.3,
+    "text": "IN_A",
+    "size": 0.25,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 2.3,
+    "text": "IN_B",
+    "size": 0.25,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 2.3,
+    "text": "GND",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 2.3,
+    "text": "OUT_A",
+    "size": 0.25,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3,
+    "y": 0.7,
+    "text": "OUT_B",
+    "size": 0.25,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 0.7,
+    "text": "OSC_B",
+    "size": 0.25,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.7,
+    "text": "OSC_E",
+    "size": 0.25,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.7,
+    "text": "VCC",
+    "size": 0.36,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "IN_A",
+    "func": "HF-Eingang A",
+    "func_en": "RF input A",
+    "note": "Vorspannung intern, nur über Kondensator ankoppeln",
+    "note_en": "biased internally, couple through a capacitor only"
+   },
+   {
+    "pin": "2",
+    "name": "IN_B",
+    "func": "HF-Eingang B",
+    "func_en": "RF input B",
+    "note": "gleichwertig zu Pin 1; unsymmetrisch: mit Kondensator an Masse",
+    "note_en": "equivalent to pin 1; single-ended: capacitor to ground"
+   },
+   {
+    "pin": "3",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "4",
+    "name": "OUT_A",
+    "func": "Mischer-Ausgang A",
+    "func_en": "Mixer output A",
+    "note": "intern 1,5 kΩ nach Plus",
+    "note_en": "1.5 kΩ to the positive supply inside"
+   },
+   {
+    "pin": "5",
+    "name": "OUT_B",
+    "func": "Mischer-Ausgang B",
+    "func_en": "Mixer output B",
+    "note": "intern 1,5 kΩ nach Plus",
+    "note_en": "1.5 kΩ to the positive supply inside"
+   },
+   {
+    "pin": "6",
+    "name": "OSC_B",
+    "func": "Oszillator, Basis",
+    "func_en": "Oscillator, base",
+    "note": "externer LO hier über Kondensator",
+    "note_en": "external LO here through a capacitor"
+   },
+   {
+    "pin": "7",
+    "name": "OSC_E",
+    "func": "Oszillator, Emitter",
+    "func_en": "Oscillator, emitter"
+   },
+   {
+    "pin": "8",
+    "name": "VCC",
+    "func": "Versorgung +4,5 bis +8 V",
+    "func_en": "Supply +4.5 to +8 V"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Versorgung",
+    "name_en": "Supply voltage",
+    "unit": "V",
+    "min": "4.5",
+    "max": "8.0"
+   },
+   {
+    "name": "Versorgung",
+    "name_en": "Supply voltage",
+    "unit": "V",
+    "max": "9",
+    "cond": "Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Stromaufnahme",
+    "name_en": "Supply current",
+    "unit": "mA",
+    "typ": "2.4",
+    "max": "3.0"
+   },
+   {
+    "name": "Eingangsfrequenz",
+    "name_en": "Input frequency",
+    "unit": "MHz",
+    "typ": "500"
+   },
+   {
+    "name": "Oszillatorfrequenz",
+    "name_en": "Oscillator frequency",
+    "unit": "MHz",
+    "typ": "200"
+   },
+   {
+    "name": "Mischverstärkung",
+    "name_en": "Conversion gain",
+    "unit": "dB",
+    "min": "14",
+    "typ": "17",
+    "cond": "45 MHz",
+    "cond_en": "45 MHz"
+   },
+   {
+    "name": "Rauschzahl",
+    "name_en": "Noise figure",
+    "unit": "dB",
+    "typ": "5.0",
+    "cond": "45 MHz",
+    "cond_en": "45 MHz"
+   },
+   {
+    "name": "Eingangs-IP3",
+    "name_en": "Input IP3",
+    "unit": "dBm",
+    "typ": "-13",
+    "cond": "45 MHz",
+    "cond_en": "45 MHz"
+   },
+   {
+    "name": "Eingangswiderstand",
+    "name_en": "Input resistance",
+    "unit": "kΩ",
+    "min": "1.5"
+   },
+   {
+    "name": "Eingangskapazität",
+    "name_en": "Input capacitance",
+    "unit": "pF",
+    "typ": "3"
+   },
+   {
+    "name": "Ausgangswiderstand",
+    "name_en": "Output resistance",
+    "unit": "kΩ",
+    "typ": "1.5",
+    "cond": "je Ausgang",
+    "cond_en": "each output"
+   },
+   {
+    "name": "Externer LO",
+    "name_en": "External LO",
+    "unit": "mV",
+    "min": "200",
+    "max": "300",
+    "cond": "Spitze-Spitze an Pin 6",
+    "cond_en": "peak-to-peak at pin 6"
+   },
+   {
+    "name": "Temperatur",
+    "name_en": "Temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "70",
+    "cond": "NE612",
+    "cond_en": "NE612"
+   },
+   {
+    "name": "Temperatur",
+    "name_en": "Temperature",
+    "unit": "°C",
+    "min": "-40",
+    "max": "85",
+    "cond": "SA612A",
+    "cond_en": "SA612A"
+   }
+  ],
+  "specs_note": "Bei 6 V und 25 °C, NXP SA612A, Rev. 3 (2014). Dieses Blatt führt nur noch das SO-8 mit gleicher Belegung; DIP-8 und der Temperaturbereich des NE612 nach dem älteren Philips-Blatt NE/SA612A.",
+  "specs_note_en": "At 6 V and 25 °C, NXP SA612A, Rev. 3 (2014). That datasheet only lists the SO-8 with the same pinout; DIP-8 and the NE612 temperature range are from the older Philips NE/SA612A datasheet."
+ }
+]

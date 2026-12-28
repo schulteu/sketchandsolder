@@ -1,0 +1,626 @@
+[
+ {
+  "name": "Potentiometer PC-16 Mono, Achse waagerecht",
+  "name_en": "Potentiometer PC-16 mono, horizontal shaft",
+  "prefix": "RV",
+  "category": "Potentiometers and trimmers",
+  "info": "Piher PC-16, 16-mm-Kohleschichtpotentiometer zum Einbau in die Frontplatte. Pins im Datenblatt 5 mm auseinander, hier 2 Löcher (5,08 mm, äußere Pins 0,16 mm daneben). Gewindebuchse M7 und Achse Ø 6 mm gezeichnet, die Achslänge hängt von der Bestellnummer ab. Ausführung Mono (SH): Achse parallel zur Platine, zeigt in der Draufsicht nach unten. Gehäuse 16 mm breit, Befestigungsfläche 6,5 mm vor der vorderen Pinreihe. E = Ende, S = Schleifer, A = Anfang.",
+  "info_en": "Piher PC-16, 16 mm carbon panel-mount potentiometer. Pins 5 mm apart in the datasheet, here 2 holes (5.08 mm, outer pins 0.16 mm off). M7 bushing and Ø 6 mm shaft drawn, the shaft length depends on the order code. Version mono (SH): shaft parallel to the board, pointing down in the top view. Case 16 mm wide, mounting surface 6.5 mm in front of the front pin row. E = final, S = wiper, A = initial.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "E"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "A"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.15,
+    "y": -0.591,
+    "w": 6.299,
+    "h": 3.15,
+    "fill": "#3a3a3a"
+   },
+   {
+    "shape": "rect",
+    "x": 0.622,
+    "y": 2.559,
+    "w": 2.756,
+    "h": 2.756,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "rect",
+    "x": 0.819,
+    "y": 5.315,
+    "w": 2.362,
+    "h": 5.906,
+    "fill": "#d9d9d9"
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "pinout": [
+   {
+    "name": "E",
+    "func": "Ende der Widerstandsbahn",
+    "func_en": "End of the track"
+   },
+   {
+    "name": "S",
+    "func": "Schleifer",
+    "func_en": "Wiper"
+   },
+   {
+    "name": "A",
+    "func": "Anfang der Widerstandsbahn",
+    "func_en": "Start of the track"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "0.1",
+    "max": "5000",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "5000",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±20",
+    "cond": "bis 1 MΩ",
+    "cond_en": "up to 1 MΩ"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±30",
+    "cond": "über 1 MΩ",
+    "cond_en": "above 1 MΩ"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "250",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "125",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.2",
+    "cond": "50 °C, linear",
+    "cond_en": "50 °C, linear"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.1",
+    "cond": "50 °C, logarithmisch",
+    "cond_en": "50 °C, logarithmic"
+   },
+   {
+    "name": "Restwiderstand",
+    "name_en": "Residual resistance",
+    "unit": "%",
+    "max": "5",
+    "cond": "mindestens 5 Ω",
+    "cond_en": "at least 5 Ω"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "300",
+    "cond": "mechanisch",
+    "cond_en": "mechanical"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "280",
+    "cond": "elektrisch",
+    "cond_en": "electrical"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "Ncm",
+    "min": "0.5",
+    "max": "1.5"
+   },
+   {
+    "name": "Anschlagfestigkeit",
+    "name_en": "Stop torque",
+    "unit": "Ncm",
+    "min": "40"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "25000"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-25",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Je nach Anwendung bis 85 °C. Das Drehmoment gilt für Mono, Stereo braucht mehr. Quelle: Piher PC-16.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Up to 85 °C depending on the application. The torque is for mono, stereo needs more. Source: Piher PC-16."
+ },
+ {
+  "name": "Potentiometer PC-16 Stereo, Achse waagerecht",
+  "name_en": "Potentiometer PC-16 stereo, horizontal shaft",
+  "prefix": "RV",
+  "category": "Potentiometers and trimmers",
+  "info": "Piher PC-16, 16-mm-Kohleschichtpotentiometer zum Einbau in die Frontplatte. Pins im Datenblatt 5 mm auseinander, hier 2 Löcher (5,08 mm, äußere Pins 0,16 mm daneben). Gewindebuchse M7 und Achse Ø 6 mm gezeichnet, die Achslänge hängt von der Bestellnummer ab. Ausführung Stereo (Tandem, DH): Achse parallel zur Platine, zeigt in der Draufsicht nach unten. Gehäuse 16 mm breit, Befestigungsfläche 6,5 mm vor der vorderen Pinreihe. Zwei Pinreihen 7,5 mm auseinander (hier 3 Löcher, 0,12 mm daneben): vorne Ebene 1 (E1 S1 A1), hinten Ebene 2 (E2 S2 A2). E = Ende, S = Schleifer, A = Anfang.",
+  "info_en": "Piher PC-16, 16 mm carbon panel-mount potentiometer. Pins 5 mm apart in the datasheet, here 2 holes (5.08 mm, outer pins 0.16 mm off). M7 bushing and Ø 6 mm shaft drawn, the shaft length depends on the order code. Version stereo (tandem, DH): shaft parallel to the board, pointing down in the top view. Case 16 mm wide, mounting surface 6.5 mm in front of the front pin row. Two pin rows 7.5 mm apart (here 3 holes, 0.12 mm off): front gang 1 (E1 S1 A1), rear gang 2 (E2 S2 A2). E = final, S = wiper, A = initial.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "E1"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "S1"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "A1"
+   },
+   {
+    "x": 0,
+    "y": -3,
+    "name": "E2"
+   },
+   {
+    "x": 2,
+    "y": -3,
+    "name": "S2"
+   },
+   {
+    "x": 4,
+    "y": -3,
+    "name": "A2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.15,
+    "y": -3.591,
+    "w": 6.299,
+    "h": 6.15,
+    "fill": "#3a3a3a"
+   },
+   {
+    "shape": "rect",
+    "x": 0.622,
+    "y": 2.559,
+    "w": 2.756,
+    "h": 2.756,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "rect",
+    "x": 0.819,
+    "y": 5.315,
+    "w": 2.362,
+    "h": 5.906,
+    "fill": "#d9d9d9"
+   }
+  ],
+  "group": "Liegend",
+  "group_en": "Horizontal",
+  "pinout": [
+   {
+    "name": "E1",
+    "func": "Ende der Widerstandsbahn, Ebene 1",
+    "func_en": "End of the track, section 1"
+   },
+   {
+    "name": "S1",
+    "func": "Schleifer, Ebene 1",
+    "func_en": "Wiper, section 1"
+   },
+   {
+    "name": "A1",
+    "func": "Anfang der Widerstandsbahn, Ebene 1",
+    "func_en": "Start of the track, section 1"
+   },
+   {
+    "name": "E2",
+    "func": "Ende der Widerstandsbahn, Ebene 2",
+    "func_en": "End of the track, section 2"
+   },
+   {
+    "name": "S2",
+    "func": "Schleifer, Ebene 2",
+    "func_en": "Wiper, section 2"
+   },
+   {
+    "name": "A2",
+    "func": "Anfang der Widerstandsbahn, Ebene 2",
+    "func_en": "Start of the track, section 2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "0.1",
+    "max": "5000",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "5000",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±20",
+    "cond": "bis 1 MΩ",
+    "cond_en": "up to 1 MΩ"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±30",
+    "cond": "über 1 MΩ",
+    "cond_en": "above 1 MΩ"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "250",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "125",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.2",
+    "cond": "50 °C, linear",
+    "cond_en": "50 °C, linear"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.1",
+    "cond": "50 °C, logarithmisch",
+    "cond_en": "50 °C, logarithmic"
+   },
+   {
+    "name": "Restwiderstand",
+    "name_en": "Residual resistance",
+    "unit": "%",
+    "max": "5",
+    "cond": "mindestens 5 Ω",
+    "cond_en": "at least 5 Ω"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "300",
+    "cond": "mechanisch",
+    "cond_en": "mechanical"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "280",
+    "cond": "elektrisch",
+    "cond_en": "electrical"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "Ncm",
+    "min": "0.5",
+    "max": "1.5"
+   },
+   {
+    "name": "Anschlagfestigkeit",
+    "name_en": "Stop torque",
+    "unit": "Ncm",
+    "min": "40"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "25000"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-25",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Je nach Anwendung bis 85 °C. Das Drehmoment gilt für Mono, Stereo braucht mehr. Quelle: Piher PC-16.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Up to 85 °C depending on the application. The torque is for mono, stereo needs more. Source: Piher PC-16."
+ },
+ {
+  "name": "Potentiometer PC-16 Mono, Achse senkrecht",
+  "name_en": "Potentiometer PC-16 mono, vertical shaft",
+  "prefix": "RV",
+  "category": "Potentiometers and trimmers",
+  "info": "Piher PC-16, 16-mm-Kohleschichtpotentiometer zum Einbau in die Frontplatte. Pins im Datenblatt 5 mm auseinander, hier 2 Löcher (5,08 mm, äußere Pins 0,16 mm daneben). Gewindebuchse M7 und Achse Ø 6 mm gezeichnet, die Achslänge hängt von der Bestellnummer ab. Ausführung SV (nur Mono lieferbar): Achse senkrecht zur Platine, Draufsicht auf die Achse. Zwei Haltestifte H1/H2 (Ø 1,3 mm) 15 mm hinter der Pinreihe und 10 mm auseinander, hier 6 bzw. 4 Löcher (0,24 mm daneben); sie haben keine elektrische Funktion. E = Ende, S = Schleifer, A = Anfang.",
+  "info_en": "Piher PC-16, 16 mm carbon panel-mount potentiometer. Pins 5 mm apart in the datasheet, here 2 holes (5.08 mm, outer pins 0.16 mm off). M7 bushing and Ø 6 mm shaft drawn, the shaft length depends on the order code. Version SV (mono only): shaft perpendicular to the board, top view onto the shaft. Two support pins H1/H2 (Ø 1.3 mm) 15 mm behind the pin row and 10 mm apart, here 6 and 4 holes (0.24 mm off); they have no electrical function. E = final, S = wiper, A = initial.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "E"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "S"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 0,
+    "y": 6,
+    "name": "H1"
+   },
+   {
+    "x": 4,
+    "y": 6,
+    "name": "H2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -1.15,
+    "y": -0.472,
+    "w": 6.299,
+    "h": 6.614,
+    "fill": "#3a3a3a"
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 2.992,
+    "r": 1.378,
+    "fill": "#b8bcc2"
+   },
+   {
+    "shape": "circ",
+    "cx": 2,
+    "cy": 2.992,
+    "r": 1.181,
+    "fill": "#d9d9d9"
+   },
+   {
+    "shape": "line",
+    "x1": 1.055,
+    "y1": 2.992,
+    "x2": 2.945,
+    "y2": 2.992,
+    "color": "#555555",
+    "width": 0.1
+   }
+  ],
+  "group": "Stehend",
+  "group_en": "Vertical",
+  "pinout": [
+   {
+    "name": "E",
+    "func": "Ende der Widerstandsbahn",
+    "func_en": "End of the track"
+   },
+   {
+    "name": "S",
+    "func": "Schleifer",
+    "func_en": "Wiper"
+   },
+   {
+    "name": "A",
+    "func": "Anfang der Widerstandsbahn",
+    "func_en": "Start of the track"
+   },
+   {
+    "name": "H1",
+    "func": "Haltestift",
+    "func_en": "Mounting pin"
+   },
+   {
+    "name": "H2",
+    "func": "Haltestift",
+    "func_en": "Mounting pin"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "0.1",
+    "max": "5000",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Widerstandsbereich",
+    "name_en": "Resistance range",
+    "unit": "kΩ",
+    "min": "1",
+    "max": "5000",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±20",
+    "cond": "bis 1 MΩ",
+    "cond_en": "up to 1 MΩ"
+   },
+   {
+    "name": "Toleranz",
+    "name_en": "Tolerance",
+    "unit": "%",
+    "max": "±30",
+    "cond": "über 1 MΩ",
+    "cond_en": "above 1 MΩ"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "250",
+    "cond": "linear",
+    "cond_en": "linear"
+   },
+   {
+    "name": "Betriebsspannung",
+    "name_en": "Working voltage",
+    "unit": "V",
+    "max": "125",
+    "cond": "logarithmisch",
+    "cond_en": "logarithmic"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.2",
+    "cond": "50 °C, linear",
+    "cond_en": "50 °C, linear"
+   },
+   {
+    "name": "Belastbarkeit",
+    "name_en": "Power rating",
+    "unit": "W",
+    "max": "0.1",
+    "cond": "50 °C, logarithmisch",
+    "cond_en": "50 °C, logarithmic"
+   },
+   {
+    "name": "Restwiderstand",
+    "name_en": "Residual resistance",
+    "unit": "%",
+    "max": "5",
+    "cond": "mindestens 5 Ω",
+    "cond_en": "at least 5 Ω"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "300",
+    "cond": "mechanisch",
+    "cond_en": "mechanical"
+   },
+   {
+    "name": "Drehwinkel",
+    "name_en": "Rotation angle",
+    "unit": "°",
+    "typ": "280",
+    "cond": "elektrisch",
+    "cond_en": "electrical"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Torque",
+    "unit": "Ncm",
+    "min": "0.5",
+    "max": "1.5"
+   },
+   {
+    "name": "Anschlagfestigkeit",
+    "name_en": "Stop torque",
+    "unit": "Ncm",
+    "min": "40"
+   },
+   {
+    "name": "Lebensdauer in Zyklen",
+    "name_en": "Life in cycles",
+    "typ": "25000"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-25",
+    "max": "70"
+   }
+  ],
+  "specs_note": "Spannung, Strom und Belastbarkeit sind Grenzwerte. Je nach Anwendung bis 85 °C. Das Drehmoment gilt für Mono, Stereo braucht mehr. Quelle: Piher PC-16.",
+  "specs_note_en": "Voltage, current and power are absolute maximum ratings. Up to 85 °C depending on the application. The torque is for mono, stereo needs more. Source: Piher PC-16."
+ }
+]

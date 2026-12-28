@@ -1,0 +1,4338 @@
+[
+ {
+  "id": "smd_1n4148w",
+  "name": "1N4148W (SOD-123)",
+  "name_en": "1N4148W (SOD-123)",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Signal- und Gleichrichterdioden",
+  "group_en": "SMD: signal and rectifier diodes",
+  "smd": true,
+  "info": "SMD-Gegenstück zur 1N4148. Schnelle Schaltdiode, 75 V, 150 mA. Gehäuse SOD-123, 3,7 mm lang, Körper 2,7 × 1,55 mm. Der Ring kennzeichnet die Kathode (K). Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "SMD counterpart of the 1N4148. Fast switching diode, 75 V, 150 mA. Package SOD-123, 3.7 mm long, body 2.7 × 1.55 mm. The band marks the cathode (K). Sits between two adjacent grid points, on a pad board across the isolation gap. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.228,
+    "y": -0.108,
+    "w": 1.457,
+    "h": 0.217,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": -0.031,
+    "y": -0.305,
+    "w": 1.063,
+    "h": 0.61,
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "rect",
+    "x": 0.854,
+    "y": -0.305,
+    "w": 0.138,
+    "h": 0.61,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.66,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.66,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Anode",
+    "func_en": "Anode"
+   },
+   {
+    "name": "K",
+    "func": "Kathode (Ring)",
+    "func_en": "Cathode (band)"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Sperrspannung",
+    "name_en": "Reverse voltage",
+    "unit": "V",
+    "max": "75"
+   },
+   {
+    "name": "Sperrspannung",
+    "name_en": "Reverse voltage",
+    "unit": "V",
+    "max": "100",
+    "cond": "Spitze",
+    "cond_en": "peak"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "150",
+    "cond": "Mittelwert",
+    "cond_en": "average"
+   },
+   {
+    "name": "Stoßstrom",
+    "name_en": "Surge current",
+    "unit": "A",
+    "max": "2",
+    "cond": "1 µs",
+    "cond_en": "1 µs"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "350"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "1",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "1.2",
+    "cond": "100 mA",
+    "cond_en": "100 mA"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "nA",
+    "max": "25",
+    "cond": "20 V",
+    "cond_en": "20 V"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "µA",
+    "max": "5",
+    "cond": "75 V",
+    "cond_en": "75 V"
+   },
+   {
+    "name": "Kapazität",
+    "name_en": "Capacitance",
+    "unit": "pF",
+    "max": "4",
+    "cond": "0 V",
+    "cond_en": "0 V"
+   },
+   {
+    "name": "Sperrerholzeit",
+    "name_en": "Reverse recovery time",
+    "unit": "ns",
+    "max": "4",
+    "cond": "10 mA, 6 V, 100 Ω",
+    "cond_en": "10 mA, 6 V, 100 Ω"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "357"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte, die Verlustleistung gilt auf einer Platine FR-4 oder FR-5. Quelle: Vishay 85748, Rev. 1.7.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings, power dissipation applies on an FR-4 or FR-5 board. Source: Vishay 85748, Rev. 1.7."
+ },
+ {
+  "id": "smd_ll4148",
+  "name": "LL4148 (MiniMELF)",
+  "name_en": "LL4148 (MiniMELF)",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Signal- und Gleichrichterdioden",
+  "group_en": "SMD: signal and rectifier diodes",
+  "smd": true,
+  "info": "1N4148 im runden Glasgehäuse. Schnelle Schaltdiode, 75 V, 300 mA. Rollt leicht weg, zum Löten mit der Pinzette halten. Gehäuse MiniMELF (SOD-80), Glaskörper 3,5 mm lang, Ø 1,5 mm. Der Ring kennzeichnet die Kathode (K). Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "1N4148 in a round glass package. Fast switching diode, 75 V, 300 mA. Rolls away easily, hold it with tweezers while soldering. Package MiniMELF (SOD-80), glass body 3.5 mm long, Ø 1.5 mm. The band marks the cathode (K). Sits between two adjacent grid points, on a pad board across the isolation gap. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.189,
+    "y": -0.295,
+    "w": 1.378,
+    "h": 0.591,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": -0.031,
+    "y": -0.295,
+    "w": 1.063,
+    "h": 0.591,
+    "fill": "#d2462e"
+   },
+   {
+    "shape": "rect",
+    "x": 0.854,
+    "y": -0.295,
+    "w": 0.138,
+    "h": 0.591,
+    "fill": "#111111"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.65,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.65,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Anode",
+    "func_en": "Anode"
+   },
+   {
+    "name": "K",
+    "func": "Kathode (Ring)",
+    "func_en": "Cathode (band)"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Sperrspannung",
+    "name_en": "Reverse voltage",
+    "unit": "V",
+    "max": "75"
+   },
+   {
+    "name": "Sperrspannung",
+    "name_en": "Reverse voltage",
+    "unit": "V",
+    "max": "100",
+    "cond": "Spitze",
+    "cond_en": "peak"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "300"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "150",
+    "cond": "Mittelwert",
+    "cond_en": "average"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "500",
+    "cond": "Spitze",
+    "cond_en": "peak"
+   },
+   {
+    "name": "Stoßstrom",
+    "name_en": "Surge current",
+    "unit": "A",
+    "max": "2",
+    "cond": "1 µs",
+    "cond_en": "1 µs"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "500"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "typ": "0.86",
+    "max": "1",
+    "cond": "50 mA",
+    "cond_en": "50 mA"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "nA",
+    "max": "25",
+    "cond": "20 V",
+    "cond_en": "20 V"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "µA",
+    "max": "5",
+    "cond": "75 V",
+    "cond_en": "75 V"
+   },
+   {
+    "name": "Kapazität",
+    "name_en": "Capacitance",
+    "unit": "pF",
+    "max": "4",
+    "cond": "0 V",
+    "cond_en": "0 V"
+   },
+   {
+    "name": "Sperrerholzeit",
+    "name_en": "Reverse recovery time",
+    "unit": "ns",
+    "max": "8",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "300"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte, die Verlustleistung gilt auf einer Platine FR-4 oder FR-5. Quelle: Vishay 81162 (LL4148-M), Rev. 1.4.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings, power dissipation applies on an FR-4 or FR-5 board. Source: Vishay 81162 (LL4148-M), Rev. 1.4."
+ },
+ {
+  "id": "smd_bav99",
+  "name": "BAV99 (SOT-23)",
+  "name_en": "BAV99 (SOT-23)",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Signal- und Gleichrichterdioden",
+  "group_en": "SMD: signal and rectifier diodes",
+  "smd": true,
+  "info": "Zwei schnelle Schaltdioden in Reihe, z. B. als Schutz eines Eingangs gegen Plus und Masse. Gehäuse SOT-23, 2,9 × 1,3 mm. Auf der Pad-Platine auf eine Kreuzung zweier Trennspalte setzen, leicht schräg, dann liegt jedes Beinchen auf einem eigenen Pad. Auf Lochraster trifft es drei Lötaugen. Auf Streifenraster lägen zwei Pins auf demselben Streifen, dort besser eine Klebeplatine nehmen. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "Two fast switching diodes in series, e.g. to protect an input against supply and ground. Package SOT-23, 2.9 × 1.3 mm. On a pad board place it on a crossing of two isolation gaps, at a slight angle, so each lead has its own pad. On perfboard it meets three solder pads. On stripboard two pins would share a strip, better use a stick-on board there. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 1,
+    "y": 0,
+    "name": "A1"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "K2"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "M"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.028,
+      -0.057
+     ],
+     [
+      0.865,
+      -0.116
+     ],
+     [
+      0.777,
+      0.125
+     ],
+     [
+      0.94,
+      0.184
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.325,
+      -0.313
+     ],
+     [
+      0.162,
+      -0.372
+     ],
+     [
+      0.074,
+      -0.131
+     ],
+     [
+      0.237,
+      -0.072
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.925,
+      -0.869
+     ],
+     [
+      0.763,
+      -0.928
+     ],
+     [
+      0.675,
+      -0.688
+     ],
+     [
+      0.838,
+      -0.629
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.3,
+      -0.481
+     ],
+     [
+      0.227,
+      -0.872
+     ],
+     [
+      0.052,
+      -0.391
+     ],
+     [
+      1.125,
+      -0.001
+     ]
+    ],
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.62,
+    "text": "A1",
+    "size": 0.45,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.62,
+    "text": "K2",
+    "size": 0.45,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.62,
+    "text": "M",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "A1",
+    "func": "Anode Diode 1",
+    "func_en": "Anode, diode 1"
+   },
+   {
+    "pin": "2",
+    "name": "K2",
+    "func": "Kathode Diode 2",
+    "func_en": "Cathode, diode 2"
+   },
+   {
+    "pin": "3",
+    "name": "M",
+    "func": "Mitte: Kathode Diode 1 und Anode Diode 2",
+    "func_en": "Centre: cathode of diode 1 and anode of diode 2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Sperrspannung",
+    "name_en": "Reverse voltage",
+    "unit": "V",
+    "max": "70"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "250",
+    "cond": "Mittelwert",
+    "cond_en": "average"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "350"
+   },
+   {
+    "name": "Stoßstrom",
+    "name_en": "Surge current",
+    "unit": "A",
+    "max": "4.5",
+    "cond": "1 µs",
+    "cond_en": "1 µs"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "270"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.715",
+    "cond": "1 mA",
+    "cond_en": "1 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.855",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "1",
+    "cond": "50 mA",
+    "cond_en": "50 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "1.25",
+    "cond": "150 mA",
+    "cond_en": "150 mA"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "nA",
+    "max": "100",
+    "cond": "70 V",
+    "cond_en": "70 V"
+   },
+   {
+    "name": "Kapazität",
+    "name_en": "Capacitance",
+    "unit": "pF",
+    "max": "1.5",
+    "cond": "0 V",
+    "cond_en": "0 V"
+   },
+   {
+    "name": "Sperrerholzeit",
+    "name_en": "Reverse recovery time",
+    "unit": "ns",
+    "max": "6",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "460"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte, die Verlustleistung gilt auf einer Platine FR-4 oder FR-5. Werte je Diode. Quelle: Vishay 86378, Rev. 1.1 (Werte), Nexperia BAV99, v.9 (Belegung).",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings, power dissipation applies on an FR-4 or FR-5 board. Values per diode. Source: Vishay 86378, Rev. 1.1 (Werte), Nexperia BAV99, v.9 (Belegung)."
+ },
+ {
+  "id": "smd_s1a_s1m",
+  "name": "S1A … S1M (SMA)",
+  "name_en": "S1A … S1M (SMA)",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Signal- und Gleichrichterdioden",
+  "group_en": "SMD: signal and rectifier diodes",
+  "smd": true,
+  "info": "SMD-Gegenstück zu 1N4001 bis 1N4007. Gleichrichterdiode 1 A, Sperrspannung 50 V (S1A) bis 1000 V (S1M). Trage den genauen Typ als Wert ein, z. B. S1M. Gehäuse SMA (DO-214AC), 5,1 mm lang, Körper 4,3 × 2,7 mm. Der Ring kennzeichnet die Kathode (K). Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "SMD counterpart of 1N4001 to 1N4007. Rectifier diode 1 A, reverse voltage 50 V (S1A) to 1000 V (S1M). Enter the exact type as the value, e.g. S1M. Package SMA (DO-214AC), 5.1 mm long, body 4.3 × 2.7 mm. The band marks the cathode (K). Sits between two adjacent grid points, on a pad board across the isolation gap. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.504,
+    "y": -0.285,
+    "w": 2.008,
+    "h": 0.571,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": -0.337,
+    "y": -0.522,
+    "w": 1.673,
+    "h": 1.043,
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "rect",
+    "x": 1.159,
+    "y": -0.522,
+    "w": 0.138,
+    "h": 1.043,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.87,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.87,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "value": "S1x",
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Anode",
+    "func_en": "Anode"
+   },
+   {
+    "name": "K",
+    "func": "Kathode (Ring)",
+    "func_en": "Cathode (band)"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Sperrspannung",
+    "name_en": "Reverse voltage",
+    "unit": "V",
+    "max": "50",
+    "cond": "S1A",
+    "cond_en": "S1A"
+   },
+   {
+    "name": "Sperrspannung",
+    "name_en": "Reverse voltage",
+    "unit": "V",
+    "max": "100",
+    "cond": "S1B",
+    "cond_en": "S1B"
+   },
+   {
+    "name": "Sperrspannung",
+    "name_en": "Reverse voltage",
+    "unit": "V",
+    "max": "200",
+    "cond": "S1D",
+    "cond_en": "S1D"
+   },
+   {
+    "name": "Sperrspannung",
+    "name_en": "Reverse voltage",
+    "unit": "V",
+    "max": "400",
+    "cond": "S1G",
+    "cond_en": "S1G"
+   },
+   {
+    "name": "Sperrspannung",
+    "name_en": "Reverse voltage",
+    "unit": "V",
+    "max": "600",
+    "cond": "S1J",
+    "cond_en": "S1J"
+   },
+   {
+    "name": "Sperrspannung",
+    "name_en": "Reverse voltage",
+    "unit": "V",
+    "max": "800",
+    "cond": "S1K",
+    "cond_en": "S1K"
+   },
+   {
+    "name": "Sperrspannung",
+    "name_en": "Reverse voltage",
+    "unit": "V",
+    "max": "1000",
+    "cond": "S1M",
+    "cond_en": "S1M"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "A",
+    "max": "1",
+    "cond": "Mittelwert",
+    "cond_en": "average"
+   },
+   {
+    "name": "Stoßstrom",
+    "name_en": "Surge current",
+    "unit": "A",
+    "max": "40",
+    "cond": "S1A bis S1J, 8,3 ms",
+    "cond_en": "S1A to S1J, 8.3 ms"
+   },
+   {
+    "name": "Stoßstrom",
+    "name_en": "Surge current",
+    "unit": "A",
+    "max": "30",
+    "cond": "S1K und S1M, 8,3 ms",
+    "cond_en": "S1K and S1M, 8.3 ms"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "1.1",
+    "cond": "1 A",
+    "cond_en": "1 A"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "µA",
+    "max": "1",
+    "cond": "Nennspannung, S1A bis S1J",
+    "cond_en": "rated voltage, S1A to S1J"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "µA",
+    "max": "5",
+    "cond": "Nennspannung, S1K und S1M",
+    "cond_en": "rated voltage, S1K and S1M"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "µA",
+    "max": "50",
+    "cond": "Nennspannung, 125 °C",
+    "cond_en": "rated voltage, 125 °C"
+   },
+   {
+    "name": "Kapazität",
+    "name_en": "Capacitance",
+    "unit": "pF",
+    "typ": "12",
+    "cond": "4 V",
+    "cond_en": "4 V"
+   },
+   {
+    "name": "Sperrerholzeit",
+    "name_en": "Reverse recovery time",
+    "unit": "ns",
+    "typ": "1800",
+    "cond": "0,5 A",
+    "cond_en": "0.5 A"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "typ": "75",
+    "cond": "S1A bis S1J",
+    "cond_en": "S1A to S1J"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "typ": "85",
+    "cond": "S1K und S1M",
+    "cond_en": "S1K and S1M"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Anschluss",
+    "name_en": "Thermal resistance junction–lead",
+    "unit": "°C/W",
+    "typ": "27",
+    "cond": "S1A bis S1J",
+    "cond_en": "S1A to S1J"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Anschluss",
+    "name_en": "Thermal resistance junction–lead",
+    "unit": "°C/W",
+    "typ": "30",
+    "cond": "S1K und S1M",
+    "cond_en": "S1K and S1M"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte, die Verlustleistung gilt auf einer Platine FR-4 oder FR-5. Quelle: Vishay 88711, 07-May-2024.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings, power dissipation applies on an FR-4 or FR-5 board. Source: Vishay 88711, 07-May-2024."
+ },
+ {
+  "id": "smd_ss12_14",
+  "name": "SS12/13/14 (SMA)",
+  "name_en": "SS12/13/14 (SMA)",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Schottky-Dioden",
+  "group_en": "SMD: Schottky diodes",
+  "smd": true,
+  "info": "SMD-Gegenstück zu 1N5817/18/19. Schottky-Gleichrichterdiode 1 A, Sperrspannung 20/30/40 V. Gehäuse SMA (DO-214AC), 5,1 mm lang, Körper 4,3 × 2,7 mm. Der Ring kennzeichnet die Kathode (K). Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "SMD counterpart of 1N5817/18/19. Schottky rectifier diode 1 A, reverse voltage 20/30/40 V. Package SMA (DO-214AC), 5.1 mm long, body 4.3 × 2.7 mm. The band marks the cathode (K). Sits between two adjacent grid points, on a pad board across the isolation gap. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.504,
+    "y": -0.285,
+    "w": 2.008,
+    "h": 0.571,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": -0.337,
+    "y": -0.522,
+    "w": 1.673,
+    "h": 1.043,
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "rect",
+    "x": 1.159,
+    "y": -0.522,
+    "w": 0.138,
+    "h": 1.043,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.87,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.87,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "symbol": "schottky",
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Anode",
+    "func_en": "Anode"
+   },
+   {
+    "name": "K",
+    "func": "Kathode (Ring)",
+    "func_en": "Cathode (band)"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Sperrspannung",
+    "name_en": "Reverse voltage",
+    "unit": "V",
+    "max": "20",
+    "cond": "SS12",
+    "cond_en": "SS12"
+   },
+   {
+    "name": "Sperrspannung",
+    "name_en": "Reverse voltage",
+    "unit": "V",
+    "max": "30",
+    "cond": "SS13",
+    "cond_en": "SS13"
+   },
+   {
+    "name": "Sperrspannung",
+    "name_en": "Reverse voltage",
+    "unit": "V",
+    "max": "40",
+    "cond": "SS14",
+    "cond_en": "SS14"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "A",
+    "max": "1",
+    "cond": "Mittelwert",
+    "cond_en": "average"
+   },
+   {
+    "name": "Stoßstrom",
+    "name_en": "Surge current",
+    "unit": "A",
+    "max": "40",
+    "cond": "8,3 ms",
+    "cond_en": "8.3 ms"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.5",
+    "cond": "1 A",
+    "cond_en": "1 A"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "mA",
+    "max": "0.2",
+    "cond": "Nennspannung",
+    "cond_en": "rated voltage"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "mA",
+    "max": "6",
+    "cond": "Nennspannung, 100 °C",
+    "cond_en": "rated voltage, 100 °C"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "typ": "88"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Anschluss",
+    "name_en": "Thermal resistance junction–lead",
+    "unit": "°C/W",
+    "typ": "28"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte, die Verlustleistung gilt auf einer Platine FR-4 oder FR-5. Quelle: Vishay 88746, 23-Apr-2020.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings, power dissipation applies on an FR-4 or FR-5 board. Source: Vishay 88746, 23-Apr-2020."
+ },
+ {
+  "id": "smd_bat54",
+  "name": "BAT54 (SOT-23)",
+  "name_en": "BAT54 (SOT-23)",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Schottky-Dioden",
+  "group_en": "SMD: Schottky diodes",
+  "smd": true,
+  "info": "Kleinsignal-Schottky-Diode, 30 V, 200 mA, eine Diode, Pin 2 ist frei. Gehäuse SOT-23, 2,9 × 1,3 mm. Auf der Pad-Platine auf eine Kreuzung zweier Trennspalte setzen, leicht schräg, dann liegt jedes Beinchen auf einem eigenen Pad. Auf Lochraster trifft es drei Lötaugen. Auf Streifenraster lägen zwei Pins auf demselben Streifen, dort besser eine Klebeplatine nehmen. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "Small-signal Schottky diode, 30 V, 200 mA, single diode, pin 2 is not connected. Package SOT-23, 2.9 × 1.3 mm. On a pad board place it on a crossing of two isolation gaps, at a slight angle, so each lead has its own pad. On perfboard it meets three solder pads. On stripboard two pins would share a strip, better use a stick-on board there. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 1,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "NC"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.028,
+      -0.057
+     ],
+     [
+      0.865,
+      -0.116
+     ],
+     [
+      0.777,
+      0.125
+     ],
+     [
+      0.94,
+      0.184
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.325,
+      -0.313
+     ],
+     [
+      0.162,
+      -0.372
+     ],
+     [
+      0.074,
+      -0.131
+     ],
+     [
+      0.237,
+      -0.072
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.925,
+      -0.869
+     ],
+     [
+      0.763,
+      -0.928
+     ],
+     [
+      0.675,
+      -0.688
+     ],
+     [
+      0.838,
+      -0.629
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.3,
+      -0.481
+     ],
+     [
+      0.227,
+      -0.872
+     ],
+     [
+      0.052,
+      -0.391
+     ],
+     [
+      1.125,
+      -0.001
+     ]
+    ],
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.62,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.62,
+    "text": "NC",
+    "size": 0.45,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.62,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "A",
+    "func": "Anode",
+    "func_en": "Anode"
+   },
+   {
+    "pin": "2",
+    "name": "NC",
+    "func": "nicht verbunden",
+    "func_en": "not connected"
+   },
+   {
+    "pin": "3",
+    "name": "K",
+    "func": "Kathode",
+    "func_en": "Cathode"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Sperrspannung",
+    "name_en": "Reverse voltage",
+    "unit": "V",
+    "max": "30"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "200"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "300",
+    "cond": "Spitze",
+    "cond_en": "peak"
+   },
+   {
+    "name": "Stoßstrom",
+    "name_en": "Surge current",
+    "unit": "A",
+    "max": "0.6",
+    "cond": "unter 1 s",
+    "cond_en": "below 1 s"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "230"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.24",
+    "cond": "0,1 mA",
+    "cond_en": "0.1 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.32",
+    "cond": "1 mA",
+    "cond_en": "1 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.40",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.50",
+    "cond": "30 mA",
+    "cond_en": "30 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.80",
+    "cond": "100 mA",
+    "cond_en": "100 mA"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "µA",
+    "max": "2",
+    "cond": "25 V",
+    "cond_en": "25 V"
+   },
+   {
+    "name": "Kapazität",
+    "name_en": "Capacitance",
+    "unit": "pF",
+    "max": "10",
+    "cond": "1 V",
+    "cond_en": "1 V"
+   },
+   {
+    "name": "Sperrerholzeit",
+    "name_en": "Reverse recovery time",
+    "unit": "ns",
+    "max": "5",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "430"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte, die Verlustleistung gilt auf einer Platine FR-4 oder FR-5. Quelle: Vishay 85508, Rev. 1.9 (Werte), Nexperia BAT54 series, Rev. 5 (Belegung).",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings, power dissipation applies on an FR-4 or FR-5 board. Source: Vishay 85508, Rev. 1.9 (Werte), Nexperia BAT54 series, Rev. 5 (Belegung)."
+ },
+ {
+  "id": "smd_bat54s",
+  "name": "BAT54S (SOT-23)",
+  "name_en": "BAT54S (SOT-23)",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Schottky-Dioden",
+  "group_en": "SMD: Schottky diodes",
+  "smd": true,
+  "info": "Kleinsignal-Schottky-Diode, 30 V, 200 mA, zwei Dioden in Reihe. Gehäuse SOT-23, 2,9 × 1,3 mm. Auf der Pad-Platine auf eine Kreuzung zweier Trennspalte setzen, leicht schräg, dann liegt jedes Beinchen auf einem eigenen Pad. Auf Lochraster trifft es drei Lötaugen. Auf Streifenraster lägen zwei Pins auf demselben Streifen, dort besser eine Klebeplatine nehmen. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "Small-signal Schottky diode, 30 V, 200 mA, two diodes in series. Package SOT-23, 2.9 × 1.3 mm. On a pad board place it on a crossing of two isolation gaps, at a slight angle, so each lead has its own pad. On perfboard it meets three solder pads. On stripboard two pins would share a strip, better use a stick-on board there. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 1,
+    "y": 0,
+    "name": "A1"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "K2"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "M"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.028,
+      -0.057
+     ],
+     [
+      0.865,
+      -0.116
+     ],
+     [
+      0.777,
+      0.125
+     ],
+     [
+      0.94,
+      0.184
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.325,
+      -0.313
+     ],
+     [
+      0.162,
+      -0.372
+     ],
+     [
+      0.074,
+      -0.131
+     ],
+     [
+      0.237,
+      -0.072
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.925,
+      -0.869
+     ],
+     [
+      0.763,
+      -0.928
+     ],
+     [
+      0.675,
+      -0.688
+     ],
+     [
+      0.838,
+      -0.629
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.3,
+      -0.481
+     ],
+     [
+      0.227,
+      -0.872
+     ],
+     [
+      0.052,
+      -0.391
+     ],
+     [
+      1.125,
+      -0.001
+     ]
+    ],
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.62,
+    "text": "A1",
+    "size": 0.45,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.62,
+    "text": "K2",
+    "size": 0.45,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.62,
+    "text": "M",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "A1",
+    "func": "Anode Diode 1",
+    "func_en": "Anode, diode 1"
+   },
+   {
+    "pin": "2",
+    "name": "K2",
+    "func": "Kathode Diode 2",
+    "func_en": "Cathode, diode 2"
+   },
+   {
+    "pin": "3",
+    "name": "M",
+    "func": "Mitte: Kathode Diode 1 und Anode Diode 2",
+    "func_en": "Centre: cathode of diode 1 and anode of diode 2"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Sperrspannung",
+    "name_en": "Reverse voltage",
+    "unit": "V",
+    "max": "30"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "200"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "300",
+    "cond": "Spitze",
+    "cond_en": "peak"
+   },
+   {
+    "name": "Stoßstrom",
+    "name_en": "Surge current",
+    "unit": "A",
+    "max": "0.6",
+    "cond": "unter 1 s",
+    "cond_en": "below 1 s"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "230"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.24",
+    "cond": "0,1 mA",
+    "cond_en": "0.1 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.32",
+    "cond": "1 mA",
+    "cond_en": "1 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.40",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.50",
+    "cond": "30 mA",
+    "cond_en": "30 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.80",
+    "cond": "100 mA",
+    "cond_en": "100 mA"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "µA",
+    "max": "2",
+    "cond": "25 V",
+    "cond_en": "25 V"
+   },
+   {
+    "name": "Kapazität",
+    "name_en": "Capacitance",
+    "unit": "pF",
+    "max": "10",
+    "cond": "1 V",
+    "cond_en": "1 V"
+   },
+   {
+    "name": "Sperrerholzeit",
+    "name_en": "Reverse recovery time",
+    "unit": "ns",
+    "max": "5",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "430"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte, die Verlustleistung gilt auf einer Platine FR-4 oder FR-5. Werte je Diode. Quelle: Vishay 85508, Rev. 1.9 (Werte), Nexperia BAT54 series, Rev. 5 (Belegung).",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings, power dissipation applies on an FR-4 or FR-5 board. Values per diode. Source: Vishay 85508, Rev. 1.9 (Werte), Nexperia BAT54 series, Rev. 5 (Belegung)."
+ },
+ {
+  "id": "smd_bat54a",
+  "name": "BAT54A (SOT-23)",
+  "name_en": "BAT54A (SOT-23)",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Schottky-Dioden",
+  "group_en": "SMD: Schottky diodes",
+  "smd": true,
+  "info": "Kleinsignal-Schottky-Diode, 30 V, 200 mA, zwei Dioden mit gemeinsamer Anode. Gehäuse SOT-23, 2,9 × 1,3 mm. Auf der Pad-Platine auf eine Kreuzung zweier Trennspalte setzen, leicht schräg, dann liegt jedes Beinchen auf einem eigenen Pad. Auf Lochraster trifft es drei Lötaugen. Auf Streifenraster lägen zwei Pins auf demselben Streifen, dort besser eine Klebeplatine nehmen. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "Small-signal Schottky diode, 30 V, 200 mA, two diodes with common anode. Package SOT-23, 2.9 × 1.3 mm. On a pad board place it on a crossing of two isolation gaps, at a slight angle, so each lead has its own pad. On perfboard it meets three solder pads. On stripboard two pins would share a strip, better use a stick-on board there. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K1"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "K2"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "A"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.028,
+      -0.057
+     ],
+     [
+      0.865,
+      -0.116
+     ],
+     [
+      0.777,
+      0.125
+     ],
+     [
+      0.94,
+      0.184
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.325,
+      -0.313
+     ],
+     [
+      0.162,
+      -0.372
+     ],
+     [
+      0.074,
+      -0.131
+     ],
+     [
+      0.237,
+      -0.072
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.925,
+      -0.869
+     ],
+     [
+      0.763,
+      -0.928
+     ],
+     [
+      0.675,
+      -0.688
+     ],
+     [
+      0.838,
+      -0.629
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.3,
+      -0.481
+     ],
+     [
+      0.227,
+      -0.872
+     ],
+     [
+      0.052,
+      -0.391
+     ],
+     [
+      1.125,
+      -0.001
+     ]
+    ],
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.62,
+    "text": "K1",
+    "size": 0.45,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.62,
+    "text": "K2",
+    "size": 0.45,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.62,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "K1",
+    "func": "Kathode Diode 1",
+    "func_en": "Cathode, diode 1"
+   },
+   {
+    "pin": "2",
+    "name": "K2",
+    "func": "Kathode Diode 2",
+    "func_en": "Cathode, diode 2"
+   },
+   {
+    "pin": "3",
+    "name": "A",
+    "func": "Anode",
+    "func_en": "Anode"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Sperrspannung",
+    "name_en": "Reverse voltage",
+    "unit": "V",
+    "max": "30"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "200"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "300",
+    "cond": "Spitze",
+    "cond_en": "peak"
+   },
+   {
+    "name": "Stoßstrom",
+    "name_en": "Surge current",
+    "unit": "A",
+    "max": "0.6",
+    "cond": "unter 1 s",
+    "cond_en": "below 1 s"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "230"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.24",
+    "cond": "0,1 mA",
+    "cond_en": "0.1 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.32",
+    "cond": "1 mA",
+    "cond_en": "1 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.40",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.50",
+    "cond": "30 mA",
+    "cond_en": "30 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.80",
+    "cond": "100 mA",
+    "cond_en": "100 mA"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "µA",
+    "max": "2",
+    "cond": "25 V",
+    "cond_en": "25 V"
+   },
+   {
+    "name": "Kapazität",
+    "name_en": "Capacitance",
+    "unit": "pF",
+    "max": "10",
+    "cond": "1 V",
+    "cond_en": "1 V"
+   },
+   {
+    "name": "Sperrerholzeit",
+    "name_en": "Reverse recovery time",
+    "unit": "ns",
+    "max": "5",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "430"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte, die Verlustleistung gilt auf einer Platine FR-4 oder FR-5. Werte je Diode. Quelle: Vishay 85508, Rev. 1.9 (Werte), Nexperia BAT54 series, Rev. 5 (Belegung).",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings, power dissipation applies on an FR-4 or FR-5 board. Values per diode. Source: Vishay 85508, Rev. 1.9 (Werte), Nexperia BAT54 series, Rev. 5 (Belegung)."
+ },
+ {
+  "id": "smd_bat54c",
+  "name": "BAT54C (SOT-23)",
+  "name_en": "BAT54C (SOT-23)",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Schottky-Dioden",
+  "group_en": "SMD: Schottky diodes",
+  "smd": true,
+  "info": "Kleinsignal-Schottky-Diode, 30 V, 200 mA, zwei Dioden mit gemeinsamer Kathode. Gehäuse SOT-23, 2,9 × 1,3 mm. Auf der Pad-Platine auf eine Kreuzung zweier Trennspalte setzen, leicht schräg, dann liegt jedes Beinchen auf einem eigenen Pad. Auf Lochraster trifft es drei Lötaugen. Auf Streifenraster lägen zwei Pins auf demselben Streifen, dort besser eine Klebeplatine nehmen. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "Small-signal Schottky diode, 30 V, 200 mA, two diodes with common cathode. Package SOT-23, 2.9 × 1.3 mm. On a pad board place it on a crossing of two isolation gaps, at a slight angle, so each lead has its own pad. On perfboard it meets three solder pads. On stripboard two pins would share a strip, better use a stick-on board there. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 1,
+    "y": 0,
+    "name": "A1"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A2"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.028,
+      -0.057
+     ],
+     [
+      0.865,
+      -0.116
+     ],
+     [
+      0.777,
+      0.125
+     ],
+     [
+      0.94,
+      0.184
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.325,
+      -0.313
+     ],
+     [
+      0.162,
+      -0.372
+     ],
+     [
+      0.074,
+      -0.131
+     ],
+     [
+      0.237,
+      -0.072
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.925,
+      -0.869
+     ],
+     [
+      0.763,
+      -0.928
+     ],
+     [
+      0.675,
+      -0.688
+     ],
+     [
+      0.838,
+      -0.629
+     ]
+    ],
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      1.3,
+      -0.481
+     ],
+     [
+      0.227,
+      -0.872
+     ],
+     [
+      0.052,
+      -0.391
+     ],
+     [
+      1.125,
+      -0.001
+     ]
+    ],
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.62,
+    "text": "A1",
+    "size": 0.45,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.62,
+    "text": "A2",
+    "size": 0.45,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.62,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "A1",
+    "func": "Anode Diode 1",
+    "func_en": "Anode, diode 1"
+   },
+   {
+    "pin": "2",
+    "name": "A2",
+    "func": "Anode Diode 2",
+    "func_en": "Anode, diode 2"
+   },
+   {
+    "pin": "3",
+    "name": "K",
+    "func": "Kathode",
+    "func_en": "Cathode"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Sperrspannung",
+    "name_en": "Reverse voltage",
+    "unit": "V",
+    "max": "30"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "200"
+   },
+   {
+    "name": "Durchlassstrom",
+    "name_en": "Forward current",
+    "unit": "mA",
+    "max": "300",
+    "cond": "Spitze",
+    "cond_en": "peak"
+   },
+   {
+    "name": "Stoßstrom",
+    "name_en": "Surge current",
+    "unit": "A",
+    "max": "0.6",
+    "cond": "unter 1 s",
+    "cond_en": "below 1 s"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "230"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.24",
+    "cond": "0,1 mA",
+    "cond_en": "0.1 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.32",
+    "cond": "1 mA",
+    "cond_en": "1 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.40",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.50",
+    "cond": "30 mA",
+    "cond_en": "30 mA"
+   },
+   {
+    "name": "Durchlassspannung",
+    "name_en": "Forward voltage",
+    "unit": "V",
+    "max": "0.80",
+    "cond": "100 mA",
+    "cond_en": "100 mA"
+   },
+   {
+    "name": "Sperrstrom",
+    "name_en": "Reverse current",
+    "unit": "µA",
+    "max": "2",
+    "cond": "25 V",
+    "cond_en": "25 V"
+   },
+   {
+    "name": "Kapazität",
+    "name_en": "Capacitance",
+    "unit": "pF",
+    "max": "10",
+    "cond": "1 V",
+    "cond_en": "1 V"
+   },
+   {
+    "name": "Sperrerholzeit",
+    "name_en": "Reverse recovery time",
+    "unit": "ns",
+    "max": "5",
+    "cond": "10 mA",
+    "cond_en": "10 mA"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "430"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte, die Verlustleistung gilt auf einer Platine FR-4 oder FR-5. Werte je Diode. Quelle: Vishay 85508, Rev. 1.9 (Werte), Nexperia BAT54 series, Rev. 5 (Belegung).",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings, power dissipation applies on an FR-4 or FR-5 board. Values per diode. Source: Vishay 85508, Rev. 1.9 (Werte), Nexperia BAT54 series, Rev. 5 (Belegung)."
+ },
+ {
+  "id": "smd_bzt52",
+  "name": "BZT52 (0,3 W, SOD-123)",
+  "name_en": "BZT52 (0.3 W, SOD-123)",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Z-Dioden",
+  "group_en": "SMD: Zener diodes",
+  "smd": true,
+  "info": "SMD-Gegenstück zur BZX55. Z-Diode, Z-Spannungen 2,4 bis 75 V. Spannung als Wert eintragen, z. B. 5V1. Gehäuse SOD-123, 3,7 mm lang, Körper 2,7 × 1,55 mm. Der Ring kennzeichnet die Kathode (K). Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "SMD counterpart of the BZX55. Zener diode, Zener voltages 2.4 to 75 V. Enter the voltage as the value, e.g. 5V1. Package SOD-123, 3.7 mm long, body 2.7 × 1.55 mm. The band marks the cathode (K). Sits between two adjacent grid points, on a pad board across the isolation gap. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.228,
+    "y": -0.108,
+    "w": 1.457,
+    "h": 0.217,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": -0.031,
+    "y": -0.305,
+    "w": 1.063,
+    "h": 0.61,
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "rect",
+    "x": 0.854,
+    "y": -0.305,
+    "w": 0.138,
+    "h": 0.61,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.66,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.66,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "symbol": "zener",
+  "specs_by_value": {
+   "2V4": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "2.28",
+     "typ": "2.4",
+     "max": "2.52",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "119",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "100",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "600",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "50",
+     "cond": "1 V",
+     "cond_en": "1 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "−0.09",
+     "max": "−0.04"
+    }
+   ],
+   "2V7": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "2.57",
+     "typ": "2.7",
+     "max": "2.84",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "105",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "83",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "500",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "20",
+     "cond": "1 V",
+     "cond_en": "1 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "−0.09",
+     "max": "−0.04"
+    }
+   ],
+   "3V0": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "2.85",
+     "typ": "3.0",
+     "max": "3.15",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "95",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "95",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "500",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "10",
+     "cond": "1 V",
+     "cond_en": "1 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "−0.09",
+     "max": "−0.03"
+    }
+   ],
+   "3V3": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "3.14",
+     "typ": "3.3",
+     "max": "3.47",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "86",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "95",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "500",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "5",
+     "cond": "1 V",
+     "cond_en": "1 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "−0.08",
+     "max": "−0.03"
+    }
+   ],
+   "3V6": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "3.42",
+     "typ": "3.6",
+     "max": "3.78",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "79",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "95",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "500",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "5",
+     "cond": "1 V",
+     "cond_en": "1 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "−0.08",
+     "max": "−0.03"
+    }
+   ],
+   "3V9": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "3.71",
+     "typ": "3.9",
+     "max": "4.10",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "73",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "95",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "500",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "2",
+     "cond": "1 V",
+     "cond_en": "1 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "−0.07",
+     "max": "−0.03"
+    }
+   ],
+   "4V3": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "4.09",
+     "typ": "4.3",
+     "max": "4.52",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "66",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "95",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "500",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "1",
+     "cond": "1 V",
+     "cond_en": "1 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "−0.06",
+     "max": "−0.01"
+    }
+   ],
+   "4V7": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "4.47",
+     "typ": "4.7",
+     "max": "4.94",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "60",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "78",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "500",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.5",
+     "cond": "1 V",
+     "cond_en": "1 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "−0.05",
+     "max": "0.02"
+    }
+   ],
+   "5V1": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "4.85",
+     "typ": "5.1",
+     "max": "5.36",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "55",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "60",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "480",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "0,8 V",
+     "cond_en": "0.8 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "−0.03",
+     "max": "0.04"
+    }
+   ],
+   "5V6": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "5.32",
+     "typ": "5.6",
+     "max": "5.88",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "51",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "40",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "400",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "1 V",
+     "cond_en": "1 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "−0.02",
+     "max": "0.06"
+    }
+   ],
+   "6V2": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "5.89",
+     "typ": "6.2",
+     "max": "6.51",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "46",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "10",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "150",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "2 V",
+     "cond_en": "2 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "−0.01",
+     "max": "0.07"
+    }
+   ],
+   "6V8": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "6.46",
+     "typ": "6.8",
+     "max": "7.14",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "42",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "8",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "80",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "3 V",
+     "cond_en": "3 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.02",
+     "max": "0.07"
+    }
+   ],
+   "7V5": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "7.13",
+     "typ": "7.5",
+     "max": "7.88",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "38",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "7",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "50",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "5 V",
+     "cond_en": "5 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.03",
+     "max": "0.07"
+    }
+   ],
+   "8V2": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "7.79",
+     "typ": "8.2",
+     "max": "8.61",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "34",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "7",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "50",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "6 V",
+     "cond_en": "6 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.04",
+     "max": "0.07"
+    }
+   ],
+   "9V1": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "8.65",
+     "typ": "9.1",
+     "max": "9.56",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "31",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "10",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "50",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "7 V",
+     "cond_en": "7 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.05",
+     "max": "0.08"
+    }
+   ],
+   "10V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "9.50",
+     "typ": "10",
+     "max": "10.50",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "28",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "15",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "70",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "7,5 V",
+     "cond_en": "7.5 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.05",
+     "max": "0.08"
+    }
+   ],
+   "11V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "10.45",
+     "typ": "11",
+     "max": "11.55",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "25",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "20",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "70",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "8,5 V",
+     "cond_en": "8.5 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.05",
+     "max": "0.09"
+    }
+   ],
+   "12V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "11.40",
+     "typ": "12",
+     "max": "12.60",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "23",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "20",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "90",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "9 V",
+     "cond_en": "9 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.06",
+     "max": "0.09"
+    }
+   ],
+   "13V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "12.40",
+     "typ": "13",
+     "max": "13.65",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "21",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "25",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "110",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "10 V",
+     "cond_en": "10 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.07",
+     "max": "0.09"
+    }
+   ],
+   "15V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "14.25",
+     "typ": "15",
+     "max": "15.60",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "19",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "30",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "110",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "11 V",
+     "cond_en": "11 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.07",
+     "max": "0.09"
+    }
+   ],
+   "16V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "15.30",
+     "typ": "16",
+     "max": "16.80",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "17",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "40",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "170",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "12 V",
+     "cond_en": "12 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.08",
+     "max": "0.095"
+    }
+   ],
+   "18V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "17.10",
+     "typ": "18",
+     "max": "18.90",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "15",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "45",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "170",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "14 V",
+     "cond_en": "14 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.08",
+     "max": "0.095"
+    }
+   ],
+   "20V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "19.00",
+     "typ": "20",
+     "max": "21.00",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "14",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "50",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "220",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "15 V",
+     "cond_en": "15 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.08",
+     "max": "0.1"
+    }
+   ],
+   "22V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "20.90",
+     "typ": "22",
+     "max": "23.10",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "12",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "55",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "220",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "17 V",
+     "cond_en": "17 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.08",
+     "max": "0.1"
+    }
+   ],
+   "24V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "22.80",
+     "typ": "24",
+     "max": "25.20",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "11",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "70",
+     "cond": "5 mA",
+     "cond_en": "5 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "220",
+     "cond": "1 mA",
+     "cond_en": "1 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "18 V",
+     "cond_en": "18 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.08",
+     "max": "0.1"
+    }
+   ],
+   "27V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "25.65",
+     "typ": "27",
+     "max": "28.35",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "10",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "80",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "250",
+     "cond": "0,5 mA",
+     "cond_en": "0.5 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "20 V",
+     "cond_en": "20 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.08",
+     "max": "0.1"
+    }
+   ],
+   "30V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "28.50",
+     "typ": "30",
+     "max": "31.50",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "9",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "80",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "250",
+     "cond": "0,5 mA",
+     "cond_en": "0.5 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "22,5 V",
+     "cond_en": "22.5 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.08",
+     "max": "0.1"
+    }
+   ],
+   "33V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "31.35",
+     "typ": "33",
+     "max": "34.65",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "8",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "80",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "250",
+     "cond": "0,5 mA",
+     "cond_en": "0.5 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "25 V",
+     "cond_en": "25 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.08",
+     "max": "0.1"
+    }
+   ],
+   "36V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "34.20",
+     "typ": "36",
+     "max": "37.80",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "7",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "87",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "250",
+     "cond": "0,5 mA",
+     "cond_en": "0.5 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "27 V",
+     "cond_en": "27 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.08",
+     "max": "0.1"
+    }
+   ],
+   "39V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "37.05",
+     "typ": "39",
+     "max": "40.95",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "7",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "87",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "300",
+     "cond": "0,5 mA",
+     "cond_en": "0.5 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "29 V",
+     "cond_en": "29 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.08",
+     "max": "0.12"
+    }
+   ],
+   "43V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "40.85",
+     "typ": "43",
+     "max": "45.15",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "6",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "97",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "375",
+     "cond": "0,5 mA",
+     "cond_en": "0.5 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "32 V",
+     "cond_en": "32 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.08",
+     "max": "0.12"
+    }
+   ],
+   "47V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "44.65",
+     "typ": "47",
+     "max": "49.35",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "6",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "97",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "375",
+     "cond": "0,5 mA",
+     "cond_en": "0.5 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "35 V",
+     "cond_en": "35 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.08",
+     "max": "0.12"
+    }
+   ],
+   "51V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "48.45",
+     "typ": "51",
+     "max": "53.55",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "5",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "100",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "400",
+     "cond": "0,5 mA",
+     "cond_en": "0.5 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "38 V",
+     "cond_en": "38 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.08",
+     "max": "0.12"
+    }
+   ],
+   "56V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "53.20",
+     "typ": "56",
+     "max": "58.80",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "5",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "135",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "425",
+     "cond": "0,5 mA",
+     "cond_en": "0.5 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "42 V",
+     "cond_en": "42 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.08",
+     "max": "0.12"
+    }
+   ],
+   "62V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "58.90",
+     "typ": "62",
+     "max": "65.10",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "4",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "150",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "450",
+     "cond": "0,5 mA",
+     "cond_en": "0.5 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "46 V",
+     "cond_en": "46 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.08",
+     "max": "0.12"
+    }
+   ],
+   "68V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "64.60",
+     "typ": "68",
+     "max": "71.40",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "4",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "200",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "475",
+     "cond": "0,5 mA",
+     "cond_en": "0.5 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "51 V",
+     "cond_en": "51 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.08",
+     "max": "0.12"
+    }
+   ],
+   "75V": [
+    {
+     "name": "Z-Spannung",
+     "name_en": "Zener voltage",
+     "unit": "V",
+     "min": "71.25",
+     "typ": "75",
+     "max": "78.75",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Z-Strom",
+     "name_en": "Zener current",
+     "unit": "mA",
+     "max": "3",
+     "cond": "gerechnet",
+     "cond_en": "calculated"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "250",
+     "cond": "2 mA",
+     "cond_en": "2 mA"
+    },
+    {
+     "name": "Differenzwiderstand",
+     "name_en": "Differential resistance",
+     "unit": "Ω",
+     "max": "500",
+     "cond": "0,5 mA",
+     "cond_en": "0.5 mA"
+    },
+    {
+     "name": "Sperrstrom",
+     "name_en": "Reverse current",
+     "unit": "µA",
+     "max": "0.1",
+     "cond": "56 V",
+     "cond_en": "56 V"
+    },
+    {
+     "name": "Temperaturbeiwert",
+     "name_en": "Temperature coefficient",
+     "unit": "%/K",
+     "min": "0.08",
+     "max": "0.12"
+    }
+   ]
+  },
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Anode",
+    "func_en": "Anode"
+   },
+   {
+    "name": "K",
+    "func": "Kathode (Ring)",
+    "func_en": "Cathode (band)"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "300"
+   },
+   {
+    "name": "Verlustleistung",
+    "name_en": "Power dissipation",
+    "unit": "mW",
+    "max": "500",
+    "cond": "bei 250 °C/W Chip–Anschluss",
+    "cond_en": "at 250 °C/W junction–lead"
+   },
+   {
+    "name": "Sperrschichttemperatur",
+    "name_en": "Junction temperature",
+    "unit": "°C",
+    "max": "150"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "420"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Anschluss",
+    "name_en": "Thermal resistance junction–lead",
+    "unit": "°C/W",
+    "max": "250"
+   }
+  ],
+  "specs_note": "Bei 25 °C. Höchstwerte bei Spannungen, Strömen und Verlustleistung sind Grenzwerte, die Verlustleistung gilt auf einer Platine FR-4 oder FR-5. Ausführung C. Größter Z-Strom gerechnet aus 300 mW und der höchsten Z-Spannung. Quelle: Vishay 86342, Rev. 1.1.",
+  "specs_note_en": "At 25 °C. Maximum voltages, currents and power dissipation are absolute maximum ratings, power dissipation applies on an FR-4 or FR-5 board. Version C. Maximum Zener current calculated from 300 mW and the highest Zener voltage. Source: Vishay 86342, Rev. 1.1."
+ },
+ {
+  "id": "smd_diode_sod123",
+  "name": "Diode SOD-123 (allgemein)",
+  "name_en": "Diode SOD-123 (generic)",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Gehäuse ohne Typ",
+  "group_en": "SMD: packages without type",
+  "smd": true,
+  "info": "Leeres Gehäuse für Dioden ohne eigenen Eintrag. Trage den Typ als Wert ein. Gehäuse SOD-123, 3,7 mm lang, Körper 2,7 × 1,55 mm. Der Ring kennzeichnet die Kathode (K). Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "Plain package for diodes without an entry of their own. Enter the type as the value. Package SOD-123, 3.7 mm long, body 2.7 × 1.55 mm. The band marks the cathode (K). Sits between two adjacent grid points, on a pad board across the isolation gap. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.228,
+    "y": -0.108,
+    "w": 1.457,
+    "h": 0.217,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": -0.031,
+    "y": -0.305,
+    "w": 1.063,
+    "h": 0.61,
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "rect",
+    "x": 0.854,
+    "y": -0.305,
+    "w": 0.138,
+    "h": 0.61,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.66,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.66,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "generic": true
+ },
+ {
+  "id": "smd_diode_sma",
+  "name": "Diode SMA (allgemein)",
+  "name_en": "Diode SMA (generic)",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Gehäuse ohne Typ",
+  "group_en": "SMD: packages without type",
+  "smd": true,
+  "info": "Leeres Gehäuse für Dioden ohne eigenen Eintrag. Trage den Typ als Wert ein. Gehäuse SMA (DO-214AC), 5,1 mm lang, Körper 4,3 × 2,7 mm. Der Ring kennzeichnet die Kathode (K). Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "Plain package for diodes without an entry of their own. Enter the type as the value. Package SMA (DO-214AC), 5.1 mm long, body 4.3 × 2.7 mm. The band marks the cathode (K). Sits between two adjacent grid points, on a pad board across the isolation gap. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.504,
+    "y": -0.285,
+    "w": 2.008,
+    "h": 0.571,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": -0.337,
+    "y": -0.522,
+    "w": 1.673,
+    "h": 1.043,
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "rect",
+    "x": 1.159,
+    "y": -0.522,
+    "w": 0.138,
+    "h": 1.043,
+    "fill": "#e8e8e8"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.87,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.87,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "generic": true
+ },
+ {
+  "id": "smd_diode_minimelf",
+  "name": "Diode MiniMELF (allgemein)",
+  "name_en": "Diode MiniMELF (generic)",
+  "prefix": "D",
+  "category": "Diodes",
+  "group": "SMD: Gehäuse ohne Typ",
+  "group_en": "SMD: packages without type",
+  "smd": true,
+  "info": "Leeres Gehäuse für Dioden ohne eigenen Eintrag. Trage den Typ als Wert ein. Gehäuse MiniMELF (SOD-80), Glaskörper 3,5 mm lang, Ø 1,5 mm. Der Ring kennzeichnet die Kathode (K). Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt. Auf Loch- und Streifenraster sitzt es auf der Lötseite, auf der Pad-Platine oben.",
+  "info_en": "Plain package for diodes without an entry of their own. Enter the type as the value. Package MiniMELF (SOD-80), glass body 3.5 mm long, Ø 1.5 mm. The band marks the cathode (K). Sits between two adjacent grid points, on a pad board across the isolation gap. On perfboard and stripboard it sits on the solder side, on a pad board on top.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "K"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.189,
+    "y": -0.295,
+    "w": 1.378,
+    "h": 0.591,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": -0.031,
+    "y": -0.295,
+    "w": 1.063,
+    "h": 0.591,
+    "fill": "#d2462e"
+   },
+   {
+    "shape": "rect",
+    "x": 0.854,
+    "y": -0.295,
+    "w": 0.138,
+    "h": 0.591,
+    "fill": "#111111"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 0.65,
+    "text": "A",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": 0.65,
+    "text": "K",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "generic": true
+ }
+]

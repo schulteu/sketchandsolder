@@ -1,0 +1,237 @@
+[
+ {
+  "id": "finder_40_31",
+  "name": "Relais Finder 40.31 (1 Wechsler, 10/12 A, Pinraster 3,5 mm)",
+  "name_en": "Relay Finder 40.31 (1 changeover, 10/12 A, pin pitch 3.5 mm)",
+  "prefix": "K",
+  "category": "Relays",
+  "info": "Finder Serie 40, Draufsicht-Umriss 29 x 12,4 mm (Höhe nicht dargestellt). Anschlüsse nach Datenblatt 'Ansicht auf die Anschlüsse' (Lötseite): Spule A1/A2 links, Kontakte rechts, Reihenabstand 7,5 mm = 3 Löcher. Der echte Kontaktabstand von 3,5 mm passt nicht ins 2,54-mm-Raster: 12/11/14 liegen hier auf Loch 7/8/9 (Abweichung bis 1,3 mm). Auf Lochraster ggf. Anschlüsse biegen oder Fassung/Adapter verwenden.",
+  "info_en": "Finder series 40, top-view outline 29 x 12.4 mm (height not shown). Pins per datasheet 'view onto pins' (solder side): coil A1/A2 left, contacts right, row spacing 7.5 mm = 3 holes. The real contact spacing of 3.5 mm does not fit the 2.54 mm grid: 12/11/14 sit on holes 7/8/9 here (deviation up to 1.3 mm). On perfboard, bend the leads or use a socket/adapter.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A1"
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "name": "A2"
+   },
+   {
+    "x": 7,
+    "y": 0,
+    "name": "12"
+   },
+   {
+    "x": 9,
+    "y": 0,
+    "name": "14"
+   },
+   {
+    "x": 8,
+    "y": 3,
+    "name": "11"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.984,
+    "y": -0.965,
+    "w": 11.417,
+    "h": 4.882,
+    "fill": "#2f6fb8"
+   },
+   {
+    "shape": "line",
+    "x1": 0.591,
+    "y1": -0.815,
+    "x2": 0.591,
+    "y2": 3.767,
+    "color": "#ffffff",
+    "width": 0.06
+   }
+  ]
+ },
+ {
+  "id": "finder_40_51",
+  "name": "Relais Finder 40.51 (1 Wechsler, 10/12 A, Pinraster 5,0 mm)",
+  "name_en": "Relay Finder 40.51 (1 changeover, 10/12 A, pin pitch 5.0 mm)",
+  "prefix": "K",
+  "category": "Relays",
+  "info": "Finder Serie 40, Draufsicht-Umriss 29 x 12,4 mm (Höhe nicht dargestellt). Anschlüsse nach Datenblatt 'Ansicht auf die Anschlüsse' (Lötseite): Spule A1/A2 links, Kontakte rechts, Reihenabstand 7,5 mm = 3 Löcher. Pinraster 5,0 mm auf 2,54 mm gerundet (12/11/14 = Loch 6/8/10, Abweichung max. 0,6 mm).",
+  "info_en": "Finder series 40, top-view outline 29 x 12.4 mm (height not shown). Pins per datasheet 'view onto pins' (solder side): coil A1/A2 left, contacts right, row spacing 7.5 mm = 3 holes. 5.0 mm pin pitch rounded to 2.54 mm (12/11/14 = holes 6/8/10, deviation max. 0.6 mm).",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A1"
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "name": "A2"
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "name": "12"
+   },
+   {
+    "x": 10,
+    "y": 0,
+    "name": "14"
+   },
+   {
+    "x": 8,
+    "y": 3,
+    "name": "11"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.984,
+    "y": -0.965,
+    "w": 11.417,
+    "h": 4.882,
+    "fill": "#2f6fb8"
+   },
+   {
+    "shape": "line",
+    "x1": 0.591,
+    "y1": -0.815,
+    "x2": 0.591,
+    "y2": 3.767,
+    "color": "#ffffff",
+    "width": 0.06
+   }
+  ]
+ },
+ {
+  "id": "finder_40_52",
+  "name": "Relais Finder 40.52 (2 Wechsler, 8 A, Pinraster 5,0 mm)",
+  "name_en": "Relay Finder 40.52 (2 changeovers, 8 A, pin pitch 5.0 mm)",
+  "prefix": "K",
+  "category": "Relays",
+  "info": "Finder Serie 40, Draufsicht-Umriss 29 x 12,4 mm (Höhe nicht dargestellt). Anschlüsse nach Datenblatt 'Ansicht auf die Anschlüsse' (Lötseite): Spule A1/A2 links, Kontakte rechts, Reihenabstand 7,5 mm = 3 Löcher. Pinraster 5,0 mm auf 2,54 mm gerundet (Spalten 6/8/10, Abweichung max. 0,6 mm). Kontakte oben 12/11/14, unten 22/21/24.",
+  "info_en": "Finder series 40, top-view outline 29 x 12.4 mm (height not shown). Pins per datasheet 'view onto pins' (solder side): coil A1/A2 left, contacts right, row spacing 7.5 mm = 3 holes. 5.0 mm pin pitch rounded to 2.54 mm (columns 6/8/10, deviation max. 0.6 mm). Contacts top 12/11/14, bottom 22/21/24.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A1"
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "name": "A2"
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "name": "12"
+   },
+   {
+    "x": 8,
+    "y": 0,
+    "name": "11"
+   },
+   {
+    "x": 10,
+    "y": 0,
+    "name": "14"
+   },
+   {
+    "x": 6,
+    "y": 3,
+    "name": "22"
+   },
+   {
+    "x": 8,
+    "y": 3,
+    "name": "21"
+   },
+   {
+    "x": 10,
+    "y": 3,
+    "name": "24"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.984,
+    "y": -0.965,
+    "w": 11.417,
+    "h": 4.882,
+    "fill": "#e8a21c"
+   },
+   {
+    "shape": "line",
+    "x1": 0.591,
+    "y1": -0.815,
+    "x2": 0.591,
+    "y2": 3.767,
+    "color": "#ffffff",
+    "width": 0.06
+   }
+  ]
+ },
+ {
+  "id": "finder_40_61",
+  "name": "Relais Finder 40.61 (1 Wechsler, 16 A, Pinraster 5,0 mm)",
+  "name_en": "Relay Finder 40.61 (1 changeover, 16 A, pin pitch 5.0 mm)",
+  "prefix": "K",
+  "category": "Relays",
+  "info": "Finder Serie 40, Draufsicht-Umriss 29 x 12,4 mm (Höhe nicht dargestellt). Anschlüsse nach Datenblatt 'Ansicht auf die Anschlüsse' (Lötseite): Spule A1/A2 links, Kontakte rechts, Reihenabstand 7,5 mm = 3 Löcher. Pinraster 5,0 mm auf 2,54 mm gerundet. Belegung 12/11/14 in der oberen Reihe nach Datenblattbild; das Bohrbild hat zusätzlich eine untere Reihe (22/21/24), die beim 1-poligen Typ nicht bestückt ist. Bitte mit dem Datenblatt des konkreten Typs prüfen.",
+  "info_en": "Finder series 40, top-view outline 29 x 12.4 mm (height not shown). Pins per datasheet 'view onto pins' (solder side): coil A1/A2 left, contacts right, row spacing 7.5 mm = 3 holes. 5.0 mm pin pitch rounded to 2.54 mm. Pinout 12/11/14 in the top row per datasheet picture; the drilling pattern also has a bottom row (22/21/24), unpopulated on the single-pole type. Please check against the datasheet of your exact type.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "A1"
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "name": "A2"
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "name": "12"
+   },
+   {
+    "x": 8,
+    "y": 0,
+    "name": "11"
+   },
+   {
+    "x": 10,
+    "y": 0,
+    "name": "14"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.984,
+    "y": -0.965,
+    "w": 11.417,
+    "h": 4.882,
+    "fill": "#2f6fb8"
+   },
+   {
+    "shape": "line",
+    "x1": 0.591,
+    "y1": -0.815,
+    "x2": 0.591,
+    "y2": 3.767,
+    "color": "#ffffff",
+    "width": 0.06
+   }
+  ]
+ }
+]

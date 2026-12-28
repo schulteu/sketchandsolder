@@ -1,0 +1,363 @@
+[
+ {
+  "name": "Brückengleichrichter rund (WOB, z. B. B40C1500R)",
+  "name_en": "Bridge rectifier round (WOB, e.g. B40C1500R)",
+  "prefix": "D",
+  "category": "Rectifiers",
+  "info": "Runder Brückengleichrichter Ø 9,8 mm (Bauform WOB/W, z. B. W04G, B40C1500R, ca. 1,5 A), vier Drähte im Quadrat 5,08 mm, passt genau ins Raster. + und − liegen diagonal gegenüber. Anschlüsse: + und − sowie zwei Wechselspannungsanschlüsse ~. Polung bitte an der Markierung am Bauteil prüfen.",
+  "info_en": "Round bridge rectifier Ø 9.8 mm (WOB/W case, e.g. W04G, B40C1500R, about 1.5 A), four leads on a 5.08 mm square, fits the grid exactly. + and − are diagonally opposite. Pins: + and − plus two AC pins ~. Please check the polarity against the marking on the part.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "+"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "~"
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "name": "−"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "~"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 1.0,
+    "cy": 1.0,
+    "r": 1.929,
+    "fill": "#333333"
+   },
+   {
+    "shape": "text",
+    "x": -0.55,
+    "y": -0.55,
+    "text": "+",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -0.55,
+    "y": 2.55,
+    "text": "~",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.55,
+    "y": 2.55,
+    "text": "−",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.55,
+    "y": -0.55,
+    "text": "~",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "generic": true
+ },
+ {
+  "name": "Brückengleichrichter KBL (flach, 4 A)",
+  "name_en": "Bridge rectifier KBL (flat, 4 A)",
+  "prefix": "D",
+  "category": "Rectifiers",
+  "info": "Flacher Brückengleichrichter Bauform KBL (z. B. KBL04, ca. 4 A), Körper 19,5 mm × 6,5 mm in der Draufsicht, steht senkrecht auf der Platine. Vier Pins in einer Reihe im Abstand 5,08 mm, passt genau ins Raster; Reihenfolge + ~ ~ − (+ an der abgeschrägten Ecke). Hinweis: Lötaugen auf 1,4 mm aufbohren. Anschlüsse: + und − sowie zwei Wechselspannungsanschlüsse ~. Polung bitte an der Markierung am Bauteil prüfen.",
+  "info_en": "Flat bridge rectifier KBL case (e.g. KBL04, about 4 A), body 19.5 mm × 6.5 mm in the top view, standing upright on the board. Four pins in one row, 5.08 mm apart, fits the grid exactly; order + ~ ~ − (+ at the chamfered corner). Note: drill the pads out to 1.4 mm. Pins: + and − plus two AC pins ~. Please check the polarity against the marking on the part.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "+"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "~"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "~"
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "name": "−"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.236,
+      -1.634
+     ],
+     [
+      6.85,
+      -1.634
+     ],
+     [
+      6.85,
+      0.925
+     ],
+     [
+      -0.827,
+      0.925
+     ],
+     [
+      -0.827,
+      -1.043
+     ]
+    ],
+    "fill": "#333333"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -1.176,
+    "text": "+",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -1.176,
+    "text": "~",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": -1.176,
+    "text": "~",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 6,
+    "y": -1.176,
+    "text": "−",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "generic": true
+ },
+ {
+  "name": "Brückengleichrichter GBU (flach, 4–8 A)",
+  "name_en": "Bridge rectifier GBU (flat, 4–8 A)",
+  "prefix": "D",
+  "category": "Rectifiers",
+  "info": "Flacher Brückengleichrichter Bauform GBU (z. B. GBU4J, GBU8K, 4–8 A), Körper 22,1 mm × 3,4 mm in der Draufsicht, steht senkrecht auf der Platine. Vier Pins in einer Reihe im Abstand 5,08 mm, passt genau ins Raster; Reihenfolge + ~ ~ − (+ an der abgeschrägten Ecke). Hinweis: Lötaugen auf 1,6 mm aufbohren. Für den vollen Strom auf einen Kühlkörper schrauben (Befestigungsloch im Körper). Anschlüsse: + und − sowie zwei Wechselspannungsanschlüsse ~. Polung bitte an der Markierung am Bauteil prüfen.",
+  "info_en": "Flat bridge rectifier GBU case (e.g. GBU4J, GBU8K, 4–8 A), body 22.1 mm × 3.4 mm in the top view, standing upright on the board. Four pins in one row, 5.08 mm apart, fits the grid exactly; order + ~ ~ − (+ at the chamfered corner). Note: drill the pads out to 1.6 mm. Mount it on a heat sink for the full current (mounting hole in the body). Pins: + and − plus two AC pins ~. Please check the polarity against the marking on the part.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "+"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "~"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "~"
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "name": "−"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.748,
+      -0.433
+     ],
+     [
+      7.362,
+      -0.433
+     ],
+     [
+      7.362,
+      0.906
+     ],
+     [
+      -1.339,
+      0.906
+     ],
+     [
+      -1.339,
+      0.157
+     ]
+    ],
+    "fill": "#333333"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.945,
+    "text": "+",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.945,
+    "text": "~",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": -0.945,
+    "text": "~",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 6,
+    "y": -0.945,
+    "text": "−",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "generic": true
+ },
+ {
+  "name": "Brückengleichrichter KBU (flach, 4–8 A)",
+  "name_en": "Bridge rectifier KBU (flat, 4–8 A)",
+  "prefix": "D",
+  "category": "Rectifiers",
+  "info": "Flacher Brückengleichrichter Bauform KBU (z. B. KBU4K, KBU8K, 4–8 A), Körper 23,2 mm × 7,2 mm in der Draufsicht, steht senkrecht auf der Platine. Vier Pins in einer Reihe im Abstand 5,08 mm, passt genau ins Raster; Reihenfolge + ~ ~ − (+ an der abgeschrägten Ecke). Hinweis: Lötaugen auf 1,4 mm aufbohren. Für den vollen Strom auf einen Kühlkörper schrauben (Befestigungsloch im Körper). Anschlüsse: + und − sowie zwei Wechselspannungsanschlüsse ~. Polung bitte an der Markierung am Bauteil prüfen.",
+  "info_en": "Flat bridge rectifier KBU case (e.g. KBU4K, KBU8K, 4–8 A), body 23.2 mm × 7.2 mm in the top view, standing upright on the board. Four pins in one row, 5.08 mm apart, fits the grid exactly; order + ~ ~ − (+ at the chamfered corner). Note: drill the pads out to 1.4 mm. Mount it on a heat sink for the full current (mounting hole in the body). Pins: + and − plus two AC pins ~. Please check the polarity against the marking on the part.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "+"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "~"
+   },
+   {
+    "x": 4,
+    "y": 0,
+    "name": "~"
+   },
+   {
+    "x": 6,
+    "y": 0,
+    "name": "−"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.984,
+      -0.787
+     ],
+     [
+      7.559,
+      -0.787
+     ],
+     [
+      7.559,
+      2.047
+     ],
+     [
+      -1.575,
+      2.047
+     ],
+     [
+      -1.575,
+      -0.197
+     ]
+    ],
+    "fill": "#333333"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -0.33,
+    "text": "+",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": -0.33,
+    "text": "~",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 4,
+    "y": -0.33,
+    "text": "~",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 6,
+    "y": -0.33,
+    "text": "−",
+    "size": 0.62,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "generic": true
+ }
+]

@@ -1,0 +1,3795 @@
+[
+ {
+  "id": "smd_inductor_0805_wire",
+  "name": "SMD-Induktivität 0805, drahtgewickelt",
+  "name_en": "SMD inductor 0805, wirewound",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "SMD",
+  "group_en": "SMD",
+  "generic": true,
+  "smd": true,
+  "symbol": "coil",
+  "info": "Baugröße 0805: 2 × 1,25 mm, 2,2 nH bis 10 µH, Drahtgewickelt, hohe Güte und mehr Strom, gut für Filter und Schwingkreise. Nicht abgeschirmt: Abstand zu anderen Spulen halten. Trage den Wert ein, z. B. 1 µH, dann stehen seine Kennwerte in den Eigenschaften. Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt, auf Loch- und Streifenraster sitzt sie auf der Lötseite.",
+  "info_en": "Size 0805: 2 × 1.25 mm, 2.2 nH to 10 µH. Wirewound, high Q and more current, good for filters and tuned circuits. Not shielded: keep a distance to other coils. Enter the value, e.g. 1 µH, and its key data appears in the properties. Sits between two adjacent grid points, on a pad board across the isolation gap, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": 0.106,
+    "y": -0.246,
+    "w": 0.787,
+    "h": 0.492,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": 0.264,
+    "y": -0.246,
+    "w": 0.472,
+    "h": 0.492,
+    "fill": "#e6dcc3"
+   }
+  ],
+  "value_kind": "L",
+  "specs_by_value": {
+   "2.2 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "nH",
+     "max": "±0.3"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "50",
+     "cond": "1000 MHz",
+     "cond_en": "1000 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "6000"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.06"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "800"
+    }
+   ],
+   "2.7 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "nH",
+     "max": "±0.3"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "35",
+     "cond": "1000 MHz",
+     "cond_en": "1000 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "6000"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.08"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "800"
+    }
+   ],
+   "3.9 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "nH",
+     "max": "±0.3"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "60",
+     "cond": "1000 MHz",
+     "cond_en": "1000 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "6000"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.06"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "600"
+    }
+   ],
+   "4.7 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "nH",
+     "max": "±0.3"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "60",
+     "cond": "1000 MHz",
+     "cond_en": "1000 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "5800"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.06"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "600"
+    }
+   ],
+   "5.6 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "60",
+     "cond": "1000 MHz",
+     "cond_en": "1000 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "5800"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.08"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "600"
+    }
+   ],
+   "6.8 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "60",
+     "cond": "1000 MHz",
+     "cond_en": "1000 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "5500"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.06"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "600"
+    }
+   ],
+   "8.2 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "60",
+     "cond": "1000 MHz",
+     "cond_en": "1000 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "5500"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.06"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "600"
+    }
+   ],
+   "10 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "60",
+     "cond": "500 MHz",
+     "cond_en": "500 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "4800"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.08"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "600"
+    }
+   ],
+   "12 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "60",
+     "cond": "500 MHz",
+     "cond_en": "500 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "4100"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.08"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "600"
+    }
+   ],
+   "15 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "60",
+     "cond": "500 MHz",
+     "cond_en": "500 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "3600"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.08"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "600"
+    }
+   ],
+   "18 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "60",
+     "cond": "500 MHz",
+     "cond_en": "500 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "3400"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.08"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "600"
+    }
+   ],
+   "22 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "60",
+     "cond": "500 MHz",
+     "cond_en": "500 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "3300"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.1"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "600"
+    }
+   ],
+   "27 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "60",
+     "cond": "500 MHz",
+     "cond_en": "500 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "2600"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.12"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "600"
+    }
+   ],
+   "39 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "60",
+     "cond": "500 MHz",
+     "cond_en": "500 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "2100"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.18"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "500"
+    }
+   ],
+   "47 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "60",
+     "cond": "500 MHz",
+     "cond_en": "500 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "1700"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.15"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "500"
+    }
+   ],
+   "56 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "60",
+     "cond": "500 MHz",
+     "cond_en": "500 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "1600"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.25"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "500"
+    }
+   ],
+   "68 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "60",
+     "cond": "500 MHz",
+     "cond_en": "500 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "1450"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.27"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "500"
+    }
+   ],
+   "82 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "60",
+     "cond": "500 MHz",
+     "cond_en": "500 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "1350"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.32"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "500"
+    }
+   ],
+   "100 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "60",
+     "cond": "500 MHz",
+     "cond_en": "500 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "1200"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.43"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "500"
+    }
+   ],
+   "120 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "50",
+     "cond": "250 MHz",
+     "cond_en": "250 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "1100"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.48"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "500"
+    }
+   ],
+   "150 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "50",
+     "cond": "250 MHz",
+     "cond_en": "250 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "950"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.56"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "400"
+    }
+   ],
+   "180 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "50",
+     "cond": "250 MHz",
+     "cond_en": "250 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "900"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.78"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "400"
+    }
+   ],
+   "220 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "50",
+     "cond": "250 MHz",
+     "cond_en": "250 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "860"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "1"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "400"
+    }
+   ],
+   "270 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "250 MHz",
+     "cond_en": "250 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "850"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "1.46"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "350"
+    }
+   ],
+   "330 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "250 MHz",
+     "cond_en": "250 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "800"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "1.65"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300"
+    }
+   ],
+   "390 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "250 MHz",
+     "cond_en": "250 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "780"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "2.2"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "210"
+    }
+   ],
+   "470 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "100 MHz",
+     "cond_en": "100 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "375"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.95"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "500"
+    }
+   ],
+   "560 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "100 MHz",
+     "cond_en": "100 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "340"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "1.1"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "450"
+    }
+   ],
+   "680 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "35",
+     "cond": "100 MHz",
+     "cond_en": "100 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "188"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "1.2"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "400"
+    }
+   ],
+   "820 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "35",
+     "cond": "100 MHz",
+     "cond_en": "100 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "215"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "1.5"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300"
+    }
+   ],
+   "1 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "35",
+     "cond": "50 MHz",
+     "cond_en": "50 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "200"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "2.13"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "180"
+    }
+   ],
+   "1.2 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "15",
+     "cond": "7.96 MHz",
+     "cond_en": "7.96 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "200"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "2.6"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "150"
+    }
+   ],
+   "1.5 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "15",
+     "cond": "7.96 MHz",
+     "cond_en": "7.96 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "200"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "2.9"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "130"
+    }
+   ],
+   "1.8 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "15",
+     "cond": "7.96 MHz",
+     "cond_en": "7.96 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "120"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "3"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "120"
+    }
+   ],
+   "2.2 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "15",
+     "cond": "7.96 MHz",
+     "cond_en": "7.96 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "110"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "3.1"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "110"
+    }
+   ],
+   "2.7 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "15",
+     "cond": "7.96 MHz",
+     "cond_en": "7.96 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "100"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "3.5"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "100"
+    }
+   ],
+   "3.3 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "15",
+     "cond": "7.96 MHz",
+     "cond_en": "7.96 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "70"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "2.3"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "210"
+    }
+   ],
+   "3.9 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "15",
+     "cond": "7.96 MHz",
+     "cond_en": "7.96 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "60"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "2.5"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "200"
+    }
+   ],
+   "4.7 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "15",
+     "cond": "7.96 MHz",
+     "cond_en": "7.96 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "50"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "2.8"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "180"
+    }
+   ],
+   "5.6 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "15",
+     "cond": "7.96 MHz",
+     "cond_en": "7.96 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "45"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "3"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "160"
+    }
+   ],
+   "6.8 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "15",
+     "cond": "7.96 MHz",
+     "cond_en": "7.96 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "45"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "3.2"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "130"
+    }
+   ],
+   "8.2 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "15",
+     "cond": "7.96 MHz",
+     "cond_en": "7.96 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "40"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "3.5"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "120"
+    }
+   ],
+   "10 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±5"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "10",
+     "cond": "2.52 MHz",
+     "cond_en": "2.52 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "40"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "5"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "80"
+    }
+   ]
+  },
+  "specs": [
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−40",
+    "max": "125"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "2"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "1.25"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "1.2"
+   }
+  ],
+  "specs_note": "Andere Hersteller weichen ab. Die Eigenresonanz soll deutlich über der Betriebsfrequenz liegen, darüber wirkt das Teil nicht mehr als Spule. Quelle: Vishay IMC-0805-01, Dokument 34115, 06.11.2025.",
+  "specs_note_en": "Other manufacturers differ. The self-resonance should be well above the operating frequency, above it the part no longer acts as an inductor. Source: Vishay IMC-0805-01, document 34115, 2025-11-06."
+ },
+ {
+  "id": "smd_inductor_0805_chip",
+  "name": "SMD-Induktivität 0805, Vielschicht",
+  "name_en": "SMD inductor 0805, multilayer",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "SMD",
+  "group_en": "SMD",
+  "generic": true,
+  "smd": true,
+  "symbol": "coil",
+  "info": "Baugröße 0805: 2 × 1,25 mm, 47 nH bis 33 µH, Vielschicht-Ferrit, magnetisch abgeschirmt, gut zum Entkoppeln und als Drossel. Verträgt bei großen Werten nur wenige mA. Trage den Wert ein, z. B. 1 µH, dann stehen seine Kennwerte in den Eigenschaften. Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt, auf Loch- und Streifenraster sitzt sie auf der Lötseite.",
+  "info_en": "Size 0805: 2 × 1.25 mm, 47 nH to 33 µH. Multilayer ferrite, magnetically shielded, good for decoupling and as a choke. Large values only carry a few mA. Enter the value, e.g. 1 µH, and its key data appears in the properties. Sits between two adjacent grid points, on a pad board across the isolation gap, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": 0.106,
+    "y": -0.246,
+    "w": 0.787,
+    "h": 0.492,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": 0.264,
+    "y": -0.246,
+    "w": 0.472,
+    "h": 0.492,
+    "fill": "#4a4d52"
+   }
+  ],
+  "value_kind": "L",
+  "specs_by_value": {
+   "47 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±20"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "15",
+     "cond": "50 MHz",
+     "cond_en": "50 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "320"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.20"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300"
+    }
+   ],
+   "56 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±20"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "15",
+     "cond": "50 MHz",
+     "cond_en": "50 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "300"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.20"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300"
+    }
+   ],
+   "68 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±20"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "15",
+     "cond": "50 MHz",
+     "cond_en": "50 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "280"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.20"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300"
+    }
+   ],
+   "82 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±20"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "15",
+     "cond": "50 MHz",
+     "cond_en": "50 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "255"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.20"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300"
+    }
+   ],
+   "100 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "20",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "279"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.30"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "250"
+    }
+   ],
+   "120 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "20",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "253"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.30"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "250"
+    }
+   ],
+   "150 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "20",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "230"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.40"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "250"
+    }
+   ],
+   "180 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "20",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "213"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.40"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "250"
+    }
+   ],
+   "220 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "20",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "196"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.50"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "250"
+    }
+   ],
+   "270 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "20",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "173"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.50"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "250"
+    }
+   ],
+   "330 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "20",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "167"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.55"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "250"
+    }
+   ],
+   "390 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "25",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "156"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.65"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "200"
+    }
+   ],
+   "470 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "25",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "144"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.65"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "200"
+    }
+   ],
+   "560 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "25",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "133"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.75"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "150"
+    }
+   ],
+   "680 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "25",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "121"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.80"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "150"
+    }
+   ],
+   "820 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "25",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "115"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "1.00"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "150"
+    }
+   ],
+   "1 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "10 MHz",
+     "cond_en": "10 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "87"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.40"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "50"
+    }
+   ],
+   "1.2 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "10 MHz",
+     "cond_en": "10 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "75"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.50"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "50"
+    }
+   ],
+   "1.5 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "10 MHz",
+     "cond_en": "10 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "69"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.50"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "50"
+    }
+   ],
+   "1.8 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "10 MHz",
+     "cond_en": "10 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "64"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.60"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "50"
+    }
+   ],
+   "2.2 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "10 MHz",
+     "cond_en": "10 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "58"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.65"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "30"
+    }
+   ],
+   "2.7 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "10 MHz",
+     "cond_en": "10 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "52"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.75"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "30"
+    }
+   ],
+   "3.3 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "10 MHz",
+     "cond_en": "10 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "48"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.80"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "30"
+    }
+   ],
+   "3.9 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "10 MHz",
+     "cond_en": "10 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "44"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.90"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "30"
+    }
+   ],
+   "4.7 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "10 MHz",
+     "cond_en": "10 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "41"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "1.00"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "30"
+    }
+   ],
+   "5.6 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "4 MHz",
+     "cond_en": "4 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "37"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.90"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "15"
+    }
+   ],
+   "6.8 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "4 MHz",
+     "cond_en": "4 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "34"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "1.00"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "15"
+    }
+   ],
+   "8.2 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "4 MHz",
+     "cond_en": "4 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "30"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "1.10"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "15"
+    }
+   ],
+   "10 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "50",
+     "cond": "2 MHz",
+     "cond_en": "2 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "28"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "1.15"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "15"
+    }
+   ],
+   "12 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "50",
+     "cond": "2 MHz",
+     "cond_en": "2 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "26"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "1.25"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "15"
+    }
+   ],
+   "15 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "30",
+     "cond": "1 MHz",
+     "cond_en": "1 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "22"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.80"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "5"
+    }
+   ],
+   "18 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "30",
+     "cond": "1 MHz",
+     "cond_en": "1 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "21"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.90"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "5"
+    }
+   ],
+   "22 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "30",
+     "cond": "1 MHz",
+     "cond_en": "1 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "19"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "1.10"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "5"
+    }
+   ],
+   "27 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "30",
+     "cond": "1 MHz",
+     "cond_en": "1 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "17"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "1.15"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "5"
+    }
+   ],
+   "33 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "30",
+     "cond": "0.4 MHz",
+     "cond_en": "0.4 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "13"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "1.25"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "5"
+    }
+   ]
+  },
+  "specs": [
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−55",
+    "max": "125"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "2"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "1.25"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "min": "0.9",
+    "max": "1.25"
+   }
+  ],
+  "specs_note": "Andere Hersteller weichen ab. Die Eigenresonanz soll deutlich über der Betriebsfrequenz liegen, darüber wirkt das Teil nicht mehr als Spule. Quelle: Vishay ILSB-0805, Dokument 34028, 10.06.2015.",
+  "specs_note_en": "Other manufacturers differ. The self-resonance should be well above the operating frequency, above it the part no longer acts as an inductor. Source: Vishay ILSB-0805, document 34028, 2015-06-10."
+ },
+ {
+  "id": "smd_inductor_1206_chip",
+  "name": "SMD-Induktivität 1206, Vielschicht",
+  "name_en": "SMD inductor 1206, multilayer",
+  "prefix": "L",
+  "category": "Inductors",
+  "group": "SMD",
+  "group_en": "SMD",
+  "generic": true,
+  "smd": true,
+  "symbol": "coil",
+  "info": "Baugröße 1206: 3,2 × 1,6 mm, 47 nH bis 33 µH, Vielschicht-Ferrit, magnetisch abgeschirmt, gut zum Entkoppeln und als Drossel. Verträgt bei großen Werten nur wenige mA. Trage den Wert ein, z. B. 1 µH, dann stehen seine Kennwerte in den Eigenschaften. Sitzt zwischen zwei benachbarten Rasterpunkten, auf der Pad-Platine über dem Trennspalt, auf Loch- und Streifenraster sitzt sie auf der Lötseite.",
+  "info_en": "Size 1206: 3.2 × 1.6 mm, 47 nH to 33 µH. Multilayer ferrite, magnetically shielded, good for decoupling and as a choke. Large values only carry a few mA. Enter the value, e.g. 1 µH, and its key data appears in the properties. Sits between two adjacent grid points, on a pad board across the isolation gap, on perfboard and stripboard it sits on the solder side.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.13,
+    "y": -0.315,
+    "w": 1.26,
+    "h": 0.63,
+    "fill": "#d5d8dc"
+   },
+   {
+    "shape": "rect",
+    "x": 0.067,
+    "y": -0.315,
+    "w": 0.866,
+    "h": 0.63,
+    "fill": "#4a4d52"
+   }
+  ],
+  "value_kind": "L",
+  "specs_by_value": {
+   "47 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±20"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "20",
+     "cond": "50 MHz",
+     "cond_en": "50 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "368"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.15"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300"
+    }
+   ],
+   "68 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±20"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "20",
+     "cond": "50 MHz",
+     "cond_en": "50 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "322"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.25"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "300"
+    }
+   ],
+   "100 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "20",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "271"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.25"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "250"
+    }
+   ],
+   "120 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "20",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "253"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.30"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "250"
+    }
+   ],
+   "150 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "20",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "230"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.30"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "250"
+    }
+   ],
+   "180 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "20",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "213"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.40"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "250"
+    }
+   ],
+   "220 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "20",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "196"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.40"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "250"
+    }
+   ],
+   "270 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "20",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "173"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.50"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "250"
+    }
+   ],
+   "330 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "20",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "167"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.60"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "250"
+    }
+   ],
+   "390 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "25",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "156"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.50"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "200"
+    }
+   ],
+   "470 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "25",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "144"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.60"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "200"
+    }
+   ],
+   "680 nH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "25",
+     "cond": "25 MHz",
+     "cond_en": "25 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "121"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.80"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "150"
+    }
+   ],
+   "1 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "10 MHz",
+     "cond_en": "10 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "87"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.40"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "100"
+    }
+   ],
+   "1.2 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "10 MHz",
+     "cond_en": "10 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "75"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.50"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "100"
+    }
+   ],
+   "1.5 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "10 MHz",
+     "cond_en": "10 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "69"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.50"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "50"
+    }
+   ],
+   "1.8 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "10 MHz",
+     "cond_en": "10 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "64"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.50"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "50"
+    }
+   ],
+   "2.2 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "10 MHz",
+     "cond_en": "10 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "58"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.50"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "50"
+    }
+   ],
+   "3.3 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "10 MHz",
+     "cond_en": "10 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "48"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.70"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "50"
+    }
+   ],
+   "3.9 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "10 MHz",
+     "cond_en": "10 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "44"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.80"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "50"
+    }
+   ],
+   "4.7 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "10 MHz",
+     "cond_en": "10 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "41"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.90"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "50"
+    }
+   ],
+   "5.6 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "4 MHz",
+     "cond_en": "4 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "37"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.70"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "25"
+    }
+   ],
+   "6.8 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "4 MHz",
+     "cond_en": "4 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "34"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.80"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "25"
+    }
+   ],
+   "8.2 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "4 MHz",
+     "cond_en": "4 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "30"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.90"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "25"
+    }
+   ],
+   "10 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "2 MHz",
+     "cond_en": "2 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "28"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "1.00"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "25"
+    }
+   ],
+   "12 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "2 MHz",
+     "cond_en": "2 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "26"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "1.05"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "15"
+    }
+   ],
+   "15 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "1 MHz",
+     "cond_en": "1 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "22"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.70"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "5"
+    }
+   ],
+   "18 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "45",
+     "cond": "1 MHz",
+     "cond_en": "1 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "21"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.70"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "5"
+    }
+   ],
+   "22 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "35",
+     "cond": "1 MHz",
+     "cond_en": "1 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "19"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.90"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "5"
+    }
+   ],
+   "27 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "35",
+     "cond": "1 MHz",
+     "cond_en": "1 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "17"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "0.90"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "5"
+    }
+   ],
+   "33 µH": [
+    {
+     "name": "Toleranz",
+     "name_en": "Tolerance",
+     "unit": "%",
+     "max": "±10"
+    },
+    {
+     "name": "Güte",
+     "name_en": "Q factor",
+     "min": "35",
+     "cond": "1 MHz",
+     "cond_en": "1 MHz"
+    },
+    {
+     "name": "Eigenresonanz",
+     "name_en": "Self-resonance",
+     "unit": "MHz",
+     "min": "15"
+    },
+    {
+     "name": "Gleichstromwiderstand",
+     "name_en": "DC resistance",
+     "unit": "Ω",
+     "max": "1.05"
+    },
+    {
+     "name": "Strom",
+     "name_en": "Current",
+     "unit": "mA",
+     "max": "5"
+    }
+   ]
+  },
+  "specs": [
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "−55",
+    "max": "125"
+   },
+   {
+    "name": "Länge",
+    "name_en": "Length",
+    "unit": "mm",
+    "typ": "3.2"
+   },
+   {
+    "name": "Breite",
+    "name_en": "Width",
+    "unit": "mm",
+    "typ": "1.6"
+   },
+   {
+    "name": "Höhe",
+    "name_en": "Height",
+    "unit": "mm",
+    "typ": "1.1"
+   }
+  ],
+  "specs_note": "Andere Hersteller weichen ab. Die Eigenresonanz soll deutlich über der Betriebsfrequenz liegen, darüber wirkt das Teil nicht mehr als Spule. Quelle: Vishay ILSB-1206, Dokument 34029, 30.04.2024.",
+  "specs_note_en": "Other manufacturers differ. The self-resonance should be well above the operating frequency, above it the part no longer acts as an inductor. Source: Vishay ILSB-1206, document 34029, 2024-04-30."
+ }
+]

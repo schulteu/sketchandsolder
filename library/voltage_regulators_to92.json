@@ -1,0 +1,3720 @@
+[
+ {
+  "id": "regler_78l05_to92",
+  "name": "78L05 (+5 V, 100 mA)",
+  "name_en": "78L05 (+5 V, 100 mA)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-92: 78Lxx, positive Festspannungsregler 100 mA",
+  "group_en": "TO-92: 78Lxx, positive fixed regulators 100 mA",
+  "info": "Positiver Festspannungsregler LM78L05, +5 V, bis 100 mA, TO-92 stehend. Belegung bei Blick auf die flache Seite, Beinchen nach unten: OUT, GND, IN – andere Reihenfolge als beim 78xx im TO-220! Läuft laut Datenblatt auch ohne Kondensatoren, üblich sind 0,33 µF am Eingang und 0,1 µF am Ausgang.",
+  "info_en": "Positive fixed regulator LM78L05, +5 V, up to 100 mA, TO-92 upright. Pinout looking at the flat side with the leads down: OUT, GND, IN – different order from the 78xx in TO-220! Stable without capacitors per datasheet; usual values are 0.33 µF at the input and 0.1 µF at the output.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.2,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.0,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.2,
+    "text": "IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "3",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   }
+  ],
+  "pinout_note": "Gezählt von links bei Blick auf die flache Seite, Beinchen nach unten.",
+  "pinout_note_en": "Counted from the left, looking at the flat side with the leads pointing down.",
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "4.8",
+    "typ": "5",
+    "max": "5.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "4.75",
+    "max": "5.25",
+    "cond": "über Temperatur, bis 70 mA",
+    "cond_en": "over temperature, up to 70 mA"
+   },
+   {
+    "name": "Ausgangsstrom",
+    "name_en": "Output current",
+    "unit": "mA",
+    "max": "100",
+    "cond": "Dauerbetrieb",
+    "cond_en": "continuous"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "7",
+    "max": "20",
+    "cond": "Betrieb",
+    "cond_en": "operation"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Kleinste Eingangsspannung",
+    "name_en": "Minimum input voltage",
+    "unit": "V",
+    "typ": "6.7",
+    "max": "7",
+    "cond": "40 mA, 25 °C",
+    "cond_en": "40 mA, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "mA",
+    "typ": "140",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3",
+    "max": "5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "18",
+    "max": "75",
+    "cond": "7–20 V",
+    "cond_en": "7–20 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "20",
+    "max": "60",
+    "cond": "1–100 mA",
+    "cond_en": "1–100 mA"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−0.65",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "47",
+    "typ": "62",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "40",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Sperrschichttemperatur",
+    "name_en": "Junction temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "125"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "typ": "158.7"
+   }
+  ],
+  "specs_note": "Gemessen bei 10 V am Eingang und 40 mA, soweit nicht anders angegeben. Bei 25 °C Umgebung sind rechnerisch etwa 0,6 W Verlustleistung möglich. Quelle: TI LM78L, SNVS754O, Spalte „Legacy chip“ (TO-92).",
+  "specs_note_en": "Measured at 10 V input and 40 mA unless noted otherwise. About 0.6 W can be dissipated at 25 °C ambient (calculated). Source: TI LM78L, SNVS754O, column “Legacy chip” (TO-92)."
+ },
+ {
+  "id": "regler_78l06_to92",
+  "name": "78L06 (+6 V, 100 mA)",
+  "name_en": "78L06 (+6 V, 100 mA)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-92: 78Lxx, positive Festspannungsregler 100 mA",
+  "group_en": "TO-92: 78Lxx, positive fixed regulators 100 mA",
+  "info": "Positiver Festspannungsregler L78L06, +6 V, bis 100 mA, TO-92 stehend. Belegung bei Blick auf die flache Seite, Beinchen nach unten: OUT, GND, IN – andere Reihenfolge als beim 78xx im TO-220! Gemessen im Datenblatt mit 0,33 µF am Eingang und 0,1 µF am Ausgang.",
+  "info_en": "Positive fixed regulator L78L06, +6 V, up to 100 mA, TO-92 upright. Pinout looking at the flat side with the leads down: OUT, GND, IN – different order from the 78xx in TO-220! Measured in the datasheet with 0.33 µF at the input and 0.1 µF at the output.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.2,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.0,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.2,
+    "text": "IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "3",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   }
+  ],
+  "pinout_note": "Gezählt von links bei Blick auf die flache Seite, Beinchen nach unten.",
+  "pinout_note_en": "Counted from the left, looking at the flat side with the leads pointing down.",
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "5.76",
+    "typ": "6",
+    "max": "6.24",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "5.7",
+    "max": "6.3",
+    "cond": "über Temperatur, bis 70 mA",
+    "cond_en": "over temperature, up to 70 mA"
+   },
+   {
+    "name": "Ausgangsstrom",
+    "name_en": "Output current",
+    "unit": "mA",
+    "max": "100"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "8.5",
+    "max": "20",
+    "cond": "Betrieb",
+    "cond_en": "operation"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "30",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "1.7"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "max": "6",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "max": "150",
+    "cond": "8,5–20 V",
+    "cond_en": "8.5–20 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "max": "60",
+    "cond": "1–100 mA",
+    "cond_en": "1–100 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "39",
+    "typ": "46",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "50",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Sperrschichttemperatur",
+    "name_en": "Junction temperature",
+    "unit": "°C",
+    "max": "125"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "200"
+   }
+  ],
+  "specs_note": "Gemessen bei 12 V am Eingang und 40 mA, soweit nicht anders angegeben. Gilt für die Ausführungen AB und AC (±5 %), die Ausführung C hat ±10 %. Bei 25 °C Umgebung sind rechnerisch etwa 0,5 W Verlustleistung möglich. Quelle: ST L78L, Rev. 10 und 26.",
+  "specs_note_en": "Measured at 12 V input and 40 mA unless noted otherwise. Valid for versions AB and AC (±5 %), version C has ±10 %. About 0.5 W can be dissipated at 25 °C ambient (calculated). Source: ST L78L, Rev. 10 and 26."
+ },
+ {
+  "id": "regler_78l62_to92",
+  "name": "78L62 (+6,2 V, 100 mA)",
+  "name_en": "78L62 (+6.2 V, 100 mA)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-92: 78Lxx, positive Festspannungsregler 100 mA",
+  "group_en": "TO-92: 78Lxx, positive fixed regulators 100 mA",
+  "info": "Positiver Festspannungsregler LM78L62, +6,2 V, bis 100 mA, TO-92 stehend. Belegung bei Blick auf die flache Seite, Beinchen nach unten: OUT, GND, IN – andere Reihenfolge als beim 78xx im TO-220! Läuft laut Datenblatt auch ohne Kondensatoren, üblich sind 0,33 µF am Eingang und 0,1 µF am Ausgang.",
+  "info_en": "Positive fixed regulator LM78L62, +6.2 V, up to 100 mA, TO-92 upright. Pinout looking at the flat side with the leads down: OUT, GND, IN – different order from the 78xx in TO-220! Stable without capacitors per datasheet; usual values are 0.33 µF at the input and 0.1 µF at the output.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.2,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.0,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.2,
+    "text": "IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "3",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   }
+  ],
+  "pinout_note": "Gezählt von links bei Blick auf die flache Seite, Beinchen nach unten.",
+  "pinout_note_en": "Counted from the left, looking at the flat side with the leads pointing down.",
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "5.95",
+    "typ": "6.2",
+    "max": "6.45",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "5.9",
+    "max": "6.5",
+    "cond": "über Temperatur, bis 70 mA",
+    "cond_en": "over temperature, up to 70 mA"
+   },
+   {
+    "name": "Ausgangsstrom",
+    "name_en": "Output current",
+    "unit": "mA",
+    "max": "100",
+    "cond": "Dauerbetrieb",
+    "cond_en": "continuous"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "8.5",
+    "max": "20",
+    "cond": "Betrieb",
+    "cond_en": "operation"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Kleinste Eingangsspannung",
+    "name_en": "Minimum input voltage",
+    "unit": "V",
+    "typ": "7.9",
+    "cond": "40 mA, 25 °C",
+    "cond_en": "40 mA, 25 °C"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "2",
+    "max": "5.5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "65",
+    "max": "175",
+    "cond": "8,5–20 V",
+    "cond_en": "8.5–20 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "13",
+    "max": "80",
+    "cond": "1–100 mA",
+    "cond_en": "1–100 mA"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−0.75",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "40",
+    "typ": "46",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "50",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Sperrschichttemperatur",
+    "name_en": "Junction temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "125"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "typ": "158.7"
+   }
+  ],
+  "specs_note": "Gemessen bei 12 V am Eingang und 40 mA, soweit nicht anders angegeben. Bei 25 °C Umgebung sind rechnerisch etwa 0,6 W Verlustleistung möglich. Quelle: TI LM78L, SNVS754O, Spalte „Legacy chip“ (TO-92).",
+  "specs_note_en": "Measured at 12 V input and 40 mA unless noted otherwise. About 0.6 W can be dissipated at 25 °C ambient (calculated). Source: TI LM78L, SNVS754O, column “Legacy chip” (TO-92)."
+ },
+ {
+  "id": "regler_78l08_to92",
+  "name": "78L08 (+8 V, 100 mA)",
+  "name_en": "78L08 (+8 V, 100 mA)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-92: 78Lxx, positive Festspannungsregler 100 mA",
+  "group_en": "TO-92: 78Lxx, positive fixed regulators 100 mA",
+  "info": "Positiver Festspannungsregler L78L08, +8 V, bis 100 mA, TO-92 stehend. Belegung bei Blick auf die flache Seite, Beinchen nach unten: OUT, GND, IN – andere Reihenfolge als beim 78xx im TO-220! Gemessen im Datenblatt mit 0,33 µF am Eingang und 0,1 µF am Ausgang.",
+  "info_en": "Positive fixed regulator L78L08, +8 V, up to 100 mA, TO-92 upright. Pinout looking at the flat side with the leads down: OUT, GND, IN – different order from the 78xx in TO-220! Measured in the datasheet with 0.33 µF at the input and 0.1 µF at the output.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.2,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.0,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.2,
+    "text": "IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "3",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   }
+  ],
+  "pinout_note": "Gezählt von links bei Blick auf die flache Seite, Beinchen nach unten.",
+  "pinout_note_en": "Counted from the left, looking at the flat side with the leads pointing down.",
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "7.68",
+    "typ": "8",
+    "max": "8.32",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "7.6",
+    "max": "8.4",
+    "cond": "über Temperatur, bis 70 mA",
+    "cond_en": "over temperature, up to 70 mA"
+   },
+   {
+    "name": "Ausgangsstrom",
+    "name_en": "Output current",
+    "unit": "mA",
+    "max": "100"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "10.5",
+    "max": "23",
+    "cond": "Betrieb",
+    "cond_en": "operation"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "30",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "1.7"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "max": "6",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "max": "175",
+    "cond": "10,5–23 V",
+    "cond_en": "10.5–23 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "max": "80",
+    "cond": "1–100 mA",
+    "cond_en": "1–100 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "37",
+    "typ": "45",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "60",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Sperrschichttemperatur",
+    "name_en": "Junction temperature",
+    "unit": "°C",
+    "max": "125"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "200"
+   }
+  ],
+  "specs_note": "Gemessen bei 14 V am Eingang und 40 mA, soweit nicht anders angegeben. Gilt für die Ausführungen AB und AC (±5 %), die Ausführung C hat ±10 %. Bei 25 °C Umgebung sind rechnerisch etwa 0,5 W Verlustleistung möglich. Quelle: ST L78L, Rev. 10 und 26.",
+  "specs_note_en": "Measured at 14 V input and 40 mA unless noted otherwise. Valid for versions AB and AC (±5 %), version C has ±10 %. About 0.5 W can be dissipated at 25 °C ambient (calculated). Source: ST L78L, Rev. 10 and 26."
+ },
+ {
+  "id": "regler_78l09_to92",
+  "name": "78L09 (+9 V, 100 mA)",
+  "name_en": "78L09 (+9 V, 100 mA)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-92: 78Lxx, positive Festspannungsregler 100 mA",
+  "group_en": "TO-92: 78Lxx, positive fixed regulators 100 mA",
+  "info": "Positiver Festspannungsregler LM78L09, +9 V, bis 100 mA, TO-92 stehend. Belegung bei Blick auf die flache Seite, Beinchen nach unten: OUT, GND, IN – andere Reihenfolge als beim 78xx im TO-220! Läuft laut Datenblatt auch ohne Kondensatoren, üblich sind 0,33 µF am Eingang und 0,1 µF am Ausgang.",
+  "info_en": "Positive fixed regulator LM78L09, +9 V, up to 100 mA, TO-92 upright. Pinout looking at the flat side with the leads down: OUT, GND, IN – different order from the 78xx in TO-220! Stable without capacitors per datasheet; usual values are 0.33 µF at the input and 0.1 µF at the output.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.2,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.0,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.2,
+    "text": "IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "3",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   }
+  ],
+  "pinout_note": "Gezählt von links bei Blick auf die flache Seite, Beinchen nach unten.",
+  "pinout_note_en": "Counted from the left, looking at the flat side with the leads pointing down.",
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "8.64",
+    "typ": "9",
+    "max": "9.36",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "8.55",
+    "max": "9.45",
+    "cond": "über Temperatur, bis 70 mA",
+    "cond_en": "over temperature, up to 70 mA"
+   },
+   {
+    "name": "Ausgangsstrom",
+    "name_en": "Output current",
+    "unit": "mA",
+    "max": "100",
+    "cond": "Dauerbetrieb",
+    "cond_en": "continuous"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "11.5",
+    "max": "24",
+    "cond": "Betrieb",
+    "cond_en": "operation"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Kleinste Eingangsspannung",
+    "name_en": "Minimum input voltage",
+    "unit": "V",
+    "typ": "10.7",
+    "cond": "40 mA, 25 °C",
+    "cond_en": "40 mA, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "mA",
+    "typ": "140",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "2",
+    "max": "5.5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "100",
+    "max": "200",
+    "cond": "11,5–24 V",
+    "cond_en": "11.5–24 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "20",
+    "max": "90",
+    "cond": "1–100 mA",
+    "cond_en": "1–100 mA"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−0.9",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "38",
+    "typ": "44",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "70"
+   },
+   {
+    "name": "Sperrschichttemperatur",
+    "name_en": "Junction temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "125"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "typ": "158.7"
+   }
+  ],
+  "specs_note": "Gemessen bei 15 V am Eingang und 40 mA, soweit nicht anders angegeben. Bei 25 °C Umgebung sind rechnerisch etwa 0,6 W Verlustleistung möglich. Quelle: TI LM78L, SNVS754O, Spalte „Legacy chip“ (TO-92).",
+  "specs_note_en": "Measured at 15 V input and 40 mA unless noted otherwise. About 0.6 W can be dissipated at 25 °C ambient (calculated). Source: TI LM78L, SNVS754O, column “Legacy chip” (TO-92)."
+ },
+ {
+  "id": "regler_78l10_to92",
+  "name": "78L10 (+10 V, 100 mA)",
+  "name_en": "78L10 (+10 V, 100 mA)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-92: 78Lxx, positive Festspannungsregler 100 mA",
+  "group_en": "TO-92: 78Lxx, positive fixed regulators 100 mA",
+  "info": "Positiver Festspannungsregler L78L10, +10 V, bis 100 mA, TO-92 stehend. Belegung bei Blick auf die flache Seite, Beinchen nach unten: OUT, GND, IN – andere Reihenfolge als beim 78xx im TO-220! Gemessen im Datenblatt mit 0,33 µF am Eingang und 0,1 µF am Ausgang.",
+  "info_en": "Positive fixed regulator L78L10, +10 V, up to 100 mA, TO-92 upright. Pinout looking at the flat side with the leads down: OUT, GND, IN – different order from the 78xx in TO-220! Measured in the datasheet with 0.33 µF at the input and 0.1 µF at the output.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.2,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.0,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.2,
+    "text": "IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "3",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   }
+  ],
+  "pinout_note": "Gezählt von links bei Blick auf die flache Seite, Beinchen nach unten.",
+  "pinout_note_en": "Counted from the left, looking at the flat side with the leads pointing down.",
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "9.6",
+    "typ": "10",
+    "max": "10.4",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "9.5",
+    "max": "10.5",
+    "cond": "über Temperatur, bis 70 mA",
+    "cond_en": "over temperature, up to 70 mA"
+   },
+   {
+    "name": "Ausgangsstrom",
+    "name_en": "Output current",
+    "unit": "mA",
+    "max": "100"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "12.5",
+    "max": "23",
+    "cond": "Betrieb",
+    "cond_en": "operation"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "1.7"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "max": "6",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "max": "230",
+    "cond": "12,5–23 V",
+    "cond_en": "12.5–23 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "max": "80",
+    "cond": "1–100 mA",
+    "cond_en": "1–100 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "37",
+    "typ": "45",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "60",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Sperrschichttemperatur",
+    "name_en": "Junction temperature",
+    "unit": "°C",
+    "max": "125"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "200"
+   }
+  ],
+  "specs_note": "Gemessen bei 16 V am Eingang und 40 mA, soweit nicht anders angegeben. Gilt für die Ausführungen AB und AC (±5 %), die Ausführung C hat ±10 %. Bei 25 °C Umgebung sind rechnerisch etwa 0,5 W Verlustleistung möglich. Quelle: ST L78L, Rev. 10 und 26.",
+  "specs_note_en": "Measured at 16 V input and 40 mA unless noted otherwise. Valid for versions AB and AC (±5 %), version C has ±10 %. About 0.5 W can be dissipated at 25 °C ambient (calculated). Source: ST L78L, Rev. 10 and 26."
+ },
+ {
+  "id": "regler_78l12_to92",
+  "name": "78L12 (+12 V, 100 mA)",
+  "name_en": "78L12 (+12 V, 100 mA)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-92: 78Lxx, positive Festspannungsregler 100 mA",
+  "group_en": "TO-92: 78Lxx, positive fixed regulators 100 mA",
+  "info": "Positiver Festspannungsregler LM78L12, +12 V, bis 100 mA, TO-92 stehend. Belegung bei Blick auf die flache Seite, Beinchen nach unten: OUT, GND, IN – andere Reihenfolge als beim 78xx im TO-220! Läuft laut Datenblatt auch ohne Kondensatoren, üblich sind 0,33 µF am Eingang und 0,1 µF am Ausgang.",
+  "info_en": "Positive fixed regulator LM78L12, +12 V, up to 100 mA, TO-92 upright. Pinout looking at the flat side with the leads down: OUT, GND, IN – different order from the 78xx in TO-220! Stable without capacitors per datasheet; usual values are 0.33 µF at the input and 0.1 µF at the output.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.2,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.0,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.2,
+    "text": "IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "3",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   }
+  ],
+  "pinout_note": "Gezählt von links bei Blick auf die flache Seite, Beinchen nach unten.",
+  "pinout_note_en": "Counted from the left, looking at the flat side with the leads pointing down.",
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "11.5",
+    "typ": "12",
+    "max": "12.5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "11.4",
+    "max": "12.6",
+    "cond": "über Temperatur, bis 70 mA",
+    "cond_en": "over temperature, up to 70 mA"
+   },
+   {
+    "name": "Ausgangsstrom",
+    "name_en": "Output current",
+    "unit": "mA",
+    "max": "100",
+    "cond": "Dauerbetrieb",
+    "cond_en": "continuous"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "14.5",
+    "max": "27",
+    "cond": "Betrieb",
+    "cond_en": "operation"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Kleinste Eingangsspannung",
+    "name_en": "Minimum input voltage",
+    "unit": "V",
+    "typ": "13.7",
+    "max": "14.5",
+    "cond": "40 mA, 25 °C",
+    "cond_en": "40 mA, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "mA",
+    "typ": "140",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3",
+    "max": "5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "30",
+    "max": "180",
+    "cond": "14,5–27 V",
+    "cond_en": "14.5–27 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "30",
+    "max": "100",
+    "cond": "1–100 mA",
+    "cond_en": "1–100 mA"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−1",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "40",
+    "typ": "54",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "80",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Sperrschichttemperatur",
+    "name_en": "Junction temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "125"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "typ": "158.7"
+   }
+  ],
+  "specs_note": "Gemessen bei 19 V am Eingang und 40 mA, soweit nicht anders angegeben. Bei 25 °C Umgebung sind rechnerisch etwa 0,6 W Verlustleistung möglich. Quelle: TI LM78L, SNVS754O, Spalte „Legacy chip“ (TO-92).",
+  "specs_note_en": "Measured at 19 V input and 40 mA unless noted otherwise. About 0.6 W can be dissipated at 25 °C ambient (calculated). Source: TI LM78L, SNVS754O, column “Legacy chip” (TO-92)."
+ },
+ {
+  "id": "regler_78l15_to92",
+  "name": "78L15 (+15 V, 100 mA)",
+  "name_en": "78L15 (+15 V, 100 mA)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-92: 78Lxx, positive Festspannungsregler 100 mA",
+  "group_en": "TO-92: 78Lxx, positive fixed regulators 100 mA",
+  "info": "Positiver Festspannungsregler LM78L15, +15 V, bis 100 mA, TO-92 stehend. Belegung bei Blick auf die flache Seite, Beinchen nach unten: OUT, GND, IN – andere Reihenfolge als beim 78xx im TO-220! Läuft laut Datenblatt auch ohne Kondensatoren, üblich sind 0,33 µF am Eingang und 0,1 µF am Ausgang.",
+  "info_en": "Positive fixed regulator LM78L15, +15 V, up to 100 mA, TO-92 upright. Pinout looking at the flat side with the leads down: OUT, GND, IN – different order from the 78xx in TO-220! Stable without capacitors per datasheet; usual values are 0.33 µF at the input and 0.1 µF at the output.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.2,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.0,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.2,
+    "text": "IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "3",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   }
+  ],
+  "pinout_note": "Gezählt von links bei Blick auf die flache Seite, Beinchen nach unten.",
+  "pinout_note_en": "Counted from the left, looking at the flat side with the leads pointing down.",
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "14.4",
+    "typ": "15",
+    "max": "15.6",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "14.25",
+    "max": "15.75",
+    "cond": "über Temperatur, bis 70 mA",
+    "cond_en": "over temperature, up to 70 mA"
+   },
+   {
+    "name": "Ausgangsstrom",
+    "name_en": "Output current",
+    "unit": "mA",
+    "max": "100",
+    "cond": "Dauerbetrieb",
+    "cond_en": "continuous"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "17.5",
+    "max": "30",
+    "cond": "Betrieb",
+    "cond_en": "operation"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Kleinste Eingangsspannung",
+    "name_en": "Minimum input voltage",
+    "unit": "V",
+    "typ": "16.7",
+    "max": "17.5",
+    "cond": "40 mA, 25 °C",
+    "cond_en": "40 mA, 25 °C"
+   },
+   {
+    "name": "Spitzenstrom",
+    "name_en": "Peak output current",
+    "unit": "mA",
+    "typ": "140",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "3",
+    "max": "5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "typ": "37",
+    "max": "250",
+    "cond": "17,5–30 V",
+    "cond_en": "17.5–30 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "typ": "35",
+    "max": "150",
+    "cond": "1–100 mA",
+    "cond_en": "1–100 mA"
+   },
+   {
+    "name": "Temperaturdrift",
+    "name_en": "Temperature drift",
+    "unit": "mV/°C",
+    "typ": "−1.3",
+    "cond": "5 mA",
+    "cond_en": "5 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "37",
+    "typ": "51",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "90",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Sperrschichttemperatur",
+    "name_en": "Junction temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "125"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "typ": "158.7"
+   }
+  ],
+  "specs_note": "Gemessen bei 23 V am Eingang und 40 mA, soweit nicht anders angegeben. Bei 25 °C Umgebung sind rechnerisch etwa 0,6 W Verlustleistung möglich. Quelle: TI LM78L, SNVS754O, Spalte „Legacy chip“ (TO-92).",
+  "specs_note_en": "Measured at 23 V input and 40 mA unless noted otherwise. About 0.6 W can be dissipated at 25 °C ambient (calculated). Source: TI LM78L, SNVS754O, column “Legacy chip” (TO-92)."
+ },
+ {
+  "id": "regler_78l18_to92",
+  "name": "78L18 (+18 V, 100 mA)",
+  "name_en": "78L18 (+18 V, 100 mA)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-92: 78Lxx, positive Festspannungsregler 100 mA",
+  "group_en": "TO-92: 78Lxx, positive fixed regulators 100 mA",
+  "info": "Positiver Festspannungsregler L78L18, +18 V, bis 100 mA, TO-92 stehend. Belegung bei Blick auf die flache Seite, Beinchen nach unten: OUT, GND, IN – andere Reihenfolge als beim 78xx im TO-220! Gemessen im Datenblatt mit 0,33 µF am Eingang und 0,1 µF am Ausgang.",
+  "info_en": "Positive fixed regulator L78L18, +18 V, up to 100 mA, TO-92 upright. Pinout looking at the flat side with the leads down: OUT, GND, IN – different order from the 78xx in TO-220! Measured in the datasheet with 0.33 µF at the input and 0.1 µF at the output.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.2,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.0,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.2,
+    "text": "IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "3",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   }
+  ],
+  "pinout_note": "Gezählt von links bei Blick auf die flache Seite, Beinchen nach unten.",
+  "pinout_note_en": "Counted from the left, looking at the flat side with the leads pointing down.",
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "17.3",
+    "typ": "18",
+    "max": "18.7",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "17.1",
+    "max": "18.9",
+    "cond": "über Temperatur, bis 70 mA",
+    "cond_en": "over temperature, up to 70 mA"
+   },
+   {
+    "name": "Ausgangsstrom",
+    "name_en": "Output current",
+    "unit": "mA",
+    "max": "100"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "22",
+    "max": "33",
+    "cond": "Betrieb",
+    "cond_en": "operation"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "40",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "1.7"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "max": "6.5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "max": "320",
+    "cond": "22–33 V",
+    "cond_en": "22–33 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "max": "170",
+    "cond": "1–100 mA",
+    "cond_en": "1–100 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "33",
+    "typ": "38",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "120",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Sperrschichttemperatur",
+    "name_en": "Junction temperature",
+    "unit": "°C",
+    "max": "125"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "200"
+   }
+  ],
+  "specs_note": "Gemessen bei 27 V am Eingang und 40 mA, soweit nicht anders angegeben. Gilt für die Ausführungen AB und AC (±5 %), die Ausführung C hat ±10 %. Bei 25 °C Umgebung sind rechnerisch etwa 0,5 W Verlustleistung möglich. Quelle: ST L78L, Rev. 10 und 26.",
+  "specs_note_en": "Measured at 27 V input and 40 mA unless noted otherwise. Valid for versions AB and AC (±5 %), version C has ±10 %. About 0.5 W can be dissipated at 25 °C ambient (calculated). Source: ST L78L, Rev. 10 and 26."
+ },
+ {
+  "id": "regler_78l24_to92",
+  "name": "78L24 (+24 V, 100 mA)",
+  "name_en": "78L24 (+24 V, 100 mA)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-92: 78Lxx, positive Festspannungsregler 100 mA",
+  "group_en": "TO-92: 78Lxx, positive fixed regulators 100 mA",
+  "info": "Positiver Festspannungsregler L78L24, +24 V, bis 100 mA, TO-92 stehend. Belegung bei Blick auf die flache Seite, Beinchen nach unten: OUT, GND, IN – andere Reihenfolge als beim 78xx im TO-220! Gemessen im Datenblatt mit 0,33 µF am Eingang und 0,1 µF am Ausgang.",
+  "info_en": "Positive fixed regulator L78L24, +24 V, up to 100 mA, TO-92 upright. Pinout looking at the flat side with the leads down: OUT, GND, IN – different order from the 78xx in TO-220! Measured in the datasheet with 0.33 µF at the input and 0.1 µF at the output.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "OUT"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "IN"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.2,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.0,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.2,
+    "text": "IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   },
+   {
+    "pin": "2",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "3",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   }
+  ],
+  "pinout_note": "Gezählt von links bei Blick auf die flache Seite, Beinchen nach unten.",
+  "pinout_note_en": "Counted from the left, looking at the flat side with the leads pointing down.",
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "23",
+    "typ": "24",
+    "max": "25",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "22.8",
+    "max": "25.2",
+    "cond": "über Temperatur, bis 70 mA",
+    "cond_en": "over temperature, up to 70 mA"
+   },
+   {
+    "name": "Ausgangsstrom",
+    "name_en": "Output current",
+    "unit": "mA",
+    "max": "100"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "27",
+    "max": "38",
+    "cond": "Betrieb",
+    "cond_en": "operation"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "40",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Spannungsabfall Eingang–Ausgang",
+    "name_en": "Dropout voltage",
+    "unit": "V",
+    "typ": "1.7"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "max": "6.5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "max": "350",
+    "cond": "27–38 V",
+    "cond_en": "27–38 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "max": "200",
+    "cond": "1–100 mA",
+    "cond_en": "1–100 mA"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "31",
+    "typ": "37",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "200",
+    "cond": "10 Hz–100 kHz",
+    "cond_en": "10 Hz–100 kHz"
+   },
+   {
+    "name": "Sperrschichttemperatur",
+    "name_en": "Junction temperature",
+    "unit": "°C",
+    "max": "125"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "max": "200"
+   }
+  ],
+  "specs_note": "Gemessen bei 33 V am Eingang und 40 mA, soweit nicht anders angegeben. Gilt für die Ausführungen AB und AC (±5 %), die Ausführung C hat ±10 %. Bei 25 °C Umgebung sind rechnerisch etwa 0,5 W Verlustleistung möglich. Quelle: ST L78L, Rev. 10 und 26.",
+  "specs_note_en": "Measured at 33 V input and 40 mA unless noted otherwise. Valid for versions AB and AC (±5 %), version C has ±10 %. About 0.5 W can be dissipated at 25 °C ambient (calculated). Source: ST L78L, Rev. 10 and 26."
+ },
+ {
+  "id": "regler_79l05_to92",
+  "name": "79L05 (−5 V, 100 mA)",
+  "name_en": "79L05 (−5 V, 100 mA)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-92: 79Lxx, negative Festspannungsregler 100 mA",
+  "group_en": "TO-92: 79Lxx, negative fixed regulators 100 mA",
+  "info": "Negativer Festspannungsregler LM79L05, −5 V, bis 100 mA, TO-92 stehend. Belegung bei Blick auf die flache Seite, Beinchen nach unten: GND, IN, OUT – anders als beim 78Lxx! Am Ausgang ist mindestens 0,1 µF nötig, am Eingang 0,33 µF, wenn das Netzteil weit entfernt ist.",
+  "info_en": "Negative fixed regulator LM79L05, −5 V, up to 100 mA, TO-92 upright. Pinout looking at the flat side with the leads down: GND, IN, OUT – different from the 78Lxx! At least 0.1 µF is required at the output, and 0.33 µF at the input if the supply is far away.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.2,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.0,
+    "text": "IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.2,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "2",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "pinout_note": "Gezählt von links bei Blick auf die flache Seite, Beinchen nach unten.",
+  "pinout_note_en": "Counted from the left, looking at the flat side with the leads pointing down.",
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−4.8",
+    "typ": "−5",
+    "max": "−5.2",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−4.75",
+    "max": "−5.25",
+    "cond": "über Temperatur, bis 100 mA",
+    "cond_en": "over temperature, up to 100 mA"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "−7.5",
+    "max": "−20",
+    "cond": "Betrieb bis 100 mA",
+    "cond_en": "operation up to 100 mA"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "−35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Nötige Eingangsspannung",
+    "name_en": "Required input voltage",
+    "unit": "V",
+    "min": "−7.3",
+    "cond": "100 mA, 25 °C",
+    "cond_en": "100 mA, 25 °C"
+   },
+   {
+    "name": "Nötige Eingangsspannung",
+    "name_en": "Required input voltage",
+    "unit": "V",
+    "min": "−7.0",
+    "cond": "40 mA",
+    "cond_en": "40 mA"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "2",
+    "max": "6"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "max": "60",
+    "cond": "−7,3 bis −20 V",
+    "cond_en": "−7.3 to −20 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "max": "50",
+    "cond": "1–100 mA",
+    "cond_en": "1–100 mA"
+   },
+   {
+    "name": "Langzeitdrift",
+    "name_en": "Long-term stability",
+    "unit": "mV/1000 h",
+    "typ": "20"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "50",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "40",
+    "cond": "10 Hz–10 kHz",
+    "cond_en": "10 Hz–10 kHz"
+   },
+   {
+    "name": "Umgebungstemperatur",
+    "name_en": "Ambient temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "70"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "typ": "60"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "typ": "232",
+    "cond": "ruhende Luft",
+    "cond_en": "still air"
+   }
+  ],
+  "specs_note": "Gemessen bei −10 V am Eingang und 100 mA, soweit nicht anders angegeben. Min. und max. nach dem Betrag. Bei 25 °C Umgebung sind rechnerisch nur etwa 0,4 W Verlustleistung möglich. Quelle: TI LM79LXXAC, SNOSBR8K.",
+  "specs_note_en": "Measured at −10 V input and 100 mA unless noted otherwise. Min. and max. refer to the magnitude. Only about 0.4 W can be dissipated at 25 °C ambient (calculated). Source: TI LM79LXXAC, SNOSBR8K."
+ },
+ {
+  "id": "regler_79l12_to92",
+  "name": "79L12 (−12 V, 100 mA)",
+  "name_en": "79L12 (−12 V, 100 mA)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-92: 79Lxx, negative Festspannungsregler 100 mA",
+  "group_en": "TO-92: 79Lxx, negative fixed regulators 100 mA",
+  "info": "Negativer Festspannungsregler LM79L12, −12 V, bis 100 mA, TO-92 stehend. Belegung bei Blick auf die flache Seite, Beinchen nach unten: GND, IN, OUT – anders als beim 78Lxx! Am Ausgang ist mindestens 0,1 µF nötig, am Eingang 0,33 µF, wenn das Netzteil weit entfernt ist.",
+  "info_en": "Negative fixed regulator LM79L12, −12 V, up to 100 mA, TO-92 upright. Pinout looking at the flat side with the leads down: GND, IN, OUT – different from the 78Lxx! At least 0.1 µF is required at the output, and 0.33 µF at the input if the supply is far away.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.2,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.0,
+    "text": "IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.2,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "2",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "pinout_note": "Gezählt von links bei Blick auf die flache Seite, Beinchen nach unten.",
+  "pinout_note_en": "Counted from the left, looking at the flat side with the leads pointing down.",
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−11.5",
+    "typ": "−12",
+    "max": "−12.5",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−11.4",
+    "max": "−12.6",
+    "cond": "über Temperatur, bis 100 mA",
+    "cond_en": "over temperature, up to 100 mA"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "−14.8",
+    "max": "−27",
+    "cond": "Betrieb bis 100 mA",
+    "cond_en": "operation up to 100 mA"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "−35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Nötige Eingangsspannung",
+    "name_en": "Required input voltage",
+    "unit": "V",
+    "min": "−14.6",
+    "cond": "100 mA, 25 °C",
+    "cond_en": "100 mA, 25 °C"
+   },
+   {
+    "name": "Nötige Eingangsspannung",
+    "name_en": "Required input voltage",
+    "unit": "V",
+    "min": "−14.5",
+    "cond": "40 mA",
+    "cond_en": "40 mA"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "2",
+    "max": "6"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "max": "45",
+    "cond": "−14,6 bis −27 V",
+    "cond_en": "−14.6 to −27 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "max": "100",
+    "cond": "1–100 mA",
+    "cond_en": "1–100 mA"
+   },
+   {
+    "name": "Langzeitdrift",
+    "name_en": "Long-term stability",
+    "unit": "mV/1000 h",
+    "typ": "48"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "52",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "96",
+    "cond": "10 Hz–10 kHz",
+    "cond_en": "10 Hz–10 kHz"
+   },
+   {
+    "name": "Umgebungstemperatur",
+    "name_en": "Ambient temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "70"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "typ": "60"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "typ": "232",
+    "cond": "ruhende Luft",
+    "cond_en": "still air"
+   }
+  ],
+  "specs_note": "Gemessen bei −17 V am Eingang und 100 mA, soweit nicht anders angegeben. Min. und max. nach dem Betrag. Bei 25 °C Umgebung sind rechnerisch nur etwa 0,4 W Verlustleistung möglich. Quelle: TI LM79LXXAC, SNOSBR8K.",
+  "specs_note_en": "Measured at −17 V input and 100 mA unless noted otherwise. Min. and max. refer to the magnitude. Only about 0.4 W can be dissipated at 25 °C ambient (calculated). Source: TI LM79LXXAC, SNOSBR8K."
+ },
+ {
+  "id": "regler_79l15_to92",
+  "name": "79L15 (−15 V, 100 mA)",
+  "name_en": "79L15 (−15 V, 100 mA)",
+  "prefix": "U",
+  "category": "Voltage regulators",
+  "group": "TO-92: 79Lxx, negative Festspannungsregler 100 mA",
+  "group_en": "TO-92: 79Lxx, negative fixed regulators 100 mA",
+  "info": "Negativer Festspannungsregler LM79L15, −15 V, bis 100 mA, TO-92 stehend. Belegung bei Blick auf die flache Seite, Beinchen nach unten: GND, IN, OUT – anders als beim 78Lxx! Am Ausgang ist mindestens 0,1 µF nötig, am Eingang 0,33 µF, wenn das Netzteil weit entfernt ist.",
+  "info_en": "Negative fixed regulator LM79L15, −15 V, up to 100 mA, TO-92 upright. Pinout looking at the flat side with the leads down: GND, IN, OUT – different from the 78Lxx! At least 0.1 µF is required at the output, and 0.33 µF at the input if the supply is far away.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "GND"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "name": "IN"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "OUT"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.055,
+      0.3
+     ],
+     [
+      0.069,
+      0.136
+     ],
+     [
+      0.112,
+      -0.023
+     ],
+     [
+      0.182,
+      -0.172
+     ],
+     [
+      0.276,
+      -0.307
+     ],
+     [
+      0.393,
+      -0.424
+     ],
+     [
+      0.528,
+      -0.518
+     ],
+     [
+      0.677,
+      -0.588
+     ],
+     [
+      0.836,
+      -0.631
+     ],
+     [
+      1.0,
+      -0.645
+     ],
+     [
+      1.164,
+      -0.631
+     ],
+     [
+      1.323,
+      -0.588
+     ],
+     [
+      1.472,
+      -0.518
+     ],
+     [
+      1.607,
+      -0.424
+     ],
+     [
+      1.724,
+      -0.307
+     ],
+     [
+      1.818,
+      -0.172
+     ],
+     [
+      1.888,
+      -0.023
+     ],
+     [
+      1.931,
+      0.136
+     ],
+     [
+      1.945,
+      0.3
+     ],
+     [
+      1.945,
+      0.851
+     ],
+     [
+      0.055,
+      0.851
+     ]
+    ],
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": 1.2,
+    "text": "GND",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1,
+    "y": -1.0,
+    "text": "IN",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2,
+    "y": 1.2,
+    "text": "OUT",
+    "size": 0.5,
+    "color": "#ffffff",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "1",
+    "name": "GND",
+    "func": "Masse",
+    "func_en": "Ground"
+   },
+   {
+    "pin": "2",
+    "name": "IN",
+    "func": "Eingang",
+    "func_en": "Input"
+   },
+   {
+    "pin": "3",
+    "name": "OUT",
+    "func": "Ausgang",
+    "func_en": "Output"
+   }
+  ],
+  "pinout_note": "Gezählt von links bei Blick auf die flache Seite, Beinchen nach unten.",
+  "pinout_note_en": "Counted from the left, looking at the flat side with the leads pointing down.",
+  "specs": [
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−14.4",
+    "typ": "−15",
+    "max": "−15.6",
+    "cond": "25 °C",
+    "cond_en": "25 °C"
+   },
+   {
+    "name": "Ausgangsspannung",
+    "name_en": "Output voltage",
+    "unit": "V",
+    "min": "−14.25",
+    "max": "−15.75",
+    "cond": "über Temperatur, bis 100 mA",
+    "cond_en": "over temperature, up to 100 mA"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "min": "−18",
+    "max": "−30",
+    "cond": "Betrieb bis 100 mA",
+    "cond_en": "operation up to 100 mA"
+   },
+   {
+    "name": "Eingangsspannung",
+    "name_en": "Input voltage",
+    "unit": "V",
+    "max": "−35",
+    "cond": "absoluter Grenzwert",
+    "cond_en": "absolute maximum"
+   },
+   {
+    "name": "Nötige Eingangsspannung",
+    "name_en": "Required input voltage",
+    "unit": "V",
+    "min": "−17.7",
+    "cond": "100 mA, 25 °C",
+    "cond_en": "100 mA, 25 °C"
+   },
+   {
+    "name": "Nötige Eingangsspannung",
+    "name_en": "Required input voltage",
+    "unit": "V",
+    "min": "−17.5",
+    "cond": "40 mA",
+    "cond_en": "40 mA"
+   },
+   {
+    "name": "Ruhestrom",
+    "name_en": "Quiescent current",
+    "unit": "mA",
+    "typ": "2",
+    "max": "6"
+   },
+   {
+    "name": "Änderung bei Eingangsspannung",
+    "name_en": "Line regulation",
+    "unit": "mV",
+    "max": "45",
+    "cond": "−17,7 bis −30 V",
+    "cond_en": "−17.7 to −30 V"
+   },
+   {
+    "name": "Änderung bei Last",
+    "name_en": "Load regulation",
+    "unit": "mV",
+    "max": "125",
+    "cond": "1–100 mA",
+    "cond_en": "1–100 mA"
+   },
+   {
+    "name": "Langzeitdrift",
+    "name_en": "Long-term stability",
+    "unit": "mV/1000 h",
+    "typ": "60"
+   },
+   {
+    "name": "Brummunterdrückung",
+    "name_en": "Ripple rejection",
+    "unit": "dB",
+    "min": "50",
+    "cond": "120 Hz",
+    "cond_en": "120 Hz"
+   },
+   {
+    "name": "Ausgangsrauschen",
+    "name_en": "Output noise",
+    "unit": "µV",
+    "typ": "120",
+    "cond": "10 Hz–10 kHz",
+    "cond_en": "10 Hz–10 kHz"
+   },
+   {
+    "name": "Umgebungstemperatur",
+    "name_en": "Ambient temperature",
+    "unit": "°C",
+    "min": "0",
+    "max": "70"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Gehäuse",
+    "name_en": "Thermal resistance junction–case",
+    "unit": "°C/W",
+    "typ": "60"
+   },
+   {
+    "name": "Wärmewiderstand Chip–Luft",
+    "name_en": "Thermal resistance junction–air",
+    "unit": "°C/W",
+    "typ": "232",
+    "cond": "ruhende Luft",
+    "cond_en": "still air"
+   }
+  ],
+  "specs_note": "Gemessen bei −20 V am Eingang und 100 mA, soweit nicht anders angegeben. Min. und max. nach dem Betrag. Bei 25 °C Umgebung sind rechnerisch nur etwa 0,4 W Verlustleistung möglich. Quelle: TI LM79LXXAC, SNOSBR8K.",
+  "specs_note_en": "Measured at −20 V input and 100 mA unless noted otherwise. Min. and max. refer to the magnitude. Only about 0.4 W can be dissipated at 25 °C ambient (calculated). Source: TI LM79LXXAC, SNOSBR8K."
+ }
+]
