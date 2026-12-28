@@ -52,3 +52,20 @@ for case, wide, deep, back in (("KBL", (18.5, 19.5), (6.0, 6.5), (1.95, 2.4)), (
 ok("Gleichrichter rund", 8.84 <= R[0]["shapes"][0]["r"] * 2 * MM <= 9.86)
 for p in load("rf_connectors")[:2]:                              # Amphenol 901-144 und 901-143-6RFX: Quadrat 5,08 mm, Körper 7,0 mm
     ok(p["name"], sorted((q["x"], q["y"]) for q in p["pins"]) == [(-1, -1), (-1, 1), (0, 0), (1, -1), (1, 1)] and abs(p["shapes"][0]["w"] * MM - 7) < .02)
+# Amphenol 31-5539: S und M 2,54 mm nebeneinander, Haltestifte ±5,08 mm diagonal, Gehäuse 14,5 × 15,6 mm samt Füßen
+p = next(q for q in load("rf_connectors") if q["name"] == "BNC-Buchse stehend")
+box = [s for s in p["shapes"] if s["shape"] == "rect"]
+got = [(max(s[a] + s[b] for s in box) - min(s[a] for s in box)) * MM for a, b in (("x", "w"), ("y", "h"))]
+ok("BNC-Buchse stehend", [(q["x"], q["y"]) for q in p["pins"]] == [(0, 0), (1, 0), (-2, 2), (2, -2)] and abs(got[0] - 14.5) < .02 and abs(got[1] - 15.6) < .02, got)
+# Amphenol 132289: Beine, Mittelkontakt, Flansch, Gewinde als (Breite, Länge) in mm; Beine mittig bei ±4,25 mm, Buchse 12,7 mm vor der Kante
+p = next(q for q in load("rf_connectors") if q.get("id") == "sma_jack_edge")
+box = [s for s in p["shapes"] if s["shape"] == "rect"]
+got = [(round(s["w"] * MM, 2), round(s["h"] * MM, 2)) for s in box]
+ok("SMA-Buchse Platinenkante", all(abs(a - c) < .02 and abs(b - d) < .02 for (a, b), (c, d) in
+                                   zip(got, ((1.02, 4.75), (1.02, 4.75), (.76, 4.75), (9.52, 1.65), (6.35, 11.05)))), got)
+ok("Beine auf den Lötflächen", all(abs(abs(s["x"] + s["w"] / 2 - .5) * MM - 4.25) < .02 for s in box[:2]))
+# TE C-1478035: Gehäuse 11 mm, Buchse Ø 9,6 mm und 11,4 mm lang, Bajonettstifte außen 11 mm; Massepins 10,05 mm (im Raster 10,16 mm)
+p = next(q for q in load("rf_connectors") if q["name"] == "BNC-Buchse liegend")
+b = [{k: s[k] * MM for k in "xywh"} for s in p["shapes"]]
+got = (b[0]["w"], b[1]["w"], b[1]["h"], b[3]["x"] + b[3]["w"] - b[2]["x"])
+ok("BNC-Buchse liegend", all(abs(a - c) < .02 for a, c in zip(got, (11, 9.6, 11.4, 11))) and {(q["x"], q["y"]) for q in p["pins"][1:]} == {(-2, -2), (2, -2), (2, 2), (-2, 2)}, got)

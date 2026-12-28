@@ -16,7 +16,7 @@ def new(ground=4, W=80, H=50, n=2, mount=True, left=K, right=K):
 for g in (4, 3, 0):
     for W, H in ((160, 100), (80, 50), (100, 160), (70, 40), (83, 47)):
         e = new(g, W, H); on = {s: [m.pad_at(p) for p in L.comp_pins(c)] for s, c in e.items()}; body = {s: L.comp_bbox(c) for s, c in e.items()}
-        edge = (-m.board_mm(0, 0)[0] / 2.54, m.cols - 1 + m.board_mm(0, 0)[0] / 2.54); face = [min(q[0] for s in L.comp_shapes(e["left"]) if s[0] == "poly" for q in s[1]) + (1.905 + 9.525) / 2.54, max(q[0] for s in L.comp_shapes(e["right"]) if s[0] == "poly" for q in s[1]) - (1.905 + 9.525) / 2.54]
+        edge = (-m.board_mm(0, 0)[0] / 2.54, m.cols - 1 + m.board_mm(0, 0)[0] / 2.54); face = [min(q[0] for s in L.comp_shapes(e["left"]) if s[0] == "poly" for q in s[1]) + 12.7 / 2.54, max(q[0] for s in L.comp_shapes(e["right"]) if s[0] == "poly" for q in s[1]) - 12.7 / 2.54]
         ok(f"Raster {g}, {W} × {H}: Mittelkontakt auf Insel, Beine getrennt davon", set(e) == {"left", "right"} and all(isinstance(q[0], tuple) and q[0] not in q[1:] and (not g or q[1:] == [G, G]) for q in on.values()) and not L.find_pad_clashes(m) and not L.find_mount_clashes(m), (on, e))
         ok("   Links und rechts auf derselben Inselreihe", on["left"][0][1] == on["right"][0][1], on)
         ok("   Körper sitzt an der Kante", all(abs(a - b) < .04 for a, b in zip(face, edge)), (face, edge))
