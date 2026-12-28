@@ -48,7 +48,7 @@ Jeden Nutzen gibt es zweimal: ohne Zusatz mit Ritzlinien (V-Cut, z. B. PCBWay) u
 
 ## IC-Klebeplatinen
 
-Kleine Platinen mit Lötfahnen zum Aufkleben, ohne Bohrungen und ohne Kupfer auf der Unterseite. Die Lötflächen der SMD-Größen richten sich nach den KiCad-Footprints.
+Kleine Platinen mit Lötfahnen zum Aufkleben, ohne Bohrungen und ohne Kupfer auf der Unterseite. Die Lötflächen der SMD-Größen sind mit den Empfehlungen von onsemi und Diodes Incorporated (SOT-89) abgeglichen und außen zum Löten von Hand verlängert.
 
 | Größe | Einzelne Platine | Maße |
 |---|---|---|
@@ -168,7 +168,7 @@ Every panel comes in two versions: without a suffix with scoring lines (V-cut, e
 
 ## Stick-on IC boards
 
-Small boards with solder lugs for gluing on, without holes and without copper on the bottom. The pads of the SMD sizes follow the KiCad footprints.
+Small boards with solder lugs for gluing on, without holes and without copper on the bottom. The pads of the SMD sizes were compared with the recommendations of onsemi and Diodes Incorporated (SOT-89) and are extended outwards for soldering by hand.
 
 | Size | Single board | Dimensions |
 |---|---|---|

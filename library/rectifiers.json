@@ -205,23 +205,23 @@
     "pts": [
      [
       -0.748,
-      -0.433
+      -0.551
      ],
      [
       7.362,
-      -0.433
+      -0.551
      ],
      [
       7.362,
-      0.906
+      0.787
      ],
      [
       -1.339,
-      0.906
+      0.787
      ],
      [
       -1.339,
-      0.157
+      0.039
      ]
     ],
     "fill": "#333333"
@@ -229,7 +229,7 @@
    {
     "shape": "text",
     "x": 0,
-    "y": -0.945,
+    "y": -1.063,
     "text": "+",
     "size": 0.62,
     "color": "#ffffff",
@@ -238,7 +238,7 @@
    {
     "shape": "text",
     "x": 2,
-    "y": -0.945,
+    "y": -1.063,
     "text": "~",
     "size": 0.62,
     "color": "#ffffff",
@@ -247,7 +247,7 @@
    {
     "shape": "text",
     "x": 4,
-    "y": -0.945,
+    "y": -1.063,
     "text": "~",
     "size": 0.62,
     "color": "#ffffff",
@@ -256,7 +256,7 @@
    {
     "shape": "text",
     "x": 6,
-    "y": -0.945,
+    "y": -1.063,
     "text": "−",
     "size": 0.62,
     "color": "#ffffff",
@@ -270,8 +270,8 @@
   "name_en": "Bridge rectifier KBU (flat, 4–8 A)",
   "prefix": "D",
   "category": "Rectifiers",
-  "info": "Flacher Brückengleichrichter Bauform KBU (z. B. KBU4K, KBU8K, 4–8 A), Körper 23,2 mm × 7,2 mm in der Draufsicht, steht senkrecht auf der Platine. Vier Pins in einer Reihe im Abstand 5,08 mm, passt genau ins Raster; Reihenfolge + ~ ~ − (+ an der abgeschrägten Ecke). Hinweis: Lötaugen auf 1,4 mm aufbohren. Für den vollen Strom auf einen Kühlkörper schrauben (Befestigungsloch im Körper). Anschlüsse: + und − sowie zwei Wechselspannungsanschlüsse ~. Polung bitte an der Markierung am Bauteil prüfen.",
-  "info_en": "Flat bridge rectifier KBU case (e.g. KBU4K, KBU8K, 4–8 A), body 23.2 mm × 7.2 mm in the top view, standing upright on the board. Four pins in one row, 5.08 mm apart, fits the grid exactly; order + ~ ~ − (+ at the chamfered corner). Note: drill the pads out to 1.4 mm. Mount it on a heat sink for the full current (mounting hole in the body). Pins: + and − plus two AC pins ~. Please check the polarity against the marking on the part.",
+  "info": "Flacher Brückengleichrichter Bauform KBU (z. B. KBU4K, KBU8K, 4–8 A), Körper 23,2 mm × 6,9 mm in der Draufsicht, steht senkrecht auf der Platine. Vier Pins in einer Reihe im Abstand 5,08 mm, passt genau ins Raster; Reihenfolge + ~ ~ − (+ an der abgeschrägten Ecke). Hinweis: Lötaugen auf 1,4 mm aufbohren. Für den vollen Strom auf einen Kühlkörper schrauben (Befestigungsloch im Körper). Anschlüsse: + und − sowie zwei Wechselspannungsanschlüsse ~. Polung bitte an der Markierung am Bauteil prüfen.",
+  "info_en": "Flat bridge rectifier KBU case (e.g. KBU4K, KBU8K, 4–8 A), body 23.2 mm × 6.9 mm in the top view, standing upright on the board. Four pins in one row, 5.08 mm apart, fits the grid exactly; order + ~ ~ − (+ at the chamfered corner). Note: drill the pads out to 1.4 mm. Mount it on a heat sink for the full current (mounting hole in the body). Pins: + and − plus two AC pins ~. Please check the polarity against the marking on the part.",
   "pins": [
    {
     "x": 0,
@@ -300,23 +300,23 @@
     "pts": [
      [
       -0.984,
-      -0.787
+      -0.748
      ],
      [
       7.559,
-      -0.787
+      -0.748
      ],
      [
       7.559,
-      2.047
+      1.969
      ],
      [
       -1.575,
-      2.047
+      1.969
      ],
      [
       -1.575,
-      -0.197
+      -0.157
      ]
     ],
     "fill": "#333333"
@@ -324,7 +324,7 @@
    {
     "shape": "text",
     "x": 0,
-    "y": -0.33,
+    "y": -0.291,
     "text": "+",
     "size": 0.62,
     "color": "#ffffff",
@@ -333,7 +333,7 @@
    {
     "shape": "text",
     "x": 2,
-    "y": -0.33,
+    "y": -0.291,
     "text": "~",
     "size": 0.62,
     "color": "#ffffff",
@@ -342,7 +342,7 @@
    {
     "shape": "text",
     "x": 4,
-    "y": -0.33,
+    "y": -0.291,
     "text": "~",
     "size": 0.62,
     "color": "#ffffff",
@@ -351,7 +351,7 @@
    {
     "shape": "text",
     "x": 6,
-    "y": -0.33,
+    "y": -0.291,
     "text": "−",
     "size": 0.62,
     "color": "#ffffff",

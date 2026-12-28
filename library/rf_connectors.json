@@ -4,8 +4,8 @@
   "name_en": "SMA jack vertical",
   "prefix": "J",
   "category": "RF connectors",
-  "info": "SMA-Buchse 50 Ω zum Einlöten (Maße wie Amphenol 132134): Mittelkontakt S, vier Massepins M1–M4 im Quadrat 5,08 mm, passt genau ins Raster. Buchse zeigt nach oben. Hinweis: Lötaugen aufbohren, Mittelkontakt auf 1,5 mm, Massepins auf 1,7 mm. Masse: die Massepins unter der Platine mit Draht verbinden (Werkzeug „Lötbahn unten“) und von dort zur Schaltungsmasse führen.",
-  "info_en": "50 Ω SMA jack for soldering (dimensions as Amphenol 132134): centre contact S, four ground pins M1–M4 on a 5.08 mm square, fits the grid exactly. Jack points upwards. Note: drill out the pads, centre contact to 1.5 mm, ground pins to 1.7 mm. Ground: join the ground pins under the board with wire (tool \"Solder trace (bottom)\") and run it from there to circuit ground.",
+  "info": "SMA-Buchse 50 Ω zum Einlöten (Maße wie Amphenol 901-144): Mittelkontakt S, vier Massepins M1–M4 im Quadrat 5,08 mm, passt genau ins Raster. Buchse zeigt nach oben. Hinweis: Lötaugen aufbohren, Mittelkontakt auf 1,5 mm, Massepins auf 1,7 mm. Masse: die Massepins unter der Platine mit Draht verbinden (Werkzeug „Lötbahn unten“) und von dort zur Schaltungsmasse führen.",
+  "info_en": "50 Ω SMA jack for soldering (dimensions as Amphenol 901-144): centre contact S, four ground pins M1–M4 on a 5.08 mm square, fits the grid exactly. Jack points upwards. Note: drill out the pads, centre contact to 1.5 mm, ground pins to 1.7 mm. Ground: join the ground pins under the board with wire (tool \"Solder trace (bottom)\") and run it from there to circuit ground.",
   "pins": [
    {
     "x": 0,

@@ -584,7 +584,7 @@ SHEET_METALS = {"cu": ("Kupfer", "#e0876a", "#6e2810"), "tin": ("Weißblech", "#
 # ---------------------------------------------------------------------------
 #  Bauteilbibliothek: eingebaute Bauteile + JSON-Dateien im Ordner library/
 # ---------------------------------------------------------------------------
-VERSION = "2026-12-28h"
+VERSION = "2026-12-28i"
 # Pinbeschriftung (Textformen mit "pinlabel": true): Faktor auf die Schrifthöhe aus der Bibliothek je Stufe.
 # "mittel" = Größe wie in den JSON-Dateien (seit 22.12.: 0,62 Raster für A, K, E …; 0,5 für GND, OUT …).
 PINLABEL_SCALE = {"klein": 0.7, "mittel": 1.0, "groß": 1.3}
