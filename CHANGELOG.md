@@ -10,8 +10,9 @@ The version number is the date plus a letter (a to z, then za, zb …). Newest v
 - **Sicherheit / Security:** SBOM, Meldeweg für Sicherheitslücken, automatischer Testlauf auf GitHub, Prüfsummen für die ZIPs / SBOM, vulnerability reporting, automated tests on GitHub, checksums for the ZIPs
 - Ordner gerber/ mit fertigen Gerber- und Bohrdateien der Röhrenpads und IC-Klebeplatinen, einzeln und als Nutzen / gerber/ folder with ready-made Gerber and drill files for the tube pads and stick-on IC boards, as single boards and panels
 
-## 2026-12-29 (a bis b)
+## 2026-12-29 (a bis c)
 
+- Neue Kategorie „Taster und Schalter“: Kurzhubtaster 6 × 6 mm, Schurter MTG 1/2" (1241.1022 und 1241.1072, gerade und um 45° gedreht) und die Drehschalter Lorlin CK für Leiterplatten mit 1 bis 4 Polen. Mit Anschlussbelegung, Kennwerten und Bestellnummern zum Auswählen (c) / new category “Switches”: tactile switch 6 × 6 mm, Schurter MTG 1/2" (1241.1022 and 1241.1072, straight and rotated by 45°) and the Lorlin CK rotary switches for PCBs with 1 to 4 poles. With pinout, key data and selectable order numbers (c)
 - Neue Kontaktadresse info@sketchandsolder.de im Info-Fenster, in README, SECURITY.md, NOTICE und in der SBOM (b) / new contact address info@sketchandsolder.de in the About window, in README, SECURITY.md, NOTICE and in the SBOM (b)
 - Das Programm heißt jetzt SketchAndSolder, die Dateien heißen SketchAndSolder.py, SketchAndSolder.bat und SketchAndSolder.sh. Projekte (.lrp), Einstellungen, eigene Bauteile und automatische Sicherungen bleiben erhalten, auch beim Umstieg direkt von SolderBench. Die alte Verknüpfung wird beim ersten Start ersetzt (a) / the program is now called SketchAndSolder, the files are called SketchAndSolder.py, SketchAndSolder.bat and SketchAndSolder.sh. Projects (.lrp), settings, own components and automatic backups are kept, also when coming directly from SolderBench. The old shortcut is replaced on first start (a)
 - Neues Programmsymbol mit dem Schriftzug „Sketch&Solder“ (a) / new program icon with the lettering “Sketch&Solder” (a)

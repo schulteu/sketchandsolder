@@ -1,0 +1,3286 @@
+[
+ {
+  "id": "switch_tact_6x6",
+  "name": "Kurzhubtaster 6 × 6 mm",
+  "name_en": "Tactile switch 6 × 6 mm",
+  "prefix": "S",
+  "category": "Switches",
+  "group": "Taster",
+  "group_en": "Push buttons",
+  "value": "",
+  "info": "Printtaster 6 × 6 mm, Schließer. Der Taster verbindet 1 mit 2. Die Anschlüsse 1a und 1b sind innen verbunden, ebenso 2a und 2b, es genügt also je einer. Sollmaß 6,5 × 4,5 mm: Die Beinchen federn und werden je 0,6 mm nach außen in 3 × 2 Rasterteilungen gebogen. Auf Streifenraster so drehen, dass 1 und 2 auf verschiedenen Streifen liegen. Die Höhe lässt sich in den Eigenschaften als Bestellnummer auswählen (Camdenboss), andere Hersteller haben dieselbe Bauform.",
+  "info_en": "PCB push button 6 × 6 mm, normally open. Pressing connects 1 to 2. Terminals 1a and 1b are connected inside, so are 2a and 2b; one of each is enough. Nominal pitch 6.5 × 4.5 mm: the springy leads are bent outwards by 0.6 mm each to fit 3 × 2 grid steps. On stripboard rotate it so that 1 and 2 are on different strips. The height can be selected in the properties by order number (Camdenboss), other manufacturers use the same package.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1a"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "1b"
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "name": "2a"
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "name": "2b"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.358,
+      -0.024
+     ],
+     [
+      0.22,
+      -0.024
+     ],
+     [
+      0.0,
+      -0.138
+     ],
+     [
+      0.0,
+      0.138
+     ],
+     [
+      0.22,
+      0.252
+     ],
+     [
+      0.358,
+      0.252
+     ]
+    ],
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.358,
+      1.748
+     ],
+     [
+      0.22,
+      1.748
+     ],
+     [
+      0.0,
+      1.862
+     ],
+     [
+      0.0,
+      2.138
+     ],
+     [
+      0.22,
+      2.024
+     ],
+     [
+      0.358,
+      2.024
+     ]
+    ],
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      2.642,
+      -0.024
+     ],
+     [
+      2.78,
+      -0.024
+     ],
+     [
+      3.0,
+      -0.138
+     ],
+     [
+      3.0,
+      0.138
+     ],
+     [
+      2.78,
+      0.252
+     ],
+     [
+      2.642,
+      0.252
+     ]
+    ],
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      2.642,
+      1.748
+     ],
+     [
+      2.78,
+      1.748
+     ],
+     [
+      3.0,
+      1.862
+     ],
+     [
+      3.0,
+      2.138
+     ],
+     [
+      2.78,
+      2.024
+     ],
+     [
+      2.642,
+      2.024
+     ]
+    ],
+    "fill": "#c8c8c8"
+   },
+   {
+    "shape": "rect",
+    "x": 0.319,
+    "y": -0.181,
+    "w": 2.362,
+    "h": 2.362,
+    "fill": "#5f6770"
+   },
+   {
+    "shape": "rect",
+    "x": 0.437,
+    "y": -0.063,
+    "w": 2.126,
+    "h": 2.126,
+    "fill": "#b9c0c8"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.5,
+    "cy": 1.0,
+    "r": 0.669,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "ring",
+    "cx": 0.22,
+    "cy": 0.114,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 0.22,
+    "cy": 1.886,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 2.78,
+    "cy": 0.114,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 2.78,
+    "cy": 1.886,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 0.66,
+    "y": 0.22,
+    "text": "1",
+    "size": 0.45,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0.66,
+    "y": 1.78,
+    "text": "2",
+    "size": 0.45,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.34,
+    "y": 0.22,
+    "text": "1",
+    "size": 0.45,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 2.34,
+    "y": 1.78,
+    "text": "2",
+    "size": 0.45,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "1a",
+    "func": "Kontakt 1",
+    "func_en": "Contact 1",
+    "note": "innen mit 1b verbunden",
+    "note_en": "connected to 1b inside"
+   },
+   {
+    "name": "1b",
+    "func": "Kontakt 1",
+    "func_en": "Contact 1",
+    "note": "innen mit 1a verbunden",
+    "note_en": "connected to 1a inside"
+   },
+   {
+    "name": "2a",
+    "func": "Kontakt 2",
+    "func_en": "Contact 2",
+    "note": "innen mit 2b verbunden",
+    "note_en": "connected to 2b inside"
+   },
+   {
+    "name": "2b",
+    "func": "Kontakt 2",
+    "func_en": "Contact 2",
+    "note": "innen mit 2a verbunden",
+    "note_en": "connected to 2a inside"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Schaltspannung",
+    "name_en": "Switching voltage",
+    "unit": "V",
+    "max": "12",
+    "cond": "DC",
+    "cond_en": "DC"
+   },
+   {
+    "name": "Schaltstrom",
+    "name_en": "Switching current",
+    "unit": "mA",
+    "max": "50",
+    "cond": "12 V DC",
+    "cond_en": "12 V DC"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "100"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "100",
+    "cond": "500 V DC",
+    "cond_en": "500 V DC"
+   },
+   {
+    "name": "Betätigungskraft",
+    "name_en": "Operating force",
+    "unit": "gf",
+    "typ": "180 ±50"
+   },
+   {
+    "name": "Lebensdauer",
+    "name_en": "Electrical life",
+    "min": "100000",
+    "cond": "Betätigungen",
+    "cond_en": "operations"
+   },
+   {
+    "name": "Höhe ab Platine",
+    "name_en": "Height above board",
+    "unit": "mm",
+    "min": "4.3",
+    "max": "13",
+    "cond": "je nach Bestellnummer",
+    "cond_en": "depending on order number"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-10",
+    "max": "60"
+   }
+  ],
+  "specs_note": "Quelle: Camdenboss, 6x6mm tactile switches. Die innere Verbindung 1a–1b und 2a–2b ist bei dieser Bauform üblich, im Datenblatt aber nicht eingezeichnet.",
+  "specs_note_en": "Source: Camdenboss, 6x6mm tactile switches. The internal connections 1a–1b and 2a–2b are usual for this package but not shown in the datasheet.",
+  "orders": [
+   {
+    "no": "CST06S43T",
+    "info": "Höhe 4,3 mm",
+    "info_en": "height 4.3 mm"
+   },
+   {
+    "no": "CST06S05T",
+    "info": "Höhe 5 mm",
+    "info_en": "height 5 mm"
+   },
+   {
+    "no": "CST06S73T",
+    "info": "Höhe 7,3 mm",
+    "info_en": "height 7.3 mm"
+   },
+   {
+    "no": "CST06S08T",
+    "info": "Höhe 8 mm",
+    "info_en": "height 8 mm"
+   },
+   {
+    "no": "CST06S95T",
+    "info": "Höhe 9,5 mm",
+    "info_en": "height 9.5 mm"
+   },
+   {
+    "no": "CST06S13T",
+    "info": "Höhe 13 mm",
+    "info_en": "height 13 mm"
+   }
+  ]
+ },
+ {
+  "id": "switch_schurter_mtg",
+  "name": "Schurter MTG 1/2\", gerade",
+  "name_en": "Schurter MTG 1/2\", straight",
+  "prefix": "S",
+  "category": "Switches",
+  "group": "Taster",
+  "group_en": "Push buttons",
+  "value": "MTG 1/2\"",
+  "info": "Printtaster Schurter MTG 1/2\", Schließer, 12,65 × 12,65 mm, langer Betätiger Ø 6,6 mm, 7,75 mm hoch. 1241.1022 hat Gold-, 1241.1072 Silberkontakte, die Abmessungen sind gleich. Die Bestellnummer lässt sich in den Eigenschaften auswählen. Gerade eingebaut liegt Kontakt 2 genau zwischen vier Löchern (gelber Ring): dort ein Loch Ø 1 mm bohren und den Stift mit dem Nachbarloch verbinden, auf dem Anschluss 2 gezeichnet ist. Auf Streifenraster läuft diese Bohrung zwischen zwei Streifen. Die Löcher für die Zapfen auf 1,3 mm aufbohren oder die Zapfen abschneiden. Ohne Bohren passt die um 45° gedrehte Ausführung.",
+  "info_en": "PCB push button Schurter MTG 1/2\", normally open, 12.65 × 12.65 mm, long actuator Ø 6.6 mm, 7.75 mm high. 1241.1022 has gold, 1241.1072 silver contacts, the dimensions are identical. The order number can be selected in the properties. Mounted straight, contact 2 sits exactly between four holes (yellow ring): drill a 1 mm hole there and connect the pin to the neighbouring hole where terminal 2 is drawn. On stripboard this hole lies between two strips. Enlarge the holes for the pegs to 1.3 mm or cut the pegs off. The version rotated by 45° needs no extra hole.",
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "name": "2"
+   },
+   {
+    "x": 3,
+    "y": 0,
+    "name": "H1"
+   },
+   {
+    "x": 0,
+    "y": 3,
+    "name": "H2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.99,
+      -0.99
+     ],
+     [
+      3.99,
+      -0.99
+     ],
+     [
+      3.99,
+      3.99
+     ],
+     [
+      -0.99,
+      3.99
+     ]
+    ],
+    "fill": "#5f6770"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.744,
+      -0.744
+     ],
+     [
+      3.744,
+      -0.744
+     ],
+     [
+      3.744,
+      3.744
+     ],
+     [
+      -0.744,
+      3.744
+     ]
+    ],
+    "fill": "#b9c0c8"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.5,
+    "cy": 1.5,
+    "r": 1.417,
+    "fill": "#5f6770"
+   },
+   {
+    "shape": "circ",
+    "cx": 1.5,
+    "cy": 1.5,
+    "r": 1.299,
+    "fill": "#94a0ad"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.5,
+    "cy": 1.5,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 0.62,
+    "y": -0.3,
+    "text": "1",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.55,
+    "y": 0.8,
+    "text": "2",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "1",
+    "func": "Kontakt",
+    "func_en": "Contact",
+    "note": "Stift in der Ecke",
+    "note_en": "pin in the corner"
+   },
+   {
+    "name": "2",
+    "func": "Kontakt",
+    "func_en": "Contact",
+    "note": "Stift in der Mitte",
+    "note_en": "pin in the centre"
+   },
+   {
+    "name": "H1",
+    "func": "Kunststoffzapfen",
+    "func_en": "Plastic peg",
+    "note": "ohne elektrische Funktion",
+    "note_en": "no electrical function"
+   },
+   {
+    "name": "H2",
+    "func": "Kunststoffzapfen",
+    "func_en": "Plastic peg",
+    "note": "ohne elektrische Funktion",
+    "note_en": "no electrical function"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Schaltspannung",
+    "name_en": "Switching voltage",
+    "unit": "V",
+    "max": "24",
+    "cond": "DC, 1241.1022",
+    "cond_en": "DC, 1241.1022"
+   },
+   {
+    "name": "Schaltspannung",
+    "name_en": "Switching voltage",
+    "unit": "V",
+    "max": "48",
+    "cond": "DC, 1241.1072",
+    "cond_en": "DC, 1241.1072"
+   },
+   {
+    "name": "Schaltstrom",
+    "name_en": "Switching current",
+    "unit": "mA",
+    "max": "50",
+    "cond": "1241.1022",
+    "cond_en": "1241.1022"
+   },
+   {
+    "name": "Schaltstrom",
+    "name_en": "Switching current",
+    "unit": "mA",
+    "max": "125",
+    "cond": "1241.1072",
+    "cond_en": "1241.1072"
+   },
+   {
+    "name": "Schaltleistung",
+    "name_en": "Breaking capacity",
+    "unit": "W",
+    "max": "0.48",
+    "cond": "1241.1022",
+    "cond_en": "1241.1022"
+   },
+   {
+    "name": "Schaltleistung",
+    "name_en": "Breaking capacity",
+    "unit": "W",
+    "max": "2.4",
+    "cond": "1241.1072",
+    "cond_en": "1241.1072"
+   },
+   {
+    "name": "Durchgangswiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "50"
+   },
+   {
+    "name": "Prellzeit",
+    "name_en": "Bounce time",
+    "unit": "ms",
+    "typ": "0.1"
+   },
+   {
+    "name": "Betätigungskraft",
+    "name_en": "Actuating force",
+    "unit": "N",
+    "typ": "2.5 ±0.5"
+   },
+   {
+    "name": "Schaltweg",
+    "name_en": "Contact travel",
+    "unit": "mm",
+    "typ": "0.45 ±0.1"
+   },
+   {
+    "name": "Lebensdauer",
+    "name_en": "Lifetime",
+    "min": "1000000",
+    "cond": "Betätigungen",
+    "cond_en": "operations"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-25",
+    "max": "85"
+   }
+  ],
+  "specs_note": "Schutzart IP 40. Quelle: Schurter, Printmount Line, Seite 28–30.",
+  "specs_note_en": "Degree of protection IP 40. Source: Schurter, Printmount Line, pages 28–30.",
+  "orders": [
+   {
+    "no": "1241.1022",
+    "info": "Goldkontakte, 24 V, 50 mA",
+    "info_en": "gold contacts, 24 V, 50 mA"
+   },
+   {
+    "no": "1241.1072",
+    "info": "Silberkontakte, 48 V, 125 mA",
+    "info_en": "silver contacts, 48 V, 125 mA"
+   }
+  ]
+ },
+ {
+  "id": "switch_schurter_mtg_45",
+  "name": "Schurter MTG 1/2\", 45° gedreht",
+  "name_en": "Schurter MTG 1/2\", rotated 45°",
+  "prefix": "S",
+  "category": "Switches",
+  "group": "Taster",
+  "group_en": "Push buttons",
+  "value": "MTG 1/2\"",
+  "info": "Printtaster Schurter MTG 1/2\", Schließer, 12,65 × 12,65 mm, langer Betätiger Ø 6,6 mm, 7,75 mm hoch. 1241.1022 hat Gold-, 1241.1072 Silberkontakte, die Abmessungen sind gleich. Die Bestellnummer lässt sich in den Eigenschaften auswählen. Um 45° gedreht passen alle vier Stifte auf 0,3 mm genau in das 2,54-mm-Raster. Die Löcher für die Zapfen auf 1,3 mm aufbohren oder die Zapfen abschneiden.",
+  "info_en": "PCB push button Schurter MTG 1/2\", normally open, 12.65 × 12.65 mm, long actuator Ø 6.6 mm, 7.75 mm high. 1241.1022 has gold, 1241.1072 silver contacts, the dimensions are identical. The order number can be selected in the properties. Rotated by 45° all four pins match the 2.54 mm grid within 0.3 mm. Enlarge the holes for the pegs to 1.3 mm or cut the pegs off.",
+  "pins": [
+   {
+    "x": 0,
+    "y": -2,
+    "name": "1"
+   },
+   {
+    "x": 0,
+    "y": 0,
+    "name": "2"
+   },
+   {
+    "x": 2,
+    "y": 0,
+    "name": "H1"
+   },
+   {
+    "x": -2,
+    "y": 0,
+    "name": "H2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.0,
+      -3.522
+     ],
+     [
+      3.522,
+      0.0
+     ],
+     [
+      0.0,
+      3.522
+     ],
+     [
+      -3.522,
+      0.0
+     ]
+    ],
+    "fill": "#5f6770"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      0.0,
+      -3.174
+     ],
+     [
+      3.174,
+      0.0
+     ],
+     [
+      0.0,
+      3.174
+     ],
+     [
+      -3.174,
+      0.0
+     ]
+    ],
+    "fill": "#b9c0c8"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 1.417,
+    "fill": "#5f6770"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 1.299,
+    "fill": "#94a0ad"
+   },
+   {
+    "shape": "text",
+    "x": 0,
+    "y": -2.75,
+    "text": "1",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 0.62,
+    "y": 0,
+    "text": "2",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "1",
+    "func": "Kontakt",
+    "func_en": "Contact",
+    "note": "Stift in der Ecke",
+    "note_en": "pin in the corner"
+   },
+   {
+    "name": "2",
+    "func": "Kontakt",
+    "func_en": "Contact",
+    "note": "Stift in der Mitte",
+    "note_en": "pin in the centre"
+   },
+   {
+    "name": "H1",
+    "func": "Kunststoffzapfen",
+    "func_en": "Plastic peg",
+    "note": "ohne elektrische Funktion",
+    "note_en": "no electrical function"
+   },
+   {
+    "name": "H2",
+    "func": "Kunststoffzapfen",
+    "func_en": "Plastic peg",
+    "note": "ohne elektrische Funktion",
+    "note_en": "no electrical function"
+   }
+  ],
+  "specs": [
+   {
+    "name": "Schaltspannung",
+    "name_en": "Switching voltage",
+    "unit": "V",
+    "max": "24",
+    "cond": "DC, 1241.1022",
+    "cond_en": "DC, 1241.1022"
+   },
+   {
+    "name": "Schaltspannung",
+    "name_en": "Switching voltage",
+    "unit": "V",
+    "max": "48",
+    "cond": "DC, 1241.1072",
+    "cond_en": "DC, 1241.1072"
+   },
+   {
+    "name": "Schaltstrom",
+    "name_en": "Switching current",
+    "unit": "mA",
+    "max": "50",
+    "cond": "1241.1022",
+    "cond_en": "1241.1022"
+   },
+   {
+    "name": "Schaltstrom",
+    "name_en": "Switching current",
+    "unit": "mA",
+    "max": "125",
+    "cond": "1241.1072",
+    "cond_en": "1241.1072"
+   },
+   {
+    "name": "Schaltleistung",
+    "name_en": "Breaking capacity",
+    "unit": "W",
+    "max": "0.48",
+    "cond": "1241.1022",
+    "cond_en": "1241.1022"
+   },
+   {
+    "name": "Schaltleistung",
+    "name_en": "Breaking capacity",
+    "unit": "W",
+    "max": "2.4",
+    "cond": "1241.1072",
+    "cond_en": "1241.1072"
+   },
+   {
+    "name": "Durchgangswiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "50"
+   },
+   {
+    "name": "Prellzeit",
+    "name_en": "Bounce time",
+    "unit": "ms",
+    "typ": "0.1"
+   },
+   {
+    "name": "Betätigungskraft",
+    "name_en": "Actuating force",
+    "unit": "N",
+    "typ": "2.5 ±0.5"
+   },
+   {
+    "name": "Schaltweg",
+    "name_en": "Contact travel",
+    "unit": "mm",
+    "typ": "0.45 ±0.1"
+   },
+   {
+    "name": "Lebensdauer",
+    "name_en": "Lifetime",
+    "min": "1000000",
+    "cond": "Betätigungen",
+    "cond_en": "operations"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-25",
+    "max": "85"
+   }
+  ],
+  "specs_note": "Schutzart IP 40. Quelle: Schurter, Printmount Line, Seite 28–30.",
+  "specs_note_en": "Degree of protection IP 40. Source: Schurter, Printmount Line, pages 28–30.",
+  "orders": [
+   {
+    "no": "1241.1022",
+    "info": "Goldkontakte, 24 V, 50 mA",
+    "info_en": "gold contacts, 24 V, 50 mA"
+   },
+   {
+    "no": "1241.1072",
+    "info": "Silberkontakte, 48 V, 125 mA",
+    "info_en": "silver contacts, 48 V, 125 mA"
+   }
+  ]
+ },
+ {
+  "id": "switch_lorlin_ck_1p12",
+  "name": "Lorlin CK, 1 Pol × 12 Stellungen",
+  "name_en": "Lorlin CK, 1 pole × 12 positions",
+  "prefix": "S",
+  "category": "Switches",
+  "group": "Drehschalter",
+  "group_en": "Rotary switches",
+  "value": "1x12",
+  "info": "Drehschalter Lorlin CK für Leiterplatten, 1 Pol, 12 Stellungen, Rastung 30°, Ø 27,5 mm. Draufsicht auf die Achse, Kontakte 1 bis 12 im Uhrzeigersinn, blaue Bögen zeigen, welche Kontakte zu welchem Mittelkontakt gehören. Die Stifte passen fast ins Raster: Die gelben Ringe zeigen die Sollposition, größte Abweichung 0,65 mm. Löcher bei Bedarf auf 1,3 bis 1,4 mm aufbohren. Weniger Stellungen lassen sich mit dem Anschlagring einstellen. Die Bestellnummer lässt sich in den Eigenschaften auswählen.",
+  "info_en": "Rotary switch Lorlin CK for PCBs, 1 pole, 12 positions, 30° indexing, Ø 27.5 mm. Top view onto the shaft, contacts 1 to 12 clockwise, blue arcs show which contacts belong to which common. The pins almost match the grid: the yellow rings show the true position, largest deviation 0.65 mm. Enlarge the holes to 1.3 to 1.4 mm if necessary. Fewer positions can be set with the stop ring. The order number can be selected in the properties.",
+  "pins": [
+   {
+    "x": -1,
+    "y": 4,
+    "name": "1"
+   },
+   {
+    "x": -3,
+    "y": 3,
+    "name": "2"
+   },
+   {
+    "x": -4,
+    "y": 1,
+    "name": "3"
+   },
+   {
+    "x": -4,
+    "y": -1,
+    "name": "4"
+   },
+   {
+    "x": -3,
+    "y": -3,
+    "name": "5"
+   },
+   {
+    "x": -1,
+    "y": -4,
+    "name": "6"
+   },
+   {
+    "x": 1,
+    "y": -4,
+    "name": "7"
+   },
+   {
+    "x": 3,
+    "y": -3,
+    "name": "8"
+   },
+   {
+    "x": 4,
+    "y": -1,
+    "name": "9"
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "name": "10"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "11"
+   },
+   {
+    "x": 1,
+    "y": 4,
+    "name": "12"
+   },
+   {
+    "x": -1,
+    "y": 1,
+    "name": "A"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 5.413,
+    "fill": "#5f6770"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 5.157,
+    "fill": "#b9c0c8"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 1.969,
+    "fill": "#5f6770"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 1.811,
+    "fill": "#8d949c"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 1.181,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "arc",
+    "cx": 0,
+    "cy": 0,
+    "r": 2.95,
+    "from": 105,
+    "to": 435,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "line",
+    "x1": -1.3,
+    "y1": 1.3,
+    "x2": -2.086,
+    "y2": 2.086,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "ring",
+    "cx": -1.131,
+    "cy": 4.221,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": -1.306,
+    "y": 4.875,
+    "text": "1",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -3.569,
+    "y": 3.569,
+    "text": "2",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": -4.221,
+    "cy": 1.131,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": -4.875,
+    "y": 1.306,
+    "text": "3",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": -4.221,
+    "cy": -1.131,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": -4.875,
+    "y": -1.306,
+    "text": "4",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -3.569,
+    "y": -3.569,
+    "text": "5",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": -1.131,
+    "cy": -4.221,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": -1.306,
+    "y": -4.875,
+    "text": "6",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": 1.131,
+    "cy": -4.221,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 1.306,
+    "y": -4.875,
+    "text": "7",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.569,
+    "y": -3.569,
+    "text": "8",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": 4.221,
+    "cy": -1.131,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 4.875,
+    "y": -1.306,
+    "text": "9",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": 4.221,
+    "cy": 1.131,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 4.875,
+    "y": 1.306,
+    "text": "10",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.569,
+    "y": 3.569,
+    "text": "11",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": 1.131,
+    "cy": 4.221,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 1.306,
+    "y": 4.875,
+    "text": "12",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -1.92,
+    "y": 1.35,
+    "text": "A",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Mittelkontakt, Kontakte 1 bis 12",
+    "func_en": "Common, contacts 1 to 12"
+   },
+   {
+    "name": "1",
+    "func": "Pol A, Stellung 1",
+    "func_en": "Pole A, position 1"
+   },
+   {
+    "name": "2",
+    "func": "Pol A, Stellung 2",
+    "func_en": "Pole A, position 2"
+   },
+   {
+    "name": "3",
+    "func": "Pol A, Stellung 3",
+    "func_en": "Pole A, position 3"
+   },
+   {
+    "name": "4",
+    "func": "Pol A, Stellung 4",
+    "func_en": "Pole A, position 4"
+   },
+   {
+    "name": "5",
+    "func": "Pol A, Stellung 5",
+    "func_en": "Pole A, position 5"
+   },
+   {
+    "name": "6",
+    "func": "Pol A, Stellung 6",
+    "func_en": "Pole A, position 6"
+   },
+   {
+    "name": "7",
+    "func": "Pol A, Stellung 7",
+    "func_en": "Pole A, position 7"
+   },
+   {
+    "name": "8",
+    "func": "Pol A, Stellung 8",
+    "func_en": "Pole A, position 8"
+   },
+   {
+    "name": "9",
+    "func": "Pol A, Stellung 9",
+    "func_en": "Pole A, position 9"
+   },
+   {
+    "name": "10",
+    "func": "Pol A, Stellung 10",
+    "func_en": "Pole A, position 10"
+   },
+   {
+    "name": "11",
+    "func": "Pol A, Stellung 11",
+    "func_en": "Pole A, position 11"
+   },
+   {
+    "name": "12",
+    "func": "Pol A, Stellung 12",
+    "func_en": "Pole A, position 12"
+   }
+  ],
+  "pinout_note": "Das Datenblatt enthält kein Bohrbild, die Kreise Ø 22,2 mm (Kontakte) und Ø 7,7 mm (Mittelkontakte) sind aus Zeichnung und Footprint ermittelt. Vor dem Löten kurz durchmessen.",
+  "pinout_note_en": "The datasheet contains no hole pattern, the circles Ø 22.2 mm (contacts) and Ø 7.7 mm (commons) were taken from drawing and footprint. Check with a multimeter before soldering.",
+  "specs": [
+   {
+    "name": "Schaltstrom",
+    "name_en": "Switching current",
+    "unit": "mA",
+    "max": "150",
+    "cond": "250 V AC/DC",
+    "cond_en": "250 V AC/DC"
+   },
+   {
+    "name": "Schaltstrom",
+    "name_en": "Switching current",
+    "unit": "A",
+    "max": "1",
+    "cond": "24 V DC",
+    "cond_en": "24 V DC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Proof voltage",
+    "unit": "V",
+    "typ": "1500",
+    "cond": "AC",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "999",
+    "cond": "500 V DC",
+    "cond_en": "500 V DC"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "20",
+    "cond": "im Neuzustand",
+    "cond_en": "initial"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Operating torque",
+    "unit": "cN·m",
+    "typ": "8.6 ±1"
+   },
+   {
+    "name": "Anschlagmoment",
+    "name_en": "End stop torque",
+    "unit": "N·m",
+    "typ": "0.8"
+   },
+   {
+    "name": "Lebensdauer",
+    "name_en": "Life",
+    "min": "10000",
+    "cond": "Zyklen",
+    "cond_en": "cycles"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-30",
+    "max": "85"
+   }
+  ],
+  "specs_note": "Brückend = shorting (MBB), nicht brückend = non-shorting (BBM). Quelle: Lorlin, CK Rotary Switch.",
+  "specs_note_en": "Shorting = make before break (MBB), non-shorting = break before make (BBM). Source: Lorlin, CK Rotary Switch.",
+  "orders": [
+   {
+    "no": "CK1059",
+    "info": "Achse 6 mm, brückend, silber, mit Anschlag",
+    "info_en": "6 mm shaft, shorting, silver, with stop"
+   },
+   {
+    "no": "CK1049",
+    "info": "Achse 6 mm, nicht brückend, silber, mit Anschlag",
+    "info_en": "6 mm shaft, non-shorting, silver, with stop"
+   },
+   {
+    "no": "CK1054",
+    "info": "Achse 6,35 mm, brückend, silber, mit Anschlag",
+    "info_en": "6.35 mm shaft, shorting, silver, with stop"
+   },
+   {
+    "no": "CK1044",
+    "info": "Achse 6,35 mm, nicht brückend, silber, mit Anschlag",
+    "info_en": "6.35 mm shaft, non-shorting, silver, with stop"
+   },
+   {
+    "no": "CK1512",
+    "info": "Achse 6 mm, brückend, hauchvergoldet, mit Anschlag",
+    "info_en": "6 mm shaft, shorting, gold flash, with stop"
+   },
+   {
+    "no": "CK1506",
+    "info": "Achse 6 mm, nicht brückend, hauchvergoldet, mit Anschlag",
+    "info_en": "6 mm shaft, non-shorting, gold flash, with stop"
+   },
+   {
+    "no": "CK1524",
+    "info": "Achse 6,35 mm, brückend, hauchvergoldet, mit Anschlag",
+    "info_en": "6.35 mm shaft, shorting, gold flash, with stop"
+   },
+   {
+    "no": "CK1528",
+    "info": "Achse 6,35 mm, nicht brückend, hauchvergoldet, mit Anschlag",
+    "info_en": "6.35 mm shaft, non-shorting, gold flash, with stop"
+   },
+   {
+    "no": "CK1475",
+    "info": "Achse 6 mm, brückend, vergoldet, mit Anschlag",
+    "info_en": "6 mm shaft, shorting, gold plate, with stop"
+   },
+   {
+    "no": "CK1312",
+    "info": "Achse 6 mm, nicht brückend, vergoldet, mit Anschlag",
+    "info_en": "6 mm shaft, non-shorting, gold plate, with stop"
+   },
+   {
+    "no": "CK2460",
+    "info": "Achse 6,35 mm, brückend, vergoldet, mit Anschlag",
+    "info_en": "6.35 mm shaft, shorting, gold plate, with stop"
+   },
+   {
+    "no": "CK2461",
+    "info": "Achse 6,35 mm, nicht brückend, vergoldet, mit Anschlag",
+    "info_en": "6.35 mm shaft, non-shorting, gold plate, with stop"
+   },
+   {
+    "no": "CK1058",
+    "info": "Achse 6 mm, brückend, silber, ohne Anschlag",
+    "info_en": "6 mm shaft, shorting, silver, continuous rotation"
+   },
+   {
+    "no": "CK1048",
+    "info": "Achse 6 mm, nicht brückend, silber, ohne Anschlag",
+    "info_en": "6 mm shaft, non-shorting, silver, continuous rotation"
+   },
+   {
+    "no": "CK1053",
+    "info": "Achse 6,35 mm, brückend, silber, ohne Anschlag",
+    "info_en": "6.35 mm shaft, shorting, silver, continuous rotation"
+   },
+   {
+    "no": "CK1043",
+    "info": "Achse 6,35 mm, nicht brückend, silber, ohne Anschlag",
+    "info_en": "6.35 mm shaft, non-shorting, silver, continuous rotation"
+   },
+   {
+    "no": "CK1534",
+    "info": "Achse 6 mm, brückend, hauchvergoldet, ohne Anschlag",
+    "info_en": "6 mm shaft, shorting, gold flash, continuous rotation"
+   },
+   {
+    "no": "CK1538",
+    "info": "Achse 6 mm, nicht brückend, hauchvergoldet, ohne Anschlag",
+    "info_en": "6 mm shaft, non-shorting, gold flash, continuous rotation"
+   },
+   {
+    "no": "CK1542",
+    "info": "Achse 6,35 mm, brückend, hauchvergoldet, ohne Anschlag",
+    "info_en": "6.35 mm shaft, shorting, gold flash, continuous rotation"
+   },
+   {
+    "no": "CK1546",
+    "info": "Achse 6,35 mm, nicht brückend, hauchvergoldet, ohne Anschlag",
+    "info_en": "6.35 mm shaft, non-shorting, gold flash, continuous rotation"
+   },
+   {
+    "no": "CK2447",
+    "info": "Achse 6 mm, brückend, vergoldet, ohne Anschlag",
+    "info_en": "6 mm shaft, shorting, gold plate, continuous rotation"
+   },
+   {
+    "no": "CK2448",
+    "info": "Achse 6 mm, nicht brückend, vergoldet, ohne Anschlag",
+    "info_en": "6 mm shaft, non-shorting, gold plate, continuous rotation"
+   },
+   {
+    "no": "CK2464",
+    "info": "Achse 6,35 mm, brückend, vergoldet, ohne Anschlag",
+    "info_en": "6.35 mm shaft, shorting, gold plate, continuous rotation"
+   },
+   {
+    "no": "CK2465",
+    "info": "Achse 6,35 mm, nicht brückend, vergoldet, ohne Anschlag",
+    "info_en": "6.35 mm shaft, non-shorting, gold plate, continuous rotation"
+   }
+  ]
+ },
+ {
+  "id": "switch_lorlin_ck_2p6",
+  "name": "Lorlin CK, 2 Pole × 6 Stellungen",
+  "name_en": "Lorlin CK, 2 poles × 6 positions",
+  "prefix": "S",
+  "category": "Switches",
+  "group": "Drehschalter",
+  "group_en": "Rotary switches",
+  "value": "2x6",
+  "info": "Drehschalter Lorlin CK für Leiterplatten, 2 Pole, 6 Stellungen, Rastung 30°, Ø 27,5 mm. Draufsicht auf die Achse, Kontakte 1 bis 12 im Uhrzeigersinn, blaue Bögen zeigen, welche Kontakte zu welchem Mittelkontakt gehören. Die Stifte passen fast ins Raster: Die gelben Ringe zeigen die Sollposition, größte Abweichung 0,65 mm. Löcher bei Bedarf auf 1,3 bis 1,4 mm aufbohren. Weniger Stellungen lassen sich mit dem Anschlagring einstellen. Die Bestellnummer lässt sich in den Eigenschaften auswählen.",
+  "info_en": "Rotary switch Lorlin CK for PCBs, 2 poles, 6 positions, 30° indexing, Ø 27.5 mm. Top view onto the shaft, contacts 1 to 12 clockwise, blue arcs show which contacts belong to which common. The pins almost match the grid: the yellow rings show the true position, largest deviation 0.65 mm. Enlarge the holes to 1.3 to 1.4 mm if necessary. Fewer positions can be set with the stop ring. The order number can be selected in the properties.",
+  "pins": [
+   {
+    "x": -1,
+    "y": 4,
+    "name": "1"
+   },
+   {
+    "x": -3,
+    "y": 3,
+    "name": "2"
+   },
+   {
+    "x": -4,
+    "y": 1,
+    "name": "3"
+   },
+   {
+    "x": -4,
+    "y": -1,
+    "name": "4"
+   },
+   {
+    "x": -3,
+    "y": -3,
+    "name": "5"
+   },
+   {
+    "x": -1,
+    "y": -4,
+    "name": "6"
+   },
+   {
+    "x": 1,
+    "y": -4,
+    "name": "7"
+   },
+   {
+    "x": 3,
+    "y": -3,
+    "name": "8"
+   },
+   {
+    "x": 4,
+    "y": -1,
+    "name": "9"
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "name": "10"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "11"
+   },
+   {
+    "x": 1,
+    "y": 4,
+    "name": "12"
+   },
+   {
+    "x": -1,
+    "y": 1,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "C"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 5.413,
+    "fill": "#5f6770"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 5.157,
+    "fill": "#b9c0c8"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 1.969,
+    "fill": "#5f6770"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 1.811,
+    "fill": "#8d949c"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 1.181,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "arc",
+    "cx": 0,
+    "cy": 0,
+    "r": 2.95,
+    "from": 105,
+    "to": 255,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "line",
+    "x1": -1.3,
+    "y1": 1.3,
+    "x2": -2.086,
+    "y2": 2.086,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "arc",
+    "cx": 0,
+    "cy": 0,
+    "r": 2.95,
+    "from": 285,
+    "to": 435,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "line",
+    "x1": 1.3,
+    "y1": -1.3,
+    "x2": 2.086,
+    "y2": -2.086,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "ring",
+    "cx": -1.131,
+    "cy": 4.221,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": -1.306,
+    "y": 4.875,
+    "text": "1",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -3.569,
+    "y": 3.569,
+    "text": "2",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": -4.221,
+    "cy": 1.131,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": -4.875,
+    "y": 1.306,
+    "text": "3",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": -4.221,
+    "cy": -1.131,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": -4.875,
+    "y": -1.306,
+    "text": "4",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -3.569,
+    "y": -3.569,
+    "text": "5",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": -1.131,
+    "cy": -4.221,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": -1.306,
+    "y": -4.875,
+    "text": "6",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": 1.131,
+    "cy": -4.221,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 1.306,
+    "y": -4.875,
+    "text": "7",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.569,
+    "y": -3.569,
+    "text": "8",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": 4.221,
+    "cy": -1.131,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 4.875,
+    "y": -1.306,
+    "text": "9",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": 4.221,
+    "cy": 1.131,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 4.875,
+    "y": 1.306,
+    "text": "10",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.569,
+    "y": 3.569,
+    "text": "11",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": 1.131,
+    "cy": 4.221,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 1.306,
+    "y": 4.875,
+    "text": "12",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -1.92,
+    "y": 1.35,
+    "text": "A",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.92,
+    "y": -1.35,
+    "text": "C",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Mittelkontakt, Kontakte 1 bis 6",
+    "func_en": "Common, contacts 1 to 6"
+   },
+   {
+    "name": "C",
+    "func": "Mittelkontakt, Kontakte 7 bis 12",
+    "func_en": "Common, contacts 7 to 12"
+   },
+   {
+    "name": "1",
+    "func": "Pol A, Stellung 1",
+    "func_en": "Pole A, position 1"
+   },
+   {
+    "name": "2",
+    "func": "Pol A, Stellung 2",
+    "func_en": "Pole A, position 2"
+   },
+   {
+    "name": "3",
+    "func": "Pol A, Stellung 3",
+    "func_en": "Pole A, position 3"
+   },
+   {
+    "name": "4",
+    "func": "Pol A, Stellung 4",
+    "func_en": "Pole A, position 4"
+   },
+   {
+    "name": "5",
+    "func": "Pol A, Stellung 5",
+    "func_en": "Pole A, position 5"
+   },
+   {
+    "name": "6",
+    "func": "Pol A, Stellung 6",
+    "func_en": "Pole A, position 6"
+   },
+   {
+    "name": "7",
+    "func": "Pol C, Stellung 1",
+    "func_en": "Pole C, position 1"
+   },
+   {
+    "name": "8",
+    "func": "Pol C, Stellung 2",
+    "func_en": "Pole C, position 2"
+   },
+   {
+    "name": "9",
+    "func": "Pol C, Stellung 3",
+    "func_en": "Pole C, position 3"
+   },
+   {
+    "name": "10",
+    "func": "Pol C, Stellung 4",
+    "func_en": "Pole C, position 4"
+   },
+   {
+    "name": "11",
+    "func": "Pol C, Stellung 5",
+    "func_en": "Pole C, position 5"
+   },
+   {
+    "name": "12",
+    "func": "Pol C, Stellung 6",
+    "func_en": "Pole C, position 6"
+   }
+  ],
+  "pinout_note": "Das Datenblatt enthält kein Bohrbild, die Kreise Ø 22,2 mm (Kontakte) und Ø 7,7 mm (Mittelkontakte) sind aus Zeichnung und Footprint ermittelt. Vor dem Löten kurz durchmessen.",
+  "pinout_note_en": "The datasheet contains no hole pattern, the circles Ø 22.2 mm (contacts) and Ø 7.7 mm (commons) were taken from drawing and footprint. Check with a multimeter before soldering.",
+  "specs": [
+   {
+    "name": "Schaltstrom",
+    "name_en": "Switching current",
+    "unit": "mA",
+    "max": "150",
+    "cond": "250 V AC/DC",
+    "cond_en": "250 V AC/DC"
+   },
+   {
+    "name": "Schaltstrom",
+    "name_en": "Switching current",
+    "unit": "A",
+    "max": "1",
+    "cond": "24 V DC",
+    "cond_en": "24 V DC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Proof voltage",
+    "unit": "V",
+    "typ": "1500",
+    "cond": "AC",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "999",
+    "cond": "500 V DC",
+    "cond_en": "500 V DC"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "20",
+    "cond": "im Neuzustand",
+    "cond_en": "initial"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Operating torque",
+    "unit": "cN·m",
+    "typ": "8.6 ±1"
+   },
+   {
+    "name": "Anschlagmoment",
+    "name_en": "End stop torque",
+    "unit": "N·m",
+    "typ": "0.8"
+   },
+   {
+    "name": "Lebensdauer",
+    "name_en": "Life",
+    "min": "10000",
+    "cond": "Zyklen",
+    "cond_en": "cycles"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-30",
+    "max": "85"
+   }
+  ],
+  "specs_note": "Brückend = shorting (MBB), nicht brückend = non-shorting (BBM). Quelle: Lorlin, CK Rotary Switch.",
+  "specs_note_en": "Shorting = make before break (MBB), non-shorting = break before make (BBM). Source: Lorlin, CK Rotary Switch.",
+  "orders": [
+   {
+    "no": "CK1060",
+    "info": "Achse 6 mm, brückend, silber, mit Anschlag",
+    "info_en": "6 mm shaft, shorting, silver, with stop"
+   },
+   {
+    "no": "CK1050",
+    "info": "Achse 6 mm, nicht brückend, silber, mit Anschlag",
+    "info_en": "6 mm shaft, non-shorting, silver, with stop"
+   },
+   {
+    "no": "CK1055",
+    "info": "Achse 6,35 mm, brückend, silber, mit Anschlag",
+    "info_en": "6.35 mm shaft, shorting, silver, with stop"
+   },
+   {
+    "no": "CK1045",
+    "info": "Achse 6,35 mm, nicht brückend, silber, mit Anschlag",
+    "info_en": "6.35 mm shaft, non-shorting, silver, with stop"
+   },
+   {
+    "no": "CK1513",
+    "info": "Achse 6 mm, brückend, hauchvergoldet, mit Anschlag",
+    "info_en": "6 mm shaft, shorting, gold flash, with stop"
+   },
+   {
+    "no": "CK1473",
+    "info": "Achse 6 mm, nicht brückend, hauchvergoldet, mit Anschlag",
+    "info_en": "6 mm shaft, non-shorting, gold flash, with stop"
+   },
+   {
+    "no": "CK1525",
+    "info": "Achse 6,35 mm, brückend, hauchvergoldet, mit Anschlag",
+    "info_en": "6.35 mm shaft, shorting, gold flash, with stop"
+   },
+   {
+    "no": "CK1529",
+    "info": "Achse 6,35 mm, nicht brückend, hauchvergoldet, mit Anschlag",
+    "info_en": "6.35 mm shaft, non-shorting, gold flash, with stop"
+   },
+   {
+    "no": "CK2450",
+    "info": "Achse 6 mm, brückend, vergoldet, mit Anschlag",
+    "info_en": "6 mm shaft, shorting, gold plate, with stop"
+   },
+   {
+    "no": "CK1850",
+    "info": "Achse 6 mm, nicht brückend, vergoldet, mit Anschlag",
+    "info_en": "6 mm shaft, non-shorting, gold plate, with stop"
+   },
+   {
+    "no": "CK2468",
+    "info": "Achse 6,35 mm, brückend, vergoldet, mit Anschlag",
+    "info_en": "6.35 mm shaft, shorting, gold plate, with stop"
+   },
+   {
+    "no": "CK2469",
+    "info": "Achse 6,35 mm, nicht brückend, vergoldet, mit Anschlag",
+    "info_en": "6.35 mm shaft, non-shorting, gold plate, with stop"
+   },
+   {
+    "no": "CK1119",
+    "info": "Achse 6 mm, brückend, silber, ohne Anschlag",
+    "info_en": "6 mm shaft, shorting, silver, continuous rotation"
+   },
+   {
+    "no": "CK1113",
+    "info": "Achse 6 mm, nicht brückend, silber, ohne Anschlag",
+    "info_en": "6 mm shaft, non-shorting, silver, continuous rotation"
+   },
+   {
+    "no": "CK1122",
+    "info": "Achse 6,35 mm, brückend, silber, ohne Anschlag",
+    "info_en": "6.35 mm shaft, shorting, silver, continuous rotation"
+   },
+   {
+    "no": "CK1089",
+    "info": "Achse 6,35 mm, nicht brückend, silber, ohne Anschlag",
+    "info_en": "6.35 mm shaft, non-shorting, silver, continuous rotation"
+   },
+   {
+    "no": "CK1536",
+    "info": "Achse 6 mm, brückend, hauchvergoldet, ohne Anschlag",
+    "info_en": "6 mm shaft, shorting, gold flash, continuous rotation"
+   },
+   {
+    "no": "CK1540",
+    "info": "Achse 6 mm, nicht brückend, hauchvergoldet, ohne Anschlag",
+    "info_en": "6 mm shaft, non-shorting, gold flash, continuous rotation"
+   },
+   {
+    "no": "CK1544",
+    "info": "Achse 6,35 mm, brückend, hauchvergoldet, ohne Anschlag",
+    "info_en": "6.35 mm shaft, shorting, gold flash, continuous rotation"
+   },
+   {
+    "no": "CK1548",
+    "info": "Achse 6,35 mm, nicht brückend, hauchvergoldet, ohne Anschlag",
+    "info_en": "6.35 mm shaft, non-shorting, gold flash, continuous rotation"
+   },
+   {
+    "no": "CK2453",
+    "info": "Achse 6 mm, brückend, vergoldet, ohne Anschlag",
+    "info_en": "6 mm shaft, shorting, gold plate, continuous rotation"
+   },
+   {
+    "no": "CK2454",
+    "info": "Achse 6 mm, nicht brückend, vergoldet, ohne Anschlag",
+    "info_en": "6 mm shaft, non-shorting, gold plate, continuous rotation"
+   },
+   {
+    "no": "CK2472",
+    "info": "Achse 6,35 mm, brückend, vergoldet, ohne Anschlag",
+    "info_en": "6.35 mm shaft, shorting, gold plate, continuous rotation"
+   },
+   {
+    "no": "CK2473",
+    "info": "Achse 6,35 mm, nicht brückend, vergoldet, ohne Anschlag",
+    "info_en": "6.35 mm shaft, non-shorting, gold plate, continuous rotation"
+   }
+  ]
+ },
+ {
+  "id": "switch_lorlin_ck_3p4",
+  "name": "Lorlin CK, 3 Pole × 4 Stellungen",
+  "name_en": "Lorlin CK, 3 poles × 4 positions",
+  "prefix": "S",
+  "category": "Switches",
+  "group": "Drehschalter",
+  "group_en": "Rotary switches",
+  "value": "3x4",
+  "info": "Drehschalter Lorlin CK für Leiterplatten, 3 Pole, 4 Stellungen, Rastung 30°, Ø 27,5 mm. Draufsicht auf die Achse, Kontakte 1 bis 12 im Uhrzeigersinn, blaue Bögen zeigen, welche Kontakte zu welchem Mittelkontakt gehören. Die Stifte passen fast ins Raster: Die gelben Ringe zeigen die Sollposition, größte Abweichung 0,65 mm. Löcher bei Bedarf auf 1,3 bis 1,4 mm aufbohren. Weniger Stellungen lassen sich mit dem Anschlagring einstellen. Die Bestellnummer lässt sich in den Eigenschaften auswählen.",
+  "info_en": "Rotary switch Lorlin CK for PCBs, 3 poles, 4 positions, 30° indexing, Ø 27.5 mm. Top view onto the shaft, contacts 1 to 12 clockwise, blue arcs show which contacts belong to which common. The pins almost match the grid: the yellow rings show the true position, largest deviation 0.65 mm. Enlarge the holes to 1.3 to 1.4 mm if necessary. Fewer positions can be set with the stop ring. The order number can be selected in the properties.",
+  "pins": [
+   {
+    "x": -1,
+    "y": 4,
+    "name": "1"
+   },
+   {
+    "x": -3,
+    "y": 3,
+    "name": "2"
+   },
+   {
+    "x": -4,
+    "y": 1,
+    "name": "3"
+   },
+   {
+    "x": -4,
+    "y": -1,
+    "name": "4"
+   },
+   {
+    "x": -3,
+    "y": -3,
+    "name": "5"
+   },
+   {
+    "x": -1,
+    "y": -4,
+    "name": "6"
+   },
+   {
+    "x": 1,
+    "y": -4,
+    "name": "7"
+   },
+   {
+    "x": 3,
+    "y": -3,
+    "name": "8"
+   },
+   {
+    "x": 4,
+    "y": -1,
+    "name": "9"
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "name": "10"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "11"
+   },
+   {
+    "x": 1,
+    "y": 4,
+    "name": "12"
+   },
+   {
+    "x": -1,
+    "y": 1,
+    "name": "A"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "B"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "name": "C"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 5.413,
+    "fill": "#5f6770"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 5.157,
+    "fill": "#b9c0c8"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 1.969,
+    "fill": "#5f6770"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 1.811,
+    "fill": "#8d949c"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 1.181,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "arc",
+    "cx": 0,
+    "cy": 0,
+    "r": 2.95,
+    "from": 105,
+    "to": 195,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "line",
+    "x1": -1.3,
+    "y1": 1.3,
+    "x2": -2.086,
+    "y2": 2.086,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "arc",
+    "cx": 0,
+    "cy": 0,
+    "r": 2.95,
+    "from": 225,
+    "to": 315,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "line",
+    "x1": 1.3,
+    "y1": -1.3,
+    "x2": 2.086,
+    "y2": -2.086,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "arc",
+    "cx": 0,
+    "cy": 0,
+    "r": 2.95,
+    "from": 345,
+    "to": 435,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "line",
+    "x1": 1.3,
+    "y1": 1.3,
+    "x2": 2.086,
+    "y2": 2.086,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "ring",
+    "cx": -1.131,
+    "cy": 4.221,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": -1.306,
+    "y": 4.875,
+    "text": "1",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -3.569,
+    "y": 3.569,
+    "text": "2",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": -4.221,
+    "cy": 1.131,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": -4.875,
+    "y": 1.306,
+    "text": "3",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": -4.221,
+    "cy": -1.131,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": -4.875,
+    "y": -1.306,
+    "text": "4",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -3.569,
+    "y": -3.569,
+    "text": "5",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": -1.131,
+    "cy": -4.221,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": -1.306,
+    "y": -4.875,
+    "text": "6",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": 1.131,
+    "cy": -4.221,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 1.306,
+    "y": -4.875,
+    "text": "7",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.569,
+    "y": -3.569,
+    "text": "8",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": 4.221,
+    "cy": -1.131,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 4.875,
+    "y": -1.306,
+    "text": "9",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": 4.221,
+    "cy": 1.131,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 4.875,
+    "y": 1.306,
+    "text": "10",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.569,
+    "y": 3.569,
+    "text": "11",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": 1.131,
+    "cy": 4.221,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 1.306,
+    "y": 4.875,
+    "text": "12",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -1.92,
+    "y": 1.35,
+    "text": "A",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.92,
+    "y": -1.35,
+    "text": "B",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.92,
+    "y": 1.35,
+    "text": "C",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Mittelkontakt, Kontakte 1 bis 4",
+    "func_en": "Common, contacts 1 to 4"
+   },
+   {
+    "name": "B",
+    "func": "Mittelkontakt, Kontakte 5 bis 8",
+    "func_en": "Common, contacts 5 to 8"
+   },
+   {
+    "name": "C",
+    "func": "Mittelkontakt, Kontakte 9 bis 12",
+    "func_en": "Common, contacts 9 to 12"
+   },
+   {
+    "name": "1",
+    "func": "Pol A, Stellung 1",
+    "func_en": "Pole A, position 1"
+   },
+   {
+    "name": "2",
+    "func": "Pol A, Stellung 2",
+    "func_en": "Pole A, position 2"
+   },
+   {
+    "name": "3",
+    "func": "Pol A, Stellung 3",
+    "func_en": "Pole A, position 3"
+   },
+   {
+    "name": "4",
+    "func": "Pol A, Stellung 4",
+    "func_en": "Pole A, position 4"
+   },
+   {
+    "name": "5",
+    "func": "Pol B, Stellung 1",
+    "func_en": "Pole B, position 1"
+   },
+   {
+    "name": "6",
+    "func": "Pol B, Stellung 2",
+    "func_en": "Pole B, position 2"
+   },
+   {
+    "name": "7",
+    "func": "Pol B, Stellung 3",
+    "func_en": "Pole B, position 3"
+   },
+   {
+    "name": "8",
+    "func": "Pol B, Stellung 4",
+    "func_en": "Pole B, position 4"
+   },
+   {
+    "name": "9",
+    "func": "Pol C, Stellung 1",
+    "func_en": "Pole C, position 1"
+   },
+   {
+    "name": "10",
+    "func": "Pol C, Stellung 2",
+    "func_en": "Pole C, position 2"
+   },
+   {
+    "name": "11",
+    "func": "Pol C, Stellung 3",
+    "func_en": "Pole C, position 3"
+   },
+   {
+    "name": "12",
+    "func": "Pol C, Stellung 4",
+    "func_en": "Pole C, position 4"
+   }
+  ],
+  "pinout_note": "Die Lage von A, B und C ist aus dem Bestellblatt abgeleitet. Das Datenblatt enthält kein Bohrbild, die Kreise Ø 22,2 mm (Kontakte) und Ø 7,7 mm (Mittelkontakte) sind aus Zeichnung und Footprint ermittelt. Vor dem Löten kurz durchmessen.",
+  "pinout_note_en": "The position of A, B and C is deduced from the order sheet. The datasheet contains no hole pattern, the circles Ø 22.2 mm (contacts) and Ø 7.7 mm (commons) were taken from drawing and footprint. Check with a multimeter before soldering.",
+  "specs": [
+   {
+    "name": "Schaltstrom",
+    "name_en": "Switching current",
+    "unit": "mA",
+    "max": "150",
+    "cond": "250 V AC/DC",
+    "cond_en": "250 V AC/DC"
+   },
+   {
+    "name": "Schaltstrom",
+    "name_en": "Switching current",
+    "unit": "A",
+    "max": "1",
+    "cond": "24 V DC",
+    "cond_en": "24 V DC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Proof voltage",
+    "unit": "V",
+    "typ": "1500",
+    "cond": "AC",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "999",
+    "cond": "500 V DC",
+    "cond_en": "500 V DC"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "20",
+    "cond": "im Neuzustand",
+    "cond_en": "initial"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Operating torque",
+    "unit": "cN·m",
+    "typ": "8.6 ±1"
+   },
+   {
+    "name": "Anschlagmoment",
+    "name_en": "End stop torque",
+    "unit": "N·m",
+    "typ": "0.8"
+   },
+   {
+    "name": "Lebensdauer",
+    "name_en": "Life",
+    "min": "10000",
+    "cond": "Zyklen",
+    "cond_en": "cycles"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-30",
+    "max": "85"
+   }
+  ],
+  "specs_note": "Brückend = shorting (MBB), nicht brückend = non-shorting (BBM). Quelle: Lorlin, CK Rotary Switch.",
+  "specs_note_en": "Shorting = make before break (MBB), non-shorting = break before make (BBM). Source: Lorlin, CK Rotary Switch.",
+  "orders": [
+   {
+    "no": "CK1061",
+    "info": "Achse 6 mm, brückend, silber, mit Anschlag",
+    "info_en": "6 mm shaft, shorting, silver, with stop"
+   },
+   {
+    "no": "CK1051",
+    "info": "Achse 6 mm, nicht brückend, silber, mit Anschlag",
+    "info_en": "6 mm shaft, non-shorting, silver, with stop"
+   },
+   {
+    "no": "CK1056",
+    "info": "Achse 6,35 mm, brückend, silber, mit Anschlag",
+    "info_en": "6.35 mm shaft, shorting, silver, with stop"
+   },
+   {
+    "no": "CK1046",
+    "info": "Achse 6,35 mm, nicht brückend, silber, mit Anschlag",
+    "info_en": "6.35 mm shaft, non-shorting, silver, with stop"
+   },
+   {
+    "no": "CK1514",
+    "info": "Achse 6 mm, brückend, hauchvergoldet, mit Anschlag",
+    "info_en": "6 mm shaft, shorting, gold flash, with stop"
+   },
+   {
+    "no": "CK1500",
+    "info": "Achse 6 mm, nicht brückend, hauchvergoldet, mit Anschlag",
+    "info_en": "6 mm shaft, non-shorting, gold flash, with stop"
+   },
+   {
+    "no": "CK1526",
+    "info": "Achse 6,35 mm, brückend, hauchvergoldet, mit Anschlag",
+    "info_en": "6.35 mm shaft, shorting, gold flash, with stop"
+   },
+   {
+    "no": "CK1530",
+    "info": "Achse 6,35 mm, nicht brückend, hauchvergoldet, mit Anschlag",
+    "info_en": "6.35 mm shaft, non-shorting, gold flash, with stop"
+   },
+   {
+    "no": "CK2456",
+    "info": "Achse 6 mm, brückend, vergoldet, mit Anschlag",
+    "info_en": "6 mm shaft, shorting, gold plate, with stop"
+   },
+   {
+    "no": "CK1952",
+    "info": "Achse 6 mm, nicht brückend, vergoldet, mit Anschlag",
+    "info_en": "6 mm shaft, non-shorting, gold plate, with stop"
+   },
+   {
+    "no": "CK2476",
+    "info": "Achse 6,35 mm, brückend, vergoldet, mit Anschlag",
+    "info_en": "6.35 mm shaft, shorting, gold plate, with stop"
+   },
+   {
+    "no": "CK2477",
+    "info": "Achse 6,35 mm, nicht brückend, vergoldet, mit Anschlag",
+    "info_en": "6.35 mm shaft, non-shorting, gold plate, with stop"
+   }
+  ]
+ },
+ {
+  "id": "switch_lorlin_ck_4p3",
+  "name": "Lorlin CK, 4 Pole × 3 Stellungen",
+  "name_en": "Lorlin CK, 4 poles × 3 positions",
+  "prefix": "S",
+  "category": "Switches",
+  "group": "Drehschalter",
+  "group_en": "Rotary switches",
+  "value": "4x3",
+  "info": "Drehschalter Lorlin CK für Leiterplatten, 4 Pole, 3 Stellungen, Rastung 30°, Ø 27,5 mm. Draufsicht auf die Achse, Kontakte 1 bis 12 im Uhrzeigersinn, blaue Bögen zeigen, welche Kontakte zu welchem Mittelkontakt gehören. Die Stifte passen fast ins Raster: Die gelben Ringe zeigen die Sollposition, größte Abweichung 0,65 mm. Löcher bei Bedarf auf 1,3 bis 1,4 mm aufbohren. Weniger Stellungen lassen sich mit dem Anschlagring einstellen. Die Bestellnummer lässt sich in den Eigenschaften auswählen.",
+  "info_en": "Rotary switch Lorlin CK for PCBs, 4 poles, 3 positions, 30° indexing, Ø 27.5 mm. Top view onto the shaft, contacts 1 to 12 clockwise, blue arcs show which contacts belong to which common. The pins almost match the grid: the yellow rings show the true position, largest deviation 0.65 mm. Enlarge the holes to 1.3 to 1.4 mm if necessary. Fewer positions can be set with the stop ring. The order number can be selected in the properties.",
+  "pins": [
+   {
+    "x": -1,
+    "y": 4,
+    "name": "1"
+   },
+   {
+    "x": -3,
+    "y": 3,
+    "name": "2"
+   },
+   {
+    "x": -4,
+    "y": 1,
+    "name": "3"
+   },
+   {
+    "x": -4,
+    "y": -1,
+    "name": "4"
+   },
+   {
+    "x": -3,
+    "y": -3,
+    "name": "5"
+   },
+   {
+    "x": -1,
+    "y": -4,
+    "name": "6"
+   },
+   {
+    "x": 1,
+    "y": -4,
+    "name": "7"
+   },
+   {
+    "x": 3,
+    "y": -3,
+    "name": "8"
+   },
+   {
+    "x": 4,
+    "y": -1,
+    "name": "9"
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "name": "10"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "11"
+   },
+   {
+    "x": 1,
+    "y": 4,
+    "name": "12"
+   },
+   {
+    "x": -1,
+    "y": 1,
+    "name": "A"
+   },
+   {
+    "x": -1,
+    "y": -1,
+    "name": "B"
+   },
+   {
+    "x": 1,
+    "y": -1,
+    "name": "C"
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "name": "D"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 5.413,
+    "fill": "#5f6770"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 5.157,
+    "fill": "#b9c0c8"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 1.969,
+    "fill": "#5f6770"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 1.811,
+    "fill": "#8d949c"
+   },
+   {
+    "shape": "circ",
+    "cx": 0.0,
+    "cy": 0.0,
+    "r": 1.181,
+    "fill": "#2e2e2e"
+   },
+   {
+    "shape": "arc",
+    "cx": 0,
+    "cy": 0,
+    "r": 2.95,
+    "from": 105,
+    "to": 165,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "line",
+    "x1": -1.3,
+    "y1": 1.3,
+    "x2": -2.086,
+    "y2": 2.086,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "arc",
+    "cx": 0,
+    "cy": 0,
+    "r": 2.95,
+    "from": 195,
+    "to": 255,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "line",
+    "x1": -1.3,
+    "y1": -1.3,
+    "x2": -2.086,
+    "y2": -2.086,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "arc",
+    "cx": 0,
+    "cy": 0,
+    "r": 2.95,
+    "from": 285,
+    "to": 345,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "line",
+    "x1": 1.3,
+    "y1": -1.3,
+    "x2": 2.086,
+    "y2": -2.086,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "arc",
+    "cx": 0,
+    "cy": 0,
+    "r": 2.95,
+    "from": 375,
+    "to": 435,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "line",
+    "x1": 1.3,
+    "y1": 1.3,
+    "x2": 2.086,
+    "y2": 2.086,
+    "color": "#1f5fa8",
+    "width": 0.13
+   },
+   {
+    "shape": "ring",
+    "cx": -1.131,
+    "cy": 4.221,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": -1.306,
+    "y": 4.875,
+    "text": "1",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -3.569,
+    "y": 3.569,
+    "text": "2",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": -4.221,
+    "cy": 1.131,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": -4.875,
+    "y": 1.306,
+    "text": "3",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": -4.221,
+    "cy": -1.131,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": -4.875,
+    "y": -1.306,
+    "text": "4",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -3.569,
+    "y": -3.569,
+    "text": "5",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": -1.131,
+    "cy": -4.221,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": -1.306,
+    "y": -4.875,
+    "text": "6",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": 1.131,
+    "cy": -4.221,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 1.306,
+    "y": -4.875,
+    "text": "7",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.569,
+    "y": -3.569,
+    "text": "8",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": 4.221,
+    "cy": -1.131,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 4.875,
+    "y": -1.306,
+    "text": "9",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": 4.221,
+    "cy": 1.131,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 4.875,
+    "y": 1.306,
+    "text": "10",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 3.569,
+    "y": 3.569,
+    "text": "11",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "ring",
+    "cx": 1.131,
+    "cy": 4.221,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "text",
+    "x": 1.306,
+    "y": 4.875,
+    "text": "12",
+    "size": 0.5,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -1.92,
+    "y": 1.35,
+    "text": "A",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": -1.92,
+    "y": -1.35,
+    "text": "B",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.92,
+    "y": -1.35,
+    "text": "C",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   },
+   {
+    "shape": "text",
+    "x": 1.92,
+    "y": 1.35,
+    "text": "D",
+    "size": 0.55,
+    "color": "#1a1a1a",
+    "pinlabel": true
+   }
+  ],
+  "pinout": [
+   {
+    "name": "A",
+    "func": "Mittelkontakt, Kontakte 1 bis 3",
+    "func_en": "Common, contacts 1 to 3"
+   },
+   {
+    "name": "B",
+    "func": "Mittelkontakt, Kontakte 4 bis 6",
+    "func_en": "Common, contacts 4 to 6"
+   },
+   {
+    "name": "C",
+    "func": "Mittelkontakt, Kontakte 7 bis 9",
+    "func_en": "Common, contacts 7 to 9"
+   },
+   {
+    "name": "D",
+    "func": "Mittelkontakt, Kontakte 10 bis 12",
+    "func_en": "Common, contacts 10 to 12"
+   },
+   {
+    "name": "1",
+    "func": "Pol A, Stellung 1",
+    "func_en": "Pole A, position 1"
+   },
+   {
+    "name": "2",
+    "func": "Pol A, Stellung 2",
+    "func_en": "Pole A, position 2"
+   },
+   {
+    "name": "3",
+    "func": "Pol A, Stellung 3",
+    "func_en": "Pole A, position 3"
+   },
+   {
+    "name": "4",
+    "func": "Pol B, Stellung 1",
+    "func_en": "Pole B, position 1"
+   },
+   {
+    "name": "5",
+    "func": "Pol B, Stellung 2",
+    "func_en": "Pole B, position 2"
+   },
+   {
+    "name": "6",
+    "func": "Pol B, Stellung 3",
+    "func_en": "Pole B, position 3"
+   },
+   {
+    "name": "7",
+    "func": "Pol C, Stellung 1",
+    "func_en": "Pole C, position 1"
+   },
+   {
+    "name": "8",
+    "func": "Pol C, Stellung 2",
+    "func_en": "Pole C, position 2"
+   },
+   {
+    "name": "9",
+    "func": "Pol C, Stellung 3",
+    "func_en": "Pole C, position 3"
+   },
+   {
+    "name": "10",
+    "func": "Pol D, Stellung 1",
+    "func_en": "Pole D, position 1"
+   },
+   {
+    "name": "11",
+    "func": "Pol D, Stellung 2",
+    "func_en": "Pole D, position 2"
+   },
+   {
+    "name": "12",
+    "func": "Pol D, Stellung 3",
+    "func_en": "Pole D, position 3"
+   }
+  ],
+  "pinout_note": "Das Datenblatt enthält kein Bohrbild, die Kreise Ø 22,2 mm (Kontakte) und Ø 7,7 mm (Mittelkontakte) sind aus Zeichnung und Footprint ermittelt. Vor dem Löten kurz durchmessen.",
+  "pinout_note_en": "The datasheet contains no hole pattern, the circles Ø 22.2 mm (contacts) and Ø 7.7 mm (commons) were taken from drawing and footprint. Check with a multimeter before soldering.",
+  "specs": [
+   {
+    "name": "Schaltstrom",
+    "name_en": "Switching current",
+    "unit": "mA",
+    "max": "150",
+    "cond": "250 V AC/DC",
+    "cond_en": "250 V AC/DC"
+   },
+   {
+    "name": "Schaltstrom",
+    "name_en": "Switching current",
+    "unit": "A",
+    "max": "1",
+    "cond": "24 V DC",
+    "cond_en": "24 V DC"
+   },
+   {
+    "name": "Prüfspannung",
+    "name_en": "Proof voltage",
+    "unit": "V",
+    "typ": "1500",
+    "cond": "AC",
+    "cond_en": "AC"
+   },
+   {
+    "name": "Isolationswiderstand",
+    "name_en": "Insulation resistance",
+    "unit": "MΩ",
+    "min": "999",
+    "cond": "500 V DC",
+    "cond_en": "500 V DC"
+   },
+   {
+    "name": "Kontaktwiderstand",
+    "name_en": "Contact resistance",
+    "unit": "mΩ",
+    "max": "20",
+    "cond": "im Neuzustand",
+    "cond_en": "initial"
+   },
+   {
+    "name": "Drehmoment",
+    "name_en": "Operating torque",
+    "unit": "cN·m",
+    "typ": "8.6 ±1"
+   },
+   {
+    "name": "Anschlagmoment",
+    "name_en": "End stop torque",
+    "unit": "N·m",
+    "typ": "0.8"
+   },
+   {
+    "name": "Lebensdauer",
+    "name_en": "Life",
+    "min": "10000",
+    "cond": "Zyklen",
+    "cond_en": "cycles"
+   },
+   {
+    "name": "Betriebstemperatur",
+    "name_en": "Operating temperature",
+    "unit": "°C",
+    "min": "-30",
+    "max": "85"
+   }
+  ],
+  "specs_note": "Brückend = shorting (MBB), nicht brückend = non-shorting (BBM). Quelle: Lorlin, CK Rotary Switch.",
+  "specs_note_en": "Shorting = make before break (MBB), non-shorting = break before make (BBM). Source: Lorlin, CK Rotary Switch.",
+  "orders": [
+   {
+    "no": "CK1062",
+    "info": "Achse 6 mm, brückend, silber, mit Anschlag",
+    "info_en": "6 mm shaft, shorting, silver, with stop"
+   },
+   {
+    "no": "CK1052",
+    "info": "Achse 6 mm, nicht brückend, silber, mit Anschlag",
+    "info_en": "6 mm shaft, non-shorting, silver, with stop"
+   },
+   {
+    "no": "CK1057",
+    "info": "Achse 6,35 mm, brückend, silber, mit Anschlag",
+    "info_en": "6.35 mm shaft, shorting, silver, with stop"
+   },
+   {
+    "no": "CK1047",
+    "info": "Achse 6,35 mm, nicht brückend, silber, mit Anschlag",
+    "info_en": "6.35 mm shaft, non-shorting, silver, with stop"
+   },
+   {
+    "no": "CK1515",
+    "info": "Achse 6 mm, brückend, hauchvergoldet, mit Anschlag",
+    "info_en": "6 mm shaft, shorting, gold flash, with stop"
+   },
+   {
+    "no": "CK1507",
+    "info": "Achse 6 mm, nicht brückend, hauchvergoldet, mit Anschlag",
+    "info_en": "6 mm shaft, non-shorting, gold flash, with stop"
+   },
+   {
+    "no": "CK1527",
+    "info": "Achse 6,35 mm, brückend, hauchvergoldet, mit Anschlag",
+    "info_en": "6.35 mm shaft, shorting, gold flash, with stop"
+   },
+   {
+    "no": "CK1531",
+    "info": "Achse 6,35 mm, nicht brückend, hauchvergoldet, mit Anschlag",
+    "info_en": "6.35 mm shaft, non-shorting, gold flash, with stop"
+   },
+   {
+    "no": "CK2457",
+    "info": "Achse 6 mm, brückend, vergoldet, mit Anschlag",
+    "info_en": "6 mm shaft, shorting, gold plate, with stop"
+   },
+   {
+    "no": "CK1953",
+    "info": "Achse 6 mm, nicht brückend, vergoldet, mit Anschlag",
+    "info_en": "6 mm shaft, non-shorting, gold plate, with stop"
+   },
+   {
+    "no": "CK2480",
+    "info": "Achse 6,35 mm, brückend, vergoldet, mit Anschlag",
+    "info_en": "6.35 mm shaft, shorting, gold plate, with stop"
+   },
+   {
+    "no": "CK2481",
+    "info": "Achse 6,35 mm, nicht brückend, vergoldet, mit Anschlag",
+    "info_en": "6.35 mm shaft, non-shorting, gold plate, with stop"
+   }
+  ]
+ }
+]

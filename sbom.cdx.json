@@ -17,7 +17,7 @@
     },
     "component": {
       "type": "application",
-      "bom-ref": "pkg:github/schulteu/sketchandsolder@2026-12-29b",
+      "bom-ref": "pkg:github/schulteu/sketchandsolder@2026-12-29c",
       "manufacturer": {
         "name": "Uwe Schultes, DL9UWE",
         "url": [
@@ -30,8 +30,8 @@
         ]
       },
       "name": "SketchAndSolder",
-      "version": "2026-12-29b",
-      "purl": "pkg:github/schulteu/sketchandsolder@2026-12-29b",
+      "version": "2026-12-29c",
+      "purl": "pkg:github/schulteu/sketchandsolder@2026-12-29c",
       "description": "Editor für Lochraster-, Streifenraster- und Pad-Platinen / perfboard, stripboard and pad board editor",
       "licenses": [
         {
@@ -46,7 +46,7 @@
         }
       ]
     },
-    "timestamp": "2026-12-29T16:19:26Z"
+    "timestamp": "2026-12-29T17:18:38Z"
   },
   "components": [
     {
@@ -64,11 +64,11 @@
         ]
       },
       "name": "SketchAndSolder.py",
-      "version": "2026-12-29b",
+      "version": "2026-12-29c",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "cff92ea5b119b4dff33944438dce617b6009ef7ce8eb79a58f8e73569901bf4fa8e5f27db2005202caf0cf42a7754f56f5e026b55735f57f293432e358182f51"
+          "content": "79739755e7d4192943726ae0d8ed2f2f186aed1c0aa70eaee66b6446080db3dcd20f18fec99383d76d7be270ba84576fda2507ccf6de22bbd83346e3740df0ae"
         }
       ],
       "licenses": [
@@ -84,7 +84,7 @@
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "cff92ea5b119b4dff33944438dce617b6009ef7ce8eb79a58f8e73569901bf4fa8e5f27db2005202caf0cf42a7754f56f5e026b55735f57f293432e358182f51"
+              "content": "79739755e7d4192943726ae0d8ed2f2f186aed1c0aa70eaee66b6446080db3dcd20f18fec99383d76d7be270ba84576fda2507ccf6de22bbd83346e3740df0ae"
             }
           ]
         }
@@ -123,7 +123,7 @@
         ]
       },
       "name": "SketchAndSolder.bat",
-      "version": "2026-12-29b",
+      "version": "2026-12-29c",
       "hashes": [
         {
           "alg": "SHA-512",
@@ -182,7 +182,7 @@
         ]
       },
       "name": "SketchAndSolder.sh",
-      "version": "2026-12-29b",
+      "version": "2026-12-29c",
       "hashes": [
         {
           "alg": "SHA-512",
@@ -241,7 +241,7 @@
         ]
       },
       "name": "languages/en.json",
-      "version": "2026-12-29b",
+      "version": "2026-12-29c",
       "hashes": [
         {
           "alg": "SHA-512",
@@ -300,11 +300,11 @@
         ]
       },
       "name": "languages/manual_de.json",
-      "version": "2026-12-29b",
+      "version": "2026-12-29c",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "3fc76b9aa256c6e16dd4e8f5bc968d3af602771cb350e5a7c00c9ccefe8612d58b6b8b8ebd5e13d81b84dc0e53978b4b00872eea27756c80b340996086df9d88"
+          "content": "0e64debd503c9635f9055bbbb4bc6a07dc4b0873fb58c0a5424434f149c7f632605d652263856dce3f54da53a12e6e4fcaefd9927be038bc4ea2a8383ad6204b"
         }
       ],
       "licenses": [
@@ -320,7 +320,7 @@
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "3fc76b9aa256c6e16dd4e8f5bc968d3af602771cb350e5a7c00c9ccefe8612d58b6b8b8ebd5e13d81b84dc0e53978b4b00872eea27756c80b340996086df9d88"
+              "content": "0e64debd503c9635f9055bbbb4bc6a07dc4b0873fb58c0a5424434f149c7f632605d652263856dce3f54da53a12e6e4fcaefd9927be038bc4ea2a8383ad6204b"
             }
           ]
         }
@@ -359,11 +359,11 @@
         ]
       },
       "name": "languages/manual_en.json",
-      "version": "2026-12-29b",
+      "version": "2026-12-29c",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "8e3779ab5fec4013397996b907574b713fd19cb3769dcb2b1e3543899bf935534c55d1251df2e8d0b772b84efcd3cb423f74dc855b8e4c229fa8b5079ad22502"
+          "content": "a8eb0fd59f722aa41608e2c8863450108b1ae80d239d75491017c3e405b64b36e069863a6dd7af4637049369697b18c6da355f781b09eb87d2816158ce9d53b6"
         }
       ],
       "licenses": [
@@ -379,7 +379,7 @@
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "8e3779ab5fec4013397996b907574b713fd19cb3769dcb2b1e3543899bf935534c55d1251df2e8d0b772b84efcd3cb423f74dc855b8e4c229fa8b5079ad22502"
+              "content": "a8eb0fd59f722aa41608e2c8863450108b1ae80d239d75491017c3e405b64b36e069863a6dd7af4637049369697b18c6da355f781b09eb87d2816158ce9d53b6"
             }
           ]
         }
@@ -484,7 +484,7 @@
   ],
   "dependencies": [
     {
-      "ref": "pkg:github/schulteu/sketchandsolder@2026-12-29b",
+      "ref": "pkg:github/schulteu/sketchandsolder@2026-12-29c",
       "dependsOn": [
         "file:SketchAndSolder.py",
         "file:SketchAndSolder.bat",
@@ -550,7 +550,7 @@
     {
       "aggregate": "complete",
       "dependencies": [
-        "pkg:github/schulteu/sketchandsolder@2026-12-29b",
+        "pkg:github/schulteu/sketchandsolder@2026-12-29c",
         "file:SketchAndSolder.py",
         "file:languages/en.json",
         "file:languages/manual_de.json",
@@ -568,5 +568,5 @@
       ]
     }
   ],
-  "serialNumber": "urn:uuid:785e66f9-88bf-4a9d-a822-d92153d2b5b3"
+  "serialNumber": "urn:uuid:c658f3f4-fe9b-4ef5-96c2-29cbac90ba61"
 }

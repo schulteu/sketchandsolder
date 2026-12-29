@@ -280,13 +280,13 @@ Eigene Bauteile (Ordner library/ neben dieser Datei, F5 lädt neu; ein alter Ord
   Kennwerte je Bestellnummer (Trafos): "specs_by_order": {"304.12": {"w": 1, "u": "12", "rows": [Zeilen wie bei "specs"]}, …},
   "w" = Zahl der Sekundärwicklungen, "u" = Nennspannung je Wicklung in V. Der Wert (304.12 oder 230 V / 12 V) wählt die Zeilen,
   sonst steht je Bestellnummer nur die Leerlaufspannung (ohne Angabe der Sekundärstrom) in der Tabelle, siehe order_specs().
-  Bestellnummern (z. B. Drehgeber): "orders": [{"no":"EC12E1220406","info":"20 mm, 12 Rasten","info_en":"…"}, …] – die Eigenschaften
+  Bestellnummern (z. B. Drehgeber, Drehschalter): "orders": [{"no":"EC12E1220406","info":"20 mm, 12 Rasten","info_en":"…"}, …] – die Eigenschaften
   zeigen dann die Auswahlliste „Bestellnummer“. Die gewählte Nummer wird zum Wert und steht so in der Stückliste.
   Kategorien in der Bauteilliste ("category", englischer Schlüssel, deutsche Namen werden ebenfalls erkannt):
   Resistors, Potentiometers and trimmers, Capacitors, Variable capacitors, Inductors, ICs, TTL ICs, IC sockets, Audio amplifiers, Operational amplifiers,
   RF mixers, Voltage regulators,
   Transistors and FETs, Screws, Transformers, Tubes, Diodes, Rectifiers, Heat sinks, Relays, RF connectors,
-  Crystals, Fuse holders, Pads, Microcontroller boards, DDS boards, Displays, Rotary encoders, Miscellaneous. Angezeigt werden sie in der eingestellten Sprache (deutsch z. B. „Widerstände“).
+  Crystals, Fuse holders, Pads, Microcontroller boards, DDS boards, Displays, Rotary encoders, Switches, Miscellaneous. Angezeigt werden sie in der eingestellten Sprache (deutsch z. B. „Widerstände“).
   Eigene Namen sind erlaubt und erscheinen als zusätzliche Kategorie. Die Liste ist alphabetisch sortiert, „Sonstiges“ steht am Ende.
   Beim Start sind alle Kategorien zugeklappt; ganz oben steht „Zuletzt verwendet“ mit den letzten zehn gesetzten Bauteilen.
 """
@@ -353,8 +353,8 @@ NAME_EN = {}      # englische Namen aus JSON-Bauteilen ("name_en", "info_en", "l
 # im Programm T("deutscher Text"), Übersetzung in languages/en.json, danach python dev/gen_languages.py.
 LANG_HASHES = {
     "en.json": "abfcff616466076a2d6383773f050d3920e331abe9c4494c7e082b8d2dcc8e2d",
-    "manual_de.json": "34eda1eb82e3d599db74eec91d227d07f89bd15c6964578b8795cb76cdaf1d44",
-    "manual_en.json": "660bb015793ff840f5bea6967fe648b51cceeaa190db7d082ea2318cdfbee888",
+    "manual_de.json": "5a200cbcc494b5faacbd723c0ede1e76fe90bc2623ad7001d9ba47432cfa5de8",
+    "manual_en.json": "efb95805ad7ab344fc96e5226266e211d146c340a8374eda58290965e5b5c4dd",
 }
 APP_DIR = Path(__file__).resolve().parent         # Programmordner
 
@@ -584,7 +584,7 @@ SHEET_METALS = {"cu": ("Kupfer", "#e0876a", "#6e2810"), "tin": ("Weißblech", "#
 # ---------------------------------------------------------------------------
 #  Bauteilbibliothek: eingebaute Bauteile + JSON-Dateien im Ordner library/
 # ---------------------------------------------------------------------------
-VERSION = "2026-12-29b"
+VERSION = "2026-12-29c"
 # Pinbeschriftung (Textformen mit "pinlabel": true): Faktor auf die Schrifthöhe aus der Bibliothek je Stufe.
 # "mittel" = Größe wie in den JSON-Dateien (seit 22.12.: 0,62 Raster für A, K, E …; 0,5 für GND, OUT …).
 PINLABEL_SCALE = {"klein": 0.7, "mittel": 1.0, "groß": 1.3}
@@ -1551,7 +1551,7 @@ def can_splay(pins, d):
     """True, wenn sich die Beinchen spreizen lassen: bedrahtet, 3 oder 4 Pins, davon zwei auf benachbarten Rasterpunkten
     (TO-92, TO-18, TO-126, TO-220 …). pins: Pinpositionen ohne Spreizung; d: Definition des Bauteils. Das Feld c["splay"] am
     Bauteil ist der Faktor für die Pinabstände (seit 25.12.2026), ohne das Feld bleibt alles wie im Datenblatt."""
-    if cat_key(d.get("category") or "") == "RF connectors":      # Beine der Buchse sind starr
+    if cat_key(d.get("category") or "") in ("RF connectors", "Switches"):      # Beine von Buchsen und Tastern sind starr
         return False
     return 3 <= len(pins) <= 4 and not d.get("smd") and not d.get("socket") and not d.get("glued") and any(
         max(abs(a[0] - b[0]), abs(a[1] - b[1])) == 1 for i, a in enumerate(pins) for b in pins[:i])
@@ -1652,6 +1652,7 @@ CATEGORY_TABLE = [
     ("DDS boards", "DDS-Boards", "dds_boards"),                  # Signalgeneratoren, AD9833 (25.12.)
     ("Displays", "Displays", "displays"),                        # OLED-Modul 1,3 Zoll (25.12.)
     ("Rotary encoders", "Drehgeber", "rotary_encoders"),         # Alps EC12E und EC12D (25.12.)
+    ("Switches", "Taster und Schalter", "switches"),             # Printtaster und Drehschalter (29.12.)
 ]
 OTHER_CAT = "Miscellaneous"           # Sammelkategorie (deutsch „Sonstiges“)
 OTHER_CAT_ROW = (OTHER_CAT, "Sonstiges", "miscellaneous")
@@ -1675,6 +1676,8 @@ for _a in ("quarz", "schwingquarze", "crystal"):
     CAT_ALIASES[_a] = "Crystals"
 for _a in ("encoder", "encoders", "drehimpulsgeber", "inkrementalgeber"):
     CAT_ALIASES[_a] = "Rotary encoders"
+for _a in ("taster", "schalter", "drehschalter", "switch", "push buttons", "rotary switches"):
+    CAT_ALIASES[_a] = "Switches"
 for _a in ("display", "anzeigen", "oled"):
     CAT_ALIASES[_a] = "Displays"
 for _a in ("sicherungen", "fuses"):
@@ -1818,6 +1821,7 @@ SEARCH_WORDS = {"Potentiometers and trimmers": "Poti", "Transformers": "Trafo", 
                 "TTL ICs": "Logik Logic Digital Gatter Gate 74xx 74LS 74HC 74HCT IC",
                 "Pads": "Klebeplatine Breakout-Board Adapter Röhrenfassung Röhrensockel", "Microcontroller boards": "Breakout-Board Mikrocontroller MCU",
                 "Rotary encoders": "Drehimpulsgeber Inkrementalgeber Drehencoder Impulsgeber Alps",
+                "Switches": "Printtaster Drucktaster Drehschalter Stufenschalter Button Pushbutton Camdenboss CST06S 1241.1022 1241.1072 CK",
                 "RF connectors": "HF-Buchsen HF-Adapter",      # „HF-Adapter“: früherer Name der Kategorie
                 "Displays": "Anzeige Bildschirm Screen Modul I2C IIC SH1106 SSD1306 128x64 128 x 64",
                 "DDS boards": "Breakout-Board Modul Signalgenerator Funktionsgenerator Synthesizer"}   # Kategorie -> weitere Suchwörter
@@ -4404,20 +4408,22 @@ UNUSED_RE = re.compile(r"\b(nc|n\.c\.|ic)(\b|$)", re.I)    # laut Datenblatt unb
 
 def pin_counts(c, k):
     """True, wenn Pin k des Bauteils c verbunden werden muss. Nicht gezählt werden Schrauben, Kühlkörper, Texte, einzelne
-    Lötpunkte, reine Haltestifte (H1, H2 …) an Potis, HF-Buchsen und Drehgebern sowie Pins, die im Namen nc oder ic tragen."""
+    Lötpunkte, reine Haltestifte (H1, H2 …) an Potis, HF-Buchsen, Drehgebern und Tastern sowie Pins, die im Namen nc oder ic tragen."""
     cat = cat_key(DEFS.get(c["type"], {}).get("category") or "")
     if c["type"] in NO_BOM or cat in ("Screws", "Heat sinks"):
         return False
     name = comp_pin_names(c)[k]
-    return not UNUSED_RE.search(name) and not (cat in ("Potentiometers and trimmers", "RF connectors", "Rotary encoders") and re.fullmatch(r"H\d", name))
+    return not UNUSED_RE.search(name) and not (cat in ("Potentiometers and trimmers", "RF connectors", "Rotary encoders", "Switches") and re.fullmatch(r"H\d", name))
 
 
 def pin_twin(c, k):
     """Kennung für Pins, die im Bauteil c innen verbunden sind, so dass ein angeschlossener genügt: alle GND, die
-    Masse-Stifte M1, M2 … der HF-Buchsen und die beiden Rotor-Stifte R der Trimmkondensatoren. Sonst die Pin-Nummer k."""
+    Masse-Stifte M1, M2 … der HF-Buchsen, die beiden Rotor-Stifte R der Trimmkondensatoren und die Paare 1a/1b, 2a/2b der Taster. Sonst die Pin-Nummer k."""
     cat, name = cat_key(DEFS.get(c["type"], {}).get("category") or ""), comp_pin_names(c)[k]
     if name == "GND" or (name == "R" and cat == "Variable capacitors"):
         return name
+    if cat == "Switches" and re.fullmatch(r"\d[ab]", name):
+        return name[0]
     return "M" if cat == "RF connectors" and re.fullmatch(r"M\d", name) else k
 
 
