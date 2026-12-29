@@ -68,6 +68,7 @@ python SketchAndSolder.py
 Im Ordner [examples](examples) liegen fertige Projekte zum Ausprobieren. Öffne sie im Programm über **Datei > Beispiel öffnen**. Das Beispiel wird als Kopie geöffnet, das Original bleibt unverändert. Willst du das Original ändern, nimm **Datei > Öffnen …**. Die Projektdaten (Name, Ersteller, Beschreibung, Historie) stehen unter **Datei > Projektdaten …** und in der Datei `<Name>_projekt.json` daneben.
 
 - `power_supply_5v.lrp`: Netzteil 12 V auf 5 V mit 7805, Verpolschutzdiode und Betriebs-LED
+- `alternating_flasher.lrp`: Wechselblinker mit zwei LEDs und zwei BC547 an 5 V auf Lochraster, gut für den Einstieg, berechnet, nicht aufgebaut
 - `smd_amplifier_bc847.lrp`: Verstärkerstufe mit SMD-Bauteilen auf der Pad-Platine, BC847B an 12 V, berechnet, nicht aufgebaut
 
 ### Fertigungsdaten
@@ -169,6 +170,7 @@ The program starts in German. To switch, use the menu **Sprache / Language**.
 The [examples](examples) folder contains finished projects to try out. Open them in the program via **File > Open example**. The example opens as a copy, the original stays unchanged. To edit the original, use **File > Open …**. The project data (name, author, description, history) is shown under **File > Project data …** and stored next to the project in `<name>_projekt.json`.
 
 - `power_supply_5v.lrp`: 12 V to 5 V power supply with a 7805, reverse polarity protection diode and power LED
+- `alternating_flasher.lrp`: alternating flasher with two LEDs and two BC547 at 5 V on perfboard, good for getting started, calculated, not built
 - `smd_amplifier_bc847.lrp`: amplifier stage with SMD parts on a pad board, BC847B at 12 V, calculated, not built
 
 ### Production data

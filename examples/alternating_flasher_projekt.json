@@ -1,0 +1,21 @@
+{
+  "format": "lochraster-projektdaten",
+  "format_version": 1,
+  "name": "Wechselblinker / Alternating flasher",
+  "author": "SketchAndSolder",
+  "started": "2026-12-29",
+  "description": "Beispielprojekt auf Lochraster: Zwei LEDs leuchten abwechselnd, jede rechnerisch etwa zweimal pro Sekunde. Astabiler Multivibrator mit zwei BC547 an 5 V, etwa 9 mA je LED. Größere Elkos oder Basiswiderstände (R2, R3) machen das Blinken langsamer. Die Schritte dazu stehen auf www.sketchandsolder.de unter „Entwicklungsbeispiel“. Berechnet, nicht aufgebaut.\nExample project on perfboard: two LEDs light up in turn, each about twice per second by calculation. Astable multivibrator with two BC547 at 5 V, about 9 mA per LED. Larger electrolytic capacitors or base resistors (R2, R3) make it flash more slowly. The steps are explained at www.sketchandsolder.de under “Example project”. Calculated, not built.",
+  "history": [],
+  "file": "alternating_flasher.lrp",
+  "board": {
+    "kind": "perfboard",
+    "width_mm": 70,
+    "height_mm": 50,
+    "columns": 27,
+    "rows": 19
+  },
+  "components": 13,
+  "wires": 24,
+  "last_saved": "2026-12-29T16:50:25",
+  "program_version": "2026-12-29b"
+}

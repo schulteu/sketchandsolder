@@ -2,14 +2,14 @@
   "format": "lochraster-projektdaten",
   "format_version": 1,
   "name": "Netzteil 5 V / 5 V power supply",
-  "author": "SolderCraft",
+  "author": "SketchAndSolder",
   "started": "2026-12-23",
   "description": "Beispielprojekt: 12 V auf 5 V mit 7805, Verpolschutzdiode und Betriebs-LED. Ohne Kühlkörper nur für kleine Ströme (bis etwa 150 mA).\nExample project: 12 V to 5 V with a 7805, reverse polarity protection diode and power LED. Without a heat sink only for small currents (up to about 150 mA).",
   "history": [
     {
       "rev": "1",
       "date": "2026-12-23",
-      "author": "SolderCraft",
+      "author": "SketchAndSolder",
       "text": "Text auf der Platine angepasst"
     }
   ],

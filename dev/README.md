@@ -18,6 +18,7 @@ Aus /tmp starten (nicht aus scripts/, dort hängt der Start). Erst Generatoren, 
   python3 scripts/gen_crystals.py <library>     # Quarze HC49/U, HC49/4H, KX-3H, KX-38, HC-6/U und Quarzfassung, englischer Name direkt
   python3 scripts/gen_smd_passives.py <library> # SMD R und C 0805/1206, englischer Name direkt
   python3 scripts/gen_example_smd.py <Programmordner> <Ziel>    # Beispielprojekt smd_amplifier_bc847
+  python3 scripts/gen_example_flasher.py <Programmordner> <Ziel>    # Beispielprojekt alternating_flasher (Wechselblinker)
   python3 scripts/gen_smd_beads.py <library>    # SMD-Ferritperlen 0805/1206 mit Kennwerten je Impedanz, englischer Name direkt
   python3 scripts/gen_smd_inductors.py <library>    # SMD-Induktivitäten 0805/1206 mit Kennwerten je Wert, englischer Name direkt
   python3 scripts/gen_smd_leds_caps.py <library>    # SMD-LEDs 0805/1206 und SMD-Tantalkondensatoren A bis D mit Kennwerten, englischer Name direkt
