@@ -3,7 +3,7 @@ Druck, PNG, Stückliste, Lötseite. Aufruf: python3 t89.py <Testkopie> new [Ausg
 import sys, os
 os.environ["QT_QPA_PLATFORM"] = "offscreen"; sys.path.insert(0, sys.argv[1])
 os.environ["XDG_CONFIG_HOME"] = "/tmp/cfg89"
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication, QInputDialog, QPushButton
 from PySide6.QtCore import Qt, QPoint, QPointF
 from PySide6.QtTest import QTest

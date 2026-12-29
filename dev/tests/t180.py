@@ -3,7 +3,7 @@ Aufruf: python3 t180.py <Testkopie> new [Bildordner]"""
 import sys, os, shutil, json, math, faulthandler
 faulthandler.dump_traceback_later(120, exit=True)
 os.environ.update(QT_QPA_PLATFORM="offscreen", XDG_CONFIG_HOME="/tmp/cfgt180"); shutil.rmtree("/tmp/cfgt180", ignore_errors=True); sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication, QComboBox
 from PySide6.QtTest import QTest
 from PySide6.QtCore import Qt, QPointF

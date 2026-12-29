@@ -5,7 +5,7 @@ os.environ.update(QT_QPA_PLATFORM="offscreen", XDG_CONFIG_HOME="/tmp/cfgt364"); 
 OUT = sys.argv[3] if len(sys.argv) > 3 else None
 def ok(n, c, x=""): print(("ok   " if c else "FAIL ") + n, x if not c else "", flush=True)
 errs = []; sys.excepthook = lambda *a: (errs.append(a), sys.__excepthook__(*a))
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication, QLabel
 app = QApplication([]); w = L.MainWindow(); w.resize(1500, 1300); w.show(); app.processEvents(); m, v = w.model, w.view
 A, B = "smd_capacitor_0805", "smd_capacitor_1206"

@@ -1,26 +1,29 @@
 #!/bin/sh
 # ============================================================================
-#  SolderCraft starten / start SolderCraft (Linux)
+#  SketchAndSolder starten / start SketchAndSolder (Linux)
 #  1. sucht Python (ab 3.15, 64 Bit); fehlt es, Hinweis mit Installationsbefehl und Downloadlink
 #  2. fehlen die Module aus requirements.txt, werden sie nach Hinweis installiert, und zwar in eine eigene
-#     Python-Umgebung (venv) unter ~/.local/share/SolderCraft. Das Python des Systems bleibt unverändert;
+#     Python-Umgebung (venv) unter ~/.local/share/SketchAndSolder. Das Python des Systems bleibt unverändert;
 #     viele Distributionen verbieten dort pip (PEP 668).
 #  3. prüft, ob die Oberfläche starten kann (Systembibliotheken von Qt)
-#  4. startet SolderCraft.py losgelöst vom Terminal; Meldungen stehen in ~/.local/share/SolderCraft/start.log
+#  4. startet SketchAndSolder.py losgelöst vom Terminal; Meldungen stehen in ~/.local/share/SketchAndSolder/start.log
 #  5. legt beim ersten Start eine Verknüpfung auf den Desktop und einen Eintrag ins Anwendungsmenü
-#  Aufruf: ./SolderCraft.sh [Projekt.lrp]     (oder: sh SolderCraft.sh)
+#  Aufruf: ./SketchAndSolder.sh [Projekt.lrp]     (oder: sh SketchAndSolder.sh)
 #  Zeilenende muss LF sein (nicht CRLF).
 # ============================================================================
 
 SELF=$(readlink -f -- "$0")
 DIR=$(dirname -- "$SELF")
-APP="$DIR/SolderCraft.py"
+APP="$DIR/SketchAndSolder.py"
 REQ="$DIR/requirements.txt"
-DATA="${XDG_DATA_HOME:-$HOME/.local/share}/SolderCraft"
+DATA="${XDG_DATA_HOME:-$HOME/.local/share}/SketchAndSolder"
 VENV="$DATA/venv"
-# Bis 27.12.2026 hieß das Programm SolderBench: dessen Python-Umgebung übernehmen, statt alles neu zu laden
-OLD="${XDG_DATA_HOME:-$HOME/.local/share}/SolderBench"
-if [ -d "$OLD/venv" ] && [ ! -e "$VENV" ]; then mkdir -p "$DATA" && mv "$OLD/venv" "$VENV"; fi 2>/dev/null
+# Frühere Namen des Programms (SolderBench bis 27.12.2026, SolderCraft bis 28.12.2026): deren Python-Umgebung übernehmen, statt alles neu zu laden
+OLD_NAMES="SolderCraft SolderBench"
+for n in $OLD_NAMES; do
+    o="${XDG_DATA_HOME:-$HOME/.local/share}/$n"
+    if [ -d "$o/venv" ] && [ ! -e "$VENV" ]; then mkdir -p "$DATA" && mv "$o/venv" "$VENV"; fi 2>/dev/null
+done
 URL="https://www.python.org/downloads/"
 
 # Python-Prüfungen: Version, Module vorhanden (ohne sie zu laden), Oberfläche startet
@@ -49,8 +52,8 @@ need_terminal() {
         done
         text="Bitte im Terminal starten / Please start in a terminal:
 sh \"$SELF\""
-        if command -v zenity >/dev/null 2>&1; then zenity --info --no-markup --title=SolderCraft --text="$text"
-        elif command -v kdialog >/dev/null 2>&1; then kdialog --title SolderCraft --msgbox "$text"
+        if command -v zenity >/dev/null 2>&1; then zenity --info --no-markup --title=SketchAndSolder --text="$text"
+        elif command -v kdialog >/dev/null 2>&1; then kdialog --title SketchAndSolder --msgbox "$text"
         elif command -v xmessage >/dev/null 2>&1; then xmessage "$text"
         fi
         echo "$text" >&2
@@ -99,34 +102,34 @@ show_command() {
     else printf '\n      (Paketverwaltung unbekannt / unknown package manager)\n\n'; fi
 }
 
-# Verknüpfung und Menüeintrag "SolderCraft" mit Programmsymbol anlegen, jeweils einmal je Programmordner.
+# Verknüpfung und Menüeintrag "SketchAndSolder" mit Programmsymbol anlegen, jeweils einmal je Programmordner.
 # Leere Merkordner unter $DATA/shortcut (Desktop) und $DATA/menu (Anwendungsmenü) verhindern, dass Gelöschtes
 # wiederkommt. Ihr Name ist der Programmordner: nach einem Umzug wird neu angelegt. Eine fremde Datei gleichen
-# Namens bleibt unverändert. Fehler sind unkritisch, SolderCraft läuft dann ohne Verknüpfung.
+# Namens bleibt unverändert. Fehler sind unkritisch, SketchAndSolder läuft dann ohne Verknüpfung.
 make_shortcuts() {
-    [ -f "$DIR/SolderCraft.png" ] || return 0
+    [ -f "$DIR/SketchAndSolder.png" ] || return 0
     # Der Ordner heißt je nach Sprache anders (Desktop, Schreibtisch …); ist er abgeschaltet, kommt $HOME zurück
     desk=$(xdg-user-dir DESKTOP 2>/dev/null) || desk="$HOME/Desktop"
     if [ -d "$desk" ] && [ "${desk%/}" != "${HOME%/}" ]; then write_entry "$desk" shortcut; fi
     write_entry "${XDG_DATA_HOME:-$HOME/.local/share}/applications" menu
 }
 
-# SolderCraft.desktop schreiben; $1 = Zielordner, $2 = Name des Merkordners (shortcut | menu)
+# SketchAndSolder.desktop schreiben; $1 = Zielordner, $2 = Name des Merkordners (shortcut | menu)
 write_entry() {
     mark="$DATA/$2/$(printf '%s' "$DIR" | tr / _)"
     [ -d "$mark" ] && return 0
     mkdir -p "$mark" "$1" 2>/dev/null || return 0
-    link="$1/SolderCraft.desktop"
-    if [ -e "$link" ] || [ -L "$link" ]; then grep -q '^Exec=.*/SolderCraft\.sh"' "$link" 2>/dev/null || return 0; fi
+    link="$1/SketchAndSolder.desktop"
+    if [ -e "$link" ] || [ -L "$link" ]; then grep -q '^Exec=.*/SketchAndSolder\.sh"' "$link" 2>/dev/null || return 0; fi
     # Sonderzeichen im Pfad nach den Regeln für .desktop-Dateien schützen (Exec strenger als Icon)
     # shellcheck disable=SC2016
     x=$(printf '%s' "$SELF" | sed -e 's/[\\"`$]/\\&/g' -e 's/\\/\\\\/g' -e 's/%/%%/g')
-    i=$(printf '%s' "$DIR/SolderCraft.png" | sed 's/\\/\\\\/g')
+    i=$(printf '%s' "$DIR/SketchAndSolder.png" | sed 's/\\/\\\\/g')
     { cat >"$link" <<X
 [Desktop Entry]
 Type=Application
 Version=1.0
-Name=SolderCraft
+Name=SketchAndSolder
 Comment=Stripboard and perfboard editor
 Comment[de]=Lochraster- und Streifenraster-Editor
 Exec=/bin/sh "$x" %f
@@ -136,10 +139,13 @@ Categories=Development;Electronics;
 X
     } 2>/dev/null || return 0
     chmod u+x "$link"
-    # Verknüpfung mit dem früheren Namen SolderBench ersetzen, wenn sie auf diesen Programmordner zeigt
-    o="$1/SolderBench.desktop"
-    x=$(printf '%s' "$DIR/SolderBench.sh" | sed -e 's/[\\"`$]/\\&/g' -e 's/\\/\\\\/g' -e 's/%/%%/g')
-    if [ -f "$o" ] && grep -qxF "Exec=/bin/sh \"$x\" %f" "$o" 2>/dev/null; then rm -f "$o"; fi
+    # Verknüpfungen mit früheren Namen ersetzen, wenn sie auf diesen Programmordner zeigen
+    for n in $OLD_NAMES; do
+        o="$1/$n.desktop"
+        # shellcheck disable=SC2016
+        x=$(printf '%s' "$DIR/$n.sh" | sed -e 's/[\\"`$]/\\&/g' -e 's/\\/\\\\/g' -e 's/%/%%/g')
+        if [ -f "$o" ] && grep -qxF "Exec=/bin/sh \"$x\" %f" "$o" 2>/dev/null; then rm -f "$o"; fi
+    done
     [ "$2" = shortcut ] || return 0
     # GNOME (Ubuntu) und Xfce starten nur Verknüpfungen, die als vertrauenswürdig markiert sind
     if command -v gio >/dev/null 2>&1; then
@@ -153,10 +159,10 @@ if [ ! -f "$APP" ]; then
     need_terminal "$@"
     cat <<X
 
- SolderCraft.py liegt nicht neben SolderCraft.sh.
+ SketchAndSolder.py liegt nicht neben SketchAndSolder.sh.
  Bitte das ZIP zuerst vollständig entpacken und dann von dort starten.
 
- SolderCraft.py was not found next to SolderCraft.sh.
+ SketchAndSolder.py was not found next to SketchAndSolder.sh.
  Please extract the whole ZIP first and start it from there.
 X
     fail
@@ -176,10 +182,10 @@ if [ -z "$PY" ] && [ -z "$BASE" ]; then
     need_terminal "$@"
     cat <<X
 
- SolderCraft benötigt Python 3.15 oder neuer (64 Bit).
+ SketchAndSolder benötigt Python 3.15 oder neuer (64 Bit).
  Auf diesem Rechner wurde keine passende Version gefunden.
 
- SolderCraft needs Python 3.15 or newer (64-bit).
+ SketchAndSolder needs Python 3.15 or newer (64-bit).
  No suitable version was found on this computer.
 
    1. Python installieren / install Python:
@@ -190,9 +196,9 @@ X
       If your distribution only offers an older version, get Python here:
       $URL
 
-   2. Danach SolderCraft.sh erneut starten. Die fehlenden Module werden
+   2. Danach SketchAndSolder.sh erneut starten. Die fehlenden Module werden
       dann automatisch installiert.
-      Then start SolderCraft.sh again. Missing modules are installed
+      Then start SketchAndSolder.sh again. Missing modules are installed
       automatically.
 X
     fail
@@ -202,19 +208,19 @@ if [ -z "$PY" ]; then
     need_terminal "$@"
     if [ ! -f "$REQ" ]; then
         echo
-        echo " requirements.txt fehlt neben SolderCraft.sh. Bitte das ZIP neu entpacken."
-        echo " requirements.txt is missing next to SolderCraft.sh. Please extract the ZIP again."
+        echo " requirements.txt fehlt neben SketchAndSolder.sh. Bitte das ZIP neu entpacken."
+        echo " requirements.txt is missing next to SketchAndSolder.sh. Please extract the ZIP again."
         fail
     fi
     cat <<X
 
- SolderCraft: Python-Module fehlen oder sind zu alt (PySide6, die Programmoberfläche).
+ SketchAndSolder: Python-Module fehlen oder sind zu alt (PySide6, die Programmoberfläche).
  Sie werden jetzt einmalig aus dem Internet geladen (etwa 90 MB) und nur für
- SolderCraft installiert. Das kann einige Minuten dauern. Danach startet SolderCraft.
+ SketchAndSolder installiert. Das kann einige Minuten dauern. Danach startet SketchAndSolder.
 
- SolderCraft: Python modules are missing or too old (PySide6, the user interface).
- They will now be downloaded once (about 90 MB) and installed for SolderCraft
- only. This can take a few minutes. SolderCraft starts afterwards.
+ SketchAndSolder: Python modules are missing or too old (PySide6, the user interface).
+ They will now be downloaded once (about 90 MB) and installed for SketchAndSolder
+ only. This can take a few minutes. SketchAndSolder starts afterwards.
 
  Ordner / folder: $VENV
 X
@@ -225,10 +231,10 @@ X
         cat <<X
 
  Die Python-Umgebung konnte nicht angelegt werden (Meldung siehe oben).
- Meist fehlt nur ein Paket. Bitte installieren und SolderCraft.sh neu starten:
+ Meist fehlt nur ein Paket. Bitte installieren und SketchAndSolder.sh neu starten:
 
  The Python environment could not be created (see the message above).
- Usually one package is missing. Please install it and start SolderCraft.sh again:
+ Usually one package is missing. Please install it and start SketchAndSolder.sh again:
 X
         show_command venv
         fail
@@ -259,11 +265,11 @@ if ! { "$PY" -c "$T_GUI"; } >"$LOG" 2>&1; then
 
  Die Programmoberfläche kann nicht starten (Meldung siehe oben).
  Auf einem Rechner mit grafischer Oberfläche fehlen meist Systembibliotheken.
- Bitte installieren und SolderCraft.sh neu starten:
+ Bitte installieren und SketchAndSolder.sh neu starten:
 
  The user interface cannot start (see the message above).
  On a computer with a graphical desktop, system libraries are usually missing.
- Please install them and start SolderCraft.sh again:
+ Please install them and start SketchAndSolder.sh again:
 X
     show_command qt
     fail

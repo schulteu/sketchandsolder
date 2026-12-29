@@ -2,7 +2,7 @@
 import sys, os, shutil, faulthandler
 faulthandler.dump_traceback_later(90, exit=True)
 os.environ.update(QT_QPA_PLATFORM="offscreen", XDG_CONFIG_HOME="/tmp/cfgt146"); shutil.rmtree("/tmp/cfgt146", ignore_errors=True); sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication
 def ok(n, c): print(("ok   " if c else "FAIL ") + n, flush=True)
 app = QApplication([]); w = L.MainWindow(); w.show(); app.processEvents(); m, v = w.model, w.view

@@ -1,4 +1,4 @@
-# Textdateien überall mit LF, damit SolderCraft.sh unter Linux läuft
+# Textdateien überall mit LF, damit SketchAndSolder.sh unter Linux läuft
 * text=auto eol=lf
 *.sh text eol=lf
 

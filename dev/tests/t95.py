@@ -7,14 +7,14 @@ os.environ["QT_QPA_PLATFORM"] = "offscreen"; sys.path.insert(0, sys.argv[1])
 OUT = Path(sys.argv[3] if len(sys.argv) > 3 else "/tmp/t95"); KIND = sys.argv[4:5] == ["kind"]
 if not KIND: shutil.rmtree(OUT, ignore_errors=True); OUT.mkdir(parents=True)
 os.environ["XDG_CONFIG_HOME"] = str(OUT / "cfg"); os.environ["XDG_DATA_HOME"] = str(OUT / "data")
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication, QMessageBox as R
 from PySide6.QtCore import QTimer
 def ok(n, c): print(("ok   " if c else "FAIL ") + n)
 P = OUT / "P" / "P.lrp"
 files = lambda: sorted(f.name for f in L.autosave_dir().glob("*")) if L.autosave_dir().is_dir() else []
 if KIND and sys.argv[5] == "main":                        # echter Programmstart über main() mit vorhandener Sicherung
-    sys.argv = ["SolderCraft.py"]
+    sys.argv = ["SketchAndSolder.py"]
     def go():
         w = next((x for x in QApplication.topLevelWidgets() if isinstance(x, L.MainWindow)), None); b = getattr(w, "_recovery_box", None)
         if b is None or not b.isVisible(): return QTimer.singleShot(100, go)

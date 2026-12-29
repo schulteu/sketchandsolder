@@ -1,16 +1,16 @@
 @echo off
 rem ============================================================================
-rem  SolderCraft starten / start SolderCraft (Windows)
+rem  SketchAndSolder starten / start SketchAndSolder (Windows)
 rem  1. sucht Python (ab 3.15, 64 Bit); fehlt es, Hinweis und Downloadlink
 rem  2. fehlen die Module aus requirements.txt, werden sie nach Hinweis installiert
-rem  3. startet SolderCraft.py ohne Konsolenfenster
+rem  3. startet SketchAndSolder.py ohne Konsolenfenster
 rem  4. legt beim ersten Start eine Verknuepfung auf den Desktop
 rem  Eine .lrp-Datei auf diese Datei ziehen oeffnet das Projekt direkt.
 rem  Datei ist in Codepage 850 gespeichert (Umlaute in den Meldungen), Zeilenende CRLF.
 rem ============================================================================
 setlocal DisableDelayedExpansion
-title SolderCraft
-set "APP=%~dp0SolderCraft.py"
+title SketchAndSolder
+set "APP=%~dp0SketchAndSolder.py"
 set "REQ=%~dp0requirements.txt"
 set "URL=https://www.python.org/downloads/"
 rem Python Install Manager soll nicht ungefragt eine Laufzeit nachladen
@@ -37,7 +37,7 @@ goto no_python
 :start
 rem Gibt es die Variante ohne Konsole nicht, wird die normale genommen
 for %%b in (%PYX%) do if "%%~$PATH:b"=="" set "PYW=%PY%"
-start "SolderCraft" %PYW% "%APP%" %*
+start "SketchAndSolder" %PYW% "%APP%" %*
 call :shortcut
 exit /b 0
 
@@ -45,13 +45,13 @@ exit /b 0
 chcp 850 >nul
 if not exist "%REQ%" goto no_req
 echo.
-echo  SolderCraft: Python-Module fehlen oder sind zu alt (PySide6, die Programmoberfl„che).
+echo  SketchAndSolder: Python-Module fehlen oder sind zu alt (PySide6, die Programmoberfl„che).
 echo  Sie werden jetzt einmalig aus dem Internet geladen und installiert,
-echo  etwa 85 MB. Das kann einige Minuten dauern. Danach startet SolderCraft.
+echo  etwa 85 MB. Das kann einige Minuten dauern. Danach startet SketchAndSolder.
 echo.
-echo  SolderCraft: Python modules are missing or too old (PySide6, the user interface).
+echo  SketchAndSolder: Python modules are missing or too old (PySide6, the user interface).
 echo  They will now be downloaded and installed once, about 85 MB. This can
-echo  take a few minutes. SolderCraft starts afterwards.
+echo  take a few minutes. SketchAndSolder starts afterwards.
 echo.
 echo  Weiter mit einer Taste, Abbrechen durch Schlieáen des Fensters.
 echo  Press any key to continue, or close this window to cancel.
@@ -62,28 +62,28 @@ if not "%errorlevel%"=="0" goto pip_failed
 call %PY% -c "%T_MOD%"
 if not "%errorlevel%"=="0" goto load_failed
 echo.
-echo  Fertig, SolderCraft startet. / Done, starting SolderCraft.
+echo  Fertig, SketchAndSolder startet. / Done, starting SketchAndSolder.
 goto start
 
 :no_python
 chcp 850 >nul
 for %%b in (pymanager.exe) do if not "%%~$PATH:b"=="" goto manager
 echo.
-echo  SolderCraft ben”tigt Python 3.15 oder neuer (64 Bit).
+echo  SketchAndSolder ben”tigt Python 3.15 oder neuer (64 Bit).
 echo  Auf diesem Rechner wurde keine passende Version gefunden.
 echo.
 echo    1. Python hier herunterladen und installieren:
 echo       %URL%
 echo       Falls der Installer "Add python.exe to PATH" anbietet, dort Haken setzen.
-echo    2. Danach SolderCraft.bat erneut starten. Die fehlenden Module
+echo    2. Danach SketchAndSolder.bat erneut starten. Die fehlenden Module
 echo       werden dann automatisch installiert.
 echo.
-echo  SolderCraft needs Python 3.15 or newer (64-bit).
+echo  SketchAndSolder needs Python 3.15 or newer (64-bit).
 echo  No suitable version was found on this computer.
 echo.
 echo    1. Download and install Python from the address above.
 echo       If the installer offers "Add python.exe to PATH", tick it.
-echo    2. Then start SolderCraft.bat again. Missing modules are
+echo    2. Then start SketchAndSolder.bat again. Missing modules are
 echo       installed automatically.
 echo.
 echo  Eine Taste ”ffnet die Downloadseite im Browser.
@@ -129,27 +129,27 @@ goto fail
 echo.
 echo  Die Module sind installiert, lassen sich aber nicht laden (Meldung siehe oben).
 echo  Bitte Windows-Updates installieren, den Rechner neu starten und
-echo  SolderCraft.bat noch einmal starten.
+echo  SketchAndSolder.bat noch einmal starten.
 echo.
 echo  The modules are installed but cannot be loaded (see the message above).
 echo  Please install Windows updates, restart the computer and start
-echo  SolderCraft.bat again.
+echo  SketchAndSolder.bat again.
 goto fail
 
 :no_app
 chcp 850 >nul
 echo.
-echo  SolderCraft.py liegt nicht neben SolderCraft.bat.
+echo  SketchAndSolder.py liegt nicht neben SketchAndSolder.bat.
 echo  Bitte das ZIP zuerst vollst„ndig entpacken und dann von dort starten.
 echo.
-echo  SolderCraft.py was not found next to SolderCraft.bat.
+echo  SketchAndSolder.py was not found next to SketchAndSolder.bat.
 echo  Please extract the whole ZIP first and start it from there.
 goto fail
 
 :no_req
 echo.
-echo  requirements.txt fehlt neben SolderCraft.bat. Bitte das ZIP neu entpacken.
-echo  requirements.txt is missing next to SolderCraft.bat. Please extract the ZIP again.
+echo  requirements.txt fehlt neben SketchAndSolder.bat. Bitte das ZIP neu entpacken.
+echo  requirements.txt is missing next to SketchAndSolder.bat. Please extract the ZIP again.
 goto fail
 
 :fail
@@ -157,30 +157,30 @@ echo.
 pause
 exit /b 1
 
-rem --- Verknuepfung "SolderCraft" mit Programmsymbol auf den Desktop legen, einmal je Programmordner ---
-rem Der leere Merkordner unter %LOCALAPPDATA%\SolderCraft\shortcut verhindert, dass eine geloeschte
+rem --- Verknuepfung "SketchAndSolder" mit Programmsymbol auf den Desktop legen, einmal je Programmordner ---
+rem Der leere Merkordner unter %LOCALAPPDATA%\SketchAndSolder\shortcut verhindert, dass eine geloeschte
 rem Verknuepfung wiederkommt. Sein Name ist der Programmordner: nach einem Umzug wird sie neu angelegt.
 rem Den Desktop-Pfad nennt Windows selbst, weil er nach OneDrive umgeleitet sein kann.
-rem Eine fremde Verknuepfung gleichen Namens (Ziel ist keine SolderCraft.bat) bleibt unveraendert.
-rem Fehler sind unkritisch, SolderCraft laeuft dann ohne Verknuepfung.
+rem Eine fremde Verknuepfung gleichen Namens (Ziel ist keine SketchAndSolder.bat) bleibt unveraendert.
+rem Fehler sind unkritisch, SketchAndSolder laeuft dann ohne Verknuepfung.
 :shortcut
 set "SB_DIR=%~dp0"
-if not exist "%SB_DIR%SolderCraft.ico" exit /b 0
+if not exist "%SB_DIR%SketchAndSolder.ico" exit /b 0
 if not defined LOCALAPPDATA exit /b 0
 set "KEY=%SB_DIR::=%"
-set "KEY=%LOCALAPPDATA%\SolderCraft\shortcut\%KEY:\=_%"
+set "KEY=%LOCALAPPDATA%\SketchAndSolder\shortcut\%KEY:\=_%"
 if exist "%KEY%" exit /b 0
 md "%KEY%" >nul 2>&1
 if not exist "%KEY%" exit /b 0
 set "PS1=$ErrorActionPreference='Stop'; $d=[Environment]::GetFolderPath('Desktop'); if (-not $d) { exit 1 }"
-set "PS1=%PS1%; $f=Join-Path $d 'SolderCraft.lnk'; $s=(New-Object -ComObject WScript.Shell).CreateShortcut($f)"
-set "PS1=%PS1%; if ((Test-Path -LiteralPath $f) -and $s.TargetPath -notlike '*\SolderCraft.bat') { exit 0 }"
-set "PS1=%PS1%; $s.TargetPath=$env:SB_DIR+'SolderCraft.bat'; $s.WorkingDirectory=$env:SB_DIR"
-set "PS1=%PS1%; $s.IconLocation=$env:SB_DIR+'SolderCraft.ico,0'; $s.Description='SolderCraft'; $s.Save()"
-rem Bis 27.12.2026 hiess das Programm SolderBench: dessen Verknuepfung auf diesen Ordner wird ersetzt
-set "PS1=%PS1%; $o=Join-Path $d 'SolderBench.lnk'; if (Test-Path -LiteralPath $o) {"
+set "PS1=%PS1%; $f=Join-Path $d 'SketchAndSolder.lnk'; $s=(New-Object -ComObject WScript.Shell).CreateShortcut($f)"
+set "PS1=%PS1%; if ((Test-Path -LiteralPath $f) -and $s.TargetPath -notlike '*\SketchAndSolder.bat') { exit 0 }"
+set "PS1=%PS1%; $s.TargetPath=$env:SB_DIR+'SketchAndSolder.bat'; $s.WorkingDirectory=$env:SB_DIR"
+set "PS1=%PS1%; $s.IconLocation=$env:SB_DIR+'SketchAndSolder.ico,0'; $s.Description='SketchAndSolder'; $s.Save()"
+rem Fruehere Namen (SolderBench bis 27.12.2026, SolderCraft bis 28.12.2026): deren Verknuepfung auf diesen Ordner wird ersetzt
+set "PS1=%PS1%; foreach ($n in 'SolderCraft','SolderBench') { $o=Join-Path $d ($n+'.lnk'); if (Test-Path -LiteralPath $o) {"
 set "PS1=%PS1% $t=(New-Object -ComObject WScript.Shell).CreateShortcut($o).TargetPath;"
-set "PS1=%PS1% if ($t -eq ($env:SB_DIR+'SolderBench.bat')) { Remove-Item -LiteralPath $o } }"
+set "PS1=%PS1% if ($t -eq ($env:SB_DIR+$n+'.bat')) { Remove-Item -LiteralPath $o } } }"
 "%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -NonInteractive -Command "%PS1%" <nul >nul 2>&1
 exit /b 0
 

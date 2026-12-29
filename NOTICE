@@ -1,28 +1,28 @@
-SolderCraft
+SketchAndSolder
 Copyright 2026 Uwe Schultes, DL9UWE
-Contact: info@soldercraft.de
+Contact: info@sketchandsolder.de
 
 Created entirely by "vibe coding with Claude" (Anthropic).
-SolderCraft is free software: you can redistribute it and/or modify it under the
+SketchAndSolder is free software: you can redistribute it and/or modify it under the
 terms of the GNU General Public License, version 3, as published by the Free
 Software Foundation (SPDX: GPL-3.0-only). The full text is in LICENSE. It applies
-to all files of SolderCraft: program, languages, component library, examples,
-Gerber files and documentation. SolderCraft comes WITHOUT ANY WARRANTY.
+to all files of SketchAndSolder: program, languages, component library, examples,
+Gerber files and documentation. SketchAndSolder comes WITHOUT ANY WARRANTY.
 
 Additional terms under section 7 (b) and (c) of the GNU General Public License:
 Modified versions must keep this notice and the author notices in the program
 ("Copyright 2026 Uwe Schultes, DL9UWE"), and must state that they are changed
-versions based on the original SolderCraft by Uwe Schultes, DL9UWE.
+versions based on the original SketchAndSolder by Uwe Schultes, DL9UWE.
 
 Component data: dimensions and key values are based on published specifications,
 mainly from the manufacturers. No datasheets are included.
 
-Third-party software: SolderCraft uses Qt and PySide6 (The Qt Company) under the
+Third-party software: SketchAndSolder uses Qt and PySide6 (The Qt Company) under the
 GNU Lesser General Public License v3 (https://www.gnu.org/licenses/lgpl-3.0.html)
 and Python under the PSF License (https://docs.python.org/3/license.html). They
 are installed separately by the user and are not part of this software.
 
 Trademarks: Names of manufacturers and products may be trademarks of their
 respective owners. They are used only to identify the components and programs.
-SolderCraft is an independent hobby project and is not affiliated with, endorsed
+SketchAndSolder is an independent hobby project and is not affiliated with, endorsed
 or sponsored by these companies.

@@ -1,5 +1,5 @@
-"""Startet alle Regressionstests von SolderCraft und meldet Fehler wirklich als Fehler.
-Runs all SolderCraft regression tests and really reports failures as failures.
+"""Startet alle Regressionstests von SketchAndSolder und meldet Fehler wirklich als Fehler.
+Runs all SketchAndSolder regression tests and really reports failures as failures.
 
 Warum nötig: Die einzelnen Testskripte (tests/tNN.py) beenden sich mit os._exit(0), auch wenn eine
 Prüfung fehlschlägt. Dieses Skript liest deshalb ihre Ausgabe und wertet als Fehler:
@@ -32,9 +32,9 @@ import time
 from pathlib import Path
 
 DEV = Path(__file__).resolve().parent                 # Ordner dev/
-ROOT = DEV.parent                                     # Programmordner mit SolderCraft.py
+ROOT = DEV.parent                                     # Programmordner mit SketchAndSolder.py
 TESTS = DEV / "tests"
-APP_FILES = ("SolderCraft.py", "LICENSE", "NOTICE", "requirements.txt", "SolderCraft.png", "SolderCraft.ico")
+APP_FILES = ("SketchAndSolder.py", "LICENSE", "NOTICE", "requirements.txt", "SketchAndSolder.png", "SketchAndSolder.ico")
 APP_DIRS = ("library", "languages", "gerber")
 TEST_EXAMPLES = TESTS / "data" / "examples"          # feste Beispiele nur für die Tests
 BAD = re.compile(r"^\s*FAIL\b.*|^Traceback .*|.*\bQFatal\b.*", re.M)
@@ -131,7 +131,7 @@ def main():
     """Wertet die Aufrufparameter aus, startet die Tests und druckt die Zusammenfassung."""
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-    ap = argparse.ArgumentParser(description="SolderCraft-Regressionstests / regression tests")
+    ap = argparse.ArgumentParser(description="SketchAndSolder-Regressionstests / regression tests")
     ap.add_argument("tests", nargs="*", help="Testnamen, z. B. t72 (leer = alle)")
     ap.add_argument("--jobs", type=int, default=min(4, os.cpu_count() or 1), help="gleichzeitige Tests")
     ap.add_argument("--timeout", type=int, default=240, help="Sekunden je Test")

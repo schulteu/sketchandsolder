@@ -3,7 +3,7 @@ import sys, os, shutil, json, time, itertools, faulthandler
 faulthandler.dump_traceback_later(90, exit=True)
 os.environ["QT_QPA_PLATFORM"] = "offscreen"; sys.path.insert(0, sys.argv[1])
 os.environ["XDG_CONFIG_HOME"] = "/tmp/cfg115"; shutil.rmtree("/tmp/cfg114", ignore_errors=True)
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtCore import Qt, QPointF
 from PySide6.QtTest import QTest
 from PySide6.QtWidgets import QApplication

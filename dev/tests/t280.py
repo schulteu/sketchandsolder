@@ -4,7 +4,7 @@ import sys, os, shutil, faulthandler, json, ast, threading, http.server
 from datetime import date
 faulthandler.dump_traceback_later(110, exit=True)
 os.environ.update(QT_QPA_PLATFORM="offscreen", XDG_CONFIG_HOME="/tmp/cfgt280"); shutil.rmtree("/tmp/cfgt280", ignore_errors=True); sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication
 from PySide6.QtTest import QTest
 from PySide6.QtCore import QTimer, Qt
@@ -64,7 +64,7 @@ for lang in ("de", "en"):
     allok = "Alles ist aktuell, es sind keine Sicherheitslücken gemeldet."
     for n in (ES, SH): serve(n, ver[n])
     case("alles aktuell", "3.14.10", "win32", ["ok"] * 3, [allok]); case("Linux", "3.14.3", "linux", ["ok"] * 3, [allok])
-    ok(f"{lang}: Kennung nennt nur das Programm", {a for _p, a in SEEN} == {f"SolderCraft/{L.VERSION}"}, SEEN)
+    ok(f"{lang}: Kennung nennt nur das Programm", {a for _p, a in SEEN} == {f"SketchAndSolder/{L.VERSION}"}, SEEN)
     z = case("Python-Update", "3.14.3", "win32", ["update", "ok", "ok"], absent=[allok]); ok(f"{lang}: 3.14.10, keine Vorabversion", z.tab.item(0, 2).text() == "3.14.10")
     case("Python nur Quelltext", "3.13.17", "win32", ["update", "ok", "ok"]); z = case("Python ohne Pflege", "3.10.11", "win32", ["bad", "ok", "ok"], absent=[allok]); ok(f"{lang}: 3.15.3 empfohlen", "3.15.3" in z.info.toPlainText())
     case("Python unbekannt", "3.16.0", "win32", ["error", "ok", "ok"], absent=[allok])

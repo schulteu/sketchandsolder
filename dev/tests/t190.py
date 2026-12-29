@@ -8,7 +8,7 @@ def ok(n, c, x=""): print(("ok   " if c else "FAIL ") + n, x if not c else "", f
 errs = []; sys.excepthook = lambda *a: (errs.append(a), sys.__excepthook__(*a))
 if OLD:      # echte alte Projektdatei mit der alten Programmversion schreiben
     code = '''import sys,os; sys.path.insert(0,sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication
 a=QApplication([]); w=L.MainWindow(); m,v=w.model,w.view
 for i,t in enumerate(("mcu_teensy_40","carrier_dip8","breakout_sop8")):
@@ -16,7 +16,7 @@ for i,t in enumerate(("mcu_teensy_40","carrier_dip8","breakout_sop8")):
     c=v.make_comp(e,3+i*12,4,0); m.next_id+=1; m.components.append(c)
 open(sys.argv[2],"w",encoding="utf-8").write(m.dump()); os._exit(0)'''
     subprocess.run([sys.executable, "-c", code, OLD, "/tmp/alt25j.lrp"], check=True)
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication, QLabel
 from PySide6.QtGui import QImage, QPainter
 from PySide6.QtCore import Qt, QRectF

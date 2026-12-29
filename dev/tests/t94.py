@@ -5,7 +5,7 @@ from pathlib import Path
 faulthandler.dump_traceback_later(50, exit=True)
 os.environ["QT_QPA_PLATFORM"] = "offscreen"; sys.path.insert(0, sys.argv[1])
 os.environ["XDG_CONFIG_HOME"] = "/tmp/cfg94"; shutil.rmtree("/tmp/cfg94", ignore_errors=True)
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication, QMessageBox
 from PySide6.QtCore import QTimer
 OUT = Path(sys.argv[3] if len(sys.argv) > 3 else "/tmp/t94"); shutil.rmtree(OUT, ignore_errors=True); OUT.mkdir(parents=True)

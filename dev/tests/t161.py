@@ -2,7 +2,7 @@
 import sys, os, shutil, re, math, faulthandler
 faulthandler.dump_traceback_later(100, exit=True)
 os.environ.update(QT_QPA_PLATFORM="offscreen", XDG_CONFIG_HOME="/tmp/cfgt161"); shutil.rmtree("/tmp/cfgt161", ignore_errors=True); sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 import numpy as np, pymupdf
 from collections import Counter
 from pathlib import Path
@@ -79,7 +79,7 @@ said = []; QMessageBox.information = staticmethod(lambda *a: said.append(a[2]));
 QFileDialog.getSaveFileName = staticmethod(lambda *a: (OUT + "/x_isolation", "")); [Path(OUT, n).unlink(missing_ok=True) for n in ("x_isolation.nc", "x_outline.nc")]; d.mill_btn.click(); ok("Zwei Dateien gespeichert", all(Path(OUT, n).stat().st_size > 300 for n in ("x_isolation.nc", "x_outline.nc")) and said); Path(OUT, "x_isolation.nc").unlink(); d.mill_btn.click(); ok("Vorhandene Umrissdatei nur nach Rückfrage", len(ask) == 1 and not Path(OUT, "x_isolation.nc").exists())
 QFileDialog.getSaveFileName = staticmethod(lambda *a: (OUT + "/y.pdf", "")); d.tabs.setCurrentIndex(1); app.processEvents(); d.grab().save(OUT + "/etchtab.png"); d.etch_btn.click(); ok("PDF gespeichert", Path(OUT, "y.pdf").exists()); d.feed.setValue(222); d.reject(); d = L.FabDialog(w); ok("Eingaben gemerkt", d.feed.value() == 222 and d.outline.isChecked()); ok("Projekt unverändert", m.dump() == before)
 m.kind = "dot"; said.clear(); w.open_fab(); ok("Lochraster: nur Hinweis", len(said) == 1); m.kind = "pad"
-src = open(sys.argv[1] + "/SolderCraft.py", encoding="utf-8").read(); part = src[src.index("MILL_SAFE_Z ="):src.index("MANUAL = ")]; import ast
+src = open(sys.argv[1] + "/SketchAndSolder.py", encoding="utf-8").read(); part = src[src.index("MILL_SAFE_Z ="):src.index("MANUAL = ")]; import ast
 tree = ast.parse(part); miss = [n.args[0].value for n in ast.walk(tree) if isinstance(n, ast.Call) and getattr(n.func, "id", "") == "T" and isinstance(n.args[0], ast.Constant) and n.args[0].value not in L.EN]; ok("Alles übersetzt", not miss, miss)
 L.set_lang("en"); d = L.FabDialog(w); ok("Englisch", "52 cuts" in d.result.text() or "cuts" in d.result.text(), d.result.text())
 ok("keine Fehler", not errs); os._exit(0)

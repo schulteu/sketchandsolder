@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-# SolderCraft
+# SketchAndSolder
 # Copyright 2026 Uwe Schultes, DL9UWE
 # SPDX-License-Identifier: GPL-3.0-only
 #
@@ -11,16 +11,16 @@
 # You should have received a copy of the GNU General Public License along with this program (file LICENSE).
 # If not, see <https://www.gnu.org/licenses/>. Additional terms under section 7 (author notices): see the file NOTICE.
 """
-SolderCraft  -  Prototypen auf Loch-, Streifenraster- und Pad-Platinen planen: Bauteile anordnen, verdrahten, berechnen
-(bis 2026-12-23g „Lochraster-Editor“, bis 2026-12-27w „SolderBench“; das Projektformat .lrp bleibt)
+SketchAndSolder  -  Prototypen auf Loch-, Streifenraster- und Pad-Platinen planen: Bauteile anordnen, verdrahten, berechnen
+(bis 2026-12-23g „Lochraster-Editor“, bis 2026-12-27w „SolderBench“, bis 2026-12-28j „SolderCraft“; das Projektformat .lrp bleibt)
 Autor:         Uwe Schultes, DL9UWE – vollständig durch „Vibecoding mit Claude“ erstellt
 Lizenz:        GNU General Public License, Version 3 (siehe LICENSE, NOTICE und Menü Hilfe > Info): freie Nutzung, Änderung
                und Weitergabe; weitergegebene Fassungen bleiben mit Quellcode unter derselben Lizenz und nennen den Autor.
 Abhängigkeit:  Python ab 3.15 und PySide6 ab 6.12, siehe requirements.txt (python -m pip install -r requirements.txt)
-Start:         Windows: SolderCraft.bat (prüft Python, installiert fehlende Module nach Hinweis, startet ohne Konsole;
+Start:         Windows: SketchAndSolder.bat (prüft Python, installiert fehlende Module nach Hinweis, startet ohne Konsole;
                eine .lrp-Datei darauf ziehen öffnet das Projekt).
-               Linux: sh SolderCraft.sh [Projekt.lrp] (gleiche Prüfungen, Module in eigener Python-Umgebung unter
-               ~/.local/share/SolderCraft). Von Hand: python SolderCraft.py [Projekt.lrp]
+               Linux: sh SketchAndSolder.sh [Projekt.lrp] (gleiche Prüfungen, Module in eigener Python-Umgebung unter
+               ~/.local/share/SketchAndSolder). Von Hand: python SketchAndSolder.py [Projekt.lrp]
 
 Knopfleiste: Symbole, Name und Taste erscheinen beim Darüberfahren (gezeichnet in _draw_tool_icon, Liste im Handbuch).
 
@@ -31,7 +31,7 @@ Handbuch für Anwender: Hilfe > Handbuch (F1), Texte in languages/manual_de.json
 manual_en.json (Auszeichnung siehe Abschnitt MANUAL dieser Datei), mit Suche.
 
 Sprachdateien: Ordner languages/ neben dieser Datei, durch Hashcodes geschützt (LANG_HASHES). Fehlt eine Datei oder ist sie verändert,
-startet SolderCraft auf Deutsch und meldet das.
+startet SketchAndSolder auf Deutsch und meldet das.
 
 Bedienung
   Auswahl (S)     Bauteil anklicken/ziehen, Rahmen aufziehen, Entf löscht
@@ -214,7 +214,7 @@ Eigene Bauteile (Ordner library/ neben dieser Datei, F5 lädt neu; ein alter Ord
   sie in eine eigene Untergruppe der Kategorie, z. B. Röhrensockel mit geraden bzw. gebogenen Lötfahnen.
   Englische Oberfläche: optional "name_en", "info_en" (auch an Presets "name_en", an Parametern "label_en");
   fehlen sie, erscheint der deutsche Text. Sprache umschalten: Menü Sprache / Language.
-  Datenblätter: SolderCraft liefert seit 2026-12-25zs keine Hersteller-PDFs und keine Links mehr mit, die wichtigen Angaben stehen
+  Datenblätter: SketchAndSolder liefert seit 2026-12-25zs keine Hersteller-PDFs und keine Links mehr mit, die wichtigen Angaben stehen
   als Kennwerte ("specs", siehe unten) in den Eigenschaften. Eigene Datenblätter gehen weiter: "datasheet":
   "datasheets/transformers/mein_trafo.pdf" am Bauteil oder an einem Preset (auch eine Liste mehrerer Dateien oder eine Webadresse
   "https://…"). Relative Pfade gelten ab dem Programmordner. Der Ordner datasheets/ entsteht neben library/, sobald das erste PDF
@@ -339,11 +339,11 @@ from PySide6.QtWidgets import (QToolButton, QAbstractButton, QAbstractSpinBox, Q
 #  Sprache: Deutsch / English (Menü Sprache / Language, gespeichert in den Einstellungen)
 # ---------------------------------------------------------------------------
 SETTINGS = ("Lochraster", "Lochraster-Editor")   # bleibt trotz neuer Namen, damit gespeicherte Einstellungen erhalten bleiben
-APP_NAME = "SolderCraft"                          # Programmname (bis 2026-12-23g „Lochraster-Editor“, bis 2026-12-27w „SolderBench“)
-OLD_APP_NAMES = ("SolderBench",)                  # frühere Namen: dort liegende automatische Sicherungen werden weiter gefunden
+APP_NAME = "SketchAndSolder"                      # Programmname (bis 2026-12-23g „Lochraster-Editor“, bis 2026-12-27w „SolderBench“, bis 2026-12-28j „SolderCraft“)
+OLD_APP_NAMES = ("SolderCraft", "SolderBench")    # frühere Namen: dort liegende automatische Sicherungen werden weiter gefunden
 APP_AUTHOR = "Uwe Schultes"
 APP_CALLSIGN = "DL9UWE"
-APP_EMAIL = "info@soldercraft.de"                 # Kontaktadresse, steht im Info-Fenster, in README, SECURITY, NOTICE und SBOM
+APP_EMAIL = "info@sketchandsolder.de"             # Kontaktadresse, steht im Info-Fenster, in README, SECURITY, NOTICE und SBOM
 APP_LICENSE = "GNU General Public License v3.0"
 LANG = "de"
 NAME_EN = {}      # englische Namen aus JSON-Bauteilen ("name_en", "info_en", "label_en")
@@ -352,9 +352,9 @@ NAME_EN = {}      # englische Namen aus JSON-Bauteilen ("name_en", "info_en", "l
 # Hashcode nicht, wird sie nicht benutzt. Die Werte trägt dev/gen_languages.py ein, nie von Hand ändern. Neue Oberflächentexte:
 # im Programm T("deutscher Text"), Übersetzung in languages/en.json, danach python dev/gen_languages.py.
 LANG_HASHES = {
-    "en.json": "d8f6e6f796631ebec59cd07d3dff9571ca8ea82c7b86d54e74500d68703569da",
-    "manual_de.json": "f51d97ba9693a39de1cacb195210c8926c49c740ee3cbdc5b300f7dc83a552e7",
-    "manual_en.json": "1b943385484dee97fe8a77e900f1c352d2bcc8c3f7c99a11d0d24c08829e2049",
+    "en.json": "abfcff616466076a2d6383773f050d3920e331abe9c4494c7e082b8d2dcc8e2d",
+    "manual_de.json": "34eda1eb82e3d599db74eec91d227d07f89bd15c6964578b8795cb76cdaf1d44",
+    "manual_en.json": "660bb015793ff840f5bea6967fe648b51cceeaa190db7d082ea2318cdfbee888",
 }
 APP_DIR = Path(__file__).resolve().parent         # Programmordner
 
@@ -430,12 +430,12 @@ def lang_message():
             ("Das Handbuch gibt es nur auf Deutsch.", "The manual is only available in German.") if lost[2] else None)
     parts = []
     for k, (first, ui, fix) in enumerate((
-            ("SolderCraft benutzt diese Sprachdateien nicht:", "Die Oberfläche erscheint auf Deutsch.",
+            ("SketchAndSolder benutzt diese Sprachdateien nicht:", "Die Oberfläche erscheint auf Deutsch.",
              "Deine Projekte sind nicht betroffen. Zur Abhilfe den Ordner languages aus dem ZIP dieser Version neu in den "
-             "Programmordner kopieren und SolderCraft neu starten."),
-            ("SolderCraft does not use these language files:", "The user interface is shown in German.",
+             "Programmordner kopieren und SketchAndSolder neu starten."),
+            ("SketchAndSolder does not use these language files:", "The user interface is shown in German.",
              "Your projects are not affected. To fix this, copy the folder languages from the ZIP of this version into the "
-             "program folder again and restart SolderCraft."))):
+             "program folder again and restart SketchAndSolder."))):
         effects = ([ui] if lost[0] else []) + ([book[k]] if book else [])
         parts.append(first + "\n" + "\n".join(f"  • languages/{n}: {what[e][k]}" for n, e in LANG_ERRORS.items())
                      + "\n\n" + " ".join(effects) + " " + fix)
@@ -584,7 +584,7 @@ SHEET_METALS = {"cu": ("Kupfer", "#e0876a", "#6e2810"), "tin": ("Weißblech", "#
 # ---------------------------------------------------------------------------
 #  Bauteilbibliothek: eingebaute Bauteile + JSON-Dateien im Ordner library/
 # ---------------------------------------------------------------------------
-VERSION = "2026-12-28j"
+VERSION = "2026-12-29b"
 # Pinbeschriftung (Textformen mit "pinlabel": true): Faktor auf die Schrifthöhe aus der Bibliothek je Stufe.
 # "mittel" = Größe wie in den JSON-Dateien (seit 22.12.: 0,62 Raster für A, K, E …; 0,5 für GND, OUT …).
 PINLABEL_SCALE = {"klein": 0.7, "mittel": 1.0, "groß": 1.3}
@@ -1126,6 +1126,8 @@ STROKES = {
     "G": (3.4, "3.4,1.1 2.8,.3 2.1,0 1.3,0 .5,.5 0,1.7 0,4.3 .5,5.5 1.3,6 2.1,6 2.8,5.7 3.4,4.9 3.4,3.3 2,3.3"),
     "a": (3, "3,2 3,6|3,2.9 2.4,2.2 1.8,2 1,2 .3,2.5 0,3.3 0,4.7 .3,5.5 1,6 1.8,6 2.4,5.8 3,5.1"),
     "f": (1.8, "1.8,.1 1.4,0 1,.1 .7,.5 .6,1.1 .6,6|0,2 1.6,2"), "t": (1.8, ".6,.4 .6,5 .8,5.7 1.3,6 1.8,6|0,2 1.7,2"), "v": (2.8, "0,2 1.4,6 2.8,2"),
+    "w": (3.8, "0,2 1,6 1.9,2.6 2.8,6 3.8,2"), "k": (2.7, "0,0 0,6|2.5,2 0,4.3|1,3.5 2.7,6"), ".": (0.2, ".1,5.7 .1,6"),
+    "s": (2.6, "2.6,2.7 2.1,2.1 1.5,2 1,2 .3,2.3 .1,2.9 .4,3.5 2.2,4.3 2.6,4.9 2.4,5.6 1.8,6 1,6 .4,5.8 0,5.2"),
     "h": (3, "0,0 0,6|0,3.2 .6,2.4 1.4,2 2,2 2.7,2.4 3,3.2 3,6"), "-": (2, "0,3.2 2,3.2"),
     "0": (3, "1,0 .3,.6 0,1.7 0,4.3 .3,5.4 1,6 2,6 2.7,5.4 3,4.3 3,1.7 2.7,.6 2,0 1,0"), "1": (1.3, "0,1.3 1.3,0 1.3,6"),
     "2": (3, "0,1.2 .4,.4 1.1,0 1.9,0 2.7,.5 3,1.3 2.9,2.1 0,6 3,6"),
@@ -2618,7 +2620,7 @@ def import_user_data(path):
         pdfs = [n for n in names if n.startswith("datasheets/") and n[len("datasheets/"):]
                 and ".." not in n and not n.endswith("/") and "\\" not in n]
         if t_name not in names and d_name not in names and not pdfs:
-            raise ValueError(T("Diese Datei enthält keine eigenen Daten von SolderCraft."))
+            raise ValueError(T("Diese Datei enthält keine eigenen Daten von SketchAndSolder."))
         LIB_DIR.mkdir(parents=True, exist_ok=True)
         DS_DIR.mkdir(parents=True, exist_ok=True)
         for n in sorted(pdfs):                       # zuerst die PDFs, damit die Verweise stimmen
@@ -2691,39 +2693,38 @@ def pdf_icon():
 
 # ---------------------------------------------------------------------------
 #  Programmsymbol: Strubbelkopf hinter der Lochrasterplatine (eigene Zeichnung, als SVG im Code, 512er Raster)
-#  APP_ICON_SVG = ganze Szene ab 48 Pixel, APP_ICON_SVG_SMALL = nur Kopf, Glühbirne und Platine für 16 bis 32 Pixel
+#  APP_ICON_SVG = ganze Szene mit dem Schriftzug „Sketch&Solder“ ab 48 Pixel, APP_ICON_SVG_SMALL = nur Kopf, Glühbirne und Platine für 16 bis 32 Pixel
 # ---------------------------------------------------------------------------
-APP_ICON_SVG = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" xmlns:c2pa="http://c2pa.org/manifest"><rect x="14"
-y="14" width="484" height="484" rx="104" fill="#2b2f6b" stroke="#231b2e" stroke-width="12"/><g
-transform="translate(338 106) rotate(12) scale(0.72)"><path d="M-65.8 -42.0L-90.1 -56.0" fill="none"
-stroke="#ffd83a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" /><path d="M-32.1 -72.9L-44.0
--98.3" fill="none" stroke="#ffd83a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" /><path
-d="M32.1 -72.9L44.0 -98.3" fill="none" stroke="#ffd83a" stroke-width="12" stroke-linecap="round"
-stroke-linejoin="round" /><path d="M65.8 -42.0L90.1 -56.0" fill="none" stroke="#ffd83a" stroke-width="12"
-stroke-linecap="round" stroke-linejoin="round" /><path d="M76.0 -4.0L104.0 -4.0" fill="none" stroke="#ffd83a"
-stroke-width="12" stroke-linecap="round" stroke-linejoin="round" /><path d="M-76.0 -4.0L-104.0 -4.0" fill="none"
-stroke="#ffd83a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" /><path d="M-20 46C-20 30 -52
-22 -52 -10A52 52 0 0 1 52 -10C52 22 20 30 20 46Z" fill="#ffe14d" stroke="#231b2e" stroke-width="9"
-stroke-linecap="round" stroke-linejoin="round" /><path d="M-32 -14A32 32 0 0 1 -8 -42" fill="none"
-stroke="#fffbe0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><path d="M-9 42L-15 8L-5 16L0
-6L5 16L15 8L9 42" fill="none" stroke="#d9780f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"
-/><path d="M-20 46H20V66Q20 78 8 78H-8Q-20 78 -20 66Z" fill="#b9c3cf" stroke="#231b2e" stroke-width="9"
-stroke-linecap="round" stroke-linejoin="round" /><path d="M-18 61H18" fill="none" stroke="#231b2e"
-stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(228 400)
-scale(.86) translate(-240 -400)"><path d="M118 300C92 270 84 236 92 200L126 222C116 178 124 140 144 112L170
-172C178 128 200 96 232 78L236 150C258 118 282 108 306 118L296 176C322 164 342 168 356 180L336 212C364 214 378
-226 384 240C376 274 366 292 356 304Z" fill="#19b5a5" stroke="#231b2e" stroke-width="11" stroke-linecap="round"
-stroke-linejoin="round" /><ellipse cx="124" cy="288" rx="20" ry="26" fill="#f6c39a" stroke="#231b2e"
-stroke-width="9" transform="rotate(0 124 288)"/><ellipse cx="352" cy="288" rx="20" ry="26" fill="#f6c39a"
-stroke="#231b2e" stroke-width="9" transform="rotate(0 352 288)"/><path d="M136 290C132 224 176 202 238 202C300
-202 344 224 340 290C338 352 300 390 238 390C176 390 138 352 136 290Z" fill="#f6c39a" stroke="#231b2e"
-stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><path d="M150 236L176 206L196 232L220 200L244
-228L270 200L290 230L312 212L326 240C310 206 280 196 238 196C196 196 166 208 150 236Z" fill="#19b5a5"
-stroke="#231b2e" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" /><path d="M150 238L178 206L196
-234L220 202L244 230L270 202L290 232L312 212L326 240" fill="none" stroke="#231b2e" stroke-width="8"
-stroke-linecap="round" stroke-linejoin="round" /><circle cx="192" cy="282" r="39" fill="#ffffff"
-stroke="#231b2e" stroke-width="9"/><circle cx="204" cy="268" r="16" fill="#231b2e" stroke="#231b2e"
-stroke-width="0"/><circle cx="199.2" cy="262.4" r="5.12" fill="#ffffff" stroke="#231b2e"
+APP_ICON_SVG = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect x="14" y="14" width="484" height="484"
+rx="104" fill="#2b2f6b" stroke="#231b2e" stroke-width="12"/><g transform="translate(338 106) rotate(12)
+scale(0.72)"><path d="M-65.8 -42.0L-90.1 -56.0" fill="none" stroke="#ffd83a" stroke-width="12"
+stroke-linecap="round" stroke-linejoin="round" /><path d="M-32.1 -72.9L-44.0 -98.3" fill="none" stroke="#ffd83a"
+stroke-width="12" stroke-linecap="round" stroke-linejoin="round" /><path d="M32.1 -72.9L44.0 -98.3" fill="none"
+stroke="#ffd83a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" /><path d="M65.8 -42.0L90.1
+-56.0" fill="none" stroke="#ffd83a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" /><path
+d="M76.0 -4.0L104.0 -4.0" fill="none" stroke="#ffd83a" stroke-width="12" stroke-linecap="round"
+stroke-linejoin="round" /><path d="M-76.0 -4.0L-104.0 -4.0" fill="none" stroke="#ffd83a" stroke-width="12"
+stroke-linecap="round" stroke-linejoin="round" /><path d="M-20 46C-20 30 -52 22 -52 -10A52 52 0 0 1 52 -10C52 22
+20 30 20 46Z" fill="#ffe14d" stroke="#231b2e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"
+/><path d="M-32 -14A32 32 0 0 1 -8 -42" fill="none" stroke="#fffbe0" stroke-width="9" stroke-linecap="round"
+stroke-linejoin="round" /><path d="M-9 42L-15 8L-5 16L0 6L5 16L15 8L9 42" fill="none" stroke="#d9780f"
+stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><path d="M-20 46H20V66Q20 78 8 78H-8Q-20 78
+-20 66Z" fill="#b9c3cf" stroke="#231b2e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><path
+d="M-18 61H18" fill="none" stroke="#231b2e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"
+/></g><g transform="translate(228 400) scale(.86) translate(-240 -400)"><path d="M118 300C92 270 84 236 92
+200L126 222C116 178 124 140 144 112L170 172C178 128 200 96 232 78L236 150C258 118 282 108 306 118L296 176C322
+164 342 168 356 180L336 212C364 214 378 226 384 240C376 274 366 292 356 304Z" fill="#19b5a5" stroke="#231b2e"
+stroke-width="11" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="124" cy="288" rx="20" ry="26"
+fill="#f6c39a" stroke="#231b2e" stroke-width="9" transform="rotate(0 124 288)"/><ellipse cx="352" cy="288"
+rx="20" ry="26" fill="#f6c39a" stroke="#231b2e" stroke-width="9" transform="rotate(0 352 288)"/><path d="M136
+290C132 224 176 202 238 202C300 202 344 224 340 290C338 352 300 390 238 390C176 390 138 352 136 290Z"
+fill="#f6c39a" stroke="#231b2e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><path d="M150
+236L176 206L196 232L220 200L244 228L270 200L290 230L312 212L326 240C310 206 280 196 238 196C196 196 166 208 150
+236Z" fill="#19b5a5" stroke="#231b2e" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" /><path
+d="M150 238L178 206L196 234L220 202L244 230L270 202L290 232L312 212L326 240" fill="none" stroke="#231b2e"
+stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><circle cx="192" cy="282" r="39"
+fill="#ffffff" stroke="#231b2e" stroke-width="9"/><circle cx="204" cy="268" r="16" fill="#231b2e"
+stroke="#231b2e" stroke-width="0"/><circle cx="199.2" cy="262.4" r="5.12" fill="#ffffff" stroke="#231b2e"
 stroke-width="0"/><circle cx="288" cy="282" r="33" fill="#ffffff" stroke="#231b2e" stroke-width="9"/><circle
 cx="298" cy="270" r="11" fill="#231b2e" stroke="#231b2e" stroke-width="0"/><circle cx="294.7" cy="266.15"
 r="3.52" fill="#ffffff" stroke="#231b2e" stroke-width="0"/><path d="M156 232Q178 218 206 226" fill="none"
@@ -2732,75 +2733,145 @@ rx="21" ry="17" fill="#ec9f78" stroke="#231b2e" stroke-width="9" transform="rota
 352Q220 340 234 352T276 346" fill="none" stroke="#231b2e" stroke-width="9" stroke-linecap="round"
 stroke-linejoin="round" /><ellipse cx="160" cy="330" rx="12" ry="7" fill="#c98d68" stroke="#231b2e"
 stroke-width="0" transform="rotate(0 160 330)"/><ellipse cx="318" cy="328" rx="13" ry="7" fill="#c98d68"
-stroke="#231b2e" stroke-width="0" transform="rotate(0 318 328)"/></g><rect x="52" y="376" width="408"
-height="104" rx="16" fill="#d9974a" stroke="#231b2e" stroke-width="10"/><circle cx="88" cy="408" r="13"
-fill="#ffd9a0" stroke="#231b2e" stroke-width="0"/><circle cx="88" cy="408" r="6" fill="#231b2e" stroke="#231b2e"
-stroke-width="0"/><circle cx="88" cy="448" r="13" fill="#ffd9a0" stroke="#231b2e" stroke-width="0"/><circle
-cx="88" cy="448" r="6" fill="#231b2e" stroke="#231b2e" stroke-width="0"/><circle cx="130" cy="408" r="13"
-fill="#ffd9a0" stroke="#231b2e" stroke-width="0"/><circle cx="130" cy="408" r="6" fill="#231b2e"
-stroke="#231b2e" stroke-width="0"/><circle cx="130" cy="448" r="13" fill="#ffd9a0" stroke="#231b2e"
-stroke-width="0"/><circle cx="130" cy="448" r="6" fill="#231b2e" stroke="#231b2e" stroke-width="0"/><circle
-cx="172" cy="408" r="13" fill="#ffd9a0" stroke="#231b2e" stroke-width="0"/><circle cx="172" cy="408" r="6"
-fill="#231b2e" stroke="#231b2e" stroke-width="0"/><circle cx="172" cy="448" r="13" fill="#ffd9a0"
-stroke="#231b2e" stroke-width="0"/><circle cx="172" cy="448" r="6" fill="#231b2e" stroke="#231b2e"
-stroke-width="0"/><circle cx="214" cy="408" r="13" fill="#ffd9a0" stroke="#231b2e" stroke-width="0"/><circle
-cx="214" cy="408" r="6" fill="#231b2e" stroke="#231b2e" stroke-width="0"/><circle cx="214" cy="448" r="13"
-fill="#ffd9a0" stroke="#231b2e" stroke-width="0"/><circle cx="214" cy="448" r="6" fill="#231b2e"
-stroke="#231b2e" stroke-width="0"/><circle cx="256" cy="408" r="13" fill="#ffd9a0" stroke="#231b2e"
-stroke-width="0"/><circle cx="256" cy="408" r="6" fill="#231b2e" stroke="#231b2e" stroke-width="0"/><circle
-cx="256" cy="448" r="13" fill="#ffd9a0" stroke="#231b2e" stroke-width="0"/><circle cx="256" cy="448" r="6"
-fill="#231b2e" stroke="#231b2e" stroke-width="0"/><circle cx="298" cy="408" r="13" fill="#ffd9a0"
-stroke="#231b2e" stroke-width="0"/><circle cx="298" cy="408" r="6" fill="#231b2e" stroke="#231b2e"
-stroke-width="0"/><circle cx="298" cy="448" r="13" fill="#ffd9a0" stroke="#231b2e" stroke-width="0"/><circle
-cx="298" cy="448" r="6" fill="#231b2e" stroke="#231b2e" stroke-width="0"/><circle cx="340" cy="408" r="13"
-fill="#ffd9a0" stroke="#231b2e" stroke-width="0"/><circle cx="340" cy="408" r="6" fill="#231b2e"
-stroke="#231b2e" stroke-width="0"/><circle cx="340" cy="448" r="13" fill="#ffd9a0" stroke="#231b2e"
-stroke-width="0"/><circle cx="340" cy="448" r="6" fill="#231b2e" stroke="#231b2e" stroke-width="0"/><circle
-cx="382" cy="408" r="13" fill="#ffd9a0" stroke="#231b2e" stroke-width="0"/><circle cx="382" cy="408" r="6"
-fill="#231b2e" stroke="#231b2e" stroke-width="0"/><circle cx="382" cy="448" r="13" fill="#ffd9a0"
-stroke="#231b2e" stroke-width="0"/><circle cx="382" cy="448" r="6" fill="#231b2e" stroke="#231b2e"
-stroke-width="0"/><circle cx="424" cy="408" r="13" fill="#ffd9a0" stroke="#231b2e" stroke-width="0"/><circle
-cx="424" cy="408" r="6" fill="#231b2e" stroke="#231b2e" stroke-width="0"/><circle cx="424" cy="448" r="13"
-fill="#ffd9a0" stroke="#231b2e" stroke-width="0"/><circle cx="424" cy="448" r="6" fill="#231b2e"
-stroke="#231b2e" stroke-width="0"/><path d="M214 408H298V448" fill="none" stroke="#e2483d" stroke-width="11"
-stroke-linecap="round" stroke-linejoin="round" /><path d="M78 398Q74 356 108 356Q142 356 138 398Q128 410 118
-398Q108 410 98 398Q88 410 78 398Z" fill="#f6c39a" stroke="#231b2e" stroke-width="9" stroke-linecap="round"
-stroke-linejoin="round" /><path d="M98 396V380M118 396V380" fill="none" stroke="#231b2e" stroke-width="6"
-stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(414 326) rotate(10) scale(0.86)"><path
-d="M-7 -100L0 -150L7 -100Z" fill="#e8edf2" stroke="#231b2e" stroke-width="8" stroke-linecap="round"
-stroke-linejoin="round" /><path d="M-11 -48H11V-104H-11Z" fill="#aeb9c6" stroke="#231b2e" stroke-width="9"
-stroke-linecap="round" stroke-linejoin="round" /><path d="M-24 -48H24V-36H-24Z" fill="#59636f" stroke="#231b2e"
-stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><path d="M-17 -36H17L20 50Q20 64 0 64Q-20 64
--20 50Z" fill="#ff6b2c" stroke="#231b2e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"
-/><circle cx="0" cy="-152" r="8" fill="#ffe14d" stroke="#231b2e" stroke-width="0"/></g><g
-transform="translate(436 178) scale(0.6)"><path d="M0 0C-16 -14 16 -26 0 -42C-14 -56 12 -66 2 -80" fill="none"
-stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /></g><path d="M378 340Q380 314
-404 316L434 322Q450 328 446 346L440 374Q432 390 410 386L392 382Q374 374 378 340Z" fill="#f6c39a"
-stroke="#231b2e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><path d="M402 338L440 344M398
-356L438 362" fill="none" stroke="#231b2e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"
-/><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxNjJhZjk4Zi1lNGU4LTQ2NmItYTM4MC05NmE2M2Q5Y2I0YjMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaDHTnYsoVGAq8YW+Z4V+vWsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5NzU0MGY5MS01NjgwLTQ5MmItYTVjMS02NGY0OWNjOWQ4NThscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoUL9nFVFt3s6G+HT6LjhmqQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggZPPLpzZ+DFx8+BB0crvsY+C5Nm/BkSsw6LNR+Jywv/OkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGuhxftmbqUX0meVVuHadMEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEEeHMoi3srjZdUrGJE4BZbZvavKCSJpcLvffyzK2VEGZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSLsZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE2MmFmOThmLWU0ZTgtNDY2Yi1hMzgwLTk2YTYzZDljYjRiMy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjU4MTMyMDUwLWYzMzgtNGUyNy04YTQ5LWNjOGE4NzFhNTJmMnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBk88unNn4MXHz4EHRyu+xj4Lk2b8GRKzDos1H4nLC/86JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggoncqb1h+mOmnXO1DJV7YakGEex4dvdPVDcBot2aejH6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggk8pPPFqMbOhE96sGoGeYk768avs+3FtJeFy8PlAnxQB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMYFm1TOxBXs+BiWosgPgidWYrMoXkuCPWd7U6nvbcjGcHXGC53eE2jtNKl1pmXJ01dCltn+EQaMYiD5e2N5CF0=</c2pa:manifest></metadata></svg>'''
-APP_ICON_SVG_SMALL = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" xmlns:c2pa="http://c2pa.org/manifest"><rect x="4"
-y="4" width="504" height="504" rx="104" fill="#2b2f6b"/><path d="M72 340C30 290 30 220 44 160L104 206C96 140 116
-90 150 56L196 130C220 100 236 90 262 84L300 150C340 130 372 130 404 140L396 196C440 210 460 260 440 340Z"
-fill="#19c4b2" stroke="#231b2e" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" /><g
-transform="translate(410 92) rotate(0) scale(1.3)"><path d="M-20 46C-20 30 -52 22 -52 -10A52 52 0 0 1 52 -10C52
-22 20 30 20 46Z" fill="#ffe14d" stroke="#231b2e" stroke-width="11" stroke-linecap="round"
-stroke-linejoin="round" /><path d="M-32 -14A32 32 0 0 1 -8 -42" fill="none" stroke="#fffbe0" stroke-width="11"
-stroke-linecap="round" stroke-linejoin="round" /><path d="M-9 42L-15 8L-5 16L0 6L5 16L15 8L9 42" fill="none"
-stroke="#d9780f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><path d="M-20 46H20V66Q20 78
-8 78H-8Q-20 78 -20 66Z" fill="#b9c3cf" stroke="#231b2e" stroke-width="11" stroke-linecap="round"
-stroke-linejoin="round" /><path d="M-18 61H18" fill="none" stroke="#231b2e" stroke-width="8"
-stroke-linecap="round" stroke-linejoin="round" /></g><path d="M88 330C84 236 176 206 256 206C336 206 428 236 424
-330C420 430 336 480 256 480C176 480 92 430 88 330Z" fill="#f6c39a" stroke="#231b2e" stroke-width="0"
-stroke-linecap="round" stroke-linejoin="round" /><circle cx="176" cy="322" r="66" fill="#ffffff"
-stroke="#231b2e" stroke-width="15"/><circle cx="336" cy="322" r="66" fill="#ffffff" stroke="#231b2e"
-stroke-width="15"/><circle cx="192" cy="304" r="32" fill="#231b2e" stroke="#231b2e" stroke-width="0"/><circle
-cx="352" cy="304" r="32" fill="#231b2e" stroke="#231b2e" stroke-width="0"/><rect x="16" y="404" width="480"
-height="92" rx="20" fill="#e8a04c"/><rect x="64" y="432" width="32" height="32" fill="#231b2e"/><rect x="160"
-y="432" width="32" height="32" fill="#231b2e"/><rect x="256" y="432" width="32" height="32"
-fill="#231b2e"/><rect x="352" y="432" width="32" height="32" fill="#231b2e"/><rect x="416" y="432" width="32"
-height="32"
-fill="#231b2e"/><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxN2VhNGQ3ZS01ZjIyLTQ5NGEtODI0Mi0yN2I2M2RhNTNhNmYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaAVRQ5FO9ANNteaDg01Tk5wAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2ZDZhNTNiOC0xZmY1LTQyNDAtYjY3Yy1lOTcxYjk4MTkwNWZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoJaXDlvm4KALMpMGIMPnXugAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggWzcHn6W/MiQqgTR6RuBpoR3zo26eX1Aukruq4XJhoDykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLDUSvH3NUZtI1w6OwaFOmoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILhQjp9Wj/dPQ8b3sx75E8IJSnbU3krePZ+l4WqiP6WlZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQhnZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE3ZWE0ZDdlLTVmMjItNDk0YS04MjQyLTI3YjYzZGE1M2E2Zi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmY1NzA0YjExLWY3N2EtNDM3My1iMGU0LTFkNDllMzUwNTI5ZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBbNwefpb8yJCqBNHpG4GmhHfOjbp5fUC6Su6rhcmGgPKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggt/X5GP3N7lk9nR8p74LsHmSrbmfuGpkJuGNugDFJwfWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggOn6gO84YnUTq58HoNs2Z18tgWWKTIaau9E+doUgCqzl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEYwkyw/+3NvqecV1lkwDJExznM2l0vTbtL1X8XpXrT0I1XJ+Ls/4o5X3wTGqGYm6bDYJTwryObwDRCp+GY7p7M=</c2pa:manifest></metadata></svg>'''
+stroke="#231b2e" stroke-width="0" transform="rotate(0 318 328)"/></g><rect x="38" y="376" width="436"
+height="106" rx="18" fill="#d9974a" stroke="#231b2e" stroke-width="10"/><circle cx="76" cy="400" r="11"
+fill="#ffd9a0" stroke="#231b2e" stroke-width="0"/><circle cx="76" cy="400" r="5.5" fill="#231b2e"
+stroke="#231b2e" stroke-width="0"/><circle cx="116" cy="400" r="11" fill="#ffd9a0" stroke="#231b2e"
+stroke-width="0"/><circle cx="116" cy="400" r="5.5" fill="#231b2e" stroke="#231b2e" stroke-width="0"/><circle
+cx="156" cy="400" r="11" fill="#ffd9a0" stroke="#231b2e" stroke-width="0"/><circle cx="156" cy="400" r="5.5"
+fill="#231b2e" stroke="#231b2e" stroke-width="0"/><circle cx="196" cy="400" r="11" fill="#ffd9a0"
+stroke="#231b2e" stroke-width="0"/><circle cx="196" cy="400" r="5.5" fill="#231b2e" stroke="#231b2e"
+stroke-width="0"/><circle cx="236" cy="400" r="11" fill="#ffd9a0" stroke="#231b2e" stroke-width="0"/><circle
+cx="236" cy="400" r="5.5" fill="#231b2e" stroke="#231b2e" stroke-width="0"/><circle cx="276" cy="400" r="11"
+fill="#ffd9a0" stroke="#231b2e" stroke-width="0"/><circle cx="276" cy="400" r="5.5" fill="#231b2e"
+stroke="#231b2e" stroke-width="0"/><circle cx="316" cy="400" r="11" fill="#ffd9a0" stroke="#231b2e"
+stroke-width="0"/><circle cx="316" cy="400" r="5.5" fill="#231b2e" stroke="#231b2e" stroke-width="0"/><circle
+cx="356" cy="400" r="11" fill="#ffd9a0" stroke="#231b2e" stroke-width="0"/><circle cx="356" cy="400" r="5.5"
+fill="#231b2e" stroke="#231b2e" stroke-width="0"/><circle cx="396" cy="400" r="11" fill="#ffd9a0"
+stroke="#231b2e" stroke-width="0"/><circle cx="396" cy="400" r="5.5" fill="#231b2e" stroke="#231b2e"
+stroke-width="0"/><circle cx="436" cy="400" r="11" fill="#ffd9a0" stroke="#231b2e" stroke-width="0"/><circle
+cx="436" cy="400" r="5.5" fill="#231b2e" stroke="#231b2e" stroke-width="0"/><path d="M196 400H316" fill="none"
+stroke="#e2483d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(53
+466)"><path d="M29.1 -40.5V-31.6Q26.2 -33.2 23.4 -34Q20.6 -34.7 18.2 -34.7Q14.9 -34.7 13.3 -33.7Q11.8 -32.6 11.8
+-30.4Q11.8 -28.7 12.8 -27.8Q13.9 -26.8 16.7 -26.1L20.5 -25.2Q26.5 -23.8 28.9 -21Q31.4 -18.1 31.4 -12.9Q31.4 -5.9
+28 -2.6Q24.5 0.8 17.3 0.8Q14 0.8 10.6 0.1Q7.2 -0.7 3.8 -2.2V-11.3Q7.2 -9.2 10.4 -8.1Q13.5 -7 16.5 -7Q19.5 -7 21
+-8.2Q22.6 -9.4 22.6 -11.5Q22.6 -13.5 21.6 -14.6Q20.5 -15.6 17.2 -16.5L13.7 -17.4Q8.4 -18.7 5.9 -21.7Q3.5 -24.6
+3.5 -29.6Q3.5 -35.8 6.9 -39.2Q10.3 -42.6 16.7 -42.6Q19.6 -42.6 22.7 -42Q25.8 -41.5 29.1 -40.5ZM39.1
+-43.6H47.6V-19.8L57.3 -31.4H67.2L54.2 -17L68.2 0H57.9L47.6 -13.1V0H39.1ZM97.9 -15.8V-12.9H78.1Q78.4 -9.4 80.2
+-7.6Q82.1 -5.9 85.4 -5.9Q88.1 -5.9 90.9 -6.8Q93.7 -7.7 96.7 -9.6V-1.9Q93.6 -0.6 90.6 0.1Q87.6 0.8 84.6 0.8Q77.4
+0.8 73.4 -3.5Q69.4 -7.8 69.4 -15.7Q69.4 -23.3 73.3 -27.7Q77.3 -32.1 84.1 -32.1Q90.4 -32.1 94.2 -27.7Q97.9 -23.2
+97.9 -15.8ZM89.2 -19.1Q89.2 -21.9 87.8 -23.7Q86.4 -25.4 84.1 -25.4Q81.6 -25.4 80.1 -23.8Q78.5 -22.2 78.2
+-19.1ZM113.6 -40.3V-31.4H122.4V-24.2H113.6V-10.9Q113.6 -8.7 114.4 -7.9Q115.1 -7.2 117.3 -7.2H121.6V0H114.4Q109.3
+0 107.2 -2.5Q105.1 -5 105.1 -10.9V-24.2H100.9V-31.4H105.1V-40.3ZM149 -30.4V-22.2Q147.3 -23.6 145.6 -24.3Q143.8
+-24.9 142 -24.9Q138.4 -24.9 136.4 -22.5Q134.4 -20 134.4 -15.7Q134.4 -11.3 136.4 -8.8Q138.4 -6.4 142 -6.4Q143.9
+-6.4 145.7 -7.1Q147.5 -7.8 149 -9.1V-0.9Q147.1 -0.1 145 0.4Q142.9 0.8 140.9 0.8Q133.7 0.8 129.6 -3.5Q125.6 -7.9
+125.6 -15.7Q125.6 -23.4 129.6 -27.8Q133.7 -32.1 140.9 -32.1Q143 -32.1 145 -31.7Q147 -31.2 149 -30.4ZM183.1
+-19.1V0H174.6V-3.1V-14.6Q174.6 -18.7 174.4 -20.2Q174.2 -21.8 173.9 -22.5Q173.4 -23.5 172.5 -24Q171.7 -24.6 170.6
+-24.6Q167.9 -24.6 166.4 -22.1Q164.9 -19.7 164.9 -15.4V0H156.4V-43.6H164.9V-26.8Q166.8 -29.5 169 -30.8Q171.1
+-32.1 173.7 -32.1Q178.3 -32.1 180.7 -28.8Q183.1 -25.4 183.1 -19.1ZM205.8 -27.7 215.6 -15.1Q216.8 -17.1 217.5
+-19.5Q218.1 -22 218.2 -25.1H225.6Q225.3 -20 223.9 -16Q222.6 -12 220.3 -9L227.2 0H217.2L214.8 -3.1Q212.3 -1.1
+209.6 -0.1Q206.8 0.8 203.8 0.8Q197.5 0.8 193.7 -3.1Q189.8 -6.9 189.8 -13.1Q189.8 -17.2 191.5 -20.3Q193.2 -23.5
+197 -26.4Q196 -27.9 195.6 -29.4Q195.1 -30.9 195.1 -32.5Q195.1 -37.1 198.1 -39.8Q201.1 -42.6 206.1 -42.6Q208.3
+-42.6 210.6 -42.1Q213 -41.7 215.5 -40.9V-33.1Q213.3 -34.5 211.3 -35.1Q209.3 -35.8 207.4 -35.8Q205.6 -35.8 204.6
+-35Q203.5 -34.1 203.5 -32.6Q203.5 -31.7 204.1 -30.4Q204.7 -29.2 205.8 -27.7ZM201.1 -20.8Q199.6 -19.5 198.8
+-17.8Q198 -16.2 198 -14.2Q198 -10.9 200 -8.7Q202.1 -6.4 204.9 -6.4Q206.5 -6.4 207.8 -7Q209.2 -7.6 210.4
+-8.7ZM258.4 -40.5V-31.6Q255.5 -33.2 252.7 -34Q249.9 -34.7 247.4 -34.7Q244.2 -34.7 242.6 -33.7Q241 -32.6 241
+-30.4Q241 -28.7 242.1 -27.8Q243.1 -26.8 245.9 -26.1L249.8 -25.2Q255.7 -23.8 258.2 -21Q260.7 -18.1 260.7
+-12.9Q260.7 -5.9 257.2 -2.6Q253.8 0.8 246.6 0.8Q243.2 0.8 239.8 0.1Q236.5 -0.7 233.1 -2.2V-11.3Q236.5 -9.2 239.6
+-8.1Q242.8 -7 245.7 -7Q248.7 -7 250.3 -8.2Q251.9 -9.4 251.9 -11.5Q251.9 -13.5 250.8 -14.6Q249.7 -15.6 246.5
+-16.5L243 -17.4Q237.7 -18.7 235.2 -21.7Q232.8 -24.6 232.8 -29.6Q232.8 -35.8 236.2 -39.2Q239.6 -42.6 246
+-42.6Q248.9 -42.6 252 -42Q255.1 -41.5 258.4 -40.5ZM281 -24.9Q278.2 -24.9 276.7 -22.6Q275.2 -20.2 275.2
+-15.7Q275.2 -11.1 276.7 -8.7Q278.2 -6.4 281 -6.4Q283.8 -6.4 285.2 -8.7Q286.7 -11.1 286.7 -15.7Q286.7 -20.2 285.2
+-22.6Q283.8 -24.9 281 -24.9ZM281 -32.1Q287.8 -32.1 291.7 -27.7Q295.6 -23.4 295.6 -15.7Q295.6 -7.9 291.7
+-3.6Q287.8 0.8 281 0.8Q274.1 0.8 270.2 -3.6Q266.3 -7.9 266.3 -15.7Q266.3 -23.4 270.2 -27.7Q274.1 -32.1 281
+-32.1ZM301.7 -43.6H310.2V0H301.7ZM336.5 -26.8V-43.6H345V0H336.5V-4.5Q334.7 -1.8 332.6 -0.5Q330.5 0.8 327.7
+0.8Q322.8 0.8 319.6 -3.8Q316.5 -8.4 316.5 -15.7Q316.5 -22.9 319.6 -27.5Q322.8 -32.1 327.7 -32.1Q330.5 -32.1
+332.6 -30.8Q334.7 -29.5 336.5 -26.8ZM330.9 -6.5Q333.6 -6.5 335 -8.8Q336.5 -11.2 336.5 -15.7Q336.5 -20.1 335
+-22.5Q333.6 -24.8 330.9 -24.8Q328.2 -24.8 326.7 -22.5Q325.3 -20.1 325.3 -15.7Q325.3 -11.2 326.7 -8.8Q328.2 -6.5
+330.9 -6.5ZM379.7 -15.8V-12.9H359.8Q360.1 -9.4 362 -7.6Q363.8 -5.9 367.2 -5.9Q369.8 -5.9 372.7 -6.8Q375.5 -7.7
+378.4 -9.6V-1.9Q375.4 -0.6 372.4 0.1Q369.4 0.8 366.4 0.8Q359.2 0.8 355.2 -3.5Q351.2 -7.8 351.2 -15.7Q351.2 -23.3
+355.1 -27.7Q359 -32.1 365.9 -32.1Q372.2 -32.1 375.9 -27.7Q379.7 -23.2 379.7 -15.8ZM371 -19.1Q371 -21.9 369.5
+-23.7Q368.1 -25.4 365.9 -25.4Q363.4 -25.4 361.8 -23.8Q360.3 -22.2 359.9 -19.1ZM405.9 -22.8Q404.7 -23.4 403.6
+-23.7Q402.5 -24 401.4 -24Q398.1 -24 396.4 -21.5Q394.6 -19.1 394.6 -14.4V0H386.1V-31.4H394.6V-26.2Q396.2 -29.3
+398.4 -30.7Q400.5 -32.1 403.5 -32.1Q403.9 -32.1 404.4 -32.1Q404.9 -32 405.8 -31.9Z" fill="#ffffff"
+stroke="#231b2e" stroke-width="9" stroke-linejoin="round" paint-order="stroke"/><path d="M29.1 -40.5V-31.6Q26.2
+-33.2 23.4 -34Q20.6 -34.7 18.2 -34.7Q14.9 -34.7 13.3 -33.7Q11.8 -32.6 11.8 -30.4Q11.8 -28.7 12.8 -27.8Q13.9
+-26.8 16.7 -26.1L20.5 -25.2Q26.5 -23.8 28.9 -21Q31.4 -18.1 31.4 -12.9Q31.4 -5.9 28 -2.6Q24.5 0.8 17.3 0.8Q14 0.8
+10.6 0.1Q7.2 -0.7 3.8 -2.2V-11.3Q7.2 -9.2 10.4 -8.1Q13.5 -7 16.5 -7Q19.5 -7 21 -8.2Q22.6 -9.4 22.6 -11.5Q22.6
+-13.5 21.6 -14.6Q20.5 -15.6 17.2 -16.5L13.7 -17.4Q8.4 -18.7 5.9 -21.7Q3.5 -24.6 3.5 -29.6Q3.5 -35.8 6.9
+-39.2Q10.3 -42.6 16.7 -42.6Q19.6 -42.6 22.7 -42Q25.8 -41.5 29.1 -40.5ZM39.1 -43.6H47.6V-19.8L57.3
+-31.4H67.2L54.2 -17L68.2 0H57.9L47.6 -13.1V0H39.1ZM97.9 -15.8V-12.9H78.1Q78.4 -9.4 80.2 -7.6Q82.1 -5.9 85.4
+-5.9Q88.1 -5.9 90.9 -6.8Q93.7 -7.7 96.7 -9.6V-1.9Q93.6 -0.6 90.6 0.1Q87.6 0.8 84.6 0.8Q77.4 0.8 73.4 -3.5Q69.4
+-7.8 69.4 -15.7Q69.4 -23.3 73.3 -27.7Q77.3 -32.1 84.1 -32.1Q90.4 -32.1 94.2 -27.7Q97.9 -23.2 97.9 -15.8ZM89.2
+-19.1Q89.2 -21.9 87.8 -23.7Q86.4 -25.4 84.1 -25.4Q81.6 -25.4 80.1 -23.8Q78.5 -22.2 78.2 -19.1ZM113.6
+-40.3V-31.4H122.4V-24.2H113.6V-10.9Q113.6 -8.7 114.4 -7.9Q115.1 -7.2 117.3 -7.2H121.6V0H114.4Q109.3 0 107.2
+-2.5Q105.1 -5 105.1 -10.9V-24.2H100.9V-31.4H105.1V-40.3ZM149 -30.4V-22.2Q147.3 -23.6 145.6 -24.3Q143.8 -24.9 142
+-24.9Q138.4 -24.9 136.4 -22.5Q134.4 -20 134.4 -15.7Q134.4 -11.3 136.4 -8.8Q138.4 -6.4 142 -6.4Q143.9 -6.4 145.7
+-7.1Q147.5 -7.8 149 -9.1V-0.9Q147.1 -0.1 145 0.4Q142.9 0.8 140.9 0.8Q133.7 0.8 129.6 -3.5Q125.6 -7.9 125.6
+-15.7Q125.6 -23.4 129.6 -27.8Q133.7 -32.1 140.9 -32.1Q143 -32.1 145 -31.7Q147 -31.2 149 -30.4ZM183.1
+-19.1V0H174.6V-3.1V-14.6Q174.6 -18.7 174.4 -20.2Q174.2 -21.8 173.9 -22.5Q173.4 -23.5 172.5 -24Q171.7 -24.6 170.6
+-24.6Q167.9 -24.6 166.4 -22.1Q164.9 -19.7 164.9 -15.4V0H156.4V-43.6H164.9V-26.8Q166.8 -29.5 169 -30.8Q171.1
+-32.1 173.7 -32.1Q178.3 -32.1 180.7 -28.8Q183.1 -25.4 183.1 -19.1ZM205.8 -27.7 215.6 -15.1Q216.8 -17.1 217.5
+-19.5Q218.1 -22 218.2 -25.1H225.6Q225.3 -20 223.9 -16Q222.6 -12 220.3 -9L227.2 0H217.2L214.8 -3.1Q212.3 -1.1
+209.6 -0.1Q206.8 0.8 203.8 0.8Q197.5 0.8 193.7 -3.1Q189.8 -6.9 189.8 -13.1Q189.8 -17.2 191.5 -20.3Q193.2 -23.5
+197 -26.4Q196 -27.9 195.6 -29.4Q195.1 -30.9 195.1 -32.5Q195.1 -37.1 198.1 -39.8Q201.1 -42.6 206.1 -42.6Q208.3
+-42.6 210.6 -42.1Q213 -41.7 215.5 -40.9V-33.1Q213.3 -34.5 211.3 -35.1Q209.3 -35.8 207.4 -35.8Q205.6 -35.8 204.6
+-35Q203.5 -34.1 203.5 -32.6Q203.5 -31.7 204.1 -30.4Q204.7 -29.2 205.8 -27.7ZM201.1 -20.8Q199.6 -19.5 198.8
+-17.8Q198 -16.2 198 -14.2Q198 -10.9 200 -8.7Q202.1 -6.4 204.9 -6.4Q206.5 -6.4 207.8 -7Q209.2 -7.6 210.4
+-8.7ZM258.4 -40.5V-31.6Q255.5 -33.2 252.7 -34Q249.9 -34.7 247.4 -34.7Q244.2 -34.7 242.6 -33.7Q241 -32.6 241
+-30.4Q241 -28.7 242.1 -27.8Q243.1 -26.8 245.9 -26.1L249.8 -25.2Q255.7 -23.8 258.2 -21Q260.7 -18.1 260.7
+-12.9Q260.7 -5.9 257.2 -2.6Q253.8 0.8 246.6 0.8Q243.2 0.8 239.8 0.1Q236.5 -0.7 233.1 -2.2V-11.3Q236.5 -9.2 239.6
+-8.1Q242.8 -7 245.7 -7Q248.7 -7 250.3 -8.2Q251.9 -9.4 251.9 -11.5Q251.9 -13.5 250.8 -14.6Q249.7 -15.6 246.5
+-16.5L243 -17.4Q237.7 -18.7 235.2 -21.7Q232.8 -24.6 232.8 -29.6Q232.8 -35.8 236.2 -39.2Q239.6 -42.6 246
+-42.6Q248.9 -42.6 252 -42Q255.1 -41.5 258.4 -40.5ZM281 -24.9Q278.2 -24.9 276.7 -22.6Q275.2 -20.2 275.2
+-15.7Q275.2 -11.1 276.7 -8.7Q278.2 -6.4 281 -6.4Q283.8 -6.4 285.2 -8.7Q286.7 -11.1 286.7 -15.7Q286.7 -20.2 285.2
+-22.6Q283.8 -24.9 281 -24.9ZM281 -32.1Q287.8 -32.1 291.7 -27.7Q295.6 -23.4 295.6 -15.7Q295.6 -7.9 291.7
+-3.6Q287.8 0.8 281 0.8Q274.1 0.8 270.2 -3.6Q266.3 -7.9 266.3 -15.7Q266.3 -23.4 270.2 -27.7Q274.1 -32.1 281
+-32.1ZM301.7 -43.6H310.2V0H301.7ZM336.5 -26.8V-43.6H345V0H336.5V-4.5Q334.7 -1.8 332.6 -0.5Q330.5 0.8 327.7
+0.8Q322.8 0.8 319.6 -3.8Q316.5 -8.4 316.5 -15.7Q316.5 -22.9 319.6 -27.5Q322.8 -32.1 327.7 -32.1Q330.5 -32.1
+332.6 -30.8Q334.7 -29.5 336.5 -26.8ZM330.9 -6.5Q333.6 -6.5 335 -8.8Q336.5 -11.2 336.5 -15.7Q336.5 -20.1 335
+-22.5Q333.6 -24.8 330.9 -24.8Q328.2 -24.8 326.7 -22.5Q325.3 -20.1 325.3 -15.7Q325.3 -11.2 326.7 -8.8Q328.2 -6.5
+330.9 -6.5ZM379.7 -15.8V-12.9H359.8Q360.1 -9.4 362 -7.6Q363.8 -5.9 367.2 -5.9Q369.8 -5.9 372.7 -6.8Q375.5 -7.7
+378.4 -9.6V-1.9Q375.4 -0.6 372.4 0.1Q369.4 0.8 366.4 0.8Q359.2 0.8 355.2 -3.5Q351.2 -7.8 351.2 -15.7Q351.2 -23.3
+355.1 -27.7Q359 -32.1 365.9 -32.1Q372.2 -32.1 375.9 -27.7Q379.7 -23.2 379.7 -15.8ZM371 -19.1Q371 -21.9 369.5
+-23.7Q368.1 -25.4 365.9 -25.4Q363.4 -25.4 361.8 -23.8Q360.3 -22.2 359.9 -19.1ZM405.9 -22.8Q404.7 -23.4 403.6
+-23.7Q402.5 -24 401.4 -24Q398.1 -24 396.4 -21.5Q394.6 -19.1 394.6 -14.4V0H386.1V-31.4H394.6V-26.2Q396.2 -29.3
+398.4 -30.7Q400.5 -32.1 403.5 -32.1Q403.9 -32.1 404.4 -32.1Q404.9 -32 405.8 -31.9Z" fill="#ffffff"/></g><path
+d="M78 398Q74 356 108 356Q142 356 138 398Q128 410 118 398Q108 410 98 398Q88 410 78 398Z" fill="#f6c39a"
+stroke="#231b2e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><path d="M98 396V380M118
+396V380" fill="none" stroke="#231b2e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><g
+transform="translate(414 326) rotate(10) scale(0.86)"><path d="M-7 -100L0 -150L7 -100Z" fill="#e8edf2"
+stroke="#231b2e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M-11
+-48H11V-104H-11Z" fill="#aeb9c6" stroke="#231b2e" stroke-width="9" stroke-linecap="round"
+stroke-linejoin="round" /><path d="M-24 -48H24V-36H-24Z" fill="#59636f" stroke="#231b2e" stroke-width="9"
+stroke-linecap="round" stroke-linejoin="round" /><path d="M-17 -36H17L20 50Q20 64 0 64Q-20 64 -20 50Z"
+fill="#ff6b2c" stroke="#231b2e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><circle cx="0"
+cy="-152" r="8" fill="#ffe14d" stroke="#231b2e" stroke-width="0"/></g><g transform="translate(436 178)
+scale(0.6)"><path d="M0 0C-16 -14 16 -26 0 -42C-14 -56 12 -66 2 -80" fill="none" stroke="#ffffff"
+stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /></g><path d="M378 340Q380 314 404 316L434
+322Q450 328 446 346L440 374Q432 390 410 386L392 382Q374 374 378 340Z" fill="#f6c39a" stroke="#231b2e"
+stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><path d="M402 338L440 344M398 356L438 362"
+fill="none" stroke="#231b2e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></svg>'''
+APP_ICON_SVG_SMALL = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect x="4" y="4" width="504" height="504"
+rx="104" fill="#2b2f6b"/><path d="M72 340C30 290 30 220 44 160L104 206C96 140 116 90 150 56L196 130C220 100 236
+90 262 84L300 150C340 130 372 130 404 140L396 196C440 210 460 260 440 340Z" fill="#19c4b2" stroke="#231b2e"
+stroke-width="0" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(410 92) rotate(0)
+scale(1.3)"><path d="M-20 46C-20 30 -52 22 -52 -10A52 52 0 0 1 52 -10C52 22 20 30 20 46Z" fill="#ffe14d"
+stroke="#231b2e" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" /><path d="M-32 -14A32 32 0 0
+1 -8 -42" fill="none" stroke="#fffbe0" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" /><path
+d="M-9 42L-15 8L-5 16L0 6L5 16L15 8L9 42" fill="none" stroke="#d9780f" stroke-width="7" stroke-linecap="round"
+stroke-linejoin="round" /><path d="M-20 46H20V66Q20 78 8 78H-8Q-20 78 -20 66Z" fill="#b9c3cf" stroke="#231b2e"
+stroke-width="11" stroke-linecap="round" stroke-linejoin="round" /><path d="M-18 61H18" fill="none"
+stroke="#231b2e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /></g><path d="M88 330C84 236
+176 206 256 206C336 206 428 236 424 330C420 430 336 480 256 480C176 480 92 430 88 330Z" fill="#f6c39a"
+stroke="#231b2e" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" /><circle cx="176" cy="322"
+r="66" fill="#ffffff" stroke="#231b2e" stroke-width="15"/><circle cx="336" cy="322" r="66" fill="#ffffff"
+stroke="#231b2e" stroke-width="15"/><circle cx="192" cy="304" r="32" fill="#231b2e" stroke="#231b2e"
+stroke-width="0"/><circle cx="352" cy="304" r="32" fill="#231b2e" stroke="#231b2e" stroke-width="0"/><rect
+x="16" y="404" width="480" height="92" rx="20" fill="#e8a04c"/><rect x="64" y="432" width="32" height="32"
+fill="#231b2e"/><rect x="160" y="432" width="32" height="32" fill="#231b2e"/><rect x="256" y="432" width="32"
+height="32" fill="#231b2e"/><rect x="352" y="432" width="32" height="32" fill="#231b2e"/><rect x="416" y="432"
+width="32" height="32" fill="#231b2e"/></svg>'''
 APP_ICON_SIZES = (16, 20, 24, 32, 40, 48, 64, 96, 128, 256)   # vorbereitete Größen in Pixeln (Titelleiste bis Taskleiste)
 _APP_ICON = []    # Zwischenspeicher für app_icon()
 
@@ -3207,7 +3278,7 @@ def set_windows_app_id():
         return
     try:
         import ctypes
-        ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("DL9UWE.SolderCraft")
+        ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("DL9UWE.SketchAndSolder")
     except (ImportError, AttributeError, OSError):
         pass
 
@@ -4941,14 +5012,14 @@ def autosave_minutes():
 
 
 def autosave_dir():
-    """Ordner der Sicherungsdateien: Windows %LOCALAPPDATA%/SolderCraft/autosave, Linux ~/.local/share/SolderCraft/autosave.
+    """Ordner der Sicherungsdateien: Windows %LOCALAPPDATA%/SketchAndSolder/autosave, Linux ~/.local/share/SketchAndSolder/autosave.
     Bewusst nicht neben der Projektdatei, damit weder OneDrive noch Git die Sicherungen sehen."""
     return Path(QStandardPaths.writableLocation(QStandardPaths.GenericDataLocation)) / APP_NAME / "autosave"
 
 
 def autosave_lock(path):
     """Sperrdatei zu einer Sicherungsdatei path. Solange das Fenster lebt, hält es die Sperre; nach einem Absturz erkennt Qt
-    am fehlenden Prozess, dass sie verwaist ist. So bietet ein zweites SolderCraft nicht die Sicherung des ersten an."""
+    am fehlenden Prozess, dass sie verwaist ist. So bietet ein zweites SketchAndSolder nicht die Sicherung des ersten an."""
     lock = QLockFile(str(path) + ".lock")
     lock.setStaleLockTime(0)                              # nie allein wegen des Alters für verwaist halten
     return lock
@@ -4966,8 +5037,8 @@ def write_autosave(path, data):
 
 
 def orphaned_autosaves():
-    """Sicherungen, zu denen kein laufendes SolderCraft mehr gehört, neueste zuerst. Auch Sicherungen aus der Zeit vor der
-    Umbenennung (OLD_APP_NAMES, Format "solderbench-autosave") werden gefunden.
+    """Sicherungen, zu denen kein laufendes SketchAndSolder mehr gehört, neueste zuerst. Auch Sicherungen aus der Zeit vor der
+    Umbenennung (OLD_APP_NAMES, Format "soldercraft-autosave" und "solderbench-autosave") werden gefunden.
     Rückgabe: Liste (Pfad, Inhalt als dict, gehaltene Sperre); unlesbare Dateien werden übergangen, nicht gelöscht."""
     out = []
     folders = [autosave_dir()] + [autosave_dir().parent.parent / n / "autosave" for n in OLD_APP_NAMES]
@@ -4977,7 +5048,7 @@ def orphaned_autosaves():
             continue
         try:
             d = json.loads(f.read_text(encoding="utf-8"))
-            if d.get("format") in ("soldercraft-autosave", "solderbench-autosave") and isinstance(d.get("project"), str):
+            if d.get("format") in ("sketchandsolder-autosave", "soldercraft-autosave", "solderbench-autosave") and isinstance(d.get("project"), str):
                 out.append((f, d, lock))
         except (OSError, ValueError, AttributeError):
             pass
@@ -20805,7 +20876,7 @@ class CarrierDialog(QDialog):
     def save(self):
         """Knopf „Gerber-Dateien als ZIP speichern …“."""
         base = Path(self.main.path).parent if self.main.path else Path()
-        name, _ = QFileDialog.getSaveFileName(self, T("Gerber-Dateien als ZIP speichern …"), str(base / ("soldercraft_tube_pads.zip" if self.tubes else "soldercraft_ic_carriers.zip")),
+        name, _ = QFileDialog.getSaveFileName(self, T("Gerber-Dateien als ZIP speichern …"), str(base / ("sketchandsolder_tube_pads.zip" if self.tubes else "sketchandsolder_ic_carriers.zip")),
                                               "ZIP (*.zip)")
         if not name:
             return
@@ -20823,7 +20894,7 @@ class CarrierDialog(QDialog):
 #  Verwendete Bibliotheken und Prüfung auf Updates (Hilfe > Bibliotheken und Updates; Uwe 25.12.)
 #  Abgefragt wird auf Knopfdruck und, solange eingeschaltet, einmal pro Woche nach dem Start. Quellen: PyPI (Versionen und gemeldete Sicherheitslücken der Module), unter Windows
 #  dazu NuGet (Python-Pakete der Python Software Foundation). Übertragen werden nur Name und Version der Bibliotheken und
-#  die Version von SolderCraft. Installiert wird nichts, das Fenster zeigt nur den passenden Befehl.
+#  die Version von SketchAndSolder. Installiert wird nichts, das Fenster zeigt nur den passenden Befehl.
 # ---------------------------------------------------------------------------
 PYPI_URL = "https://pypi.org/pypi/"                                           # + Name/json oder Name/Version/json
 PYTHON_VERSIONS_URL = "https://api.nuget.org/v3-flatcontainer/python/index.json"
@@ -20832,8 +20903,8 @@ LIB_TIMEOUT_MS = 20000                                                        # 
 # Pip-Pakete: (Name, Zweck). Pflicht sind nur die ersten beiden, die anderen erscheinen, wenn sie installiert sind.
 PIP_LIBS = (("PySide6-Essentials", "Programmoberfläche, Druck und Internetabruf (Qt)"),
             ("shiboken6", "Verbindung zwischen Python und Qt, gehört zu PySide6"),
-            ("PySide6", "Gesamtpaket von PySide6, SolderCraft braucht nur PySide6-Essentials"),
-            ("PySide6-Addons", "Zusatzmodule von PySide6, von SolderCraft nicht benutzt"))
+            ("PySide6", "Gesamtpaket von PySide6, SketchAndSolder braucht nur PySide6-Essentials"),
+            ("PySide6-Addons", "Zusatzmodule von PySide6, von SketchAndSolder nicht benutzt"))
 # Module aus der Python-Standardbibliothek, die diese Datei importiert (t280 vergleicht die Liste mit dem Quelltext)
 STDLIB_USED = ("ast", "cmath", "collections", "copy", "csv", "ctypes", "datetime", "functools", "hashlib", "html", "importlib", "json", "math",
                "os", "pathlib", "platform", "re", "sys", "sysconfig", "textwrap", "threading", "traceback", "urllib", "uuid", "zipfile")
@@ -20950,7 +21021,7 @@ def lib_update_command(names):
     if sys.prefix == sys.base_prefix and (Path(sysconfig.get_path("stdlib")) / "EXTERNALLY-MANAGED").is_file():
         return None
     exe = Path(sys.executable)
-    if exe.name.lower() == "pythonw.exe":                 # SolderCraft.bat startet ohne Konsole, pip soll eine haben
+    if exe.name.lower() == "pythonw.exe":                 # SketchAndSolder.bat startet ohne Konsole, pip soll eine haben
         exe = exe.with_name("python.exe")
     exe = f'"{exe}"' if " " in str(exe) else str(exe)
     return f"{exe} -m pip install --upgrade " + " ".join(names)
@@ -20983,7 +21054,7 @@ class LibrariesDialog(QDialog):
         for c in range(5):
             self.tab.horizontalHeader().setSectionResizeMode(c, QHeaderView.Stretch if c == 4 else QHeaderView.ResizeToContents)
         lay.addWidget(self.tab, 1)
-        std = QLabel(T("Enthalten in PySide6: Qt {q}. Aus der Standardbibliothek von Python benutzt SolderCraft: {l}. "
+        std = QLabel(T("Enthalten in PySide6: Qt {q}. Aus der Standardbibliothek von Python benutzt SketchAndSolder: {l}. "
                        "Sie werden zusammen mit Python aktualisiert.", q=qVersion(), l=", ".join(STDLIB_USED)))
         std.setWordWrap(True)
         std.setTextInteractionFlags(Qt.TextSelectableByMouse)
@@ -21016,7 +21087,7 @@ class LibrariesDialog(QDialog):
         self.info.setHtml("<p>" + html.escape(T(
             "Die Prüfung braucht das Internet. Sie startet mit dem Knopf „Jetzt auf Updates prüfen“ und, solange das Häkchen unten "
             "gesetzt ist, einmal pro Woche nach dem Programmstart. Sie fragt pypi.org, unter Windows auch nuget.org. "
-            "Übertragen werden nur Namen und Versionen der Bibliotheken und die Version von SolderCraft. "
+            "Übertragen werden nur Namen und Versionen der Bibliotheken und die Version von SketchAndSolder. "
             "Es wird nichts automatisch installiert.")) + "</p>")
         self.finished.connect(lambda *_: self.stop())
 
@@ -21119,11 +21190,11 @@ class LibrariesDialog(QDialog):
             out.append(f"<p><b>{esc(T('Gemeldete Sicherheitslücken'))}</b></p><ul>{''.join(vulns)}</ul>")
         cmd = lib_update_command([n for n, _v, _u in self.rows if n != "Python"]) if old else None
         if cmd:
-            out.append("<p>" + esc(T("So aktualisierst du die Module: Platine speichern, SolderCraft schließen, die "
+            out.append("<p>" + esc(T("So aktualisierst du die Module: Platine speichern, SketchAndSolder schließen, die "
                                      "Eingabeaufforderung (Linux: ein Terminal) öffnen und den Befehl unten einfügen.")) + "</p>")
         elif old:
             out.append("<p>" + esc(T("Dieses Python verwaltet deine Linux-Distribution. Aktualisiere PySide6 über deren "
-                                     "Paketverwaltung oder starte SolderCraft mit SolderCraft.sh.")) + "</p>")
+                                     "Paketverwaltung oder starte SketchAndSolder mit SketchAndSolder.sh.")) + "</p>")
         out += notes
         kinds = [self.tab.item(r, 3).data(Qt.UserRole) for r in range(len(self.rows))]
         if all(k == "ok" for k in kinds):
@@ -21177,7 +21248,7 @@ class LibrariesDialog(QDialog):
                           "python.org.", v=same))
         if not state:
             self.set_status(r, shown, "error", "? " + T("nicht vollständig geprüft"))
-            return para(T("Wie lange Python {v} gepflegt wird, ist SolderCraft noch nicht bekannt.", v=minor))
+            return para(T("Wie lange Python {v} gepflegt wird, ist SketchAndSolder noch nicht bekannt.", v=minor))
         self.set_status(r, shown, "ok", "✓ " + (T("aktuell") if win else T("wird gepflegt")))
         return [] if win else para(T("Python {v} bekommt Sicherheitsupdates bis {d}. Unter Linux kommen sie über die "
                                      "Paketverwaltung.", v=minor, d=end))
@@ -21356,7 +21427,7 @@ class ManualDialog(QDialog):
         Handbuch liegen soll (None = Hauptfenster)."""
         super().__init__(over or main)
         self.setObjectName("manual")
-        self.setWindowTitle(T("SolderCraft-Handbuch"))
+        self.setWindowTitle(T("SketchAndSolder-Handbuch"))
         self.setWindowFlag(Qt.WindowMaximizeButtonHint, True)
         self.topics = {tid: (title, manual_html(text, main)) for tid, _sec, title, text in manual_topics()}
         self.plain = {}                                   # Kennung -> Wörter des Themas, für die Suche vereinheitlicht
@@ -22585,7 +22656,7 @@ class MainWindow(QMainWindow):
         self.statusBar().showMessage(T("Bereit – Bauteil links wählen oder Werkzeug oben."))
         self.lib_status = QLabel(T("Bibliothek: {d} · {n} Einträge mit Datenblatt", d=LIB_DIR.name + "/", n=len(LIB_DS)))
         if LIB_DIR.name == "bauteile":      # alter Ordnername: Hinweis, warum noch keine Datenblätter erscheinen
-            self.lib_status.setText(T("Alter Ordner bauteile/ aktiv – bitte library/ und datasheets/ neben SolderCraft.py legen"))
+            self.lib_status.setText(T("Alter Ordner bauteile/ aktiv – bitte library/ und datasheets/ neben SketchAndSolder.py legen"))
             self.lib_status.setStyleSheet("color: #b00020;")
         self.short_btn = QPushButton()            # nur sichtbar, wenn die Kurzschlussprüfung etwas gefunden hat
         self.short_btn.setCursor(Qt.PointingHandCursor)
@@ -23588,8 +23659,8 @@ class MainWindow(QMainWindow):
         box.setIcon(QMessageBox.Question)
         box.setWindowTitle(T("Bibliotheken und Updates"))
         box.setTextFormat(Qt.PlainText)
-        box.setText(T("Soll SolderCraft einmal pro Woche nach Updates suchen?"))
-        box.setInformativeText(T("Geprüft werden Python und die Qt-Bibliotheken auf neue Versionen und gemeldete Sicherheitslücken. Dazu fragt das Programm pypi.org, unter Windows auch nuget.org. Diese Server sehen dabei, wie bei jedem Internetzugriff, deine IP-Adresse. Übertragen werden sonst nur Namen und Versionen der Bibliotheken und die Version von SolderCraft. Installiert wird nichts.\n\nDu kannst das jederzeit unter Hilfe > Bibliotheken und Updates ändern."))
+        box.setText(T("Soll SketchAndSolder einmal pro Woche nach Updates suchen?"))
+        box.setInformativeText(T("Geprüft werden Python und die Qt-Bibliotheken auf neue Versionen und gemeldete Sicherheitslücken. Dazu fragt das Programm pypi.org, unter Windows auch nuget.org. Diese Server sehen dabei, wie bei jedem Internetzugriff, deine IP-Adresse. Übertragen werden sonst nur Namen und Versionen der Bibliotheken und die Version von SketchAndSolder. Installiert wird nichts.\n\nDu kannst das jederzeit unter Hilfe > Bibliotheken und Updates ändern."))
         yes = box.addButton(T("Ja, wöchentlich prüfen"), QMessageBox.AcceptRole)
         no = box.addButton(T("Nein, nicht prüfen"), QMessageBox.RejectRole)
         box.setDefaultButton(no)
@@ -23634,8 +23705,8 @@ class MainWindow(QMainWindow):
         box.setIcon(QMessageBox.Warning if warn else QMessageBox.Information)
         box.setWindowTitle(T("Bibliotheken und Updates"))
         box.setTextFormat(Qt.PlainText)
-        box.setText(T("Sicherheitswarnung zu den Bibliotheken von SolderCraft") if warn
-                    else T("Für die Bibliotheken von SolderCraft gibt es Updates."))
+        box.setText(T("Sicherheitswarnung zu den Bibliotheken von SketchAndSolder") if warn
+                    else T("Für die Bibliotheken von SketchAndSolder gibt es Updates."))
         box.setInformativeText("\n".join(lines) + "\n\n" + T("Die wöchentliche Prüfung lässt sich im Fenster mit den Einzelheiten abschalten."))
         more = box.addButton(T("Einzelheiten anzeigen …"), QMessageBox.ActionRole)
         box.addButton(QMessageBox.Close)
@@ -23651,7 +23722,7 @@ class MainWindow(QMainWindow):
 
     def show_about(self):
         """Menü Hilfe > Info: Programmsymbol, Programmname, Version, Autor, Kontaktadresse, Entstehung, Lizenz, fremde Software, Marken und Hinweis auf das Copyright der
-        Datenblätter. Knopf „Lizenztext anzeigen“ zeigt die Datei LICENSE neben SolderCraft.py (falls vorhanden)."""
+        Datenblätter. Knopf „Lizenztext anzeigen“ zeigt die Datei LICENSE neben SketchAndSolder.py (falls vorhanden)."""
         dlg = QDialog(self)
         dlg.setWindowTitle(T("Info über {n}", n=APP_NAME))
         lay = QVBoxLayout(dlg)
@@ -23674,9 +23745,9 @@ class MainWindow(QMainWindow):
                         "Tests von {a}, Programmcode von Claude (Anthropic).", a=f"{APP_AUTHOR}, {APP_CALLSIGN}") + "</p>"
             + "<p><b>" + T("Lizenz") + ":</b> " + T("GNU General Public License, Version 3 (GPL v3).") + "<br>"
             + f"Copyright 2026 {APP_AUTHOR}, {APP_CALLSIGN}<br>"
-            + T("SolderCraft ist freie Software (Open Source): Jeder darf sie nutzen, ändern und weitergeben, auch gegen Bezahlung. Wer sie weitergibt, ob geändert oder nicht, muss den Quellcode unter derselben Lizenz mitliefern oder anbieten, die Hinweise auf den Autor erhalten und eigene Änderungen kennzeichnen. Es gibt keine Gewährleistung, soweit das Gesetz es zulässt.") + "</p>"
-            + "<p><b>" + T("Fremde Software") + ":</b> " + T("SolderCraft benutzt Qt und PySide6 (The Qt Company) unter der Lizenz LGPL 3 sowie Python unter der PSF-Lizenz. Sie werden getrennt installiert und sind nicht Teil von SolderCraft.") + "</p>"
-            + "<p><b>" + T("Marken") + ":</b> " + T("Namen von Herstellern und Produkten können Marken ihrer jeweiligen Inhaber sein. Sie bezeichnen hier nur die Bauteile und Programme. SolderCraft ist ein unabhängiges Hobbyprojekt und steht in keiner Verbindung zu diesen Firmen.") + "</p>"
+            + T("SketchAndSolder ist freie Software (Open Source): Jeder darf sie nutzen, ändern und weitergeben, auch gegen Bezahlung. Wer sie weitergibt, ob geändert oder nicht, muss den Quellcode unter derselben Lizenz mitliefern oder anbieten, die Hinweise auf den Autor erhalten und eigene Änderungen kennzeichnen. Es gibt keine Gewährleistung, soweit das Gesetz es zulässt.") + "</p>"
+            + "<p><b>" + T("Fremde Software") + ":</b> " + T("SketchAndSolder benutzt Qt und PySide6 (The Qt Company) unter der Lizenz LGPL 3 sowie Python unter der PSF-Lizenz. Sie werden getrennt installiert und sind nicht Teil von SketchAndSolder.") + "</p>"
+            + "<p><b>" + T("Marken") + ":</b> " + T("Namen von Herstellern und Produkten können Marken ihrer jeweiligen Inhaber sein. Sie bezeichnen hier nur die Bauteile und Programme. SketchAndSolder ist ein unabhängiges Hobbyprojekt und steht in keiner Verbindung zu diesen Firmen.") + "</p>"
             + "<p><b>" + T("Datenblätter") + ":</b> " + T("Die Kennwerte der Bauteile stammen aus den Datenblättern der Hersteller. "
                                                         "Selbst zugeordnete PDFs bleiben deren Eigentum.") + "</p>"
             + "<p style='color:#666'>" + T("Python {p}, Qt {q} · Programmordner: {d}",
@@ -23702,11 +23773,11 @@ class MainWindow(QMainWindow):
 
     def show_license(self, parent=None):
         """Lizenztext aus der Datei LICENSE im Programmordner anzeigen. parent: übergeordnetes Fenster.
-        Fehlt die Datei (z. B. nur SolderCraft.py ausgetauscht), kommt ein Hinweis mit dem erwarteten Pfad."""
+        Fehlt die Datei (z. B. nur SketchAndSolder.py ausgetauscht), kommt ein Hinweis mit dem erwarteten Pfad."""
         f = APP_DIR / "LICENSE"
         if not f.is_file():
             QMessageBox.information(parent or self, T("Lizenz"),
-                                    T("Die Datei LICENSE fehlt:\n{p}\n\nSie liegt im Programm-ZIP neben SolderCraft.py. "
+                                    T("Die Datei LICENSE fehlt:\n{p}\n\nSie liegt im Programm-ZIP neben SketchAndSolder.py. "
                                       "Lizenz: GNU General Public License, Version 3.", p=str(f)))
             return
         dlg = QDialog(parent or self)
@@ -23727,9 +23798,9 @@ class MainWindow(QMainWindow):
         name = m.meta.get("name")
         pad = m.kind == "pad"
         n = m.pad_n if pad else 1
-        self.setWindowTitle(T("SolderCraft – {p}   [{w} × {h} mm, {n} Inseln in Masse]" if m.ground else
-                              "SolderCraft – {p}   [{w} × {h} mm, {c} × {r} Pads]" if pad else
-                              "SolderCraft – {p}   [{w} × {h} mm, {c} × {r} Löcher]", n=len(m.pads()) if m.ground else 0,
+        self.setWindowTitle(T("SketchAndSolder – {p}   [{w} × {h} mm, {n} Inseln in Masse]" if m.ground else
+                              "SketchAndSolder – {p}   [{w} × {h} mm, {c} × {r} Pads]" if pad else
+                              "SketchAndSolder – {p}   [{w} × {h} mm, {c} × {r} Löcher]", n=len(m.pads()) if m.ground else 0,
                               p=(name + " · " if name else "") + (self.path or T("unbenannt")),
                               w=fmt_mm(m.w_mm), h=fmt_mm(m.h_mm), c=m.cols // n, r=m.rows // n) + f"   · v{VERSION}")
 
@@ -24348,7 +24419,7 @@ class MainWindow(QMainWindow):
                     raise OSError(T("Sperrdatei konnte nicht angelegt werden"))
                 self._autosave_lock = lock
             write_autosave(self._autosave_file, {
-                "format": "soldercraft-autosave", "format_version": 1, "program_version": VERSION,
+                "format": "sketchandsolder-autosave", "format_version": 1, "program_version": VERSION,
                 "time": datetime.datetime.now().isoformat(timespec="seconds"),
                 "path": str(Path(self.path).absolute()) if self.path else "", "suggest_name": self.suggest_name,
                 "saved_state": self._saved_state, "saved_meta": self._saved_meta, "project": project})
@@ -24391,7 +24462,7 @@ class MainWindow(QMainWindow):
                 when = datetime.datetime.fromisoformat(d.get("time", ""))
             except (TypeError, ValueError):
                 when = datetime.datetime.fromtimestamp(f.stat().st_mtime)
-            text = T("SolderCraft wurde unerwartet beendet. Vom Projekt „{n}“ gibt es eine automatische Sicherung mit "
+            text = T("SketchAndSolder wurde unerwartet beendet. Vom Projekt „{n}“ gibt es eine automatische Sicherung mit "
                      "ungespeicherten Änderungen.", n=name) + "\n\n" + T("Sicherung: {t}", t=when.strftime(fmt))
             if path:
                 try:
@@ -24517,7 +24588,7 @@ class MainWindow(QMainWindow):
         Der Filter zeigt nur .lrp: die Projektdaten <Name>_projekt.json daneben sind keine Projekte."""
         if not self.confirm_discard():
             return
-        p, _ = QFileDialog.getOpenFileName(self, T("Öffnen"), self.last_dir(), T("SolderCraft-Projekt (*.lrp)"))
+        p, _ = QFileDialog.getOpenFileName(self, T("Öffnen"), self.last_dir(), T("SketchAndSolder-Projekt (*.lrp)"))
         if p:
             self.load_project(p)
 
@@ -24616,7 +24687,7 @@ class MainWindow(QMainWindow):
         if box.clickedButton() is b_del:
             self.set_recent([x for x in self.recent_list() if x != path])
         elif box.clickedButton() is b_find:
-            p, _ = QFileDialog.getOpenFileName(self, T("Öffnen"), self.last_dir_of(path), T("SolderCraft-Projekt (*.lrp)"))
+            p, _ = QFileDialog.getOpenFileName(self, T("Öffnen"), self.last_dir_of(path), T("SketchAndSolder-Projekt (*.lrp)"))
             if p and self.load_project(p):
                 self.set_recent([x for x in self.recent_list() if x != path])
 
@@ -24677,7 +24748,7 @@ class MainWindow(QMainWindow):
         box.exec()
         st.remove("last_project")                         # nicht bei jedem Start erneut melden
         if box.clickedButton() is b_find:
-            p, _ = QFileDialog.getOpenFileName(self, T("Öffnen"), self.last_dir_of(lp), T("SolderCraft-Projekt (*.lrp)"))
+            p, _ = QFileDialog.getOpenFileName(self, T("Öffnen"), self.last_dir_of(lp), T("SketchAndSolder-Projekt (*.lrp)"))
             if p:
                 return self.load_project(p)
         return False
@@ -24812,7 +24883,7 @@ class MainWindow(QMainWindow):
     def save_as(self):
         """Speichern unter: legt den Projektordner an und speichert dort .lrp und Projektdaten-JSON."""
         start = str(Path(self.last_dir()) / self.suggest_name) if self.suggest_name and not self.path else ""
-        p, _ = QFileDialog.getSaveFileName(self, T("Speichern unter"), start, T("SolderCraft-Projekt (*.lrp)"))
+        p, _ = QFileDialog.getSaveFileName(self, T("Speichern unter"), start, T("SketchAndSolder-Projekt (*.lrp)"))
         if p:
             if not p.endswith(".lrp"):
                 p += ".lrp"
@@ -25907,7 +25978,7 @@ def install_qt_translator(app):
 
 # ---------------------------------------------------------------------------
 #  Unerwartete Programmfehler: Meldung und Protokolldatei
-#  Fehler in Menüaktionen, Maus- und Zeichenfunktionen beenden Qt-Programme nicht. Ohne Konsole (SolderCraft.bat startet mit
+#  Fehler in Menüaktionen, Maus- und Zeichenfunktionen beenden Qt-Programme nicht. Ohne Konsole (SketchAndSolder.bat startet mit
 #  pythonw) blieben sie unbemerkt, die Aktion tat scheinbar nichts. main() leitet sie deshalb über sys.excepthook hierher.
 # ---------------------------------------------------------------------------
 ERROR_LOG_MAX = 512 * 1024      # ab dieser Größe in Bytes bleibt nur die neuere Hälfte des Protokolls
@@ -25917,7 +25988,7 @@ _error_dialog_open = False      # immer nur eine Fehlermeldung gleichzeitig
 
 
 def error_log_path():
-    """Protokolldatei: Windows %LOCALAPPDATA%/SolderCraft/error_log.txt, Linux ~/.local/share/SolderCraft/error_log.txt."""
+    """Protokolldatei: Windows %LOCALAPPDATA%/SketchAndSolder/error_log.txt, Linux ~/.local/share/SketchAndSolder/error_log.txt."""
     return autosave_dir().parent / "error_log.txt"
 
 
@@ -25965,8 +26036,8 @@ def show_error_dialog(text, logged, starting=False):
         dlg.setObjectName("error_dialog")
         dlg.setWindowTitle(T("Unerwarteter Programmfehler"))
         lay = QVBoxLayout(dlg)
-        first = ([T("SolderCraft konnte nicht gestartet werden.")] if starting else
-                 [T("In SolderCraft ist ein unerwarteter Fehler aufgetreten. Die letzte Aktion wurde möglicherweise nicht "
+        first = ([T("SketchAndSolder konnte nicht gestartet werden.")] if starting else
+                 [T("In SketchAndSolder ist ein unerwarteter Fehler aufgetreten. Die letzte Aktion wurde möglicherweise nicht "
                     "vollständig ausgeführt."),
                   T("Du kannst weiterarbeiten. Prüfe kurz die Platine und speichere sie zur Sicherheit unter einem neuen Namen.")])
         lab = QLabel("\n\n".join(first + [

@@ -3,7 +3,7 @@ import json, os, sys
 from pathlib import Path
 os.environ["QT_QPA_PLATFORM"] = "offscreen"; sys.path.insert(0, sys.argv[1])
 os.environ["XDG_CONFIG_HOME"] = "/tmp/cfg401"
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication, QDialog, QLabel
 app = QApplication([])
 seen = []

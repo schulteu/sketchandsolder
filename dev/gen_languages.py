@@ -1,11 +1,11 @@
-"""Prüft die Sprachdateien in languages/ und trägt ihre Hashcodes in SolderCraft.py ein.
-Checks the language files in languages/ and writes their hashes into SolderCraft.py.
+"""Prüft die Sprachdateien in languages/ und trägt ihre Hashcodes in SketchAndSolder.py ein.
+Checks the language files in languages/ and writes their hashes into SketchAndSolder.py.
 
-SolderCraft benutzt eine Sprachdatei nur, wenn ihr SHA-256 mit LANG_HASHES übereinstimmt. Nach jeder Änderung in languages/
+SketchAndSolder benutzt eine Sprachdatei nur, wenn ihr SHA-256 mit LANG_HASHES übereinstimmt. Nach jeder Änderung in languages/
 muss dieses Skript laufen; dev/build_release.py ruft es selbst auf. Geprüft wird vorher:
   - gültiges JSON (UTF-8) im erwarteten Aufbau, kein Text doppelt
   - gleiche Platzhalter wie {n} im deutschen und im übersetzten Text
-  - jeder Text T("…") aus SolderCraft.py ist übersetzt
+  - jeder Text T("…") aus SketchAndSolder.py ist übersetzt
   - beide Handbücher haben dieselben Abschnitte und Themen in derselben Reihenfolge
 
 Aufruf (aus dem Programmordner):
@@ -25,7 +25,7 @@ BLOCK = re.compile(r"^LANG_HASHES = \{\n(?:    .*\n)*\}\n", re.M)
 
 
 def digest(raw):
-    """SHA-256 wie lang_digest() in SolderCraft.py (Zeilenenden zählen nicht mit). raw: Dateiinhalt als bytes."""
+    """SHA-256 wie lang_digest() in SketchAndSolder.py (Zeilenenden zählen nicht mit). raw: Dateiinhalt als bytes."""
     return hashlib.sha256(raw.replace(b"\r\n", b"\n")).hexdigest()
 
 
@@ -40,7 +40,7 @@ def unique(pairs):
 
 
 def problems(data, source):
-    """Inhalt der Sprachdateien prüfen. data: Dateiname -> gelesener Inhalt; source: Quelltext von SolderCraft.py.
+    """Inhalt der Sprachdateien prüfen. data: Dateiname -> gelesener Inhalt; source: Quelltext von SketchAndSolder.py.
     Rückgabe: Liste der Fehler als Text, leer wenn alles stimmt."""
     out = []
     texts = data["en.json"]["texts"]
@@ -69,7 +69,7 @@ def main():
     """Prüft die Sprachdateien und schreibt oder vergleicht die Hashcodes. Rückgabe: Rückgabewert für das Betriebssystem."""
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-    program = ROOT / "SolderCraft.py"
+    program = ROOT / "SketchAndSolder.py"
     source = program.read_bytes().decode("utf-8").replace("\r\n", "\n")
     raw, data = {}, {}
     try:
@@ -85,7 +85,7 @@ def main():
     block = "LANG_HASHES = {\n" + "".join(f'    "{n}": "{digest(raw[n])}",\n' for n in FILES) + "}\n"
     old = BLOCK.findall(source)
     if len(old) != 1:
-        print("LANG_HASHES in SolderCraft.py nicht gefunden")
+        print("LANG_HASHES in SketchAndSolder.py nicht gefunden")
         return 1
     if old[0] == block:
         print("Sprachdateien sind aktuell:", len(data["en.json"]["texts"]), "Texte")

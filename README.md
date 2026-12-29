@@ -1,4 +1,4 @@
-# SolderCraft
+# SketchAndSolder
 
 **[Deutsch](#deutsch) · [English](#english)**
 
@@ -6,13 +6,13 @@
 
 ## Deutsch
 
-SolderCraft - Prototypen auf Loch-, Streifenraster- und Pad-Platinen planen: Bauteile anordnen, verdrahten, berechnen
+SketchAndSolder - Prototypen auf Loch-, Streifenraster- und Pad-Platinen planen: Bauteile anordnen, verdrahten, berechnen
 
-SolderCraft ist ein Editor für alle, die ihre Schaltungen auf Lochraster- oder Streifenrasterplatinen aufbauen. Du legst die Bauteile auf dem Bildschirm auf die Platine, ziehst Drähte und Lötbahnen und siehst Bestückungsseite und Lötseite, bevor der Lötkolben warm wird. Dazu kommen Rechner für Spulen, Filter und Spannungsregler, die besonders Funkamateuren und Hobbyelektronikern Arbeit abnehmen.
+SketchAndSolder ist ein Editor für alle, die ihre Schaltungen auf Lochraster- oder Streifenrasterplatinen aufbauen. Du legst die Bauteile auf dem Bildschirm auf die Platine, ziehst Drähte und Lötbahnen und siehst Bestückungsseite und Lötseite, bevor der Lötkolben warm wird. Dazu kommen Rechner für Spulen, Filter und Spannungsregler, die besonders Funkamateuren und Hobbyelektronikern Arbeit abnehmen.
 
-![SolderCraft mit einem kleinen 5-V-Netzteil](docs/main_de.png)
+![SketchAndSolder mit einem kleinen 5-V-Netzteil](docs/main_de.png)
 
-### Was SolderCraft kann
+### Was SketchAndSolder kann
 
 - **Platinen:** Auswahl in einem Fenster mit Symbolen, Vorschau und Optionen, auf Wunsch gleich mit SMA- oder BNC-Buchse oder SMA-Stecker am linken und rechten Rand, für Pad-Platinen auch als flach aufgelötete SMA-Buchse für die Platinenkante; Lochraster und Streifenraster in Standardgrößen oder eigenen Maßen, mit Trennstellen für die Kupferstreifen, auf Wunsch mit vier 4-mm-Befestigungsbohrungen in kupferfreien Ecken; dazu Pad-Platinen mit quadratischen Kupferinseln für „Ugly Construction“ und SMD, Pad-Raster (2,54 bis 10,16 mm) und Trennspalt einstellbar, mit Warnung, wenn zwei Pins eines Bauteils auf demselben Pad liegen. Für HF-Aufbauten gibt es sie auch mit durchgehender Massefläche um jede Kupferinsel und auf Wunsch vier 4-mm-Bohrungen in den Ecken
 - **Zwei Seiten:** Drähte oben, Lötbahnen unten, umschaltbar per Knopf in der Werkzeugleiste; die Lötseite wird spiegelverkehrt angezeigt, so wie du sie beim Löten siehst
@@ -51,8 +51,8 @@ SolderCraft ist ein Editor für alle, die ihre Schaltungen auf Lochraster- oder 
 
 Lade das Projekt über **Code > Download ZIP** herunter und entpacke es vollständig.
 
-- **Windows:** Doppelklick auf `SolderCraft.bat`. Beim ersten Start legt sie eine Verknüpfung mit dem Programmsymbol auf den Desktop. Löschst du die Verknüpfung, kommt sie nicht wieder; nach einem Umzug des Programmordners wird sie neu angelegt.
-- **Linux:** im Terminal `sh SolderCraft.sh`. Auch hier entsteht beim ersten Start eine Desktop-Verknüpfung, sofern der Desktop Symbole anzeigt, und ein Eintrag im Anwendungsmenü. Startet die Verknüpfung nicht, im Rechtsklickmenü „Start erlauben“ wählen.
+- **Windows:** Doppelklick auf `SketchAndSolder.bat`. Beim ersten Start legt sie eine Verknüpfung mit dem Programmsymbol auf den Desktop. Löschst du die Verknüpfung, kommt sie nicht wieder; nach einem Umzug des Programmordners wird sie neu angelegt.
+- **Linux:** im Terminal `sh SketchAndSolder.sh`. Auch hier entsteht beim ersten Start eine Desktop-Verknüpfung, sofern der Desktop Symbole anzeigt, und ein Eintrag im Anwendungsmenü. Startet die Verknüpfung nicht, im Rechtsklickmenü „Start erlauben“ wählen.
 
 Beide Startdateien prüfen, ob Python 3.15 oder neuer (64 Bit) vorhanden ist, und installieren nach Rückfrage die fehlenden Module (PySide6 ab 6.12). Viele Linux-Distributionen liefern noch ein älteres Python, dann bitte Python 3.15 zusätzlich installieren. Fehlt Python, zeigen sie den Weg zum [Download](https://www.python.org/downloads/).
 
@@ -60,7 +60,7 @@ Von Hand geht es auch:
 
 ```
 python -m pip install -r requirements.txt
-python SolderCraft.py
+python SketchAndSolder.py
 ```
 
 ### Beispielprojekte
@@ -76,7 +76,7 @@ Im Ordner [gerber](gerber) liegen fertige Gerber- und Bohrdateien der Röhrenpad
 
 ### Datenblätter
 
-SolderCraft liefert keine Datenblätter und keine Links dazu mit. Die wichtigsten Kennwerte stehen direkt in den Eigenschaften der Bauteile. Eigene PDFs lassen sich per Rechtsklick zuordnen.
+SketchAndSolder liefert keine Datenblätter und keine Links dazu mit. Die wichtigsten Kennwerte stehen direkt in den Eigenschaften der Bauteile. Eigene PDFs lassen sich per Rechtsklick zuordnen.
 
 ### Sicherheit und Mitmachen
 
@@ -89,29 +89,29 @@ SolderCraft liefert keine Datenblätter und keine Links dazu mit. Die wichtigste
 
 Uwe Schultes, DL9UWE. Vollständig durch „Vibecoding mit Claude“ erstellt.
 
-Kontakt: info@soldercraft.de
+Kontakt: info@sketchandsolder.de
 
-SolderCraft ist Open Source unter der **GNU General Public License, Version 3** (GPL v3). Du darfst es nutzen, ändern und weitergeben, auch gegen Bezahlung. Wenn du es weitergibst, ob geändert oder nicht, musst du den Quellcode unter derselben Lizenz mitliefern oder anbieten, die Hinweise auf den Autor erhalten und deine Änderungen kennzeichnen. Verbindlich sind die Texte in [LICENSE](LICENSE) und [NOTICE](NOTICE).
+SketchAndSolder ist Open Source unter der **GNU General Public License, Version 3** (GPL v3). Du darfst es nutzen, ändern und weitergeben, auch gegen Bezahlung. Wenn du es weitergibst, ob geändert oder nicht, musst du den Quellcode unter derselben Lizenz mitliefern oder anbieten, die Hinweise auf den Autor erhalten und deine Änderungen kennzeichnen. Verbindlich sind die Texte in [LICENSE](LICENSE) und [NOTICE](NOTICE).
 
-Für Platinen, Schaltpläne und Fertigungsdaten, die du mit SolderCraft selbst entwirfst, gilt die GPL nicht. Sie gehören dir.
+Für Platinen, Schaltpläne und Fertigungsdaten, die du mit SketchAndSolder selbst entwirfst, gilt die GPL nicht. Sie gehören dir.
 
-**Fremde Software:** SolderCraft benutzt Qt und PySide6 (The Qt Company) unter der Lizenz LGPL 3 sowie Python unter der PSF-Lizenz. Sie werden getrennt installiert und sind nicht Teil von SolderCraft.
+**Fremde Software:** SketchAndSolder benutzt Qt und PySide6 (The Qt Company) unter der Lizenz LGPL 3 sowie Python unter der PSF-Lizenz. Sie werden getrennt installiert und sind nicht Teil von SketchAndSolder.
 
-**Marken:** Namen von Herstellern und Produkten können Marken ihrer jeweiligen Inhaber sein. Sie bezeichnen hier nur die Bauteile und Programme. SolderCraft ist ein unabhängiges Hobbyprojekt und steht in keiner Verbindung zu diesen Firmen.
+**Marken:** Namen von Herstellern und Produkten können Marken ihrer jeweiligen Inhaber sein. Sie bezeichnen hier nur die Bauteile und Programme. SketchAndSolder ist ein unabhängiges Hobbyprojekt und steht in keiner Verbindung zu diesen Firmen.
 
-SolderCraft ist eine Planungshilfe ohne Gewähr. Bitte prüfe Pinbelegungen und Rechenergebnisse vor dem Aufbau anhand der Datenblätter.
+SketchAndSolder ist eine Planungshilfe ohne Gewähr. Bitte prüfe Pinbelegungen und Rechenergebnisse vor dem Aufbau anhand der Datenblätter.
 
 ---
 
 ## English
 
-SolderCraft - plan prototypes on perfboard, stripboard and pad boards: place components, wire them up, calculate
+SketchAndSolder - plan prototypes on perfboard, stripboard and pad boards: place components, wire them up, calculate
 
-SolderCraft is an editor for everyone who builds circuits on perfboard or stripboard. You place the components on the board on screen, draw wires and solder traces, and see both the component side and the solder side before the soldering iron is even warm. It also includes calculators for coils, filters and voltage regulators, which are especially handy for radio amateurs and electronics hobbyists.
+SketchAndSolder is an editor for everyone who builds circuits on perfboard or stripboard. You place the components on the board on screen, draw wires and solder traces, and see both the component side and the solder side before the soldering iron is even warm. It also includes calculators for coils, filters and voltage regulators, which are especially handy for radio amateurs and electronics hobbyists.
 
-![SolderCraft showing a small 5 V power supply](docs/main_en.png)
+![SketchAndSolder showing a small 5 V power supply](docs/main_en.png)
 
-### What SolderCraft can do
+### What SketchAndSolder can do
 
 - **Boards:** chosen in a window with icons, preview and options, optionally with an SMA or BNC jack or an SMA plug at the left and right edge, for pad boards also as an edge-mount SMA jack soldered flat onto the copper; perfboard and stripboard in standard sizes or your own dimensions, with track cuts for the copper strips, optionally with four 4 mm mounting holes in copper-free corners; plus pad boards with square copper islands for “ugly construction” and SMD, adjustable pad pitch (2.54 to 10.16 mm) and isolation gap, with a warning if two pins of a component share a pad. For RF projects they also come with a continuous ground plane around every copper island and optionally four 4 mm holes in the corners
 - **Two sides:** wires on top, solder traces below, switched with a toolbar button; the solder side is shown mirrored, just as you see it while soldering
@@ -150,8 +150,8 @@ SolderCraft is an editor for everyone who builds circuits on perfboard or stripb
 
 Download the project via **Code > Download ZIP** and extract it completely.
 
-- **Windows:** double-click `SolderCraft.bat`. On first start it puts a shortcut with the program icon on the desktop. If you delete the shortcut, it does not come back; after moving the program folder it is created again.
-- **Linux:** run `sh SolderCraft.sh` in a terminal. This also creates a desktop shortcut on first start, provided your desktop shows icons, and an entry in the application menu. If the shortcut does not start, choose “Allow Launching” from its right-click menu.
+- **Windows:** double-click `SketchAndSolder.bat`. On first start it puts a shortcut with the program icon on the desktop. If you delete the shortcut, it does not come back; after moving the program folder it is created again.
+- **Linux:** run `sh SketchAndSolder.sh` in a terminal. This also creates a desktop shortcut on first start, provided your desktop shows icons, and an entry in the application menu. If the shortcut does not start, choose “Allow Launching” from its right-click menu.
 
 Both start files check for Python 3.15 or newer (64-bit) and install missing modules after asking you (PySide6 6.12 or newer). Many Linux distributions still ship an older Python; in that case please install Python 3.15 alongside it. If Python is missing, they point you to the [download](https://www.python.org/downloads/).
 
@@ -159,7 +159,7 @@ You can also do it by hand:
 
 ```
 python -m pip install -r requirements.txt
-python SolderCraft.py
+python SketchAndSolder.py
 ```
 
 The program starts in German. To switch, use the menu **Sprache / Language**.
@@ -177,7 +177,7 @@ The [gerber](gerber) folder contains ready-made Gerber and drill files of the tu
 
 ### Datasheets
 
-SolderCraft does not come with datasheets or links to them. The key data are shown directly in the properties of the components. You can assign your own PDFs via right-click.
+SketchAndSolder does not come with datasheets or links to them. The key data are shown directly in the properties of the components. You can assign your own PDFs via right-click.
 
 ### Security and contributing
 
@@ -190,14 +190,14 @@ SolderCraft does not come with datasheets or links to them. The key data are sho
 
 Uwe Schultes, DL9UWE. Created entirely by "vibe coding with Claude".
 
-Contact: info@soldercraft.de
+Contact: info@sketchandsolder.de
 
-SolderCraft is open source under the **GNU General Public License, version 3** (GPL v3). You may use, change and share it, also for a fee. If you pass it on, changed or not, you must include or offer the source code under the same license, keep the author notices and mark your changes. The texts in [LICENSE](LICENSE) and [NOTICE](NOTICE) are binding.
+SketchAndSolder is open source under the **GNU General Public License, version 3** (GPL v3). You may use, change and share it, also for a fee. If you pass it on, changed or not, you must include or offer the source code under the same license, keep the author notices and mark your changes. The texts in [LICENSE](LICENSE) and [NOTICE](NOTICE) are binding.
 
-The GPL does not apply to boards, schematics and manufacturing data that you design with SolderCraft yourself. They belong to you.
+The GPL does not apply to boards, schematics and manufacturing data that you design with SketchAndSolder yourself. They belong to you.
 
-**Third-party software:** SolderCraft uses Qt and PySide6 (The Qt Company) under the LGPL 3 license and Python under the PSF license. They are installed separately and are not part of SolderCraft.
+**Third-party software:** SketchAndSolder uses Qt and PySide6 (The Qt Company) under the LGPL 3 license and Python under the PSF license. They are installed separately and are not part of SketchAndSolder.
 
-**Trademarks:** Names of manufacturers and products may be trademarks of their respective owners. They are used here only to identify the components and programs. SolderCraft is an independent hobby project and is not affiliated with these companies.
+**Trademarks:** Names of manufacturers and products may be trademarks of their respective owners. They are used here only to identify the components and programs. SketchAndSolder is an independent hobby project and is not affiliated with these companies.
 
-SolderCraft is a planning aid without warranty. Please check pinouts and calculated values against the datasheets before you build.
+SketchAndSolder is a planning aid without warranty. Please check pinouts and calculated values against the datasheets before you build.

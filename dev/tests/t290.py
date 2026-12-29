@@ -2,7 +2,7 @@
 import sys, os, shutil, re, math, zipfile, faulthandler
 faulthandler.dump_traceback_later(100, exit=True)
 os.environ.update(QT_QPA_PLATFORM="offscreen", XDG_CONFIG_HOME="/tmp/cfgt290"); shutil.rmtree("/tmp/cfgt290", ignore_errors=True); sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication, QFileDialog, QMessageBox
 from PySide6.QtGui import QImage, QPainter
 from PySide6.QtCore import Qt, QRectF

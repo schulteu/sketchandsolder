@@ -2,7 +2,7 @@
 import sys, os, shutil, re, zipfile, ast, faulthandler
 faulthandler.dump_traceback_later(100, exit=True)
 os.environ.update(QT_QPA_PLATFORM="offscreen", XDG_CONFIG_HOME="/tmp/cfgt170"); shutil.rmtree("/tmp/cfgt170", ignore_errors=True); sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication, QFileDialog, QMessageBox
 from PySide6.QtGui import QImage, QPainter
 from PySide6.QtCore import Qt, QRectF
@@ -71,7 +71,7 @@ d.width_box.setCurrentIndex(1); app.processEvents(); ok("Breite: Vorschlag", "6 
 d.sep.setCurrentIndex(1); QFileDialog.getSaveFileName = staticmethod(lambda *a: (OUT + "/print.zip", "")); d.save_btn.click(); d.sep.setCurrentIndex(0)
 d.counts["carrier_dip40_wide"].setValue(0); d.rows[27.94].setValue(2); ok("Zu klein zum Ritzen gemeldet", "75 × 75" in d.result.text(), d.result.text()); d.counts["carrier_dip28_wide"].setValue(0); ok("Nichts gewählt: gesperrt", not d.save_btn.isEnabled()); d.counts["carrier_dip28_wide"].setValue(1); d.rows[27.94].setValue(1); QFileDialog.getSaveFileName = staticmethod(lambda *a: (OUT + "/single.zip", "")); d.save_btn.click(); ok("Einzelne Platine ohne Hinweis", "\n" not in d.result.text(), d.result.text())
 d.reject(); d = L.CarrierDialog(w); ok("Eingaben gemerkt", d.width_box.currentIndex() == 1 and d.rows[27.94].value() == 1); d.reset_btn.click(); ok("Zurücksetzen", "16 Kleb" in d.result.text(), d.result.text()); ok("Projekt unverändert", m.dump() == before)
-src = open(sys.argv[1] + "/SolderCraft.py", encoding="utf-8").read(); tree = ast.parse(src[src.index("MASK_MARGIN ="):src.index("MANUAL = ")]); miss = [n.args[0].value for n in ast.walk(tree) if isinstance(n, ast.Call) and getattr(n.func, "id", "") == "T" and isinstance(n.args[0], ast.Constant) and n.args[0].value not in L.EN]; ok("Alles übersetzt", not miss, miss)
+src = open(sys.argv[1] + "/SketchAndSolder.py", encoding="utf-8").read(); tree = ast.parse(src[src.index("MASK_MARGIN ="):src.index("MANUAL = ")]); miss = [n.args[0].value for n in ast.walk(tree) if isinstance(n, ast.Call) and getattr(n.func, "id", "") == "T" and isinstance(n.args[0], ast.Constant) and n.args[0].value not in L.EN]; ok("Alles übersetzt", not miss, miss)
 L.set_lang("en"); L.init_library(); d = L.CarrierDialog(w); d.reset_btn.click(); ok("Englisch", "16 stick-on" in d.result.text() and "wide: DIP-8…28, SOP-8…16, MSOP-10, SOT-89…223" in d.width_box.itemText(0), (d.result.text(), d.width_box.itemText(0)))
 L.set_lang("de"); ps = lambda ids, n, f: L.write_carrier_zip(OUT + "/" + f, L.carrier_panel([L.DEFS["carrier_" + i] for i in ids], n)); ps(("sop8", "sop14", "sop16", "sot89", "sot223"), 4, "smd1.zip"); ps(("sop20", "sop28"), 3, "smd2.zip"); ps(("msop10",), 1, "msop.zip")
 ok("keine Fehler", not errs); os._exit(0)

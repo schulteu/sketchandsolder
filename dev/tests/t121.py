@@ -3,7 +3,7 @@ import sys,os,shutil,faulthandler,subprocess
 faulthandler.dump_traceback_later(60,exit=True)
 D="/tmp/cfgerr"; shutil.rmtree(D,ignore_errors=True)
 os.environ.update(QT_QPA_PLATFORM="offscreen",XDG_CONFIG_HOME=D+"/c",XDG_DATA_HOME=D+"/d"); sys.path.insert(0,sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtCore import QEventLoop
 from PySide6.QtCore import Qt,QTimer,QPointF,QSettings
 from PySide6.QtGui import QMouseEvent as L_ev
@@ -55,7 +55,7 @@ def go():
 def safe():
     try: go()
     except BaseException as e: import traceback; print("FAIL Testfehler",traceback.format_exc(),flush=True); os._exit(1)
-sys.argv_=sys.argv[:]; sys.argv=["SolderCraft.py"]; os.environ["PYTHONPATH"]=""
+sys.argv_=sys.argv[:]; sys.argv=["SketchAndSolder.py"]; os.environ["PYTHONPATH"]=""
 QTimer.singleShot(500,safe) if QApplication.instance() else None
 bad=[]; _p=L.BoardScene.drawBackground              # vor dem ersten Fenster ersetzen, PySide merkt sich die Methode
 L.BoardScene.drawBackground=lambda *a:boom('zeichnen') if bad else _p(*a)

@@ -3,7 +3,7 @@ Aufruf: python3 t347.py <Testkopie> new [Bildordner]"""
 import sys, os, shutil, math, json, re, itertools, faulthandler
 faulthandler.dump_traceback_later(120, exit=True)
 os.environ.update(QT_QPA_PLATFORM="offscreen", XDG_CONFIG_HOME="/tmp/cfgt347"); shutil.rmtree("/tmp/cfgt347", ignore_errors=True); sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication
 def ok(n, c, x=""): print(("ok   " if c else "FAIL ") + n, x if not c else "", flush=True)
 errs = []; sys.excepthook = lambda *a: (errs.append(a), sys.__excepthook__(*a)); OUT = sys.argv[3] if len(sys.argv) > 3 else None

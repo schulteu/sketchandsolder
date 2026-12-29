@@ -9,6 +9,13 @@ The version number is the date plus a letter (a to z, then za, zb …). Newest v
 - **Sicherheit / Security:** SBOM, Meldeweg für Sicherheitslücken, automatischer Testlauf auf GitHub, Prüfsummen für die ZIPs / SBOM, vulnerability reporting, automated tests on GitHub, checksums for the ZIPs
 - Ordner gerber/ mit fertigen Gerber- und Bohrdateien der Röhrenpads und IC-Klebeplatinen, einzeln und als Nutzen / gerber/ folder with ready-made Gerber and drill files for the tube pads and stick-on IC boards, as single boards and panels
 
+## 2026-12-29 (a bis b)
+
+- Neue Kontaktadresse info@sketchandsolder.de im Info-Fenster, in README, SECURITY.md, NOTICE und in der SBOM (b) / new contact address info@sketchandsolder.de in the About window, in README, SECURITY.md, NOTICE and in the SBOM (b)
+- Das Programm heißt jetzt SketchAndSolder, die Dateien heißen SketchAndSolder.py, SketchAndSolder.bat und SketchAndSolder.sh. Projekte (.lrp), Einstellungen, eigene Bauteile und automatische Sicherungen bleiben erhalten, auch beim Umstieg direkt von SolderBench. Die alte Verknüpfung wird beim ersten Start ersetzt (a) / the program is now called SketchAndSolder, the files are called SketchAndSolder.py, SketchAndSolder.bat and SketchAndSolder.sh. Projects (.lrp), settings, own components and automatic backups are kept, also when coming directly from SolderBench. The old shortcut is replaced on first start (a)
+- Neues Programmsymbol mit dem Schriftzug „Sketch&Solder“ (a) / new program icon with the lettering “Sketch&Solder” (a)
+- IC-Klebeplatinen und Röhrenpads tragen den Aufdruck www.sketchandsolder.de, die Gerber-Dateien im Ordner gerber/ sind neu erzeugt. Kupfer, Bohrungen und Umriss sind unverändert (a) / stick-on IC boards and tube pads carry the imprint www.sketchandsolder.de, the Gerber files in the folder gerber/ have been regenerated. Copper, holes and outline are unchanged (a)
+
 ## 2026-12-28 (a bis j)
 
 - BNC-Buchsen und SMA-Buchse für die Platinenkante nach den Zeichnungen von Amphenol und TE Connectivity gezeichnet. Anschlüsse und Lochbilder sind unverändert, die SMA-Buchse ragt jetzt 12,7 statt 11,4 mm über die Kante (j) / BNC jacks and SMA edge mount jack drawn according to the drawings of Amphenol and TE Connectivity. Pins and hole patterns are unchanged, the SMA jack now extends 12.7 instead of 11.4 mm beyond the edge (j)

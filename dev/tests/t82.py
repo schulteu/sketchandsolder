@@ -1,6 +1,6 @@
 import sys, os
 os.environ["QT_QPA_PLATFORM"]="offscreen"; sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication, QDialog, QPushButton
 from PySide6.QtCore import QTimer
 from PySide6.QtPrintSupport import QPrinter

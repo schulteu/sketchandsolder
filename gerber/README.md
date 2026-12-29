@@ -102,7 +102,7 @@ Jeden Nutzen gibt es zweimal: ohne Zusatz mit Ritzlinien zum Abbrechen (V-Cut, z
 - Keine Bohrungen: Die Bohrdatei PTH.drl ist leer, B_Cu.gbl enthält absichtlich kein Kupfer.
 - **PCBWay:** ZIP ohne Zusatz, „Panel by Customer“, dazu die Zahl der verschiedenen Größen im Nutzen angeben. Verschiedene Größen kosten einen Aufpreis.
 - **AISLER:** ZIP mit dem Zusatz _saw oder einzelne Platinen. Dateien mit Ritzlinien passen dort nicht, die Umrisslage darf nur den Umriss enthalten. Eigene Nutzen fertigt AISLER auf Risiko des Bestellers.
-- Abgeglichen am 28.12.2026 mit den veröffentlichten Regeln beider Hersteller: Kupferabstand mind. 0,20 mm, Leiterbahn mind. 0,20 mm, Kupfer zum Rand 0,65 mm, Lacksteg mind. 0,10 mm, Druck 0,15 mm Strich und 1,2 mm Schrifthöhe. Gefertigt wurden sie noch nicht.
+- Abgeglichen am 28.12.2026 mit den veröffentlichten Regeln beider Hersteller: Kupferabstand mind. 0,20 mm, Leiterbahn mind. 0,20 mm, Kupfer zum Rand 0,65 mm, Lacksteg mind. 0,10 mm, Druck 0,15 mm Strich und 1,1 mm Schrifthöhe (Webadresse, beide Hersteller verlangen mind. 0,8 mm). Gefertigt wurden sie noch nicht.
 
 ## Inhalt eines ZIPs
 
@@ -114,7 +114,7 @@ Jeden Nutzen gibt es zweimal: ohne Zusatz mit Ritzlinien zum Abbrechen (V-Cut, z
 | Edge_Cuts.gm1 | Umriss, beim Nutzen zum Abbrechen auch die Ritzlinien; bei Oktal und Loktal das 8-mm-Loch |
 | PTH.drl, NPTH.drl | Bohrungen mit und ohne Durchkontaktierung (NPTH nur bei Röhrenpads) |
 
-Andere Zusammenstellungen macht das Programm unter **Datei > Röhrenpads fertigen** und **Datei > IC-Klebeplatinen fertigen**. Es gilt die Lizenz von SolderCraft, siehe [LICENSE](../LICENSE).
+Andere Zusammenstellungen macht das Programm unter **Datei > Röhrenpads fertigen** und **Datei > IC-Klebeplatinen fertigen**. Es gilt die Lizenz von SketchAndSolder, siehe [LICENSE](../LICENSE).
 
 **Vorsicht:** Röhrenschaltungen führen oft mehrere hundert Volt, auch noch nach dem Abschalten. Lötaugen und Lötstellen liegen offen.
 
@@ -222,7 +222,7 @@ Every panel comes in two versions: without a suffix with scoring lines for snapp
 - No holes: the drill file PTH.drl is empty, B_Cu.gbl intentionally contains no copper.
 - **PCBWay:** ZIP without suffix, “Panel by Customer”, and enter the number of different sizes in the panel. Different sizes cost extra.
 - **AISLER:** ZIP with the suffix _saw, or single boards. Files with scoring lines do not fit there, the outline layer may only contain the outline. AISLER makes customer panels at the customer's risk.
-- Compared on 2026-12-28 with the published rules of both manufacturers: copper spacing at least 0.20 mm, traces at least 0.20 mm, copper to edge 0.65 mm, solder mask web at least 0.10 mm, silkscreen 0.15 mm stroke and 1.2 mm text height. They have not been manufactured yet.
+- Compared on 2026-12-28 with the published rules of both manufacturers: copper spacing at least 0.20 mm, traces at least 0.20 mm, copper to edge 0.65 mm, solder mask web at least 0.10 mm, silkscreen 0.15 mm stroke and 1.1 mm text height (web address, both manufacturers require at least 0.8 mm). They have not been manufactured yet.
 
 ## Contents of a ZIP
 
@@ -234,6 +234,6 @@ Every panel comes in two versions: without a suffix with scoring lines for snapp
 | Edge_Cuts.gm1 | outline, for snap-off panels also the scoring lines; for octal and loctal the 8 mm hole |
 | PTH.drl, NPTH.drl | plated and non-plated holes (NPTH only for tube pads) |
 
-The program makes other combinations under **File > Manufacture tube pads** and **File > Manufacture stick-on IC boards**. The SolderCraft license applies, see [LICENSE](../LICENSE).
+The program makes other combinations under **File > Manufacture tube pads** and **File > Manufacture stick-on IC boards**. The SketchAndSolder license applies, see [LICENSE](../LICENSE).
 
 **Caution:** tube circuits often carry several hundred volts, even after switching off. Solder eyes and joints are exposed.

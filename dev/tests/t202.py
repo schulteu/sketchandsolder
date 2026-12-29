@@ -2,7 +2,7 @@
 import sys, os, shutil, faulthandler
 faulthandler.dump_traceback_later(90, exit=True)
 os.environ.update(QT_QPA_PLATFORM="offscreen", XDG_CONFIG_HOME="/tmp/cfgt202"); shutil.rmtree("/tmp/cfgt202", ignore_errors=True); sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication, QLabel
 OUT = sys.argv[3] if len(sys.argv) > 3 else "/tmp/t202"; os.makedirs(OUT, exist_ok=True)
 def ok(n, c): print(("ok   " if c else "FAIL ") + n, flush=True)

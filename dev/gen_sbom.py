@@ -1,5 +1,5 @@
-"""Erzeugt sbom.cdx.json, die Stückliste der Software (SBOM) von SolderCraft.
-Generates sbom.cdx.json, the software bill of materials (SBOM) of SolderCraft.
+"""Erzeugt sbom.cdx.json, die Stückliste der Software (SBOM) von SketchAndSolder.
+Generates sbom.cdx.json, the software bill of materials (SBOM) of SketchAndSolder.
 
 Format: CycloneDX 1.6 (JSON), Felder nach BSI TR-03183-2 Version 2.1.0. Aufgeführt sind die ausführbaren Dateien der
 Lieferung, die Sprachdateien (languages/) und die erste Ebene der Fremdkomponenten, die nicht mitgeliefert werden (Python, PySide6-Essentials,
@@ -19,9 +19,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "sbom.cdx.json"
-URL = "https://github.com/schulteu/SolderCraft"        # Projektseite
-MAKER = {"name": "Uwe Schultes, DL9UWE", "url": [URL], "contact": [{"email": "info@soldercraft.de"}]}   # Hersteller mit Kontaktadresse
-FILES = ("SolderCraft.py", "SolderCraft.bat", "SolderCraft.sh")
+URL = "https://github.com/schulteu/sketchandsolder"        # Projektseite
+MAKER = {"name": "Uwe Schultes, DL9UWE", "url": [URL], "contact": [{"email": "info@sketchandsolder.de"}]}   # Hersteller mit Kontaktadresse
+FILES = ("SketchAndSolder.py", "SketchAndSolder.bat", "SketchAndSolder.sh")
 LANG_FILES = ("languages/en.json", "languages/manual_de.json", "languages/manual_en.json")      # Texte, nicht ausführbar
 LICENSE = "GPL-3.0-only"
 QT_LICENSE = "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only"
@@ -35,15 +35,15 @@ def read(name):
 def versions():
     """Liest die Versionen aus den Quellen, damit nichts doppelt gepflegt wird.
 
-    Rückgabe: (Version von SolderCraft, kleinste Python-Version, kleinste PySide6-Version)."""
-    app = re.search(r'^VERSION = "([^"]+)"', read("SolderCraft.py"), re.M).group(1)
-    py = re.search(r"sys\.version_info >= \((\d+), (\d+)\)", read("SolderCraft.sh"))
+    Rückgabe: (Version von SketchAndSolder, kleinste Python-Version, kleinste PySide6-Version)."""
+    app = re.search(r'^VERSION = "([^"]+)"', read("SketchAndSolder.py"), re.M).group(1)
+    py = re.search(r"sys\.version_info >= \((\d+), (\d+)\)", read("SketchAndSolder.sh"))
     qt = re.search(r"^PySide6-Essentials>=([\d.]+)", read("requirements.txt"), re.M).group(1)
     return app, f"{py.group(1)}.{py.group(2)}", qt
 
 
 def file_component(name, version):
-    """Eintrag für eine mitgelieferte Datei. name: Pfad ab dem Programmordner; version: Version von SolderCraft."""
+    """Eintrag für eine mitgelieferte Datei. name: Pfad ab dem Programmordner; version: Version von SketchAndSolder."""
     sha = hashlib.sha512((ROOT / name).read_bytes()).hexdigest()
     return {"type": "file", "bom-ref": f"file:{name}", "manufacturer": MAKER,
             "name": name, "version": version, "hashes": [{"alg": "SHA-512", "content": sha}],
@@ -69,7 +69,7 @@ def external(name, version, kind, purl, creator, url, lic, source):
 def build():
     """Baut die SBOM als dict, ohne Zeitstempel und Seriennummer."""
     app, py, qt = versions()
-    main = f"pkg:github/schulteu/soldercraft@{app}"
+    main = f"pkg:github/schulteu/sketchandsolder@{app}"
     p_py, p_qt, p_sh = f"pkg:generic/python@{py}", f"pkg:pypi/pyside6-essentials@{qt}", f"pkg:pypi/shiboken6@{qt}"
     qt_src = "https://code.qt.io/cgit/pyside/pyside-setup.git/"
     ext = [external("Python", py, "platform", p_py, "Python Software Foundation", "https://www.python.org/", "Python-2.0.1", "https://github.com/python/cpython"),
@@ -79,20 +79,20 @@ def build():
     return {"$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json", "bomFormat": "CycloneDX", "specVersion": "1.6", "version": 1,
             "metadata": {"manufacturer": MAKER,
                          "component": {"type": "application", "bom-ref": main, "manufacturer": MAKER,
-                                       "name": "SolderCraft", "version": app, "purl": main,
+                                       "name": "SketchAndSolder", "version": app, "purl": main,
                                        "description": "Editor für Lochraster-, Streifenraster- und Pad-Platinen / perfboard, stripboard and pad board editor",
                                        "licenses": [{"expression": LICENSE, "acknowledgement": "concluded"}],
                                        "externalReferences": [{"type": "source-distribution", "url": URL}]}},
             "components": [file_component(n, app) for n in FILES + LANG_FILES] + ext,
             "dependencies": [{"ref": main, "dependsOn": list(f.values())},
-                             {"ref": f["SolderCraft.py"], "dependsOn": [p_py, p_qt, p_sh] + [f[n] for n in LANG_FILES]},
-                             {"ref": f["SolderCraft.bat"], "dependsOn": [f["SolderCraft.py"], p_py]},
-                             {"ref": f["SolderCraft.sh"], "dependsOn": [f["SolderCraft.py"], p_py]},
+                             {"ref": f["SketchAndSolder.py"], "dependsOn": [p_py, p_qt, p_sh] + [f[n] for n in LANG_FILES]},
+                             {"ref": f["SketchAndSolder.bat"], "dependsOn": [f["SketchAndSolder.py"], p_py]},
+                             {"ref": f["SketchAndSolder.sh"], "dependsOn": [f["SketchAndSolder.py"], p_py]},
                              *({"ref": f[n], "dependsOn": []} for n in LANG_FILES),
                              {"ref": p_py, "dependsOn": []}, {"ref": p_qt, "dependsOn": [p_sh]}, {"ref": p_sh, "dependsOn": []}],
             # vollständig: Programm; unvollständig: Startdateien (Shell des Systems fehlt) und nicht mitgelieferte Komponenten
-            "compositions": [{"aggregate": "complete", "dependencies": [main, f["SolderCraft.py"]] + [f[n] for n in LANG_FILES]},
-                             {"aggregate": "incomplete", "dependencies": [f["SolderCraft.bat"], f["SolderCraft.sh"], p_py, p_qt, p_sh]}]}
+            "compositions": [{"aggregate": "complete", "dependencies": [main, f["SketchAndSolder.py"]] + [f[n] for n in LANG_FILES]},
+                             {"aggregate": "incomplete", "dependencies": [f["SketchAndSolder.bat"], f["SketchAndSolder.sh"], p_py, p_qt, p_sh]}]}
 
 
 def main():

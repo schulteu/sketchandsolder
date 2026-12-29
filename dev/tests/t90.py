@@ -5,7 +5,7 @@ faulthandler.dump_traceback_later(60, exit=True)          # hängender Dialog br
 os.environ["QT_QPA_PLATFORM"] = "offscreen"; sys.path.insert(0, sys.argv[1])
 os.environ["XDG_CONFIG_HOME"] = "/tmp/cfg90"
 import shutil; shutil.rmtree("/tmp/cfg90", ignore_errors=True)
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication, QInputDialog, QSpinBox, QDialogButtonBox
 from PySide6.QtCore import Qt, QPointF, QTimer
 from PySide6.QtTest import QTest

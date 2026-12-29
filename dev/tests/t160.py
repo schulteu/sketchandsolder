@@ -2,7 +2,7 @@
 import sys, os, shutil, json, faulthandler
 faulthandler.dump_traceback_later(90, exit=True)
 os.environ.update(QT_QPA_PLATFORM="offscreen", XDG_CONFIG_HOME="/tmp/cfgt160"); shutil.rmtree("/tmp/cfgt160", ignore_errors=True); sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication, QDialog, QCheckBox
 from PySide6.QtGui import QImage, QPainter
 from PySide6.QtCore import Qt, QRectF, QTimer
@@ -79,6 +79,6 @@ QTimer.singleShot(150, pr); o = w.ask_print_options(); ok("Druck nur Kupferseite
 o.update(plain=True, lists=True); q = w._make_printer(o); q.setOutputFormat(L.QPrinter.PdfFormat); q.setOutputFileName(OUT + "/druck.pdf"); w.paint_print(q, o)
 t = "\n".join(w.list_lines()); ok("Liste nennt Pads und Lötbrücken", "PAD-PLATINE" in t and "Trennspalt 0,80 mm" in t and "Lötbrücke" in t and "gespiegelt" not in t, t)
 new(n=1); QTimer.singleShot(0, lambda: None); v.fit(); shot("raster254")
-L.set_lang("en"); T = L.T; import re; src = open(sys.argv[1] + "/SolderCraft.py", encoding="utf-8").read()
+L.set_lang("en"); T = L.T; import re; src = open(sys.argv[1] + "/SketchAndSolder.py", encoding="utf-8").read()
 ok("Englisch: Padtext", L.pad_text(62, 38, 2, .8) == "31 × 19 = 589 pads, 4.28 × 4.28 mm each, 5.08 mm pitch", L.pad_text(62, 38, 2, .8))
 ok("keine Fehler", not errs); os._exit(0)

@@ -4,7 +4,7 @@ import sys, os, shutil, faulthandler
 faulthandler.dump_traceback_later(60, exit=True)
 os.environ["QT_QPA_PLATFORM"] = "offscreen"; sys.path.insert(0, sys.argv[1])
 os.environ["XDG_CONFIG_HOME"] = "/tmp/cfg270"; shutil.rmtree("/tmp/cfg270", ignore_errors=True)
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication
 from PySide6.QtPrintSupport import QPrinter
 import pymupdf
@@ -18,14 +18,14 @@ def save(name, paint, pr):
     for i, pg in enumerate(d):
         pg.get_pixmap(dpi=90).save(f"{OUT}/{name}_{i + 1}.png")
     return d
-def corner(pg, name="SolderCraft"):
+def corner(pg, name="SketchAndSolder"):
     """Rechteck des Programmnamens rechts oben oder None."""
     q = [r for r in pg.search_for(name) if r.x1 > pg.rect.width - 40 and r.y1 < 60]
     return q[0] if len(q) == 1 else None
 def clear(pg):
     """Kein anderer Text reicht in das Feld des Symbols."""
     c = corner(pg); box = pymupdf.Rect(c.x0, 0, pg.rect.width, c.y1)
-    return all("SolderCraft" == t[4] or not pymupdf.Rect(t[:4]).intersects(box) for t in pg.get_text("words"))
+    return all("SketchAndSolder" == t[4] or not pymupdf.Rect(t[:4]).intersects(box) for t in pg.get_text("words"))
 opt = dict(L.MainWindow.print_opts, top=False, bottom=False)
 extra = [dict(c, id=1000 + i, ref=f"R{100 + i}") for i in range(90) for c in m.components if c["ref"] == "R1"]
 m.components.extend(extra); m.meta["name"] = "Sehr langer Projektname " * 8

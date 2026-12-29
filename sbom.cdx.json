@@ -7,31 +7,31 @@
     "manufacturer": {
       "name": "Uwe Schultes, DL9UWE",
       "url": [
-        "https://github.com/schulteu/SolderCraft"
+        "https://github.com/schulteu/sketchandsolder"
       ],
       "contact": [
         {
-          "email": "info@soldercraft.de"
+          "email": "info@sketchandsolder.de"
         }
       ]
     },
     "component": {
       "type": "application",
-      "bom-ref": "pkg:github/schulteu/soldercraft@2026-12-28j",
+      "bom-ref": "pkg:github/schulteu/sketchandsolder@2026-12-29b",
       "manufacturer": {
         "name": "Uwe Schultes, DL9UWE",
         "url": [
-          "https://github.com/schulteu/SolderCraft"
+          "https://github.com/schulteu/sketchandsolder"
         ],
         "contact": [
           {
-            "email": "info@soldercraft.de"
+            "email": "info@sketchandsolder.de"
           }
         ]
       },
-      "name": "SolderCraft",
-      "version": "2026-12-28j",
-      "purl": "pkg:github/schulteu/soldercraft@2026-12-28j",
+      "name": "SketchAndSolder",
+      "version": "2026-12-29b",
+      "purl": "pkg:github/schulteu/sketchandsolder@2026-12-29b",
       "description": "Editor für Lochraster-, Streifenraster- und Pad-Platinen / perfboard, stripboard and pad board editor",
       "licenses": [
         {
@@ -42,33 +42,33 @@
       "externalReferences": [
         {
           "type": "source-distribution",
-          "url": "https://github.com/schulteu/SolderCraft"
+          "url": "https://github.com/schulteu/sketchandsolder"
         }
       ]
     },
-    "timestamp": "2026-12-28T14:41:36Z"
+    "timestamp": "2026-12-29T16:19:26Z"
   },
   "components": [
     {
       "type": "file",
-      "bom-ref": "file:SolderCraft.py",
+      "bom-ref": "file:SketchAndSolder.py",
       "manufacturer": {
         "name": "Uwe Schultes, DL9UWE",
         "url": [
-          "https://github.com/schulteu/SolderCraft"
+          "https://github.com/schulteu/sketchandsolder"
         ],
         "contact": [
           {
-            "email": "info@soldercraft.de"
+            "email": "info@sketchandsolder.de"
           }
         ]
       },
-      "name": "SolderCraft.py",
-      "version": "2026-12-28j",
+      "name": "SketchAndSolder.py",
+      "version": "2026-12-29b",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "db6f79c17e9c7ffbaa4e0c4daa9bec4717953ffd616a12c2b06d0720f783ad2791be626bb28f3dd824bbb6a965bdaceb0be4e689be86693bd3b2efd85b2f2cf1"
+          "content": "cff92ea5b119b4dff33944438dce617b6009ef7ce8eb79a58f8e73569901bf4fa8e5f27db2005202caf0cf42a7754f56f5e026b55735f57f293432e358182f51"
         }
       ],
       "licenses": [
@@ -80,11 +80,11 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://github.com/schulteu/SolderCraft/blob/HEAD/SolderCraft.py",
+          "url": "https://github.com/schulteu/sketchandsolder/blob/HEAD/SketchAndSolder.py",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "db6f79c17e9c7ffbaa4e0c4daa9bec4717953ffd616a12c2b06d0720f783ad2791be626bb28f3dd824bbb6a965bdaceb0be4e689be86693bd3b2efd85b2f2cf1"
+              "content": "cff92ea5b119b4dff33944438dce617b6009ef7ce8eb79a58f8e73569901bf4fa8e5f27db2005202caf0cf42a7754f56f5e026b55735f57f293432e358182f51"
             }
           ]
         }
@@ -92,7 +92,7 @@
       "properties": [
         {
           "name": "bsi:component:filename",
-          "value": "SolderCraft.py"
+          "value": "SketchAndSolder.py"
         },
         {
           "name": "bsi:component:executable",
@@ -110,24 +110,24 @@
     },
     {
       "type": "file",
-      "bom-ref": "file:SolderCraft.bat",
+      "bom-ref": "file:SketchAndSolder.bat",
       "manufacturer": {
         "name": "Uwe Schultes, DL9UWE",
         "url": [
-          "https://github.com/schulteu/SolderCraft"
+          "https://github.com/schulteu/sketchandsolder"
         ],
         "contact": [
           {
-            "email": "info@soldercraft.de"
+            "email": "info@sketchandsolder.de"
           }
         ]
       },
-      "name": "SolderCraft.bat",
-      "version": "2026-12-28j",
+      "name": "SketchAndSolder.bat",
+      "version": "2026-12-29b",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "f66abe54b21c0ef6129b39a5e1c804bd9e7fa3aeb6dae2372ba375857fda1828e0c93ee56a78be01e78f3f0935347c4eb18b35a0561c81a139c8a1c9ffa6cef9"
+          "content": "adb5451cc7ee1308e5d1e0ee2de82856891cbd563b790083261a74273f454689b3e350d400108446b6fe668ef864bbb19c8fd8502799b48ec07d8b5935b303cd"
         }
       ],
       "licenses": [
@@ -139,11 +139,11 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://github.com/schulteu/SolderCraft/blob/HEAD/SolderCraft.bat",
+          "url": "https://github.com/schulteu/sketchandsolder/blob/HEAD/SketchAndSolder.bat",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "f66abe54b21c0ef6129b39a5e1c804bd9e7fa3aeb6dae2372ba375857fda1828e0c93ee56a78be01e78f3f0935347c4eb18b35a0561c81a139c8a1c9ffa6cef9"
+              "content": "adb5451cc7ee1308e5d1e0ee2de82856891cbd563b790083261a74273f454689b3e350d400108446b6fe668ef864bbb19c8fd8502799b48ec07d8b5935b303cd"
             }
           ]
         }
@@ -151,7 +151,7 @@
       "properties": [
         {
           "name": "bsi:component:filename",
-          "value": "SolderCraft.bat"
+          "value": "SketchAndSolder.bat"
         },
         {
           "name": "bsi:component:executable",
@@ -169,24 +169,24 @@
     },
     {
       "type": "file",
-      "bom-ref": "file:SolderCraft.sh",
+      "bom-ref": "file:SketchAndSolder.sh",
       "manufacturer": {
         "name": "Uwe Schultes, DL9UWE",
         "url": [
-          "https://github.com/schulteu/SolderCraft"
+          "https://github.com/schulteu/sketchandsolder"
         ],
         "contact": [
           {
-            "email": "info@soldercraft.de"
+            "email": "info@sketchandsolder.de"
           }
         ]
       },
-      "name": "SolderCraft.sh",
-      "version": "2026-12-28j",
+      "name": "SketchAndSolder.sh",
+      "version": "2026-12-29b",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "a1913eaf4a97d025ddd14f0de92c77b40a104c85b25ecd61bf832037600f3135836ba9c07908c2316650c3dd520406b622d76fee4a7c0fa3c50fa64615fd317d"
+          "content": "4ebd8524dfcc7ab2c73aa63908fc689108dbaeb18f8a47d86abba3135e31bd4da4e1254dd2f7c64912685e9f4931422f5efdf1c5ea67f6e05ad6cb4e2ba3a0d8"
         }
       ],
       "licenses": [
@@ -198,11 +198,11 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://github.com/schulteu/SolderCraft/blob/HEAD/SolderCraft.sh",
+          "url": "https://github.com/schulteu/sketchandsolder/blob/HEAD/SketchAndSolder.sh",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "a1913eaf4a97d025ddd14f0de92c77b40a104c85b25ecd61bf832037600f3135836ba9c07908c2316650c3dd520406b622d76fee4a7c0fa3c50fa64615fd317d"
+              "content": "4ebd8524dfcc7ab2c73aa63908fc689108dbaeb18f8a47d86abba3135e31bd4da4e1254dd2f7c64912685e9f4931422f5efdf1c5ea67f6e05ad6cb4e2ba3a0d8"
             }
           ]
         }
@@ -210,7 +210,7 @@
       "properties": [
         {
           "name": "bsi:component:filename",
-          "value": "SolderCraft.sh"
+          "value": "SketchAndSolder.sh"
         },
         {
           "name": "bsi:component:executable",
@@ -232,20 +232,20 @@
       "manufacturer": {
         "name": "Uwe Schultes, DL9UWE",
         "url": [
-          "https://github.com/schulteu/SolderCraft"
+          "https://github.com/schulteu/sketchandsolder"
         ],
         "contact": [
           {
-            "email": "info@soldercraft.de"
+            "email": "info@sketchandsolder.de"
           }
         ]
       },
       "name": "languages/en.json",
-      "version": "2026-12-28j",
+      "version": "2026-12-29b",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "899a6135d0bb048f21dea54d5e0995143335acba69787cfc2db159282ecf8217f72bde85f704995ac7e2a8053f09fcc90581a295d7ada885674ba177b6d6b85b"
+          "content": "8e5b1bc3ba4b521c8e9dd178c8b6635fefd7a88add78a035082d94bfad7c10ca0c21b2864c3a44134c0b9600055467a7a544ab79ae0674e283951822e84788b0"
         }
       ],
       "licenses": [
@@ -257,11 +257,11 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://github.com/schulteu/SolderCraft/blob/HEAD/languages/en.json",
+          "url": "https://github.com/schulteu/sketchandsolder/blob/HEAD/languages/en.json",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "899a6135d0bb048f21dea54d5e0995143335acba69787cfc2db159282ecf8217f72bde85f704995ac7e2a8053f09fcc90581a295d7ada885674ba177b6d6b85b"
+              "content": "8e5b1bc3ba4b521c8e9dd178c8b6635fefd7a88add78a035082d94bfad7c10ca0c21b2864c3a44134c0b9600055467a7a544ab79ae0674e283951822e84788b0"
             }
           ]
         }
@@ -291,20 +291,20 @@
       "manufacturer": {
         "name": "Uwe Schultes, DL9UWE",
         "url": [
-          "https://github.com/schulteu/SolderCraft"
+          "https://github.com/schulteu/sketchandsolder"
         ],
         "contact": [
           {
-            "email": "info@soldercraft.de"
+            "email": "info@sketchandsolder.de"
           }
         ]
       },
       "name": "languages/manual_de.json",
-      "version": "2026-12-28j",
+      "version": "2026-12-29b",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "8cecefe675b0bb32addf013aaa84d0d6c2502f2c0c82a1063b9f8c88d5e521b206566075d636906a37bf7fd32bc8aebba83c289db72df619097b6590086f52fc"
+          "content": "3fc76b9aa256c6e16dd4e8f5bc968d3af602771cb350e5a7c00c9ccefe8612d58b6b8b8ebd5e13d81b84dc0e53978b4b00872eea27756c80b340996086df9d88"
         }
       ],
       "licenses": [
@@ -316,11 +316,11 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://github.com/schulteu/SolderCraft/blob/HEAD/languages/manual_de.json",
+          "url": "https://github.com/schulteu/sketchandsolder/blob/HEAD/languages/manual_de.json",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "8cecefe675b0bb32addf013aaa84d0d6c2502f2c0c82a1063b9f8c88d5e521b206566075d636906a37bf7fd32bc8aebba83c289db72df619097b6590086f52fc"
+              "content": "3fc76b9aa256c6e16dd4e8f5bc968d3af602771cb350e5a7c00c9ccefe8612d58b6b8b8ebd5e13d81b84dc0e53978b4b00872eea27756c80b340996086df9d88"
             }
           ]
         }
@@ -350,20 +350,20 @@
       "manufacturer": {
         "name": "Uwe Schultes, DL9UWE",
         "url": [
-          "https://github.com/schulteu/SolderCraft"
+          "https://github.com/schulteu/sketchandsolder"
         ],
         "contact": [
           {
-            "email": "info@soldercraft.de"
+            "email": "info@sketchandsolder.de"
           }
         ]
       },
       "name": "languages/manual_en.json",
-      "version": "2026-12-28j",
+      "version": "2026-12-29b",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "f0e4676178bd7a70ea4611b94a647ad8dcffec8433cce67857e65bf7158abe140a434e9fec9a941af085b836154b793c15a053f477a585543c6694ffa3274d70"
+          "content": "8e3779ab5fec4013397996b907574b713fd19cb3769dcb2b1e3543899bf935534c55d1251df2e8d0b772b84efcd3cb423f74dc855b8e4c229fa8b5079ad22502"
         }
       ],
       "licenses": [
@@ -375,11 +375,11 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://github.com/schulteu/SolderCraft/blob/HEAD/languages/manual_en.json",
+          "url": "https://github.com/schulteu/sketchandsolder/blob/HEAD/languages/manual_en.json",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "f0e4676178bd7a70ea4611b94a647ad8dcffec8433cce67857e65bf7158abe140a434e9fec9a941af085b836154b793c15a053f477a585543c6694ffa3274d70"
+              "content": "8e3779ab5fec4013397996b907574b713fd19cb3769dcb2b1e3543899bf935534c55d1251df2e8d0b772b84efcd3cb423f74dc855b8e4c229fa8b5079ad22502"
             }
           ]
         }
@@ -484,18 +484,18 @@
   ],
   "dependencies": [
     {
-      "ref": "pkg:github/schulteu/soldercraft@2026-12-28j",
+      "ref": "pkg:github/schulteu/sketchandsolder@2026-12-29b",
       "dependsOn": [
-        "file:SolderCraft.py",
-        "file:SolderCraft.bat",
-        "file:SolderCraft.sh",
+        "file:SketchAndSolder.py",
+        "file:SketchAndSolder.bat",
+        "file:SketchAndSolder.sh",
         "file:languages/en.json",
         "file:languages/manual_de.json",
         "file:languages/manual_en.json"
       ]
     },
     {
-      "ref": "file:SolderCraft.py",
+      "ref": "file:SketchAndSolder.py",
       "dependsOn": [
         "pkg:generic/python@3.15",
         "pkg:pypi/pyside6-essentials@6.12",
@@ -506,16 +506,16 @@
       ]
     },
     {
-      "ref": "file:SolderCraft.bat",
+      "ref": "file:SketchAndSolder.bat",
       "dependsOn": [
-        "file:SolderCraft.py",
+        "file:SketchAndSolder.py",
         "pkg:generic/python@3.15"
       ]
     },
     {
-      "ref": "file:SolderCraft.sh",
+      "ref": "file:SketchAndSolder.sh",
       "dependsOn": [
-        "file:SolderCraft.py",
+        "file:SketchAndSolder.py",
         "pkg:generic/python@3.15"
       ]
     },
@@ -550,8 +550,8 @@
     {
       "aggregate": "complete",
       "dependencies": [
-        "pkg:github/schulteu/soldercraft@2026-12-28j",
-        "file:SolderCraft.py",
+        "pkg:github/schulteu/sketchandsolder@2026-12-29b",
+        "file:SketchAndSolder.py",
         "file:languages/en.json",
         "file:languages/manual_de.json",
         "file:languages/manual_en.json"
@@ -560,13 +560,13 @@
     {
       "aggregate": "incomplete",
       "dependencies": [
-        "file:SolderCraft.bat",
-        "file:SolderCraft.sh",
+        "file:SketchAndSolder.bat",
+        "file:SketchAndSolder.sh",
         "pkg:generic/python@3.15",
         "pkg:pypi/pyside6-essentials@6.12",
         "pkg:pypi/shiboken6@6.12"
       ]
     }
   ],
-  "serialNumber": "urn:uuid:ee157598-b02a-48e4-80dd-9a286fd1770f"
+  "serialNumber": "urn:uuid:785e66f9-88bf-4a9d-a822-d92153d2b5b3"
 }

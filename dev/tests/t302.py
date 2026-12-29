@@ -3,7 +3,7 @@ Aufruf: python3 t302.py <Testkopie> new [Ausgabeordner]"""
 import sys, os, re, json, shutil, zipfile, faulthandler
 faulthandler.dump_traceback_later(90, exit=True)
 os.environ.update(QT_QPA_PLATFORM="offscreen", XDG_CONFIG_HOME="/tmp/cfgt302"); shutil.rmtree("/tmp/cfgt302", ignore_errors=True); sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from pathlib import Path
 from PySide6.QtWidgets import QApplication, QPushButton, QMessageBox
 OUT = sys.argv[3] if len(sys.argv) > 3 else "/tmp/t302"; os.makedirs(OUT, exist_ok=True)

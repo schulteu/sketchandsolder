@@ -13,7 +13,7 @@ import faulthandler
 faulthandler.dump_traceback_later(120, exit=True)
 os.environ["QT_QPA_PLATFORM"] = "offscreen"
 sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtCore import QSettings
 from PySide6.QtPrintSupport import QPrinter
 from PySide6.QtWidgets import QApplication
@@ -34,7 +34,7 @@ def hook(*a):
     traceback.print_exception(*a)
 
 
-L.SETTINGS = ("SolderCraft-Test", "smoke")            # eigene Einstellungen, vor dem ersten Fenster setzen
+L.SETTINGS = ("SketchAndSolder-Test", "smoke")            # eigene Einstellungen, vor dem ersten Fenster setzen
 QSettings(*L.SETTINGS).clear()
 app = QApplication([])
 sys.excepthook = hook

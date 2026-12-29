@@ -5,7 +5,7 @@
 - **Fehler und Wünsche:** bitte als Issue, mit Version, Betriebssystem und den Schritten bis zum Fehler. Sicherheitslücken bitte nur wie in [SECURITY.md](SECURITY.md) beschrieben.
 - **Änderungen:** als Pull Request, ein Thema je Pull Request. Jede Änderung wird vor der Übernahme durchgesehen, und die Tests müssen bestehen.
 - **Regeln für den Code:**
-  - Das Programm bleibt in einer Datei `SolderCraft.py`, Bauteile liegen als JSON in `library/`, Übersetzung und Handbuch in `languages/`.
+  - Das Programm bleibt in einer Datei `SketchAndSolder.py`, Bauteile liegen als JSON in `library/`, Übersetzung und Handbuch in `languages/`.
   - Alte `.lrp`-Projekte müssen sich weiter öffnen lassen.
   - Texte der Oberfläche gibt es immer deutsch und englisch, Funktionen und Parameter sind dokumentiert.
   - Keine neuen Bibliotheken ohne Absprache. Kein `eval`, `exec` oder `pickle` für Projekt- und Bibliotheksdateien.
@@ -25,7 +25,7 @@
 - **Bugs and ideas:** please open an issue with version, operating system and steps to reproduce. Report vulnerabilities only as described in [SECURITY.md](SECURITY.md).
 - **Changes:** send a pull request, one topic each. Every change is reviewed before merging, and the tests must pass.
 - **Code rules:**
-  - The program stays in one file, `SolderCraft.py`; parts are JSON files in `library/`, translation and manual are in `languages/`.
+  - The program stays in one file, `SketchAndSolder.py`; parts are JSON files in `library/`, translation and manual are in `languages/`.
   - Old `.lrp` projects must keep opening.
   - User interface texts exist in German and English; functions and parameters are documented.
   - No new libraries without prior agreement. No `eval`, `exec` or `pickle` for project and library files.

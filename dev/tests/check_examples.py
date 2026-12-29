@@ -8,10 +8,10 @@ from pathlib import Path
 
 os.environ["QT_QPA_PLATFORM"] = "offscreen"
 sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication
 
-L.SETTINGS = ("SolderCraft-Test", "examples")         # Einstellungen des Anwenders nicht anfassen
+L.SETTINGS = ("SketchAndSolder-Test", "examples")         # Einstellungen des Anwenders nicht anfassen
 app = QApplication([])
 w = L.MainWindow()
 folder = Path(sys.argv[1]) / "examples"

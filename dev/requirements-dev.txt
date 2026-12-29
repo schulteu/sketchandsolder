@@ -1,4 +1,4 @@
-# Nur für Tests und Prüfungen, SolderCraft selbst braucht das nicht / only for tests and checks
+# Nur für Tests und Prüfungen, SketchAndSolder selbst braucht das nicht / only for tests and checks
 numpy==2.5.5
 pymupdf==1.28.2  # ab 2.0 kommt onnxruntime dazu, das es für Python 3.15 noch nicht gibt
 pip-audit==2.10.1

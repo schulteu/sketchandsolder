@@ -5,7 +5,7 @@ from pathlib import Path
 faulthandler.dump_traceback_later(50, exit=True)
 os.environ["QT_QPA_PLATFORM"] = "offscreen"; sys.path.insert(0, sys.argv[1])
 os.environ["XDG_CONFIG_HOME"] = "/tmp/cfg345"; shutil.rmtree("/tmp/cfg345", ignore_errors=True)
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication, QFileDialog, QListView, QMessageBox
 OUT = Path("/tmp/t345"); shutil.rmtree(OUT, ignore_errors=True); OUT.mkdir(parents=True)
 def ok(n, c): print(("ok   " if c else "FAIL ") + n)
@@ -22,7 +22,7 @@ def press_find(self):
     """Meldungsfenster „Projekt nicht gefunden“: Knopf „Projekt suchen …“ drücken."""
     [b for b in self.buttons() if self.buttonRole(b) == QMessageBox.AcceptRole][0].click()
 L.QMessageBox.exec = press_find
-for lang, want in (("de", "SolderCraft-Projekt (*.lrp)"), ("en", "SolderCraft project (*.lrp)")):
+for lang, want in (("de", "SketchAndSolder-Projekt (*.lrp)"), ("en", "SketchAndSolder project (*.lrp)")):
     L.set_lang(lang); filters.clear()
     w.open_file()
     w.open_recent(str(OUT / "fehlt.lrp"))

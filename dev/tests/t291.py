@@ -2,7 +2,7 @@
 import sys, os, re, zipfile, shutil
 from pathlib import Path
 os.environ.update(QT_QPA_PLATFORM="offscreen", XDG_CONFIG_HOME="/tmp/cfgt291"); shutil.rmtree("/tmp/cfgt291", ignore_errors=True); sys.path[:0] = [sys.argv[1], str(Path(__file__).resolve().parent.parent)]
-import SolderCraft as L, gen_gerber
+import SketchAndSolder as L, gen_gerber
 from PySide6.QtWidgets import QApplication
 def ok(n, c, x=""): print(("ok   " if c else "FAIL ") + n, x if not c else "", flush=True)
 app = QApplication([]); L.init_library(); G = Path(sys.argv[1]) / "gerber"; jobs = gen_gerber.jobs(L); tmp = Path("/tmp/t291"); tmp.mkdir(exist_ok=True)

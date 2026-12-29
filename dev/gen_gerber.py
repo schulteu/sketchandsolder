@@ -22,7 +22,7 @@ IC_PANELS = {"dip8-20": (("dip8", "dip14", "dip16", "dip20"), 4), "dip18": (("di
 
 
 def jobs(sb):
-    """Alle Datensätze als {Dateiname: Nutzen aus carrier_panel}. sb: das Modul SolderCraft mit geladener Bibliothek."""
+    """Alle Datensätze als {Dateiname: Nutzen aus carrier_panel}. sb: das Modul SketchAndSolder mit geladener Bibliothek."""
     out = {}
     for did, (cols, rows) in PANELS.items():
         d = sb.DEFS[did]
@@ -42,7 +42,7 @@ def main():
     """Schreibt alle ZIPs. Rückgabe: Rückgabewert für das Betriebssystem."""
     root = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent)
     sys.path.insert(0, str(root))
-    import SolderCraft as sb
+    import SketchAndSolder as sb
     from PySide6.QtWidgets import QApplication
     app = QApplication.instance() or QApplication([])
     sb.init_library()

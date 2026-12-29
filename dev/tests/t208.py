@@ -2,7 +2,7 @@
 import sys, os, shutil, re, faulthandler
 faulthandler.dump_traceback_later(60, exit=True)
 os.environ.update(QT_QPA_PLATFORM="offscreen", XDG_CONFIG_HOME="/tmp/cfgt208"); shutil.rmtree("/tmp/cfgt208", ignore_errors=True); sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication, QToolBar, QToolButton
 from PySide6.QtGui import QPalette, QColor
 def ok(n, c, x=""): print(("ok   " if c else "FAIL ") + n, x if not c else "", flush=True)

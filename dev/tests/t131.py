@@ -3,7 +3,7 @@ import sys, os, shutil, json, csv, faulthandler
 faulthandler.dump_traceback_later(60, exit=True)
 os.environ["QT_QPA_PLATFORM"] = "offscreen"; sys.path.insert(0, sys.argv[1])
 os.environ["XDG_CONFIG_HOME"] = "/tmp/cfgt131"; shutil.rmtree("/tmp/cfgt131", ignore_errors=True)
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication, QCheckBox, QGraphicsSimpleTextItem
 from PySide6.QtPrintSupport import QPrinter
 OUT = sys.argv[3] if len(sys.argv) > 3 else "/tmp/t131"; os.makedirs(OUT, exist_ok=True)

@@ -1,7 +1,7 @@
 # Test englische Ablage: python3 t72.py <dir> <modus: new|old|mixed>
 import sys, os, json, shutil
 os.environ["QT_QPA_PLATFORM"]="offscreen"; sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication, QMessageBox
 from PySide6.QtCore import QSettings
 app = QApplication([])

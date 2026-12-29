@@ -4,7 +4,7 @@ import sys, os, shutil, faulthandler
 faulthandler.dump_traceback_later(60, exit=True)
 os.environ["QT_QPA_PLATFORM"] = "offscreen"; sys.path.insert(0, sys.argv[1])
 os.environ["XDG_CONFIG_HOME"] = "/tmp/cfg97"; shutil.rmtree("/tmp/cfg97", ignore_errors=True)
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtCore import QTimer
 from PySide6.QtWidgets import QApplication, QCheckBox, QDialog, QDialogButtonBox
 from PySide6.QtPrintSupport import QPrinter
@@ -36,7 +36,7 @@ def load(win, f="examples/power_supply_5v.lrp"):
 load(w); m = w.model; st = m.board_state()
 for plain in (True, False):
     res = pdf(w, f"netzteil_{int(plain)}", plain=plain); check(f"Netzteil plain={plain}", res, 1)
-t = res[0][0].get_text(); ok("Logo-Feld mit Programmname", "SolderCraft" in t)
+t = res[0][0].get_text(); ok("Logo-Feld mit Programmname", "SketchAndSolder" in t)
 ok("Beide Ueberschriften", "Ansicht von oben)" in t and "Lötseite (gespiegelt" in t and "Beide Seiten" in t)
 check("getrennte Blaetter", pdf(w, "getrennt", stacked=False), 2)
 check("nur Loetseite", pdf(w, "nur_loet", top=False), 1)

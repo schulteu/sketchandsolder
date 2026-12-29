@@ -5,7 +5,7 @@ faulthandler.dump_traceback_later(60, exit=True)
 os.environ["QT_QPA_PLATFORM"] = "offscreen"; sys.path.insert(0, sys.argv[1]); CHILD = len(sys.argv) > 3
 os.environ["XDG_CONFIG_HOME"] = "/tmp/cfg116"
 if not CHILD: shutil.rmtree("/tmp/cfg116", ignore_errors=True)
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtCore import QTimer
 from PySide6.QtWidgets import QApplication, QDialog, QCheckBox, QComboBox, QDialogButtonBox
 def ok(n, c): print(("ok   " if c else "FAIL ") + n)

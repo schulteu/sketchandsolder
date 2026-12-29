@@ -5,7 +5,7 @@ Dateien im ZIP bekommen feste Zeitstempel aus der Versionsnummer: gleiche Dateie
 ergeben dasselbe ZIP. Nicht aufgenommen werden eigene Dateien des Anwenders und Datenblätter.
 
 Aufruf: python dev/build_release.py <Zielordner>
-  <Zielordner>/soldercraft_weitergabe.zip   das Programm mit Bibliothek und Beispielen
+  <Zielordner>/sketchandsolder_weitergabe.zip   das Programm mit Bibliothek und Beispielen
   <Zielordner>/SHA256SUMS.txt               Prüfsummen, prüfen mit: sha256sum -c SHA256SUMS.txt
 """
 import hashlib
@@ -18,7 +18,7 @@ import gen_languages
 import gen_sbom
 
 ROOT = gen_sbom.ROOT
-FILES = ("SolderCraft.py", "SolderCraft.bat", "SolderCraft.sh", "SolderCraft.ico", "SolderCraft.png", "requirements.txt",
+FILES = ("SketchAndSolder.py", "SketchAndSolder.bat", "SketchAndSolder.sh", "SketchAndSolder.ico", "SketchAndSolder.png", "requirements.txt",
          "LICENSE", "NOTICE", "SECURITY.md", "CHANGELOG.md", "sbom.cdx.json")
 
 
@@ -40,7 +40,7 @@ def write_zip(path, files, stamp):
     """ZIP schreiben. path: Zieldatei; files: Liste aus collect(); stamp: (Jahr, Monat, Tag, 0, 0, 0) für alle Einträge."""
     with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for name, src in files:
-            info = zipfile.ZipInfo("SolderCraft/" + name, stamp)
+            info = zipfile.ZipInfo("SketchAndSolder/" + name, stamp)
             info.compress_type, info.create_system = zipfile.ZIP_DEFLATED, 3
             info.external_attr = (0o100755 if name.endswith(".sh") else 0o100644) << 16
             z.writestr(info, src.read_bytes())
@@ -54,11 +54,11 @@ def main():
     target = Path(sys.argv[1])
     target.mkdir(parents=True, exist_ok=True)
     del sys.argv[1:]
-    if gen_languages.main():                          # vor der SBOM, denn es ändert SolderCraft.py
+    if gen_languages.main():                          # vor der SBOM, denn es ändert SketchAndSolder.py
         return 1
     gen_sbom.main()
     stamp = tuple(int(x) for x in re.match(r"(\d{4})-(\d\d)-(\d\d)", gen_sbom.versions()[0]).groups()) + (0, 0, 0)
-    name = "soldercraft_weitergabe.zip"
+    name = "sketchandsolder_weitergabe.zip"
     write_zip(target / name, collect(), stamp)
     print(name, (target / name).stat().st_size, "Bytes")
     (target / "SHA256SUMS.txt").write_text(f"{hashlib.sha256((target / name).read_bytes()).hexdigest()}  {name}\n", encoding="ascii", newline="\n")

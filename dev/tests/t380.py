@@ -24,7 +24,7 @@ RUN = r'''
 import json, os, sys
 os.environ["QT_QPA_PLATFORM"] = "offscreen"
 sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtCore import QSettings
 from PySide6.QtWidgets import QMessageBox
 QSettings(*L.SETTINGS).setValue("lang", sys.argv[2])
@@ -110,9 +110,9 @@ with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
     tmp = Path(tmp)
     (tmp / "dev").mkdir()
     shutil.copy2(DEV / "gen_languages.py", tmp / "dev")
-    shutil.copy2(APP / "SolderCraft.py", tmp)
+    shutil.copy2(APP / "SketchAndSolder.py", tmp)
     shutil.copytree(APP / "languages", tmp / "languages")
-    en, src = tmp / "languages/en.json", tmp / "SolderCraft.py"
+    en, src = tmp / "languages/en.json", tmp / "SketchAndSolder.py"
 
     def tool(*args):
         """gen_languages.py mit args starten. Rückgabe: (Rückgabewert, Ausgabe)."""

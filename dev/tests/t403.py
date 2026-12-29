@@ -3,7 +3,7 @@ Aufruf: python3 t403.py <Testkopie> new"""
 import math, os, shutil, sys
 os.environ.update(QT_QPA_PLATFORM="offscreen", XDG_CONFIG_HOME="/tmp/cfgt403"); shutil.rmtree("/tmp/cfgt403", ignore_errors=True)
 sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication
 app = QApplication([])
 

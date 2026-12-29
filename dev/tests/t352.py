@@ -4,7 +4,7 @@ import sys, os, shutil, re, itertools, math, faulthandler
 faulthandler.dump_traceback_later(200, exit=True)
 os.environ.update(QT_QPA_PLATFORM="offscreen", XDG_CONFIG_HOME="/tmp/cfgt352"); shutil.rmtree("/tmp/cfgt352", ignore_errors=True); sys.path.insert(0, sys.argv[1])
 import numpy as np
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication
 from PySide6.QtPrintSupport import QPrinter
 def ok(n, c, x=""): print(("ok   " if c else "FAIL ") + n, x if not c else "", flush=True)

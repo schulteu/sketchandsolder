@@ -1,7 +1,7 @@
 import sys, os
 os.environ["QT_QPA_PLATFORM"]="offscreen"; sys.path.insert(0, sys.argv[1])
 import faulthandler; faulthandler.dump_traceback_later(90, exit=True)
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication
 from PySide6.QtPrintSupport import QPrinter
 app = QApplication([]); print("errors:", L.LIB_ERRORS)

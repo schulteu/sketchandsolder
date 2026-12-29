@@ -3,7 +3,7 @@ import sys, os, shutil, faulthandler
 from datetime import date, timedelta
 faulthandler.dump_traceback_later(110, exit=True)
 os.environ.update(QT_QPA_PLATFORM="offscreen", XDG_CONFIG_HOME="/tmp/cfgt281"); shutil.rmtree("/tmp/cfgt281", ignore_errors=True); sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication, QDialog, QMessageBox
 from PySide6.QtTest import QTest
 from PySide6.QtCore import QTimer, QSettings, Qt
@@ -30,7 +30,7 @@ for lang in ("de", "en"):
     ok(f"{lang}: nichts Neues, kein Hinweis", go(NONE) is None and RUNS and w._lib_check is None and st().value("libs_last") == day.isoformat())
     ok(f"{lang}: am selben Tag keine zweite Abfrage", go(NONE, ()) is None and not RUNS)
     ok(f"{lang}: offline still, nächster Start versucht es erneut", go({}) is None and RUNS and L.lib_check_due(day))
-    b = go(UPD); ok(f"{lang}: Update-Hinweis sperrt nicht", b and b.isVisible() and not b.isModal() and b.icon() == QMessageBox.Information and "98.1" in b.informativeText() and b.text() == T("Für die Bibliotheken von SolderCraft gibt es Updates."), b and b.informativeText())
+    b = go(UPD); ok(f"{lang}: Update-Hinweis sperrt nicht", b and b.isVisible() and not b.isModal() and b.icon() == QMessageBox.Information and "98.1" in b.informativeText() and b.text() == T("Für die Bibliotheken von SketchAndSolder gibt es Updates."), b and b.informativeText())
     if OUT: b.grab().save(f"{OUT}/start_{lang}_update.png")
     seen = []
     def look(): z = app.activeModalWidget(); seen.append((type(z).__name__, z.tab.item(1, 2).text(), z.auto.isChecked())); (z.grab().save(f"{OUT}/start_{lang}_details.png") if OUT else None); z.auto.setChecked(False); z.reject()

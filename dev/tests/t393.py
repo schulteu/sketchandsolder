@@ -3,7 +3,7 @@ Warnung, Alternativen, DE/EN. Aufruf: python3 t393.py <Testkopie> new [Bildordne
 import sys, os, shutil, math, re, faulthandler
 faulthandler.dump_traceback_later(200, exit=True)
 os.environ.update(QT_QPA_PLATFORM="offscreen", XDG_CONFIG_HOME="/tmp/cfgt393"); shutil.rmtree("/tmp/cfgt393", ignore_errors=True); sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication
 def ok(n, c, x=""): print(("ok   " if c else "FAIL ") + n, x if not c else "", flush=True)
 errs = []; sys.excepthook = lambda *a: (errs.append(a), sys.__excepthook__(*a)); OUT = sys.argv[3] if len(sys.argv) > 3 else None

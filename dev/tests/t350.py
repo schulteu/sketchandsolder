@@ -3,7 +3,7 @@ Aufruf: python3 t350.py <Testkopie> new [Bildordner]"""
 import sys, os, shutil, re, itertools, faulthandler
 faulthandler.dump_traceback_later(120, exit=True)
 os.environ.update(QT_QPA_PLATFORM="offscreen", XDG_CONFIG_HOME="/tmp/cfgt350"); shutil.rmtree("/tmp/cfgt350", ignore_errors=True); sys.path.insert(0, sys.argv[1])
-import SolderCraft as L
+import SketchAndSolder as L
 from PySide6.QtWidgets import QApplication
 from PySide6.QtPrintSupport import QPrinter
 def ok(n, c, x=""): print(("ok   " if c else "FAIL ") + n, x if not c else "", flush=True)
