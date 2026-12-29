@@ -10,7 +10,7 @@ def ok(n, c, x=""): print(("ok   " if c else "FAIL ") + n, x if not c else "", f
 errs = []; sys.excepthook = lambda *a: (errs.append(a), sys.__excepthook__(*a)); OUT = sys.argv[3] if len(sys.argv) > 3 else None
 app = QApplication([]); L.init_library()
 WANT = dict(ToroidDialog="coils", AirCoilDialog="coils", LCDialog="resonance", TrimmerDialog="resonance", LowpassDialog="filters", DiplexDialog="filters", DTCDialog="filters", BandfilterDialog="filters",
-            ZverevDialog="zverev", LM317Dialog="lm317", CrystalDialog="crystal", MatchDialog="matching", FabDialog="fab", CarrierDialog="carrier", AntennaDialog="antenna", OscDialog="oscillator", AmpDialog="amplifier", ChokeDialog="choke", MixerDialog="mixer")
+            ZverevDialog="zverev", LM317Dialog="lm317", CrystalDialog="crystal", MatchDialog="matching", FabDialog="fab", CarrierDialog="carrier", AntennaDialog="antenna", OscDialog="oscillator", AmpDialog="amplifier", ChokeDialog="choke", MixerDialog="mixer", AttDialog="attenuator")
 ok("jeder Rechner mit Zurücksetzen hat Hilfe", open(L.__file__, encoding="utf-8").read().count("add_reset_button(self, bb)") == len(WANT))
 for lang in ("de", "en"):
     L.QSettings(*L.SETTINGS).clear(); L.set_lang(lang); w = L.MainWindow(); w.resize(1200, 800); w.show(); tid = {t for t, *_ in L.manual_topics()}

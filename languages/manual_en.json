@@ -872,6 +872,43 @@
      ]
     },
     {
+     "id": "attenuator",
+     "title": "Attenuators",
+     "text": [
+      "{m:Dämpfungsglieder (T und Pi) …} calculates three branches of resistors that reduce a signal by a fixed number of dB while terminating input and output",
+      "correctly, usually with 50 Ω. Typical uses are a signal generator that is too strong, the level ahead of a mixer or a clean termination between two stages.",
+      "",
+      "1. Choose {u:Schaltung}: pi or T network. Both do the same, take the one whose values are easier to get.",
+      "2. Choose {u:Dämpfung} from the list.",
+      "3. Leave {u:Eingangswiderstand} and {u:Ausgangswiderstand} at 50 Ω or change them.",
+      "4. Set {u:Normreihe} and {u:Ein Normwert genügt}.",
+      "5. Enter {u:Leistung am Eingang}, the table then shows the load on each resistor.",
+      "",
+      "**Standard values:** if a single value from E12 or E24 is close enough to the calculated resistance, the calculator uses it. Otherwise it combines two",
+      "standard values in series or in parallel, whichever is more accurate. In the circuit diagram they are called R1a and R1b, for example. The table shows all",
+      "options with their deviation. Below it are the attenuation and SWR you really get with the selected resistors.",
+      "",
+      "**Unequal resistances:** the network also matches 50 Ω to 75 Ω, for example. This requires a minimum attenuation, here 5.72 dB. Smaller values are",
+      "greyed out in the list. With {u:kleinstmögliche} one resistor is not needed and two remain. The attenuation is always the ratio of the powers,",
+      "with unequal resistances the voltage ratio is different.",
+      "",
+      "**Formulas** with N = 10^(A/10), A in dB",
+      "",
+      "| Circuit | Resistors",
+      "| T network | R2 = 2 · √(N · Z1 · Z2) / (N − 1), R1 = Z1 · (N + 1) / (N − 1) − R2, R3 = Z2 · (N + 1) / (N − 1) − R2",
+      "| Pi network | R2 = (N − 1) / 2 · √(Z1 · Z2 / N), 1/R1 = (N + 1) / (Z1 · (N − 1)) − 1/R2, 1/R3 = (N + 1) / (Z2 · (N − 1)) − 1/R2",
+      "",
+      "**Construction**",
+      "",
+      "- Short leads and short paths to ground. For high frequencies SMD resistors are better than leaded ones, wire-wound resistors are unsuitable.",
+      "- For more than 20 dB build two networks in a row, otherwise the signal couples past the network.",
+      "- When transmitting, the load matters. Without a termination at the output it is distributed differently, so allow some margin.",
+      "",
+      "{u:Alle Bauteile auf Platine legen} places the resistors with 1 % tolerance in the selected package. {u:Schaltplan drucken} prints circuit diagram,",
+      "inputs and result."
+     ]
+    },
+    {
      "id": "antenna",
      "title": "Vertical antenna wire",
      "text": [

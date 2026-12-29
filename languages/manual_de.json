@@ -879,6 +879,43 @@
      ]
     },
     {
+     "id": "attenuator",
+     "title": "Dämpfungsglieder",
+     "text": [
+      "{m:Dämpfungsglieder (T und Pi) …} berechnet drei Zweige aus Widerständen, die ein Signal um eine feste Zahl dB abschwächen und dabei Ein- und Ausgang",
+      "richtig abschließen, meist mit 50 Ω. Typisch sind ein zu starker Messsender, ein Pegel vor dem Mischer oder ein sauberer Abschluss zwischen zwei Stufen.",
+      "",
+      "1. {u:Schaltung} wählen: Pi-Glied oder T-Glied. Beide leisten dasselbe, nimm die mit den besser erhältlichen Werten.",
+      "2. {u:Dämpfung} aus der Liste wählen.",
+      "3. {u:Eingangswiderstand} und {u:Ausgangswiderstand} auf 50 Ω lassen oder ändern.",
+      "4. {u:Normreihe} und {u:Ein Normwert genügt} einstellen.",
+      "5. {u:Leistung am Eingang} eintragen, dann zeigt die Tabelle die Belastung jedes Widerstands.",
+      "",
+      "**Normwerte:** Liegt ein einzelner Wert aus E12 oder E24 nahe genug am berechneten Widerstand, nimmt der Rechner ihn. Sonst schaltet er zwei",
+      "Normwerte in Reihe oder parallel, je nachdem, was genauer ist. Sie heißen im Schaltbild zum Beispiel R1a und R1b. Die Tabelle zeigt alle",
+      "Möglichkeiten mit ihrer Abweichung. Darunter stehen die Dämpfung und das SWR, die sich mit den gewählten Widerständen wirklich ergeben.",
+      "",
+      "**Ungleiche Widerstände:** Das Glied passt auch zum Beispiel 50 Ω an 75 Ω an. Das geht erst ab einer Mindestdämpfung, hier 5,72 dB. Kleinere Werte",
+      "sind in der Liste grau. Mit {u:kleinstmögliche} entfällt ein Widerstand, es bleiben zwei. Die Dämpfung ist immer das Verhältnis der Leistungen,",
+      "die Spannungen verhalten sich bei ungleichen Widerständen anders.",
+      "",
+      "**Formeln** mit N = 10^(A/10), A in dB",
+      "",
+      "| Schaltung | Widerstände",
+      "| T-Glied | R2 = 2 · √(N · Z1 · Z2) / (N − 1), R1 = Z1 · (N + 1) / (N − 1) − R2, R3 = Z2 · (N + 1) / (N − 1) − R2",
+      "| Pi-Glied | R2 = (N − 1) / 2 · √(Z1 · Z2 / N), 1/R1 = (N + 1) / (Z1 · (N − 1)) − 1/R2, 1/R3 = (N + 1) / (Z2 · (N − 1)) − 1/R2",
+      "",
+      "**Aufbau**",
+      "",
+      "- Kurze Drähte und kurze Wege nach Masse. Für hohe Frequenzen sind SMD-Widerstände besser als bedrahtete, Drahtwiderstände sind ungeeignet.",
+      "- Für mehr als 20 dB zwei Glieder hintereinander aufbauen, sonst koppelt das Signal am Glied vorbei.",
+      "- Beim Senden zählt die Belastung. Fehlt der Abschluss am Ausgang, verteilt sie sich anders, deshalb Reserve einplanen.",
+      "",
+      "{u:Alle Bauteile auf Platine legen} setzt die Widerstände mit 1 % Toleranz in der gewählten Bauform. {u:Schaltplan drucken} druckt Schaltbild,",
+      "Vorgaben und Ergebnis."
+     ]
+    },
+    {
      "id": "antenna",
      "title": "Vertikaler Antennendraht",
      "text": [

@@ -352,9 +352,9 @@ NAME_EN = {}      # englische Namen aus JSON-Bauteilen ("name_en", "info_en", "l
 # Hashcode nicht, wird sie nicht benutzt. Die Werte trägt dev/gen_languages.py ein, nie von Hand ändern. Neue Oberflächentexte:
 # im Programm T("deutscher Text"), Übersetzung in languages/en.json, danach python dev/gen_languages.py.
 LANG_HASHES = {
-    "en.json": "abfcff616466076a2d6383773f050d3920e331abe9c4494c7e082b8d2dcc8e2d",
-    "manual_de.json": "5a200cbcc494b5faacbd723c0ede1e76fe90bc2623ad7001d9ba47432cfa5de8",
-    "manual_en.json": "efb95805ad7ab344fc96e5226266e211d146c340a8374eda58290965e5b5c4dd",
+    "en.json": "6063c2b241f3013dfcd04b3d68ec28bf932891d7f43d87426ef2b03a202a166f",
+    "manual_de.json": "92880e773ffd4386535ff42485bcaae6345fa3a33de6a198241beabc7e84af1c",
+    "manual_en.json": "d25867ac60c706a23af2f60a2394cf1405d1c51cca62c3909b41130a2dca2e7e",
 }
 APP_DIR = Path(__file__).resolve().parent         # Programmordner
 
@@ -584,7 +584,7 @@ SHEET_METALS = {"cu": ("Kupfer", "#e0876a", "#6e2810"), "tin": ("Weißblech", "#
 # ---------------------------------------------------------------------------
 #  Bauteilbibliothek: eingebaute Bauteile + JSON-Dateien im Ordner library/
 # ---------------------------------------------------------------------------
-VERSION = "2026-12-29c"
+VERSION = "2026-12-29d"
 # Pinbeschriftung (Textformen mit "pinlabel": true): Faktor auf die Schrifthöhe aus der Bibliothek je Stufe.
 # "mittel" = Größe wie in den JSON-Dateien (seit 22.12.: 0,62 Raster für A, K, E …; 0,5 für GND, OUT …).
 PINLABEL_SCALE = {"klein": 0.7, "mittel": 1.0, "groß": 1.3}
@@ -3204,6 +3204,16 @@ def _draw_tool_icon(p, name, ink, on):
         pen("#2f7fd6", 1.8)
         line((0.9, 15.6), (5.6, 15.6))
         line((0.9, 18.4), (5.6, 18.4))
+    elif name == "tb_att":                                # Pi-Glied aus drei Widerständen
+        pen(width=1.6)
+        line((1, 6), (23, 6))
+        line((1, 21), (23, 21))
+        line((5, 6), (5, 21))
+        line((19, 6), (19, 21))
+        pen("#9a5a1c", 1.2, fill="#f0c987")
+        p.drawRect(QRectF(8, 3.7, 8, 4.6))
+        p.drawRect(QRectF(2.7, 9.5, 4.6, 8))
+        p.drawRect(QRectF(16.7, 9.5, 4.6, 8))
     elif name == "tb_osc":                                # Sinusschwingung über der Rückkopplungsschleife
         pen(width=1.4)
         line((4, 13), (4, 21), (20, 21), (20, 13))
@@ -16071,6 +16081,407 @@ class ChokeDialog(QDialog):
 
 
 # ---------------------------------------------------------------------------
+#  Werkzeugkasten > Dämpfungsglieder (Uwe 29.12.): T- und Pi-Glied aus drei Widerständen, Eingang Z1 und Ausgang Z2 frei wählbar.
+#  Mit N = 10^(A/10) (Leistungsverhältnis, A = Dämpfung in dB) gilt bei beidseitiger Anpassung:
+#   T-Glied:  R2 = 2·√(N·Z1·Z2)/(N − 1),  R1 = Z1·(N + 1)/(N − 1) − R2,  R3 = Z2·(N + 1)/(N − 1) − R2
+#   Pi-Glied: R2 = (N − 1)/2·√(Z1·Z2/N),  1/R1 = (N + 1)/(Z1·(N − 1)) − 1/R2,  1/R3 = (N + 1)/(Z2·(N − 1)) − 1/R2
+#  R1, R2, R3 stehen im Schaltbild von links nach rechts. Bei Z1 ≠ Z2 geht das erst ab N_min = (√k + √(k − 1))² mit k = Z_groß/Z_klein,
+#  dort entfällt ein Widerstand (L-Glied). Abweichende Normwerte rechnet att_eval als Widerstandsnetz zwischen Z1 und Z2 nach.
+# ---------------------------------------------------------------------------
+ATT_DB = (0.5, 1.0, 1.5, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 12.0, 13.0, 14.0, 15.0, 16.0, 18.0, 20.0, 25.0, 30.0, 35.0, 40.0)
+ATT_PARTS = (       # Bauform: (Schlüssel, Name in der Bibliothek, Belastbarkeit W; bei einer Spanne der kleinere Wert)
+    ("0204", "Widerstand 0204 (0,25 W) liegend", 0.25), ("0207", "Widerstand 0207 (0,25–0,6 W) liegend", 0.25),
+    ("0414", "Widerstand 0414 (0,6–1 W) liegend", 0.6), ("0617", "Widerstand 0617 (0,7–2 W) liegend", 0.7),
+    ("s0805", "SMD-Widerstand 0805", 0.125), ("s1206", "SMD-Widerstand 1206", 0.25))
+
+
+def att_min_db(z1, z2):
+    """Kleinste Dämpfung in dB, bei der ein T- oder Pi-Glied die Widerstände z1 und z2 (Ω) auf beiden Seiten anpasst; 0 bei z1 = z2."""
+    k = max(z1, z2) / min(z1, z2)
+    return 20 * math.log10(math.sqrt(k) + math.sqrt(k - 1))
+
+
+def att_exact(kind, db, z1, z2):
+    """Genaue Widerstände des Dämpfungsglieds. kind: "t" oder "pi"; db: Dämpfung in dB; z1, z2: Widerstand an Ein- und Ausgang in Ω.
+    Rückgabe: [R1, R2, R3] in Ω von links nach rechts, 0 (Längszweig) oder math.inf (Querzweig) für einen Zweig, der entfällt, weil er unter
+    1/200 bzw. über dem 200-Fachen des Anschlusswiderstands liegt; None, wenn die Dämpfung für z1 und z2 zu klein ist."""
+    if db <= 0 or db < att_min_db(z1, z2) - 1e-9:
+        return None
+    n = 10 ** (db / 10)
+    q = (n + 1) / (n - 1)
+    if kind == "t":
+        mid = 2 * math.sqrt(n * z1 * z2) / (n - 1)
+        a, b = (z * q - mid for z in (z1, z2))
+        return [a if a > z1 / 200 else 0.0, mid, b if b > z2 / 200 else 0.0]
+    mid = (n - 1) / 2 * math.sqrt(z1 * z2 / n)
+    a, b = (q / z - 1 / mid for z in (z1, z2))
+    return [1 / a if a * z1 > 1 / 200 else math.inf, mid, 1 / b if b * z2 > 1 / 200 else math.inf]
+
+
+def att_eval(kind, rs, z1, z2):
+    """Dämpfungsglied mit beliebigen Widerständen zwischen Quelle z1 und Last z2 nachrechnen. kind: "t" oder "pi"; rs: [R1, R2, R3] in Ω.
+    Rückgabe: dict mit "db" (Dämpfung), "zin", "zout" (Ω), "swr1", "swr2" (Stehwelle an Ein- und Ausgang) und "p" (Verlustleistung in R1, R2, R3
+    als Anteil der verfügbaren Leistung der Quelle)."""
+    par = lambda a, b: a if b == math.inf else b if a == math.inf else a * b / (a + b)
+    a, m, b = rs
+    e = 2 * math.sqrt(z1)                                  # Leerlaufspannung einer Quelle, die 1 W abgeben kann
+    if kind == "t":
+        zin, zout = a + par(m, b + z2), b + par(m, a + z1)
+        i1 = e / (z1 + zin)
+        u = i1 * (zin - a)
+        i2 = u / (b + z2)
+        p, out = [i1 * i1 * a, u * u / m, i2 * i2 * b], i2 * i2 * z2
+    else:
+        right = m + par(b, z2)
+        zin, zout = par(a, right), par(b, m + par(a, z1))
+        u1 = e * zin / (z1 + zin)
+        i = u1 / right
+        u2 = u1 - i * m
+        p, out = [u1 * u1 / a, i * i * m, u2 * u2 / b], u2 * u2 / z2
+    swr = lambda x, z: max(x / z, z / x)
+    return {"db": -10 * math.log10(out), "zin": zin, "zout": zout, "swr1": swr(zin, z1), "swr2": swr(zout, z2), "p": p}
+
+
+def att_combine(r, series, how):
+    """Zwei Normwerte suchen, die zusammen möglichst genau r ergeben. r: Sollwert in Ω; series: "E12" oder "E24"; how: "ser" (in Reihe) oder "par"
+    (parallel). Unter den Paaren, die auf 0,1 % gleich gut sind, gewinnt das mit den ähnlichsten Werten, weil sich die Verlustleistung dort am
+    besten verteilt. Rückgabe: (größerer Wert, kleinerer Wert) oder None."""
+    vals, best = e_values(series, 0.1, 1e7), None
+    for a in vals:
+        if not (r / 2 * 0.95 <= a < r if how == "ser" else r * 1.9 <= a <= r * 1000):
+            continue                                       # a ist der größere Wert: in Reihe r/2 bis r, parallel ab 2·r
+        rest = r - a if how == "ser" else a * r / (a - r)
+        b = min(vals, key=lambda v: abs(v - rest))
+        if b <= a:
+            err = abs((a + b if how == "ser" else a * b / (a + b)) / r - 1)
+            key = (round(err, 3), a / b)
+            if best is None or key < best[0]:
+                best = (key, (a, b))
+    return best and best[1]
+
+
+def att_design(kind, db, z1, z2, series, tol):
+    """Dämpfungsglied berechnen. kind: "t" oder "pi"; db: Dämpfung in dB, None = kleinstmögliche; z1, z2: Ein- und Ausgangswiderstand in Ω;
+    series: "E12" oder "E24"; tol: bis zu dieser Abweichung (Anteil, math.inf = immer) genügt ein Normwert je Zweig, sonst werden zwei
+    zusammengeschaltet. Rückgabe: dict mit "db", "min_db", "err" ("" oder "low" = Dämpfung zu klein) und ohne Fehler "br" (Zweige von links
+    nach rechts: "name", "pos" "ser"/"sh", "exact", "single" (Normwert), "ser" und "par" (Paare oder None), "how" "none"/"one"/"ser"/"par",
+    "vals" (gewählte Widerstände), "r" (ihr Gesamtwert)), "real" und "one" (att_eval für die Auswahl und für nur einen Normwert je Zweig)."""
+    lo = att_min_db(z1, z2)
+    d = {"kind": kind, "db": lo if db is None else db, "min_db": lo, "err": "", "br": []}
+    rs = att_exact(kind, d["db"], z1, z2)
+    if rs is None:
+        d["err"] = "low"
+        return d
+    vals = e_values(series, 0.1, 1e7)
+    total = {"ser": lambda a, b: a + b, "par": lambda a, b: a * b / (a + b)}
+    for k, r in enumerate(rs):
+        b = {"name": f"R{k + 1}", "pos": "ser" if (k == 1) == (kind == "pi") else "sh", "exact": r, "single": r, "ser": None, "par": None,
+             "how": "none", "vals": [], "r": r}
+        if 0 < r < math.inf:
+            one = min(vals, key=lambda v: abs(v / r - 1))
+            b.update(single=one, how="one", vals=[one], r=one, ser=att_combine(r, series, "ser"), par=att_combine(r, series, "par"))
+            if abs(one / r - 1) > tol + 1e-9:
+                for how in ("ser", "par"):
+                    if b[how] and abs(total[how](*b[how]) / r - 1) < abs(b["r"] / r - 1) - 1e-9:
+                        b.update(how=how, vals=list(b[how]), r=total[how](*b[how]))
+        d["br"].append(b)
+    d["real"] = att_eval(kind, [b["r"] for b in d["br"]], z1, z2)
+    d["one"] = att_eval(kind, [b["single"] for b in d["br"]], z1, z2)
+    return d
+
+
+def att_resistors(d):
+    """Einzelne Widerstände eines Entwurfs aus att_design. Rückgabe: Liste (Name, Wert in Ω, Verlustleistung als Anteil der Eingangsleistung,
+    Nummer des Zweigs). Zwei Widerstände eines Zweigs heißen z. B. R1a und R1b."""
+    out = []
+    for k, b in enumerate(d["br"]):
+        p, v = d["real"]["p"][k], b["vals"]
+        if len(v) == 1:
+            out.append((b["name"], v[0], p, k))
+        elif v:                                            # in Reihe bekommt der größere Wert mehr Leistung, parallel der kleinere
+            for i in (0, 1):
+                out.append((b["name"] + "ab"[i], v[i], p * v[i if b["how"] == "ser" else 1 - i] / sum(v), k))
+    return out
+
+
+def att_r(r):
+    """Widerstand r in Ω als Text, unter 100 Ω mit zwei Nachkommastellen."""
+    return fmt_num(r, 2) + " Ω" if r < 100 else fmt_r(r)
+
+
+def att_w(p):
+    """Leistung p in W als Text mit drei gültigen Stellen, unter 1 W in mW."""
+    p = float(f"{p:.3g}")
+    return fmt_num(p, 2) + " W" if p >= 1 else fmt_num(p * 1e3, 1 if p >= 0.01 else 2) + " mW"
+
+
+class AttSketch(CircuitSketch):
+    """Schaltbild des Dämpfungsglieds: Quelle links, Last rechts, dazwischen drei Zweige mit einem oder zwei Widerständen."""
+
+    def __init__(self, parent=None):
+        """parent: Eltern-Widget. Inhalt wird mit set_circuit gesetzt."""
+        super().__init__(parent)
+        self.br, self.src, self.load = [], "", ""
+        self.setMinimumSize(620, 290)
+
+    def set_circuit(self, br, src, load):
+        """br: Zweige aus att_design; src, load: Widerstand von Quelle und Last als Text."""
+        self.br, self.src, self.load = br, src, load
+        self.update()
+
+    def print_size(self):
+        """Siehe CircuitSketch.print_size."""
+        return 900, 300
+
+    def paintEvent(self, _ev):
+        """Zeichnet die Schaltung passend zur Breite des Widgets."""
+        p = QPainter(self.target())
+        p.setRenderHint(QPainter.Antialiasing)
+        p.fillRect(self.rect(), self.palette().base())
+        fg = self.palette().text().color()
+        p.setPen(QPen(fg, 1.6))
+        fs = QFont(); fs.setPixelSize(12)
+        fb = QFont(); fb.setPixelSize(12); fb.setBold(True)
+        W, top, bot = self.width(), 56.0, self.height() - 26.0
+        mid = (top + bot) / 2 + 14                         # etwas tiefer, damit die Texte der Längszweige Platz haben
+        cols = max(len(self.br), 1)
+        seg = min((W - 190) / cols, 230)
+        x0 = (W - seg * cols) / 2
+        x1 = W - x0
+        xs, xl = x0 - 12, x1 + 12
+
+        def line(ax, ay, bx, by):
+            p.drawLine(QPointF(ax, ay), QPointF(bx, by))
+
+        def dot(x, y):
+            p.setBrush(QBrush(fg)); p.drawEllipse(QPointF(x, y), 2.5, 2.5); p.setBrush(Qt.NoBrush)
+
+        def text(x, y, align, name, val):
+            """Name fett und Wert darunter; x = linker Rand, Mitte oder rechter Rand je nach align."""
+            w = 90
+            r = QRectF({Qt.AlignLeft: x, Qt.AlignHCenter: x - w / 2}.get(align, x - w), y, w, 15)
+            p.setFont(fb); self.draw_name(p, r, align, name)
+            p.setFont(fs); p.drawText(r.translated(0, 15), align, val)
+
+        def res_h(xa, xb, y):
+            """Widerstand waagerecht zwischen xa und xb auf Höhe y."""
+            c = (xa + xb) / 2
+            line(xa, y, c - 20, y); line(c + 20, y, xb, y)
+            p.drawRect(QRectF(c - 20, y - 7, 40, 14))
+
+        def res_v(x, ya, yb):
+            """Widerstand senkrecht zwischen ya und yb bei x."""
+            c = (ya + yb) / 2
+            line(x, ya, x, c - 20); line(x, c + 20, x, yb)
+            p.drawRect(QRectF(x - 7, c - 20, 14, 40))
+        line(xs, bot, xl, bot)
+        for x, name, val, al, tx in ((xs, T("Quelle"), self.src, Qt.AlignRight, xs - 11), (xl, T("Last"), self.load, Qt.AlignLeft, xl + 11)):
+            line(x, top, x, mid - 20); line(x, mid + 20, x, bot)
+            p.drawRect(QRectF(x - 7, mid - 20, 14, 40))
+            text(tx, mid - 15, al, name, val)
+        line(xs, top, x0, top); line(x1, top, xl, top)
+        for k, b in enumerate(self.br):
+            a, c, e = x0 + k * seg, x0 + (k + 0.5) * seg, x0 + (k + 1) * seg
+            v, two = [att_r(x) for x in b["vals"]], len(b["vals"]) == 2
+            names = [b["name"] + s for s in ("ab" if two else ("",))]
+            if not v or b["pos"] == "sh":                  # entfallener Zweig: nur die durchgehende Leitung
+                line(a, top, e, top)
+            if not v:
+                continue
+            if b["pos"] == "ser":
+                if b["how"] == "ser":
+                    for i in (0, 1):
+                        res_h(a + i * seg / 2, a + (i + 1) * seg / 2, top)
+                        text(a + (i + 0.5) * seg / 2, top - 42, Qt.AlignHCenter, names[i], v[i])
+                else:
+                    res_h(a, e, top)
+                    text(c, top - 42, Qt.AlignHCenter, names[0], v[0])
+                    if two:                                # zweiter Widerstand parallel, unter der Leitung
+                        line(c - 34, top, c - 34, top + 30); line(c + 34, top, c + 34, top + 30)
+                        res_h(c - 34, c + 34, top + 30)
+                        dot(c - 34, top); dot(c + 34, top)
+                        text(c, top + 40, Qt.AlignHCenter, names[1], v[1])
+            elif b["how"] == "par":
+                for i, x in enumerate((c - 16, c + 16)):
+                    res_v(x, top, bot); dot(x, top); dot(x, bot)
+                    text(x + (11 if i else -11), mid - 1, Qt.AlignLeft if i else Qt.AlignRight, names[i], v[i])
+            else:
+                cut = [top, (top + bot) / 2, bot] if two else [top + (mid - (top + bot) / 2) * 2, bot]
+                line(c, top, c, cut[0])
+                for i, (ya, yb) in enumerate(zip(cut, cut[1:])):
+                    res_v(c, ya, yb)
+                    text(c + 13, (ya + yb) / 2 - 15, Qt.AlignLeft, names[i], v[i])
+                dot(c, top); dot(c, bot)
+        gx = W / 2                                         # Masse
+        line(gx, bot, gx, bot + 7)
+        for i, wd in enumerate((9, 6, 3)):
+            line(gx - wd, bot + 7 + 4 * i, gx + wd, bot + 7 + 4 * i)
+        p.end()
+
+
+class AttDialog(QDialog):
+    """Werkzeugkasten > Dämpfungsglieder: T- oder Pi-Glied für die gewählte Dämpfung aus E12- oder E24-Werten, bei Bedarf mit zwei Widerständen in
+    Reihe oder parallel, dazu tatsächliche Dämpfung, Anpassung und Verlustleistung."""
+
+    def __init__(self, parent=None):
+        """parent: Hauptfenster oder None. Start: Pi-Glied, 10 dB, 50 Ω auf beiden Seiten, E24, ein Normwert bis 3 % Abweichung, Bauform 0207."""
+        super().__init__(parent)
+        self.main, self.d, self._fp = parent, None, None
+        self.setWindowTitle(T("Dämpfungsglieder (T und Pi)"))
+        self.resize(1240, 660)
+        outer = QVBoxLayout(self)
+        cols = QHBoxLayout()
+        outer.addLayout(cols, 1)
+        left, right = QVBoxLayout(), QVBoxLayout()
+        cols.addLayout(left, 0); cols.addLayout(right, 1)
+        form = QFormLayout()
+
+        def spin(val, lo, hi, dec, suf, tip=""):
+            sp = QDoubleSpinBox(); sp.setRange(lo, hi); sp.setDecimals(dec); sp.setValue(val); sp.setSuffix(suf); sp.setToolTip(tip)
+            sp.valueChanged.connect(self.recalc)
+            return sp
+
+        def combo(items, start, tip=""):
+            cb = QComboBox(); cb.setToolTip(tip)
+            for key, txt in items:
+                cb.addItem(txt, key)
+            cb.setCurrentIndex(cb.findData(start))
+            cb.setMinimumWidth(270); cb.setSizeAdjustPolicy(QComboBox.AdjustToMinimumContentsLengthWithIcon)
+            cb.currentIndexChanged.connect(self.recalc)
+            return cb
+        self.kind = combo([("pi", T("Pi-Glied")), ("t", T("T-Glied"))], "pi")
+        self.db = combo([(v, fmt_num(v, 1) + " dB") for v in ATT_DB] + [("min", T("kleinstmögliche"))], 10.0,
+                        T("Bei ungleichen Widerständen geht es erst ab einer Mindestdämpfung, kleinere Werte sind dann grau."))
+        self.z1, self.z2 = spin(50, 1, 10000, 1, " Ω"), spin(50, 1, 10000, 1, " Ω", T("Gleich dem Eingang oder anders, dann passt das Glied beide Seiten aneinander an."))
+        self.series = combo([(s, s) for s in ("E12", "E24")], "E24")
+        self.tol = combo([(1.0, T("bis 1 % Abweichung")), (2.0, T("bis 2 % Abweichung")), (3.0, T("bis 3 % Abweichung")), (5.0, T("bis 5 % Abweichung")),
+                          (0.0, T("immer (keine Kombination)"))], 3.0,
+                         T("Weicht der Normwert stärker ab, schaltet der Rechner zwei Normwerte in Reihe oder parallel, je nachdem, was genauer ist."))
+        self.part = combo([(k, T(nm)) for k, nm, _p in ATT_PARTS], "0207")
+        self.power = spin(0.1, 0, 1000, 3, " W", T("0 = Belastung nicht prüfen"))
+        for lab, w in ((T("Schaltung"), self.kind), (T("Dämpfung"), self.db), (T("Eingangswiderstand"), self.z1), (T("Ausgangswiderstand"), self.z2),
+                       (T("Normreihe"), self.series), (T("Ein Normwert genügt"), self.tol), (T("Bauform"), self.part), (T("Leistung am Eingang"), self.power)):
+            form.addRow(lab, w)
+        left.addLayout(form); left.addStretch(1)
+        self.sketch = AttSketch()
+        right.addWidget(self.sketch, 1)
+        self.tree = QTreeWidget()
+        self.tree.setHeaderLabels([T("Zweig"), T("berechnet"), T("ein Normwert"), T("zwei in Reihe"), T("zwei parallel"), T("gewählt"), T("Verlustleistung")])
+        self.tree.setRootIsDecorated(False)
+        self.tree.setMinimumHeight(100); self.tree.setMaximumHeight(120)
+        right.addWidget(self.tree)
+        self.result = QLabel(); self.result.setWordWrap(True); self.result.setTextFormat(Qt.RichText)
+        self.result.setTextInteractionFlags(Qt.TextSelectableByMouse)
+        outer.addWidget(self.result)
+        src = QLabel(T("Gerechnet mit idealen Widerständen, die Dämpfung ist dann bei allen Frequenzen gleich. Streuungen der Widerstände kommen dazu, "
+                       "Metallschicht mit 1 % ist ein guter Griff."))
+        src.setWordWrap(True); src.setStyleSheet("color: #666")
+        outer.addWidget(src)
+        bb = QDialogButtonBox(QDialogButtonBox.Close)
+        self.place_btn = place_button(self, bb)
+        self.place_btn.setToolTip(T("Alle Widerstände mit den gewählten Normwerten auf freie Stellen legen. Anordnen und Verdrahten machst du selbst."))
+        bb.rejected.connect(self.reject)
+        outer.addWidget(bb)
+        add_print_button(self, bb)
+        add_reset_button(self, bb)
+        add_help_button(self, bb, "attenuator")
+        tool_state_load("attenuator", self._state_widgets())    # letzte Eingaben wiederherstellen
+        self._loaded = True
+        self.recalc()
+
+    def _state_widgets(self):
+        """Eingabefelder, die gemerkt und zurückgesetzt werden."""
+        return {"kind": self.kind, "db": self.db, "z1": self.z1, "z2": self.z2, "series": self.series, "tol": self.tol, "part": self.part, "power": self.power}
+
+    def recalc(self, *_):
+        """Entwurf, Schaltbild, Tabelle und Auswertung neu berechnen."""
+        if not getattr(self, "_loaded", False):
+            return
+        tool_state_save("attenuator", self._state_widgets())
+        z1, z2, db = self.z1.value(), self.z2.value(), self.db.currentData()
+        lo = att_min_db(z1, z2)
+        for i in range(self.db.count()):                   # nicht erreichbare Dämpfungen grau, „kleinstmögliche“ nur bei ungleichen Widerständen
+            v = self.db.itemData(i)
+            self.db.model().item(i).setEnabled(lo > 0.01 if v == "min" else v >= lo)
+        d = self.d = att_design(self.kind.currentData(), None if db == "min" else db, z1, z2, self.series.currentData(), self.tol.currentData() / 100 or math.inf)
+        ok = not d["err"]
+        self.place_btn.setEnabled(ok and self.main is not None)
+        self.print_btn.setEnabled(ok)
+        self.sketch.set_circuit(d["br"], att_r(z1), att_r(z2))
+        self.tree.clear()
+        self._fp = None
+        if not ok:
+            col = "<span style='color:#c0392b'>"
+            self.result.setText(col + (T("Bei gleichen Widerständen am Ein- und Ausgang gibt es keine Mindestdämpfung. Bitte einen Wert wählen.") if db == "min" else
+                                       T("{a} dB sind zwischen {x} und {y} zu wenig, es müssen mindestens {m} dB sein.", a=fmt_num(d["db"], 1), x=att_r(z1), y=att_r(z2),
+                                         m=fmt_num(math.ceil(lo * 100) / 100, 2))) + "</span>")
+            return
+        parts, name, limit = att_resistors(d), *next(x[1:] for x in ATT_PARTS if x[0] == self.part.currentData())
+        self._fill(d, parts)
+        tpl = next((e for e in LIB if e[0] == name), None)
+        fp = self._fp = FilterParts()
+        for nm, r, _p, _k in parts:
+            if tpl is not None:
+                fp.extra[len(fp.parts)] = {"tol": "1"}     # Metallschicht 1 %, damit die Dämpfung stimmt
+            fp.add(nm, tpl, att_r(r))
+        self.result.setText("<br>".join(self._report(d, parts, limit)))
+
+    def _fill(self, d, parts):
+        """Tabelle der drei Zweige füllen. d: Entwurf; parts: Ergebnis von att_resistors."""
+        dev = lambda r, x: f" ({'±' if abs(r / x - 1) < 5e-4 else '+' if r > x else '−'}{fmt_num(abs(r / x - 1) * 100, 1)} %)"
+        pair = lambda b, how, sign, tot: f"{att_r(b[how][0])} {sign} {att_r(b[how][1])}{dev(tot(*b[how]), b['exact'])}" if b[how] else "–"
+        power = self.power.value()
+        for k, b in enumerate(d["br"]):
+            name = b["name"] + (" " + (T("(längs)") if b["pos"] == "ser" else T("(quer)")))
+            if not b["vals"]:
+                row = [name, T("Leitung") if b["pos"] == "ser" else T("offen"), "–", "–", "–", T("entfällt"), "–"]
+            else:
+                sign = {"ser": " + ", "par": " ∥ "}.get(b["how"], "")
+                row = [name, att_r(b["exact"]), att_r(b["single"]) + dev(b["single"], b["exact"]), pair(b, "ser", "+", lambda x, y: x + y),
+                       pair(b, "par", "∥", lambda x, y: x * y / (x + y)), sign.join(att_r(v) for v in b["vals"]),
+                       " / ".join(att_w(p * power) for _n, _r, p, j in parts if j == k) if power else "–"]
+            it = QTreeWidgetItem(row)
+            f = it.font(5); f.setBold(True); it.setFont(5, f)
+            self.tree.addTopLevelItem(it)
+        for c in range(7):
+            self.tree.resizeColumnToContents(c)
+
+    def _report(self, d, parts, limit):
+        """Ergebniszeilen. d: Entwurf; parts: Ergebnis von att_resistors; limit: Belastbarkeit eines Widerstands der Bauform in W."""
+        col = lambda t, c: f"<span style='color:{c}'>{t}</span>"
+        say = lambda q: T("Dämpfung {a} dB, Eingang {x} (SWR {q}), Ausgang {y} (SWR {t})", a=fmt_num(q["db"], 2), x=att_r(q["zin"]), q=fmt_num(q["swr1"], 2),
+                          y=att_r(q["zout"]), t=fmt_num(q["swr2"], 2))
+        good = lambda q: abs(q["db"] - d["db"]) <= 0.5 and max(q["swr1"], q["swr2"]) <= 1.2
+        real, lines = d["real"], []
+        t = T("Mit den gewählten Widerständen: {t}. Soll: {a} dB.", t="<b>" + say(real) + "</b>", a=fmt_num(d["db"], 2))
+        lines.append(col("✓ " + t, "#1e8449") if good(real) else col(t + " " + T("Eine genauere Kombination zulassen."), "#b9770e"))
+        if len(parts) > sum(1 for b in d["br"] if b["vals"]):
+            lines.append(T("Mit nur einem Normwert je Zweig wären es: {t}.", t=say(d["one"])))
+        if d["min_db"] > 0.01:
+            lines.append(T("Zwischen {x} und {y} sind mindestens {m} dB nötig.", x=att_r(self.z1.value()), y=att_r(self.z2.value()), m=fmt_num(math.ceil(d["min_db"] * 100) / 100, 2)))
+        nm, _r, share, _k = max(parts, key=lambda x: x[2])
+        t = T("Diese Bauform verträgt {w} je Widerstand, damit sind höchstens {m} am Eingang zulässig. Am stärksten belastet ist {n}.",
+              w=att_w(limit), m=att_w(limit / share), n=nm)
+        if self.power.value() * share > limit:
+            lines.append(col("✗ " + T("{n} wird mit {p} überlastet.", n=nm, p=att_w(self.power.value() * share)) + " " + t, "#c0392b"))
+        else:
+            lines.append(t)
+        if d["db"] > 20:
+            lines.append(T("Bei hohen Frequenzen koppelt das Signal am Glied vorbei. Für mehr als 20 dB sind zwei kleinere Glieder hintereinander besser."))
+        return lines
+
+    def circuit_parts(self):
+        """Bauteile der Schaltung als FilterParts, None ohne Lösung."""
+        return self._fp
+
+    def place_all(self):
+        """Knopf „Alle Bauteile auf Platine legen“: Widerstände auf freie Stellen legen und die Zuordnung unter dem Ergebnis anzeigen."""
+        if self.main is not None and self._fp:
+            text = self.result.text().split("<br><br>")[0]
+            self.result.setText(text + "<br><br>" + "<br>".join(self._fp.place(self.main, self)))
+
+
+# ---------------------------------------------------------------------------
 #  Werkzeugkasten > LM317-Rechner (Uwe 23.12.): Ausgangsspannung des einstellbaren Reglers LM317 mit zwei Widerständen.
 #  Formel und Grenzwerte aus dem National-Datenblatt LM117/LM317A/LM317:
 #   V_OUT = V_REF·(1 + R2/R1) + I_ADJ·R2,  V_REF = 1,25 V (LM317: 1,20 … 1,30 V), I_ADJ = 50 µA typ. (100 µA max.)
@@ -21875,6 +22286,9 @@ TOOLBOX = (
         ("tb_match", "open_match", "LC-Anpassglied", "LC-Anpassglied (Impedanztransformation) …",
          "Zwei Widerstände aneinander anpassen, zum Beispiel Antenne an Funkgerät oder Quarzfilter an Verstärker.",
          "matching", "Antennentuner Impedanz SWR Stehwelle L-Glied Pi-Glied T-Glied tuner impedance transformation"),
+        ("tb_att", "open_att", "Dämpfungsglieder", "Dämpfungsglieder (T und Pi) …",
+         "Signal um eine feste Zahl dB abschwächen, mit drei Zweigen aus Normwerten und Anpassung auf beiden Seiten.",
+         "attenuator", "Abschwächer Dämpfung dB T-Glied Pi-Glied Phi 50 Ohm 75 Ohm Widerstand Messsender attenuator pad attenuation resistor tee pi"),
         ("tb_diplex", "open_diplex", "Diplexer", "Diplexer-Rechner (Abschluss für Ringmischer) …",
          "Einen Ringmischer bei allen Frequenzen sauber abschließen, damit er weniger Störsignale erzeugt.",
          "filters", "Mischer ZF Direktmischer Empfänger mixer IF receiver direct conversion"))),
@@ -25753,6 +26167,13 @@ class MainWindow(QMainWindow):
             self._match = MatchDialog(self)
         self._match.show()
         self._match.raise_()
+
+    def open_att(self):
+        """Menü Werkzeugkasten > Dämpfungsglieder: Dialog öffnen (nicht modal)."""
+        if getattr(self, "_att", None) is None:
+            self._att = AttDialog(self)
+        self._att.show()
+        self._att.raise_()
 
     def open_zverev(self):
         """Menü Werkzeugkasten > Bandpass nach Zverev: Dialog öffnen (nicht modal)."""

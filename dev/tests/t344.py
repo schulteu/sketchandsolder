@@ -23,7 +23,7 @@ def page(d, name):
     return norm(t), pic, max([i["width"] for i in doc[0].get_image_info()] or [0]), len(doc), out
 NAMES = {"Lowpass": "open_lowpass", "Diplex": "open_diplexer", "DTC": "open_dtc", "Bandfilter": "open_bandfilter", "Zverev": "open_zverev", "Match": "open_match", "LM317": "open_lm317", "Crystal": "open_crystal", "Osc": "open_osc", "Amp": "open_amp"}
 withpic = {n[:-6] for n in dir(L) if n.endswith("Dialog") and hasattr(getattr(L, n), "circuit_parts")}
-ok("Zwölf Rechner drucken (Sperre siehe t350, Mischer t352)", withpic == {*NAMES, "Choke", "Mixer"}, withpic)
+ok("Dreizehn Rechner drucken (Sperre siehe t350, Mischer t352, Dämpfungsglieder t411)", withpic == {*NAMES, "Choke", "Mixer", "Att"}, withpic)
 def fresh(): m.reset(150, 100, 390, 260); m.commit()
 dlgs = {}
 for n in NAMES:
