@@ -1760,6 +1760,8 @@
   "Offene Pins": "Open pins",
   "Klick auf eine Zeile springt zum Pin. Mit Strg oder Umschalt lassen sich mehrere wählen.": "Click a line to jump to the pin. Use Ctrl or Shift to select several.",
   "Keine offenen Pins.": "No open pins.",
+  "Lötbahn endet unter dem Lötauge {pin} und ist davon getrennt. Zieh ihr Ende neben die aufgesetzte Platine und setze oben einen Draht vom Lötauge dorthin.": "Solder trace ends underneath the solder pad {pin} and is separate from it. Drag its end next to the board mounted on top and place a wire on top from the pad to that hole.",
+  "Lötbahn endet unter einem aufgesetzten Pad und ist dort getrennt: {p}": "Solder trace ends underneath a pad mounted on top and is not connected there: {p}",
   "Absichtlich frei": "Intentionally open",
   "Die gewählten Pins aus der Zählung nehmen. Zurück mit Strg+Z oder Rechtsklick auf den Pin.": "Exclude the selected pins from the count. Undo with Ctrl+Z or by right-clicking the pin.",
   "{pin}   {name}   (Spalte {x}, Zeile {y})": "{pin}   {name}   (column {x}, row {y})",

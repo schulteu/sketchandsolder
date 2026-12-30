@@ -1,0 +1,35 @@
+{
+  "format": "lochraster-projektdaten",
+  "format_version": 1,
+  "name": "Example - Tubeamplifier with PCL82",
+  "author": "Uwe Schultes",
+  "started": "2026-12-30",
+  "description": "Example - Tubeamplifier with PCL82",
+  "history": [
+    {
+      "rev": "1",
+      "date": "2026-12-30",
+      "author": "Uwe Schultes",
+      "text": "Projekt angelegt"
+    },
+    {
+      "rev": "2",
+      "date": "2026-12-30",
+      "author": "Uwe Schultes",
+      "text": "Aufbau abgeschlossen."
+    }
+  ],
+  "file": "Example - Tubeamplifier with PCL82.lrp",
+  "board": {
+    "kind": "perfboard",
+    "width_mm": 160.0,
+    "height_mm": 100.0,
+    "columns": 62,
+    "rows": 39,
+    "mount": true
+  },
+  "components": 53,
+  "wires": 131,
+  "last_saved": "2026-12-30T21:33:49",
+  "program_version": "2026-12-30c"
+}

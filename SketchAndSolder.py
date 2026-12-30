@@ -321,7 +321,7 @@ import PySide6
 import shiboken6
 from PySide6.QtCore import QDateTime, QLocale, QBuffer, QRect, QEvent, Qt, QDate, QSize, QSizeF, QMarginsF, QPointF, QRectF, Signal, QUrl, QTimer, QMimeData, QByteArray, QSettings, QTranslator, QLibraryInfo, qVersion, QLockFile, QStandardPaths
 from PySide6.QtGui import (QPalette, QPicture, QAbstractTextDocumentLayout, QFontMetrics, QFontMetricsF, QAction, QActionGroup, QColor, QPainter, QPen, QBrush,
-                           QFont, QKeySequence, QShortcut, QPolygonF, QImage, QDesktopServices, QPageSize, QPageLayout, QPainterPath, QTransform,
+                           QFont, QKeySequence, QShortcut, QPolygonF, QImage, QDesktopServices, QPageSize, QPageLayout, QPainterPath, QPainterPathStroker, QTransform,
                            QCursor, QIcon, QPixmap, QPdfWriter, QValidator, QFontDatabase, QTextDocument, QTextCursor)
 from PySide6.QtPrintSupport import QPrinter, QPrintPreviewDialog
 from PySide6.QtNetwork import QNetworkAccessManager, QNetworkRequest, QNetworkReply
@@ -354,9 +354,9 @@ NAME_EN = {}      # englische Namen aus JSON-Bauteilen ("name_en", "info_en", "l
 # Hashcode nicht, wird sie nicht benutzt. Die Werte trägt dev/gen_languages.py ein, nie von Hand ändern. Neue Oberflächentexte:
 # im Programm T("deutscher Text"), Übersetzung in languages/en.json, danach python dev/gen_languages.py.
 LANG_HASHES = {
-    "en.json": "6063c2b241f3013dfcd04b3d68ec28bf932891d7f43d87426ef2b03a202a166f",
-    "manual_de.json": "25e898913dec552f252e44fb099dffc0fb0cde2ed57e444fd4eae87e09d53abf",
-    "manual_en.json": "ca9a849ceef365ab6e161faff6b3e7e5ce52132937f171f1dc1fc2e603d4b4bd",
+    "en.json": "cb9fd5ce840b04df148655731bc547aecb08900ef9ec780fc541b768b6519c65",
+    "manual_de.json": "f28851a6529c9df863167b2e43817bf3beea0afcd5d53792fe431c70927bb63a",
+    "manual_en.json": "e2b942b9f2a2828a96224ea18307090eb7db97ea194d3f9762ee836b7b99cf0e",
 }
 APP_DIR = Path(__file__).resolve().parent         # Programmordner
 
@@ -586,7 +586,7 @@ SHEET_METALS = {"cu": ("Kupfer", "#e0876a", "#6e2810"), "tin": ("Weißblech", "#
 # ---------------------------------------------------------------------------
 #  Bauteilbibliothek: eingebaute Bauteile + JSON-Dateien im Ordner library/
 # ---------------------------------------------------------------------------
-VERSION = "2026-12-30b"
+VERSION = "2026-12-30d"
 # Pinbeschriftung (Textformen mit "pinlabel": true): Faktor auf die Schrifthöhe aus der Bibliothek je Stufe.
 # "mittel" = Größe wie in den JSON-Dateien (seit 22.12.: 0,62 Raster für A, K, E …; 0,5 für GND, OUT …).
 PINLABEL_SCALE = {"klein": 0.7, "mittel": 1.0, "groß": 1.3}
@@ -1064,6 +1064,7 @@ def has_rings(did):
 
 
 VIVID_ALPHA = 0.6   # Mindestdeckkraft (0–1) auf der Lötseite für Bauteile mit "vivid": true
+UNDER_ALPHA = 0.5   # Deckkraft (0–1), mit der Lötbahnen unter Klebeplatinen und Röhrenpads auf der Bestückungsseite nachgezogen werden
 SOLID_ALPHA = 225   # Deckkraft von Körpern mit "solid": true, auch wenn Bauteile sonst durchscheinen
 
 
@@ -1641,7 +1642,8 @@ CATEGORY_TABLE = [
     ("Transistors and FETs", "Transistoren und FETs", "transistors_fets"),
     ("Screws", "Schrauben", "screws"),
     ("Transformers", "Transformatoren", "transformers"),
-    ("Tubes", "Röhren", "tubes"),
+    ("Tubes", "Röhren", "tubes"),                                # ECC81, EL84, PCL82 …
+    ("Tube sockets", "Röhrenfassungen", "tube_sockets"),         # leere Fassungen, bis v2026-12-30b gemeinsam mit den Röhren
     ("Diodes", "Dioden", "diodes"),
     ("Rectifiers", "Gleichrichter", "rectifiers"),
     ("Heat sinks", "Kühlkörper", "heat_sinks"),
@@ -1668,6 +1670,8 @@ for _k, _de, _f in CATEGORY_TABLE + [OTHER_CAT_ROW]:
         CAT_ALIASES[_a.lower()] = _k
 CAT_ALIASES["sonstige"] = OTHER_CAT
 CAT_ALIASES["operationsverstärker"] = "Operational amplifiers"
+for _a in ("röhren-fassungen", "röhrensockel"):
+    CAT_ALIASES[_a] = "Tube sockets"
 for _a in ("mischer", "mixer", "mixers"):
     CAT_ALIASES[_a] = "RF mixers"
 for _a in ("ttl", "logik-ics", "logic ics"):
@@ -1777,6 +1781,13 @@ def cat_folder(key):
     return f or CAT_FOLDER[OTHER_CAT]
 
 
+def is_empty_tube_socket(d):
+    """True, wenn die Definition d eine leere Röhrenfassung ist: der Name nennt Sockel oder Fassung und keine Röhre. Eigene Typen
+    zählen nicht dazu, sie stehen für die Röhre in der Fassung. Trennt Dateien, in denen beides noch in einer Kategorie lag."""
+    name = str(d.get("name", "")).lower()
+    return bool(re.search(r"sockel|fassung|socket", name)) and not re.match(r"röhre |tube [a-z]*\d", name) and not d.get("own_type")
+
+
 def category_of(did):
     """Kategorie eines Bauteils als englischer Schlüssel: Feld "category" der Definition (deutsche und englische
     Namen werden erkannt), sonst aus Präfix und Namen abgeleitet. did: Typ-ID."""
@@ -1786,6 +1797,8 @@ def category_of(did):
         if cat.lower() in OLD_BREAKOUT and (str(did).startswith("mcu_") or d.get("group") == "Mikrocontroller-Boards"):
             return "Microcontroller boards"                 # Definition aus einer Projektdatei bis v2026-12-25j
         key = cat_key(cat)
+        if key == "Tubes" and is_empty_tube_socket(d):
+            return "Tube sockets"                           # Fassungen aus Dateien bis v2026-12-30b
         return "IC sockets" if key == "ICs" and d.get("socket") else key      # Fassungen aus Dateien bis v2026-12-26b
     pre = str(d.get("prefix", "")).upper()
     nm = str(d.get("name", "")).lower()
@@ -1803,6 +1816,8 @@ def category_of(did):
         return "Transformers"
     if pre.startswith("IC") or pre.startswith("U"):
         return "ICs"
+    if pre.startswith("V") and is_empty_tube_socket(d):
+        return "Tube sockets"
     for letters, name in (("R", "Resistors"), ("C", "Capacitors"), ("L", "Inductors"),
                           ("TQ", "Transistors and FETs"), ("D", "Diodes"), ("X", "Screws"), ("V", "Tubes"),
                           ("K", "Relays")):
@@ -1824,6 +1839,7 @@ SEARCH_WORDS = {"Potentiometers and trimmers": "Poti", "Transformers": "Trafo", 
                 "Pads": "Klebeplatine Breakout-Board Adapter Röhrenfassung Röhrensockel", "Microcontroller boards": "Breakout-Board Mikrocontroller MCU",
                 "Rotary encoders": "Drehimpulsgeber Inkrementalgeber Drehencoder Impulsgeber Alps",
                 "Tubes": "Elektronenröhre Radioröhre Vacuum tube Valve",
+                "Tube sockets": "Röhrensockel Röhren-Fassung Sockel Valve socket Tube base Oktal",
                 "Switches": "Printtaster Drucktaster Drehschalter Stufenschalter Button Pushbutton Camdenboss CST06S 1241.1022 1241.1072 CK",
                 "RF connectors": "HF-Buchsen HF-Adapter",      # „HF-Adapter“: früherer Name der Kategorie
                 "Displays": "Anzeige Bildschirm Screen Modul I2C IIC SH1106 SSD1306 128x64 128 x 64",
@@ -2295,8 +2311,6 @@ def type_value(tid):
         return str(d["value"] or "")
     if category_of(tid) not in TYPE_VALUE_CATS or is_generic(tid):
         return ""
-    if category_of(tid) == "Tubes" and not re.match("Röhre ", d.get("name", "")) and not d.get("own_type"):
-        return ""                                          # leere Röhrensockel
     txt = str(d.get("own_type") or re.split(r"[,(]", d.get("name", ""))[0])       # Zusätze wie „(NPN), stehend“ weglassen
     txt = re.sub(r"^(Spannungsregler|Trafo|Relais|Röhre)\s+", "", txt.strip())
     return re.sub(r"\s+(SMD|flach|TO-\d+)$", "", txt)
@@ -2492,6 +2506,13 @@ def remove_datasheets(tid):
     save_user_ds(u)
 
 
+def own_type_category(tid):
+    """Kategorie für einen eigenen Typ aus dem Gehäuse tid: dieselbe wie das Gehäuse, nur wird aus einer leeren Röhrenfassung
+    mit Typbezeichnung (z. B. ECC85) eine Röhre."""
+    cat = category_of(tid)
+    return "Tubes" if cat == "Tube sockets" else cat
+
+
 def create_own_type(tid, params, housing, typ, ds_ref=None):
     """Aus einem generischen Gehäuse einen eigenen Typ machen und in library/own_types.json speichern.
     tid: Typ-ID des Gehäuses; params: Parameterwerte der gewählten Variante (werden Standardwerte des neuen Bauteils);
@@ -2511,7 +2532,7 @@ def create_own_type(tid, params, housing, typ, ds_ref=None):
     if en:
         d["name_en"] = f"{typ}, {en}"
         d["housing_en"] = en
-    d["category"] = category_of(tid)
+    d["category"] = own_type_category(tid)
     d["group"], d["group_en"] = "Eigene Typen", "Own types"
     d["info"] = f"Typ {typ}, Gehäuse {housing}. " + str(src.get("info", ""))
     if src.get("info_en"):
@@ -4504,6 +4525,41 @@ def find_open_pins(model):
     return still_open, free
 
 
+def find_buried_ends(model, marks):
+    """Offene Pins, die nur verbunden aussehen (Uwe 30.12.): Eine Lötbahn endet unter einer Klebeplatine oder einem Röhrenpad genau
+    unter einem Lötauge oder einer Lötfahne. Das Kupfer darunter ist davon getrennt (NetGraph), es fehlt der Draht nach außen.
+    Bahnen, die unter dem Lötauge weiterlaufen, zählen nicht.
+    model: Platine; marks: offene Pins aus find_open_pins, Liste von (Bauteil-Nummer, Pin-Index).
+    Rückgabe: {(Bauteil-Nummer, Pin-Index): (Klebeplatine, deren Pin-Index)}, nur für betroffene Pins."""
+    glued = [c for c in model.components if is_glued(c)]
+    if not glued or not marks or model.kind == "pad":      # auf Pad-Platinen liegen alle Drähte oben
+        return {}
+    graph, cuts, lugs, out = net_graph(model), cut_points(model), {}, {}
+    for c in glued:
+        pins = comp_pins(c)
+        lugs.update((p, (c, k)) for k, p in enumerate(pins))
+        k = -1
+        for p, q in lug_links(c):                          # je Fahne vom Pin nach außen
+            k = pins.index(p) if p in pins else k
+            lugs.setdefault(q, (c, k))
+    ends = {tuple(w[e]) for w in model.wires if w["layer"] == "bot" and not w.get("sheet") for e in "ab"}
+    for p in sorted(ends & graph.covered & set(lugs)):
+        low = graph.low(p)
+        if len({q for q, _kind in graph.get(low, ())}) != 1:      # Knick oder Abzweig, kein Ende
+            continue
+        net = [low, p]                                     # das Netz der Bahn und das des Lötauges darüber
+        seen = set(net)
+        for a in net:                                      # die Liste wächst während der Suche
+            for q, _kind in net_neighbours(model, graph, cuts, a):
+                if q not in seen:
+                    seen.add(q)
+                    net.append(q)
+        for cid, k in marks:
+            if comp_pins(model.comp(cid))[k] in seen:
+                out.setdefault((cid, k), lugs[p])
+    return out
+
+
 def find_sheet_copper(model):
     """Benutztes Kupfer unter Masseflächen auf der Lötseite, das nicht mit dem Blech verbunden ist: Das Blech liegt dort auf und
     kann einen Kurzschluss machen. Benutzt heißt, dass am Lötauge, an der Lötbahn oder am Kupferstreifen ein Pin oder Draht hängt;
@@ -4797,6 +4853,7 @@ class OpenPinsDialog(QDialog):
         lay.addWidget(self.head)
         self.list = QListWidget()
         self.list.setSelectionMode(QListWidget.ExtendedSelection)
+        self.list.setWordWrap(True)                            # der Hinweis auf eine Bahn unter einem Pad ist länger als die Zeile
         self.list.itemSelectionChanged.connect(self.show_focus)
         self.list.currentItemChanged.connect(self.jump)
         self.list.itemClicked.connect(self.jump)               # auch wenn die Zeile schon gewählt war
@@ -4822,12 +4879,16 @@ class OpenPinsDialog(QDialog):
         nat = lambda ref: [int(t) if t.isdigit() else t.casefold() for t in re.split(r"(\d+)", ref)]
         rows = sorted(marks, key=lambda q: (nat(m.comp(q[0])["ref"]), q[0], q[1]))
         old, row = set(self.picked()), self.list.currentRow()
+        buried = find_buried_ends(m, marks)
         self.list.blockSignals(True)
         self.list.clear()
         for cid, k in rows:
             c = m.comp(cid)
             x, y = comp_pins(c)[k]
             it = QListWidgetItem(T("{pin}   {name}   (Spalte {x}, Zeile {y})", pin=pin_label(c, k), name=T(c["name"]), x=x + 1, y=y + 1))
+            if (cid, k) in buried:
+                it.setText(it.text() + "\n" + T("Lötbahn endet unter dem Lötauge {pin} und ist davon getrennt. Zieh ihr Ende neben die "
+                                                "aufgesetzte Platine und setze oben einen Draht vom Lötauge dorthin.", pin=pin_label(*buried[cid, k])))
             it.setData(Qt.UserRole, (cid, k))
             self.list.addItem(it)
         keep = [i for i, q in enumerate(rows) if tuple(q) in old]
@@ -6946,8 +7007,9 @@ class BoardView(QGraphicsView):
         return it
 
     def draw_glued(self, lst, c, opacity):
-        """Klebeplatine c zeichnen: deckend, weil sie die Löcher und Pads darunter verdeckt, dazu ein Punkt an jeder Stelle, an der
-        ein Draht auf einer Lötfahne einrastet. Im Tinte-sparen-Druck weiß mit grauen Fahnen und dunkler Schrift.
+        """Klebeplatine oder Röhrenpad c zeichnen: Die Trägerplatte scheint durch wie die Bauteilkörper (Ansicht > Bauteile transparent),
+        damit Lötbahnen darunter zu sehen sind (Uwe 30.12.). Kupfer, Bohrungen und Aufdruck bleiben deckend. Dazu ein Punkt an jeder
+        Stelle, an der ein Draht auf einer Lötfahne einrastet. Im Tinte-sparen-Druck weiß mit grauen Fahnen und dunkler Schrift.
         Auf einer Pad-Platine liegt sie unter den Lötbrücken, die ihre Fahnen mit den Pads verbinden."""
         z = 0.9 if self.model.kind == "pad" else 2
         plain = {"edge": "#ffffff", "copper": "#d4d4d4", "trace": "#e4e4e4", "silk": "#222222", "drill": "#ffffff"} if self.scene_.plain else {}
@@ -6964,18 +7026,44 @@ class BoardView(QGraphicsView):
                     it = QGraphicsPolygonItem(QPolygonF([QPointF(x * G, y * G) for x, y in s[1]]))
                 else:
                     it = QGraphicsEllipseItem((s[1] - s[3]) * G, (s[2] - s[3]) * G, 2 * s[3] * G, 2 * s[3] * G)
-                it.setBrush(QBrush(QColor(plain.get(layer, s[-1]))))
+                col = QColor(plain.get(layer, s[-1]))
+                if layer == "edge":
+                    col.setAlpha(self.body_alpha)
+                it.setBrush(QBrush(col))
                 it.setPen(QPen(Qt.NoPen) if layer == "silk" else QPen(QColor("#000000"), 1 if layer == "edge" else 0.6))
                 if layer == "trace":
                     it.setPen(QPen(Qt.NoPen))
             else:
                 continue
             self._add(lst, it, z, opacity)
+            if layer == "edge" and self.body_alpha < 255 and not self.mirror and self.model.kind != "pad":
+                self.draw_under(lst, it.polygon(), z, opacity)
         for x, y in {q for _p, q in lug_links(c)}:
             it = QGraphicsEllipseItem(x * G - 1.7, y * G - 1.7, 3.4, 3.4)
             it.setBrush(QBrush(QColor("#7d4c20" if not plain else "#777777")))
             it.setPen(QPen(Qt.NoPen))
             self._add(lst, it, z, opacity)
+
+    def draw_under(self, lst, area, z, opacity):
+        """Lötbahnen unter einer Klebeplatine auf der Bestückungsseite nachziehen, durch die blaue Trägerplatte allein wären sie kaum
+        zu erkennen. Lötaugen, Leiterbahnen und Schrift der Klebeplatine kommen danach und liegen darüber.
+        lst: Zielliste; area: Umriss der Platine als QPolygonF; z: Zeichenebene; opacity: Deckkraft 0–1 der Klebeplatine."""
+        clip, pen = QPainterPath(), QPainterPathStroker(QPen(Qt.black, 7, Qt.SolidLine, Qt.RoundCap))
+        clip.addPolygon(area)
+        clip.closeSubpath()
+        way = QPainterPath()
+        way.setFillRule(Qt.WindingFill)
+        for w in self.model.wires:
+            if w["layer"] == "bot" and not w.get("sheet"):
+                ln = QPainterPath(QPointF(w["a"][0] * G, w["a"][1] * G))
+                ln.lineTo(w["b"][0] * G, w["b"][1] * G)
+                if clip.intersects(ln.boundingRect().adjusted(-4, -4, 4, 4)):
+                    way = way.united(pen.createStroke(ln).intersected(clip))      # vereint, sonst wären Knicke dunkler
+        if not way.isEmpty():
+            it = QGraphicsPathItem(way)
+            it.setBrush(QBrush(QColor("#e8923a")))
+            it.setPen(QPen(Qt.NoPen))
+            self._add(lst, it, z, UNDER_ALPHA * opacity)
 
     def draw_comp(self, lst, c, selected=False, opacity=1.0, label=True, valid=True):
         if is_conn(c):                       # Pin geht durch die Platine: auf beiden Seiten kräftig (nur Vorschau blasser)
@@ -23529,7 +23617,7 @@ class MainWindow(QMainWindow):
             return
         fn = self._pick_pdf(T("Datenblatt für {n} wählen (Abbrechen = ohne Datenblatt)", n=typ))
         try:
-            nid = create_own_type(tid, params, housing, typ, copy_datasheet(fn, category_of(tid)) if fn else None)
+            nid = create_own_type(tid, params, housing, typ, copy_datasheet(fn, own_type_category(tid)) if fn else None)
         except (OSError, ValueError) as ex:
             QMessageBox.warning(self, T("Eigenen Typ anlegen"), str(ex))
             return
@@ -24781,6 +24869,10 @@ class MainWindow(QMainWindow):
         if n:
             names = ", ".join(pin_label(m.comp(cid), k) for cid, k in pins[0][:20]) + (" …" if n > 20 else "")
             tip += "\n" + T("Offen: {p}", p=names) + "\n" + T("Bleibt ein Pin absichtlich frei: Rechtsklick auf den Pin.")
+            buried = find_buried_ends(m, pins[0])
+            if buried:
+                tip += "\n" + T("Lötbahn endet unter einem aufgesetzten Pad und ist dort getrennt: {p}",
+                                p=", ".join(pin_label(m.comp(cid), k) for cid, k in list(buried)[:20]) + (" …" if len(buried) > 20 else ""))
         elif any(pin_counts(c, k) for c in m.components for k in range(len(comp_pins(c)))):
             tip += "\n" + T("Alle Pins sind verbunden oder als absichtlich frei gekennzeichnet. Ob richtig verdrahtet ist, "
                             "zeigt der Schaltplan.")
