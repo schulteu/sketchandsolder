@@ -5,6 +5,7 @@ The version number is the date plus a letter (a to z, then za, zb …). Newest v
 
 ## Noch ohne neue Programmversion / no new program version yet
 
+- Entwickelt wird jetzt im Zweig develop, main enthält nur geprüfte Fassungen / development now happens in the develop branch, main only holds tested versions
 - Neues Beispielprojekt alternating_flasher: Wechselblinker mit zwei LEDs und zwei BC547 auf Lochraster / new example project alternating_flasher: alternating flasher with two LEDs and two BC547 on perfboard
 - Neues Beispielprojekt smd_amplifier_bc847: Verstärkerstufe mit SMD-Bauteilen auf der Pad-Platine / new example project smd_amplifier_bc847: amplifier stage with SMD parts on a pad board
 - **Sicherheit / Security:** SBOM, Meldeweg für Sicherheitslücken, automatischer Testlauf auf GitHub, Prüfsummen für die ZIPs / SBOM, vulnerability reporting, automated tests on GitHub, checksums for the ZIPs

@@ -73,6 +73,8 @@ Kompilieren: languages/ mitgeben, z. B. PyInstaller --add-data "languages:langua
 2. python3 dev/gen_languages.py (PFLICHT nach jeder Änderung in languages/), dann python3 dev/gen_sbom.py (PFLICHT nach jeder Änderung an SketchAndSolder.py/.bat/.sh oder languages/, sonst schlägt der Testlauf auf GitHub fehl)
 3. python3 dev/run_tests.py
 4. python3 dev/build_release.py <Ordner> baut Hashcodes der Sprachdateien, SBOM, ZIP und SHA256SUMS.txt
+5. Hochladen immer nach develop: git push. Erst wenn Uwe die Fassung geprüft hat und der Testlauf unter Actions grün ist: git push origin develop:main. Nie direkt auf main committen, sonst lehnt Git diesen Schritt ab.
+
 Auf GitHub gehören aus dev/ nur README.md, run_tests.py, gen_languages.py, gen_sbom.py, gen_gerber.py, build_release.py, requirements-dev.txt und die Tests der Regression samt smoke.py, check_examples.py und tests/data/.
 
 ## ZIP

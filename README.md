@@ -49,7 +49,7 @@ SketchAndSolder ist ein Editor für alle, die ihre Schaltungen auf Lochraster- o
 
 ### Installation und Start
 
-Lade das Projekt über **Code > Download ZIP** herunter und entpacke es vollständig.
+Lade das Projekt über **Code > Download ZIP** herunter und entpacke es vollständig. Im Zweig `main` liegt die geprüfte Fassung. Der Zweig `develop` ist der Arbeitsstand und kann Fehler enthalten.
 
 - **Windows:** Doppelklick auf `SketchAndSolder.bat`. Beim ersten Start legt sie eine Verknüpfung mit dem Programmsymbol auf den Desktop. Löschst du die Verknüpfung, kommt sie nicht wieder; nach einem Umzug des Programmordners wird sie neu angelegt.
 - **Linux:** im Terminal `sh SketchAndSolder.sh`. Auch hier entsteht beim ersten Start eine Desktop-Verknüpfung, sofern der Desktop Symbole anzeigt, und ein Eintrag im Anwendungsmenü. Startet die Verknüpfung nicht, im Rechtsklickmenü „Start erlauben“ wählen.
@@ -149,7 +149,7 @@ SketchAndSolder is an editor for everyone who builds circuits on perfboard or st
 
 ### Installation and start
 
-Download the project via **Code > Download ZIP** and extract it completely.
+Download the project via **Code > Download ZIP** and extract it completely. The `main` branch holds the tested version. The `develop` branch is work in progress and may contain bugs.
 
 - **Windows:** double-click `SketchAndSolder.bat`. On first start it puts a shortcut with the program icon on the desktop. If you delete the shortcut, it does not come back; after moving the program folder it is created again.
 - **Linux:** run `sh SketchAndSolder.sh` in a terminal. This also creates a desktop shortcut on first start, provided your desktop shows icons, and an entry in the application menu. If the shortcut does not start, choose “Allow Launching” from its right-click menu.

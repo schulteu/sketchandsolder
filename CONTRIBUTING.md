@@ -3,7 +3,8 @@
 ## Deutsch
 
 - **Fehler und Wünsche:** bitte als Issue, mit Version, Betriebssystem und den Schritten bis zum Fehler. Sicherheitslücken bitte nur wie in [SECURITY.md](SECURITY.md) beschrieben.
-- **Änderungen:** als Pull Request, ein Thema je Pull Request. Jede Änderung wird vor der Übernahme durchgesehen, und die Tests müssen bestehen.
+- **Zweige:** `main` enthält die geprüfte Fassung für Anwender, entwickelt wird in `develop`.
+- **Änderungen:** als Pull Request gegen `develop` (nicht `main`), ein Thema je Pull Request. Jede Änderung wird vor der Übernahme durchgesehen, und die Tests müssen bestehen.
 - **Regeln für den Code:**
   - Das Programm bleibt in einer Datei `SketchAndSolder.py`, Bauteile liegen als JSON in `library/`, Übersetzung und Handbuch in `languages/`.
   - Alte `.lrp`-Projekte müssen sich weiter öffnen lassen.
@@ -23,7 +24,8 @@
 ## English
 
 - **Bugs and ideas:** please open an issue with version, operating system and steps to reproduce. Report vulnerabilities only as described in [SECURITY.md](SECURITY.md).
-- **Changes:** send a pull request, one topic each. Every change is reviewed before merging, and the tests must pass.
+- **Branches:** `main` holds the tested version for users, development happens in `develop`.
+- **Changes:** send a pull request against `develop` (not `main`), one topic each. Every change is reviewed before merging, and the tests must pass.
 - **Code rules:**
   - The program stays in one file, `SketchAndSolder.py`; parts are JSON files in `library/`, translation and manual are in `languages/`.
   - Old `.lrp` projects must keep opening.
