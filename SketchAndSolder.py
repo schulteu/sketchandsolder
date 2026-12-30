@@ -354,9 +354,9 @@ NAME_EN = {}      # englische Namen aus JSON-Bauteilen ("name_en", "info_en", "l
 # Hashcode nicht, wird sie nicht benutzt. Die Werte trägt dev/gen_languages.py ein, nie von Hand ändern. Neue Oberflächentexte:
 # im Programm T("deutscher Text"), Übersetzung in languages/en.json, danach python dev/gen_languages.py.
 LANG_HASHES = {
-    "en.json": "91b140b32491871a69e908916b17a2eba02701d7ed5bc25034b131477779cb19",
-    "manual_de.json": "0b4820e77329c35766dabd9ac15843c00dba8f55aac9ecb26cb7c456d25dba0d",
-    "manual_en.json": "0a01b0901a929fcb8208c3fe0a966a10854987802cc4505d0a638771f2cdd6e0",
+    "en.json": "2a8e523cbbe64fc91585da92066f98c3eb90dd550f8e8a603fb769231d384150",
+    "manual_de.json": "25ee44edce032d8a22e64f1b84774289364b67882e00f3fefa2eea849e4d03cf",
+    "manual_en.json": "8d393b9834b910b4538344e6a1ba145fd5cb906358d393b591daaaceb2be6de2",
 }
 APP_DIR = Path(__file__).resolve().parent         # Programmordner
 
@@ -586,7 +586,7 @@ SHEET_METALS = {"cu": ("Kupfer", "#e0876a", "#6e2810"), "tin": ("Weißblech", "#
 # ---------------------------------------------------------------------------
 #  Bauteilbibliothek: eingebaute Bauteile + JSON-Dateien im Ordner library/
 # ---------------------------------------------------------------------------
-VERSION = "2026-12-30g"
+VERSION = "2026-12-30h"
 # Pinbeschriftung (Textformen mit "pinlabel": true): Faktor auf die Schrifthöhe aus der Bibliothek je Stufe.
 # "mittel" = Größe wie in den JSON-Dateien (seit 22.12.: 0,62 Raster für A, K, E …; 0,5 für GND, OUT …).
 PINLABEL_SCALE = {"klein": 0.7, "mittel": 1.0, "groß": 1.3}
@@ -5167,17 +5167,22 @@ def norm_meta(m):
                          "author": str(h.get("author", "")), "text": str(h.get("text", ""))})
     out = {"name": str(m.get("name", "")), "author": str(m.get("author", "")), "started": str(m.get("started", "")),
            "description": str(m.get("description", "")), "history": hist}
-    if m.get("hv_warning") is True:                       # Warnhinweis Hochspannung, Feld nur, wenn eingeschaltet (seit 30.12.2026)
-        out["hv_warning"] = True
+    if isinstance(m.get("hv_warning"), bool):             # Warnhinweis Hochspannung (seit 30.12.2026); fehlt, solange nichts entschieden ist
+        out["hv_warning"] = m["hv_warning"]
     return out
 
 
 # ---------------------------------------------------------------------------
 #  Warnhinweis Hochspannung (Uwe 30.12.): je Projekt einschaltbar, z. B. für Röhrenschaltungen. Gespeichert als "hv_warning": true in
-#  den Projektdaten. Er steht über der Platine, auf jedem gedruckten Blatt mit einer Platine, über den Listen und im PNG.
+#  den Projektdaten, false heißt bewusst aus. Fehlt das Feld, fragt das Programm beim Setzen einer Röhre (MainWindow.ask_hv). Er steht über der Platine, auf jedem gedruckten Blatt mit einer Platine, über den Listen, auf Stückliste und Nummernliste und im PNG.
 # ---------------------------------------------------------------------------
 
 HV_YELLOW = "#ffd400"     # Warngelb für Schild und Hinweisfeld, darauf immer schwarzer Text
+
+
+def is_tube_part(tid):
+    """True für Röhren, leere Röhrenfassungen und Röhrenpads, also Teile, bei denen hohe Spannungen üblich sind. tid: Typ-ID."""
+    return category_of(tid) in ("Tubes", "Tube sockets") or str(tid).startswith("tube_pad_")
 
 
 def hv_texts():
@@ -5185,7 +5190,8 @@ def hv_texts():
     return T("Achtung, lebensgefährliche Spannung!"), [
         T("Dieses Projekt darf nur von fachkundigen Personen aufgebaut, in Betrieb genommen und gemessen werden."),
         T("Vor jeder Arbeit an der Platine das Gerät spannungsfrei schalten (Netzstecker ziehen) und gegen Wiedereinschalten sichern."),
-        T("Elkos bleiben nach dem Abschalten geladen: über einen Widerstand entladen und nachmessen, dass keine Spannung mehr anliegt.")]
+        T("Elkos bleiben nach dem Abschalten geladen: über einen Widerstand entladen und nachmessen, dass keine Spannung mehr anliegt."),
+        T("Bei Röhren immer mit Trenntrafo arbeiten. Er schützt nicht beim Berühren zweier Punkte mit verschiedener Spannung.")]
 
 
 def draw_hv_sign(p, rect, plain=False):
@@ -5618,6 +5624,7 @@ class ProjectDialog(QDialog):
         self.hv = QCheckBox(T("Warnhinweis Hochspannung anzeigen und drucken (z. B. bei Röhrenschaltungen)"))
         self.hv.setToolTip("\n".join(hv_texts()[1]))
         self.hv.setChecked(m.get("hv_warning", False))
+        self._hv_known = "hv_warning" in m                    # schon entschieden: auch „aus“ wird dann festgehalten
         lay.addWidget(self.hv)
         self.ask = QCheckBox(T("Beim Speichern nach dem Änderungshinweis fragen"))
         self.ask.setChecked(QSettings(*SETTINGS).value("ask_change_note", True, type=bool))
@@ -5676,7 +5683,7 @@ class ProjectDialog(QDialog):
         return {"name": self.name.text().strip(), "author": self.author.text().strip(),
                 "started": self.started.date().toString("yyyy-MM-dd"),
                 "description": self.desc.toPlainText().rstrip(), "history": hist,
-                **({"hv_warning": True} if self.hv.isChecked() else {})}
+                **({"hv_warning": self.hv.isChecked()} if self.hv.isChecked() or self._hv_known else {})}
 
 
 
@@ -23510,6 +23517,7 @@ class MainWindow(QMainWindow):
         self.fill_lib()
         self.lib.itemClicked.connect(self.on_lib_click)
         self.view.placed.connect(lambda tpl: self.parts_used([tpl]))
+        self.view.placed.connect(lambda tpl: is_tube_part(tpl[2]) and "hv_warning" not in self.model.meta and QTimer.singleShot(0, self.ask_hv))
         self.lib.setContextMenuPolicy(Qt.CustomContextMenu)
         self.lib.customContextMenuRequested.connect(self.on_lib_menu)
         self.lib.itemExpanded.connect(lambda it: self._track_open(it, True))
@@ -24598,6 +24606,34 @@ class MainWindow(QMainWindow):
         self.statusBar().showMessage(T("Warnhinweis Hochspannung eingeschaltet. Er wird mit dem Projekt gespeichert und mitgedruckt.") if on
                                      else T("Warnhinweis Hochspannung ausgeschaltet."), 10000)
 
+    def ask_hv(self):
+        """Nach dem Setzen der ersten Röhre, Fassung oder des ersten Röhrenpads einmal je Projekt fragen, ob der Warnhinweis erscheinen soll
+        (Uwe 30.12.: Röhren laufen auch mit kleinen Spannungen, dann ist er nicht sinnvoll). Ja und Nein gelten für das Projekt und
+        werden mit ihm gespeichert. Schließen ohne Antwort (Esc) lässt die Frage offen, sie kommt bei der nächsten Röhre wieder."""
+        if "hv_warning" in self.model.meta or QApplication.activeModalWidget() is not None:
+            return
+        box = QMessageBox(QMessageBox.Question, T("Röhre in diesem Projekt"), T("Arbeitet diese Schaltung mit lebensgefährlicher Spannung?"), parent=self)
+        box.setInformativeText(T("Bei Ja erscheint ein Warnhinweis über der Platine und auf dem Ausdruck. Die Antwort gilt für dieses Projekt und lässt sich "
+                                 "unter Platine > Warnhinweis Hochspannung ändern."))
+        yes = box.addButton(T("Ja, Warnhinweis zeigen"), QMessageBox.YesRole)
+        no = box.addButton(T("Nein, kleine Spannung"), QMessageBox.NoRole)
+        later = box.addButton(T("Später"), QMessageBox.RejectRole)
+        box.setDefaultButton(yes)
+        box.setEscapeButton(later)
+        self._hv_box = box                                # für Tests erreichbar
+        box.exec()
+        if box.clickedButton() not in (yes, no):
+            return
+        m, on = self.model, box.clickedButton() is yes
+        m.meta = norm_meta({**m.meta, "hv_warning": on})
+        for i, text in enumerate(m.hist):                 # kein eigener Schritt für Rückgängig, die Antwort gilt für alle Stände
+            d = json.loads(text)
+            d["meta"] = norm_meta({**d.get("meta", {}), "hv_warning": on})
+            m.hist[i] = json.dumps(d)
+        self.update_undo_state()
+        self.statusBar().showMessage(T("Warnhinweis Hochspannung eingeschaltet. Er wird mit dem Projekt gespeichert und mitgedruckt.") if on
+                                     else T("Kein Warnhinweis für dieses Projekt. Einschalten unter Platine > Warnhinweis Hochspannung."), 10000)
+
     def update_hv(self):
         """Hinweisfeld über der Platine und Haken im Menü an die Projektdaten anpassen."""
         on = bool(self.model.meta.get("hv_warning"))
@@ -24888,11 +24924,14 @@ class MainWindow(QMainWindow):
         title = self.model.meta.get("name") or (Path(self.path).stem if self.path else T("unbenannt"))
         cells = lambda row, tag: "".join(f"<{tag} align='left'>{html.escape(t)}</{tag}>" for t in row)
         body = "".join("<tr><td>\u2610</td>" + cells(row, "td") + "</tr>" for row in self.renumber_rows(plan))
+        head, texts = hv_texts()                          # Warnhinweis Hochspannung wie auf den anderen Ausdrucken
+        warn = (f"<table border='1' cellspacing='0' cellpadding='4' width='100%' style='border-collapse: collapse'><tr><td><b>{html.escape(head)}</b><br>"
+                + "<br>".join(map(html.escape, texts)) + "</td></tr></table>") if self.model.meta.get("hv_warning") else ""
         doc = QTextDocument()
         doc.setDefaultStyleSheet("body, td, th, p, h2 { color: #000000; }")
         doc.setDefaultFont(QFont(self.font().family(), 10))
         doc.setHtml(
-            f"<body><h2>{html.escape(T('Neue Nummern der Bauteile'))}: {html.escape(title)}</h2>"
+            f"<body><h2>{html.escape(T('Neue Nummern der Bauteile'))}: {html.escape(title)}</h2>{warn}"
             f"<p>{html.escape(T('Stand: {d}', d=datetime.date.today().strftime('%d.%m.%Y')))}</p><p>"
             + html.escape(T("Alte Nummer im Schaltplan suchen, neue Nummer eintragen, Zeile abhaken. Die Liste ist nach den "
                             "alten Nummern sortiert."))
@@ -25974,6 +26013,9 @@ class MainWindow(QMainWindow):
                     p.setFont(f_sub)
                     line(8 * pt, 14 * pt, T("Stückliste – {t} (Fortsetzung)", t=title))
                     y = 34 * pt
+                if first and self.model.meta.get("hv_warning"):       # Warnhinweis Hochspannung auf dem ersten Blatt, tintensparend
+                    draw_hv_warning(p, 0, y - 4 * pt, W, pt, True)
+                    y += hv_height(self.model.meta, W, pt)
                 p.setPen(QPen(Qt.black, max(1.5, 1.2 * pt)))
                 p.drawLine(QPointF(0, y - 2 * pt), QPointF(W, y - 2 * pt))
                 return draw_row(header, y, f_head, shade=True)

@@ -510,15 +510,21 @@
       "",
       "Er sagt, dass nur fachkundige Personen das Projekt aufbauen, in Betrieb nehmen und messen dürfen, dass das Gerät vor jeder Arbeit an",
       "der Platine spannungsfrei zu schalten ist und dass Elkos auch danach geladen bleiben.",
+      "Dazu kommt der Rat, bei Röhrenschaltungen immer mit einem Trenntrafo zu arbeiten. Berührungssicher wird die Schaltung dadurch nicht: Wer",
+      "zwei Punkte mit verschiedener Spannung berührt, bekommt trotzdem einen Schlag.",
       "",
       "- **Am Bildschirm:** gelbes Feld über der Platine.",
-      "- **Im Ausdruck und PDF:** Kasten auf jedem Blatt mit einer Platine und über den Listen. Bei großen Platinen kann der Maßstab dadurch etwas",
+      "- **Im Ausdruck und PDF:** Kasten auf jedem Blatt mit einer Platine, über den Listen, auf der Stückliste und auf der Liste der neuen Nummern. Bei großen Platinen kann der Maßstab dadurch etwas",
       "kleiner werden, das steht dann im Blattkopf.",
       "- **Im Bild:** Streifen über der Platine.",
-      "- **Nicht enthalten:** in der einzeln gedruckten Stückliste und in Schaltplänen aus den Rechnern.",
+      "- **Nicht enthalten:** in Schaltplänen aus den Rechnern und in Ätz- und Fertigungsvorlagen.",
       "",
-      "Der Hinweis gehört zum Projekt und wird mit ihm gespeichert. Von selbst schaltet ihn das Programm nicht ein, und es erkennt auch nicht,",
-      "ob eine Schaltung gefährlich ist. Das beurteilst du."
+      "Setzt du die erste Röhre, Röhrenfassung oder das erste Röhrenpad auf die Platine, fragt das Programm einmal, ob die Schaltung mit",
+      "lebensgefährlicher Spannung arbeitet. Bei kleinen Spannungen wählst du {u:Nein, kleine Spannung}, dann fragt es in diesem Projekt nicht",
+      "wieder. Mit {u:Später} kommt die Frage bei der nächsten Röhre noch einmal.",
+      "",
+      "Der Hinweis gehört zum Projekt und wird mit ihm gespeichert. Ob eine Schaltung gefährlich ist, erkennt das Programm nicht. Das",
+      "beurteilst du."
      ]
     },
     {

@@ -504,15 +504,21 @@
       "",
       "It says that only qualified persons may build, operate and measure the project, that the device must be disconnected from all voltage",
       "before any work on the board and that electrolytic capacitors stay charged even then.",
+      "It also advises to always use an isolation transformer when working on tube circuits. This does not make the circuit safe to touch: if you",
+      "touch two points at different voltages, you still get a shock.",
       "",
       "- **On screen:** a yellow field above the board.",
-      "- **On printouts and in PDFs:** a box on every sheet with a board and above the lists. With large boards the scale may become slightly",
+      "- **On printouts and in PDFs:** a box on every sheet with a board, above the lists, on the parts list and on the list of new numbers. With large boards the scale may become slightly",
       "smaller, the sheet header then says so.",
       "- **In the image:** a strip above the board.",
-      "- **Not included:** in the separately printed parts list and in schematics from the calculators.",
+      "- **Not included:** in schematics from the calculators and in etching and manufacturing artwork.",
       "",
-      "The warning belongs to the project and is saved with it. The program does not switch it on by itself, and it cannot tell whether a",
-      "circuit is dangerous. That is for you to judge."
+      "When you place the first tube, tube socket or tube pad on the board, the program asks once whether the circuit runs on lethal voltage.",
+      "For low voltages choose {u:Nein, kleine Spannung}, then it does not ask again in this project. With {u:Später} the question comes back",
+      "with the next tube.",
+      "",
+      "The warning belongs to the project and is saved with it. The program cannot tell whether a circuit is dangerous. That is for you to",
+      "judge."
      ]
     },
     {

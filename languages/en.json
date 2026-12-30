@@ -2125,6 +2125,13 @@
   "Ein- und ausschalten unter Platine > Warnhinweis Hochspannung": "Switch on and off under Board > High voltage warning",
   "Warnhinweis für Projekte mit lebensgefährlicher Spannung über der Platine und auf jedem Ausdruck zeigen": "Show a warning for projects with lethal voltage above the board and on every printout",
   "Warnhinweis Hochspannung eingeschaltet. Er wird mit dem Projekt gespeichert und mitgedruckt.": "High voltage warning switched on. It is saved with the project and printed as well.",
-  "Warnhinweis Hochspannung ausgeschaltet.": "High voltage warning switched off."
+  "Warnhinweis Hochspannung ausgeschaltet.": "High voltage warning switched off.",
+  "Röhre in diesem Projekt": "Tube in this project",
+  "Arbeitet diese Schaltung mit lebensgefährlicher Spannung?": "Does this circuit run on lethal voltage?",
+  "Bei Ja erscheint ein Warnhinweis über der Platine und auf dem Ausdruck. Die Antwort gilt für dieses Projekt und lässt sich unter Platine > Warnhinweis Hochspannung ändern.": "If you choose Yes, a warning appears above the board and on printouts. The answer applies to this project and can be changed under Board > High voltage warning.",
+  "Ja, Warnhinweis zeigen": "Yes, show the warning",
+  "Nein, kleine Spannung": "No, low voltage",
+  "Kein Warnhinweis für dieses Projekt. Einschalten unter Platine > Warnhinweis Hochspannung.": "No warning for this project. Switch it on under Board > High voltage warning.",
+  "Bei Röhren immer mit Trenntrafo arbeiten. Er schützt nicht beim Berühren zweier Punkte mit verschiedener Spannung.": "With tubes, always use an isolation transformer. It does not protect you if you touch two points at different voltages."
  }
 }
