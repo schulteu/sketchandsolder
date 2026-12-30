@@ -464,6 +464,10 @@
       "",
       "The check needs connection pins and follows direct connections only, not the path through components.",
       "",
+      "The check for slanted solder traces works without connection pins: if a slanted trace crosses a trace of another connection or runs",
+      "across a solder joint that does not belong to it, the same button reports the place, also before printing. Red means that two",
+      "different voltages meet there. It does not check whether a slanted trace runs across other copper strips.",
+      "",
       "## Two pins on the same strip",
       "If two different pins of a component are on the same copper strip of a stripboard, they get red rings, and a red button appears in the",
       "status bar. Clicking it selects the component. Cut the track between the pins (all at once for ICs, see [[wires]]), rotate the component or drag a lead to another strip,",
@@ -483,9 +487,32 @@
       "not: the copper underneath is separate from the pad. The list then names this reason and the solder pad. Drag the end of the",
       "trace next to the pad board and place a wire on top from the solder pad to that hole.",
       "",
+      "If the pins on such a trace are already connected to other components, they do not count as open. The trace is then listed on",
+      "a line of its own, its end gets a violet ring and the button shows an exclamation mark.",
+      "",
       "If a pin is to stay open, right-click it and choose “intentionally open”.",
       "",
       "The program cannot know whether the circuit is wired correctly. Always compare it with the circuit diagram."
+     ]
+    },
+    {
+     "id": "highvoltage",
+     "title": "High voltage warning",
+     "text": [
+      "Tube circuits often run on several hundred volts. This is lethal. For such projects you can show a warning:",
+      "{m:Warnhinweis Hochspannung} or the check box under {m:Projektdaten …}.",
+      "",
+      "It says that only qualified persons may build, operate and measure the project, that the device must be disconnected from all voltage",
+      "before any work on the board and that electrolytic capacitors stay charged even then.",
+      "",
+      "- **On screen:** a yellow field above the board.",
+      "- **On printouts and in PDFs:** a box on every sheet with a board and above the lists. With large boards the scale may become slightly",
+      "smaller, the sheet header then says so.",
+      "- **In the image:** a strip above the board.",
+      "- **Not included:** in the separately printed parts list and in schematics from the calculators.",
+      "",
+      "The warning belongs to the project and is saved with it. The program does not switch it on by itself, and it cannot tell whether a",
+      "circuit is dangerous. That is for you to judge."
      ]
     },
     {

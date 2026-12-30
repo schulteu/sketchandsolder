@@ -1760,6 +1760,12 @@
   "Offene Pins": "Open pins",
   "Klick auf eine Zeile springt zum Pin. Mit Strg oder Umschalt lassen sich mehrere wählen.": "Click a line to jump to the pin. Use Ctrl or Shift to select several.",
   "Keine offenen Pins.": "No open pins.",
+  "Bahn ohne Pin": "trace without pin",
+  "Lötbahn berührt eine Lötstelle: {a} – {b}": "Solder trace touches a solder joint: {a} – {b}",
+  "Lötbahnen kreuzen sich: {a} – {b}": "Solder traces cross: {a} – {b}",
+  "bei Spalte {x}, Zeile {y}. Verlege eine der Bahnen oder nimm einen Draht auf der Bestückungsseite.": "at column {x}, row {y}. Reroute one of the traces or use a wire on the component side.",
+  "Diese Stellen sind direkt miteinander verbunden oder berühren sich. Die markierte Zeile ist auf der Platine pink hervorgehoben.": "These places are directly connected or touch each other. The selected line is highlighted in pink on the board.",
+  "Lötbahn von {pins}   (Spalte {x}, Zeile {y})": "Solder trace from {pins}   (column {x}, row {y})",
   "Lötbahn endet unter dem Lötauge {pin} und ist davon getrennt. Zieh ihr Ende neben die aufgesetzte Platine und setze oben einen Draht vom Lötauge dorthin.": "Solder trace ends underneath the solder pad {pin} and is separate from it. Drag its end next to the board mounted on top and place a wire on top from the pad to that hole.",
   "Lötbahn endet unter einem aufgesetzten Pad und ist dort getrennt: {p}": "Solder trace ends underneath a pad mounted on top and is not connected there: {p}",
   "Absichtlich frei": "Intentionally open",
@@ -2109,6 +2115,16 @@
   "Zwischen {x} und {y} sind mindestens {m} dB nötig.": "Between {x} and {y} at least {m} dB are required.",
   "Diese Bauform verträgt {w} je Widerstand, damit sind höchstens {m} am Eingang zulässig. Am stärksten belastet ist {n}.": "This package handles {w} per resistor, which allows at most {m} at the input. The highest load is on {n}.",
   "{n} wird mit {p} überlastet.": "{n} is overloaded with {p}.",
-  "Bei hohen Frequenzen koppelt das Signal am Glied vorbei. Für mehr als 20 dB sind zwei kleinere Glieder hintereinander besser.": "At high frequencies the signal couples past the network. For more than 20 dB, two smaller networks in a row are better."
+  "Bei hohen Frequenzen koppelt das Signal am Glied vorbei. Für mehr als 20 dB sind zwei kleinere Glieder hintereinander besser.": "At high frequencies the signal couples past the network. For more than 20 dB, two smaller networks in a row are better.",
+  "Achtung, lebensgefährliche Spannung!": "Warning, lethal voltage!",
+  "Dieses Projekt darf nur von fachkundigen Personen aufgebaut, in Betrieb genommen und gemessen werden.": "This project may only be built, put into operation and measured by qualified persons.",
+  "Vor jeder Arbeit an der Platine das Gerät spannungsfrei schalten (Netzstecker ziehen) und gegen Wiedereinschalten sichern.": "Before any work on the board, disconnect the device from all voltage (pull the mains plug) and secure it against reconnection.",
+  "Elkos bleiben nach dem Abschalten geladen: über einen Widerstand entladen und nachmessen, dass keine Spannung mehr anliegt.": "Electrolytic capacitors stay charged after switching off: discharge them through a resistor and measure that no voltage is left.",
+  "Warnhinweis Hochspannung anzeigen und drucken (z. B. bei Röhrenschaltungen)": "Show and print the high voltage warning (e.g. for tube circuits)",
+  "Warnhinweis Hochspannung": "High voltage warning",
+  "Ein- und ausschalten unter Platine > Warnhinweis Hochspannung": "Switch on and off under Board > High voltage warning",
+  "Warnhinweis für Projekte mit lebensgefährlicher Spannung über der Platine und auf jedem Ausdruck zeigen": "Show a warning for projects with lethal voltage above the board and on every printout",
+  "Warnhinweis Hochspannung eingeschaltet. Er wird mit dem Projekt gespeichert und mitgedruckt.": "High voltage warning switched on. It is saved with the project and printed as well.",
+  "Warnhinweis Hochspannung ausgeschaltet.": "High voltage warning switched off."
  }
 }

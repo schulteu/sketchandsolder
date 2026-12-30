@@ -469,6 +469,10 @@
       "",
       "Die Prüfung braucht Anschlusspins und verfolgt nur direkte Verbindungen, nicht den Weg durch Bauteile.",
       "",
+      "Ohne Anschlusspins arbeitet die Prüfung auf schräge Lötbahnen: Kreuzt eine schräge Bahn die Bahn einer anderen Verbindung oder läuft",
+      "sie über eine fremde Lötstelle, meldet derselbe Knopf die Stelle, auch vor dem Drucken. Rot heißt, dass dadurch zwei",
+      "verschiedene Spannungen zusammenkommen. Nicht geprüft wird, ob eine schräge Bahn über fremde Kupferstreifen läuft.",
+      "",
       "## Zwei Pins auf demselben Streifen",
       "Liegen auf einer Streifenrasterplatine zwei verschiedene Pins eines Bauteils auf demselben Kupferstreifen, bekommen sie rote Ringe,",
       "und in der Statusleiste erscheint ein roter Knopf. Ein Klick darauf wählt das Bauteil aus. Setze eine Trennstelle zwischen die Pins",
@@ -489,9 +493,32 @@
       "aber nicht: Das Kupfer darunter ist vom Pad getrennt. Die Liste nennt dann diesen Grund und das Lötauge. Zieh das Ende der",
       "Bahn neben das Pad und setze oben einen Draht vom Lötauge dorthin.",
       "",
+      "Sind die Pins an einer solchen Bahn schon mit anderen Bauteilen verbunden, zählen sie nicht als offen. Die Bahn steht dann als",
+      "eigene Zeile in der Liste, ihr Ende bekommt einen violetten Ring, und am Knopf erscheint ein Ausrufezeichen.",
+      "",
       "Soll ein Pin frei bleiben, klicke ihn mit der rechten Maustaste an und wähle „absichtlich frei“.",
       "",
       "Ob die Schaltung richtig verdrahtet ist, kann das Programm nicht wissen. Vergleiche sie immer mit dem Schaltplan."
+     ]
+    },
+    {
+     "id": "highvoltage",
+     "title": "Warnhinweis Hochspannung",
+     "text": [
+      "Röhrenschaltungen arbeiten oft mit einigen hundert Volt. Das ist lebensgefährlich. Für solche Projekte lässt sich ein Warnhinweis",
+      "einblenden: {m:Warnhinweis Hochspannung} oder das Kästchen unter {m:Projektdaten …}.",
+      "",
+      "Er sagt, dass nur fachkundige Personen das Projekt aufbauen, in Betrieb nehmen und messen dürfen, dass das Gerät vor jeder Arbeit an",
+      "der Platine spannungsfrei zu schalten ist und dass Elkos auch danach geladen bleiben.",
+      "",
+      "- **Am Bildschirm:** gelbes Feld über der Platine.",
+      "- **Im Ausdruck und PDF:** Kasten auf jedem Blatt mit einer Platine und über den Listen. Bei großen Platinen kann der Maßstab dadurch etwas",
+      "kleiner werden, das steht dann im Blattkopf.",
+      "- **Im Bild:** Streifen über der Platine.",
+      "- **Nicht enthalten:** in der einzeln gedruckten Stückliste und in Schaltplänen aus den Rechnern.",
+      "",
+      "Der Hinweis gehört zum Projekt und wird mit ihm gespeichert. Von selbst schaltet ihn das Programm nicht ein, und es erkennt auch nicht,",
+      "ob eine Schaltung gefährlich ist. Das beurteilst du."
      ]
     },
     {

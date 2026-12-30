@@ -354,9 +354,9 @@ NAME_EN = {}      # englische Namen aus JSON-Bauteilen ("name_en", "info_en", "l
 # Hashcode nicht, wird sie nicht benutzt. Die Werte trägt dev/gen_languages.py ein, nie von Hand ändern. Neue Oberflächentexte:
 # im Programm T("deutscher Text"), Übersetzung in languages/en.json, danach python dev/gen_languages.py.
 LANG_HASHES = {
-    "en.json": "cb9fd5ce840b04df148655731bc547aecb08900ef9ec780fc541b768b6519c65",
-    "manual_de.json": "f28851a6529c9df863167b2e43817bf3beea0afcd5d53792fe431c70927bb63a",
-    "manual_en.json": "e2b942b9f2a2828a96224ea18307090eb7db97ea194d3f9762ee836b7b99cf0e",
+    "en.json": "91b140b32491871a69e908916b17a2eba02701d7ed5bc25034b131477779cb19",
+    "manual_de.json": "0b4820e77329c35766dabd9ac15843c00dba8f55aac9ecb26cb7c456d25dba0d",
+    "manual_en.json": "0a01b0901a929fcb8208c3fe0a966a10854987802cc4505d0a638771f2cdd6e0",
 }
 APP_DIR = Path(__file__).resolve().parent         # Programmordner
 
@@ -586,7 +586,7 @@ SHEET_METALS = {"cu": ("Kupfer", "#e0876a", "#6e2810"), "tin": ("Weißblech", "#
 # ---------------------------------------------------------------------------
 #  Bauteilbibliothek: eingebaute Bauteile + JSON-Dateien im Ordner library/
 # ---------------------------------------------------------------------------
-VERSION = "2026-12-30d"
+VERSION = "2026-12-30g"
 # Pinbeschriftung (Textformen mit "pinlabel": true): Faktor auf die Schrifthöhe aus der Bibliothek je Stufe.
 # "mittel" = Größe wie in den JSON-Dateien (seit 22.12.: 0,62 Raster für A, K, E …; 0,5 für GND, OUT …).
 PINLABEL_SCALE = {"klein": 0.7, "mittel": 1.0, "groß": 1.3}
@@ -4525,16 +4525,102 @@ def find_open_pins(model):
     return still_open, free
 
 
-def find_buried_ends(model, marks):
-    """Offene Pins, die nur verbunden aussehen (Uwe 30.12.): Eine Lötbahn endet unter einer Klebeplatine oder einem Röhrenpad genau
-    unter einem Lötauge oder einer Lötfahne. Das Kupfer darunter ist davon getrennt (NetGraph), es fehlt der Draht nach außen.
-    Bahnen, die unter dem Lötauge weiterlaufen, zählen nicht.
-    model: Platine; marks: offene Pins aus find_open_pins, Liste von (Bauteil-Nummer, Pin-Index).
-    Rückgabe: {(Bauteil-Nummer, Pin-Index): (Klebeplatine, deren Pin-Index)}, nur für betroffene Pins."""
+TOUCH_DIST = 0.3              # so nah (in Rastermaß, 0,76 mm) an der Mitte einer fremden Lötstelle gilt eine schräge Lötbahn als Berührung
+
+
+def is_skew(w):
+    """True, wenn die Lötbahn w weder gerade noch unter 45° läuft. Nur ihre Enden liegen dann sicher auf Löchern (wire_points)."""
+    dx, dy = abs(w["b"][0] - w["a"][0]), abs(w["b"][1] - w["a"][1])
+    return w["layer"] == "bot" and not w.get("sheet") and dx != 0 and dy != 0 and dx != dy
+
+
+def find_crossings(model):
+    """Schräge Lötbahnen suchen, die eine Lötbahn oder Lötstelle eines anderen Netzes berühren (Uwe-Ja 30.12.). Das Netz selbst kennt
+    diese Berührungen nicht, weil sie zwischen den Löchern liegen. Kreuzungen im eigenen Netz sind unschädlich und zählen nicht.
+    Kupferstreifen, über die eine schräge Bahn läuft, und auf Pad-Platinen die Lötstellen werden nicht geprüft.
+    model: Platine. Rückgabe: Liste von dicts wie bei find_shorts, sichere Kurzschlüsse zuerst: "cross" = Punkt (x, y) der Berührung,
+    "touch" = True bei einer Lötstelle, "pins" = zwei Listen von (Bauteil-Nummer, Pin-Index), "short" = True, wenn dadurch
+    Anschlusspins mit verschiedenen Spannungen zusammenkommen, "path" = Linienzug über die beteiligten Bahnen, der an der Berührung beginnt und endet (dort zeichnet refresh die Ringe), "kinds" = {"bot"}."""
+    bot = [w for w in model.wires if w["layer"] == "bot" and not w.get("sheet") and w["a"] != w["b"]]
+    if not any(map(is_skew, bot)):
+        return []
+    graph, cuts, nets, found = net_graph(model), cut_points(model), {}, []
+    pins = {}                                              # Punkt -> Pins
+    for c in model.components:
+        if not is_label(c) and cat_key(DEFS.get(c["type"], {}).get("category") or "") not in ("Screws", "Heat sinks"):
+            for k, p in enumerate(comp_pins(c)):
+                pins.setdefault(p, []).append((c["id"], k))
+    spots = sorted(p for p in set(graph) | set(pins) if p == graph.low(p))      # Lötstellen und Löcher unter Lötbahnen
+
+    def net(start):
+        """Netz am Punkt start als Menge von Punkten; alle seine Punkte teilen sich dasselbe Objekt."""
+        if start not in nets:
+            pts, queue = {start}, [start]
+            for a in queue:                                # die Liste wächst während der Suche
+                for q, _kind in net_neighbours(model, graph, cuts, a):
+                    if q not in pts:
+                        pts.add(q)
+                        queue.append(q)
+            nets.update((q, pts) for q in pts)
+        return nets[start]
+
+    def add(p, one, two, path, touch):
+        """Fundstelle p zwischen den Netzen one und two merken; dicht daneben liegende derselben Netze zählen nur einmal."""
+        if any({id(one), id(two)} == f["nets"] and math.dist(p, f["cross"]) < 1 for f in found):
+            return
+        both = [[q for a in sorted(n, key=str) for q in pins.get(a, ())] for n in (one, two)]
+        keys = [{conn_key(c.get("value", "")) for c in (model.comp(i) for i, _k in q) if is_conn(c)} - {""} for q in both]
+        if model.ground and model.kind == "pad":
+            ground = model.ground_spots()
+            keys = [k | ({"gnd"} if ground & n else set()) for k, n in zip(keys, (one, two))]
+        found.append({"cross": p, "touch": touch, "pins": both, "path": path, "kinds": {"bot"}, "nets": {id(one), id(two)},
+                      "short": any(a != b and is_short(a, b) for a in keys[0] for b in keys[1])})
+
+    for i, w in enumerate(bot):
+        (x1, y1), (x2, y2) = w["a"], w["b"]
+        dx, dy, mine = x2 - x1, y2 - y1, net(graph.wire_node(model, w))
+        for o in bot[i + 1:]:                              # Bahn gegen Bahn: Schnittpunkt im Inneren beider Strecken
+            if not (is_skew(w) or is_skew(o)):
+                continue                                   # gerade und 45°-Bahnen treffen sich auf Löchern oder in net_graph
+            (x3, y3), (x4, y4) = o["a"], o["b"]
+            ex, ey = x4 - x3, y4 - y3
+            det = dx * ey - dy * ex
+            if not det:
+                continue
+            t, u = ((x3 - x1) * ey - (y3 - y1) * ex) / det, ((x3 - x1) * dy - (y3 - y1) * dx) / det
+            if 0 < t < 1 and 0 < u < 1:
+                other = net(graph.wire_node(model, o))
+                if other is not mine:
+                    p = (x1 + t * dx, y1 + t * dy)
+                    add(p, mine, other, [p, (x1, y1), p, (x2, y2), p, (x3, y3), p, (x4, y4), p], False)
+    for w in bot if model.kind != "pad" else ():           # Bahn gegen Lötstelle, auch genau über einem Loch
+        if not is_skew(w):
+            continue
+        (x1, y1), (x2, y2), mine = w["a"], w["b"], net(graph.wire_node(model, w))
+        for p in spots:
+            if p not in mine and dist_seg(p[0], p[1], x1, y1, x2, y2) < TOUCH_DIST:
+                add(p[:2], mine, net(p), [p[:2], (x1, y1), p[:2], (x2, y2), p[:2]], True)
+    for f in found:
+        del f["nets"]
+    return sorted(found, key=lambda f: (not f["short"], f["cross"][1], f["cross"][0]))
+
+
+def crossing_title(model, s):
+    """Überschrift zu einem Eintrag s aus find_crossings, z. B. „Lötbahnen kreuzen sich: C8.2 – R5.1“. model: Platine."""
+    names = [", ".join(pin_label(model.comp(i), k) for i, k in q[:2]) + (" …" if len(q) > 2 else "") if q else T("Bahn ohne Pin") for q in s["pins"]]
+    return T("Lötbahn berührt eine Lötstelle: {a} – {b}" if s["touch"] else "Lötbahnen kreuzen sich: {a} – {b}", a=names[0], b=names[1])
+
+
+def buried_ends(model):
+    """Lötbahnen suchen, die unter einer Klebeplatine oder einem Röhrenpad genau unter einem Lötauge oder einer Lötfahne enden
+    (Uwe 30.12.). Das Kupfer darunter ist davon getrennt (NetGraph), es fehlt der Draht nach außen. Bahnen, die unter dem Lötauge
+    weiterlaufen, zählen nicht, ebenso wenig solche, die auf einem anderen Weg mit ihm verbunden sind.
+    model: Platine. Rückgabe: Liste von (Klebeplatine, deren Pin-Index, Loch (x, y), Netz der Bahn, Netz des Lötauges), die Netze
+    als Mengen von Punkten."""
     glued = [c for c in model.components if is_glued(c)]
-    if not glued or not marks or model.kind == "pad":      # auf Pad-Platinen liegen alle Drähte oben
-        return {}
-    graph, cuts, lugs, out = net_graph(model), cut_points(model), {}, {}
+    if not glued or model.kind == "pad":                   # auf Pad-Platinen liegen alle Drähte oben
+        return []
+    graph, cuts, lugs, out = net_graph(model), cut_points(model), {}, []
     for c in glued:
         pins = comp_pins(c)
         lugs.update((p, (c, k)) for k, p in enumerate(pins))
@@ -4542,21 +4628,49 @@ def find_buried_ends(model, marks):
         for p, q in lug_links(c):                          # je Fahne vom Pin nach außen
             k = pins.index(p) if p in pins else k
             lugs.setdefault(q, (c, k))
+
+    def net(start):
+        pts, queue = {start}, [start]
+        for a in queue:                                    # die Liste wächst während der Suche
+            for q, _kind in net_neighbours(model, graph, cuts, a):
+                if q not in pts:
+                    pts.add(q)
+                    queue.append(q)
+        return pts
+
     ends = {tuple(w[e]) for w in model.wires if w["layer"] == "bot" and not w.get("sheet") for e in "ab"}
     for p in sorted(ends & graph.covered & set(lugs)):
         low = graph.low(p)
-        if len({q for q, _kind in graph.get(low, ())}) != 1:      # Knick oder Abzweig, kein Ende
-            continue
-        net = [low, p]                                     # das Netz der Bahn und das des Lötauges darüber
-        seen = set(net)
-        for a in net:                                      # die Liste wächst während der Suche
-            for q, _kind in net_neighbours(model, graph, cuts, a):
-                if q not in seen:
-                    seen.add(q)
-                    net.append(q)
+        if len({q for q, _kind in graph.get(low, ())}) == 1:      # sonst Knick oder Abzweig, kein Ende
+            under = net(low)
+            if p not in under:
+                out.append((*lugs[p], p, under, net(p)))
+    return out
+
+
+def find_buried_ends(model, marks, ends=None):
+    """Offene Pins, die nur verbunden aussehen, weil ihre Lötbahn unter einem Lötauge endet, siehe buried_ends.
+    model: Platine; marks: offene Pins aus find_open_pins, Liste von (Bauteil-Nummer, Pin-Index); ends: Ergebnis von buried_ends,
+    None = neu suchen. Rückgabe: {(Bauteil-Nummer, Pin-Index): (Klebeplatine, deren Pin-Index)}, nur für betroffene Pins."""
+    out = {}
+    for c, n, _p, under, top in (buried_ends(model) if ends is None else ends) if marks else ():
         for cid, k in marks:
-            if comp_pins(model.comp(cid))[k] in seen:
-                out.setdefault((cid, k), lugs[p])
+            pin = comp_pins(model.comp(cid))[k]
+            if pin in under or pin in top:
+                out.setdefault((cid, k), (c, n))
+    return out
+
+
+def find_dead_ends(model, marks, ends=None):
+    """Lötbahnen, die unter einem Lötauge enden, ohne dass ein offener Pin darauf hinweist: Alle Pins an der Bahn und am Lötauge sind
+    schon mit anderen Bauteilen verbunden (Uwe-Ja 30.12.). Bahnen ohne Pin zählen nicht. model, marks, ends: wie bei find_buried_ends.
+    Rückgabe: Liste von (Loch (x, y), Klebeplatine, deren Pin-Index, [(Bauteil-Nummer, Pin-Index), …] an der Bahn)."""
+    opened, out = {comp_pins(model.comp(cid))[k] for cid, k in marks}, []
+    for c, n, p, under, top in buried_ends(model) if ends is None else ends:
+        if not opened & (under | top):
+            pins = [(o["id"], k) for o in model.components if not is_label(o) for k, q in enumerate(comp_pins(o)) if q in under]
+            if pins:
+                out.append((p, c, n, pins))
     return out
 
 
@@ -4862,24 +4976,30 @@ class OpenPinsDialog(QDialog):
         self.free_btn = bb.addButton(T("Absichtlich frei"), QDialogButtonBox.ActionRole)
         self.free_btn.setToolTip(T("Die gewählten Pins aus der Zählung nehmen. Zurück mit Strg+Z oder Rechtsklick auf den Pin."))
         self.free_btn.setAutoDefault(False)                    # Enter in der Liste soll nichts kennzeichnen
-        self.free_btn.clicked.connect(lambda: self.main.view.toggle_free(self.picked(), True))
+        self.free_btn.clicked.connect(lambda: self.main.view.toggle_free(self.picked_pins(), True))
         bb.rejected.connect(self.reject)
         lay.addWidget(bb)
         for a in (main.open_act, main.act_undo, main.act_redo):        # Strg+U, Strg+Z und Strg+Y auch in diesem Fenster
             self.addAction(a)
 
     def picked(self):
-        """Gewählte Pins als Liste von (Bauteil-Nummer, Pin-Index)."""
+        """Gewählte Zeilen als Liste: (Bauteil-Nummer, Pin-Index) für offene Pins, ("end", x, y) für Lötbahnen unter einem Lötauge."""
         return [tuple(it.data(Qt.UserRole)) for it in self.list.selectedItems()]
 
-    def fill(self, marks):
-        """Liste neu füllen, geordnet nach Bezeichner und Pin. marks: offene Pins aus find_open_pins. Die Auswahl bleibt; ist
+    def picked_pins(self):
+        """Nur die gewählten offenen Pins als Liste von (Bauteil-Nummer, Pin-Index)."""
+        return [q for q in self.picked() if q[0] != "end"]
+
+    def fill(self, marks, ends=None):
+        """Liste neu füllen, geordnet nach Bezeichner und Pin, danach Lötbahnen, die unter einem Lötauge enden (find_dead_ends).
+        marks: offene Pins aus find_open_pins; ends: Ergebnis von buried_ends, None = neu suchen. Die Auswahl bleibt; ist
         der gewählte Pin inzwischen verbunden, rückt der nächste nach. Die Ansicht springt dabei nicht."""
         m = self.main.model
         nat = lambda ref: [int(t) if t.isdigit() else t.casefold() for t in re.split(r"(\d+)", ref)]
         rows = sorted(marks, key=lambda q: (nat(m.comp(q[0])["ref"]), q[0], q[1]))
         old, row = set(self.picked()), self.list.currentRow()
-        buried = find_buried_ends(m, marks)
+        ends = buried_ends(m) if ends is None else ends
+        buried = find_buried_ends(m, marks, ends)
         self.list.blockSignals(True)
         self.list.clear()
         for cid, k in rows:
@@ -4890,6 +5010,14 @@ class OpenPinsDialog(QDialog):
                 it.setText(it.text() + "\n" + T("Lötbahn endet unter dem Lötauge {pin} und ist davon getrennt. Zieh ihr Ende neben die "
                                                 "aufgesetzte Platine und setze oben einen Draht vom Lötauge dorthin.", pin=pin_label(*buried[cid, k])))
             it.setData(Qt.UserRole, (cid, k))
+            self.list.addItem(it)
+        for (x, y), c, k, pins in find_dead_ends(m, marks, ends):
+            it = QListWidgetItem(T("Lötbahn von {pins}   (Spalte {x}, Zeile {y})", x=x + 1, y=y + 1,
+                                   pins=", ".join(pin_label(m.comp(i), n) for i, n in pins[:4]) + (" …" if len(pins) > 4 else "")) + "\n" +
+                                 T("Lötbahn endet unter dem Lötauge {pin} und ist davon getrennt. Zieh ihr Ende neben die "
+                                   "aufgesetzte Platine und setze oben einen Draht vom Lötauge dorthin.", pin=pin_label(c, k)))
+            it.setData(Qt.UserRole, ("end", x, y))
+            rows.append(("end", x, y))
             self.list.addItem(it)
         keep = [i for i, q in enumerate(rows) if tuple(q) in old]
         if old and rows and not keep:
@@ -4905,14 +5033,14 @@ class OpenPinsDialog(QDialog):
 
     def show_focus(self):
         """Gewählte Pins auf der Platine hervorheben."""
-        self.free_btn.setEnabled(bool(self.picked()))
+        self.free_btn.setEnabled(bool(self.picked_pins()))
         self.main.view.set_open_focus(set(self.picked()))
 
     def jump(self, item, *_):
         """Ansicht so verschieben, dass der Pin der Zeile item gut zu sehen ist; der Zoom bleibt."""
         if item is not None:
-            cid, k = item.data(Qt.UserRole)
-            self.main.view.show_hole(*comp_pins(self.main.model.comp(cid))[k])
+            q = item.data(Qt.UserRole)
+            self.main.view.show_hole(*(q[1:] if q[0] == "end" else comp_pins(self.main.model.comp(q[0]))[q[1]]))
 
     def done(self, result):
         """Beim Schließen den doppelten Ring entfernen, die Markierung der offenen Pins bleibt. result: Rückgabewert."""
@@ -4935,6 +5063,7 @@ class ShortsDialog(QDialog):
         self.head.setWordWrap(True)
         lay.addWidget(self.head)
         self.list = QListWidget()
+        self.list.setWordWrap(True)
         self.list.currentRowChanged.connect(self.show_path)
         lay.addWidget(self.list, 1)
         self.note = QLabel()
@@ -4947,8 +5076,8 @@ class ShortsDialog(QDialog):
         self.shorts = []
 
     def fill(self, shorts):
-        """Liste neu füllen. shorts: Ergebnis von find_shorts. Die bisher gewählte Verbindung bleibt gewählt."""
-        ids = lambda s: (s["a"]["id"], s["b"]["id"])
+        """Liste neu füllen. shorts: Ergebnis von find_shorts und find_crossings. Die bisher gewählte Verbindung bleibt gewählt."""
+        ids = lambda s: s["cross"] if "cross" in s else (s["a"]["id"], s["b"]["id"])
         row = self.list.currentRow()
         old = ids(self.shorts[row]) if 0 <= row < len(self.shorts) else None
         self.shorts = shorts
@@ -4956,6 +5085,15 @@ class ShortsDialog(QDialog):
         self.list.clear()
         names = {"strip": T("Kupferstreifen"), "pad": T("Kupferinsel"), "bot": T("Lötbahn"), "top": T("Draht"), "lug": T("Lötfahne"), "sheet": T("Blech")}
         for s in shorts:
+            if "cross" in s:
+                x, y = s["cross"]
+                it = QListWidgetItem(crossing_title(self.main.model, s) + "\n" +
+                                     T("bei Spalte {x}, Zeile {y}. Verlege eine der Bahnen oder nimm einen Draht auf der Bestückungsseite.",
+                                       x=round(x) + 1, y=round(y) + 1))
+                it.setForeground(QColor("#ffffff"))
+                it.setBackground(QColor("#b00020" if s["short"] else "#8a4b00"))
+                self.list.addItem(it)
+                continue
             on_plane = 0 in (s["a"]["id"], s["b"]["id"])         # Massefläche statt eines zweiten Anschlusspins
             how = (T("verbunden über: {k}", k=", ".join(n for k, n in names.items() if k in s["kinds"])) if s["kinds"]
                    else T("der Pin sitzt direkt auf der Massefläche") if on_plane else T("beide Pins sitzen im selben Loch"))
@@ -4969,7 +5107,10 @@ class ShortsDialog(QDialog):
         self.list.blockSignals(False)
         values = [c.get("value", "") for c in self.main.model.components if is_conn(c)]
         named = [v for v in values if conn_key(v)]
-        if shorts:
+        if any("cross" in s for s in shorts):
+            self.head.setText(T("Diese Stellen sind direkt miteinander verbunden oder berühren sich. Die markierte Zeile ist auf der "
+                                "Platine pink hervorgehoben."))
+        elif shorts:
             self.head.setText(T("Diese Anschlusspins sind direkt miteinander verbunden. Der Weg der markierten Zeile ist auf der "
                                 "Platine pink hervorgehoben."))
         elif len({conn_key(v) for v in named}) < (1 if self.main.model.ground else 2):
@@ -5024,8 +5165,83 @@ def norm_meta(m):
         if isinstance(h, dict):
             hist.append({"rev": str(h.get("rev", "")), "date": str(h.get("date", "")),
                          "author": str(h.get("author", "")), "text": str(h.get("text", ""))})
-    return {"name": str(m.get("name", "")), "author": str(m.get("author", "")), "started": str(m.get("started", "")),
-            "description": str(m.get("description", "")), "history": hist}
+    out = {"name": str(m.get("name", "")), "author": str(m.get("author", "")), "started": str(m.get("started", "")),
+           "description": str(m.get("description", "")), "history": hist}
+    if m.get("hv_warning") is True:                       # Warnhinweis Hochspannung, Feld nur, wenn eingeschaltet (seit 30.12.2026)
+        out["hv_warning"] = True
+    return out
+
+
+# ---------------------------------------------------------------------------
+#  Warnhinweis Hochspannung (Uwe 30.12.): je Projekt einschaltbar, z. B. für Röhrenschaltungen. Gespeichert als "hv_warning": true in
+#  den Projektdaten. Er steht über der Platine, auf jedem gedruckten Blatt mit einer Platine, über den Listen und im PNG.
+# ---------------------------------------------------------------------------
+
+HV_YELLOW = "#ffd400"     # Warngelb für Schild und Hinweisfeld, darauf immer schwarzer Text
+
+
+def hv_texts():
+    """Texte des Warnhinweises in der eingestellten Sprache. Rückgabe: (Überschrift, Liste der Sätze)."""
+    return T("Achtung, lebensgefährliche Spannung!"), [
+        T("Dieses Projekt darf nur von fachkundigen Personen aufgebaut, in Betrieb genommen und gemessen werden."),
+        T("Vor jeder Arbeit an der Platine das Gerät spannungsfrei schalten (Netzstecker ziehen) und gegen Wiedereinschalten sichern."),
+        T("Elkos bleiben nach dem Abschalten geladen: über einen Widerstand entladen und nachmessen, dass keine Spannung mehr anliegt.")]
+
+
+def draw_hv_sign(p, rect, plain=False):
+    """Warnzeichen „elektrische Spannung“ zeichnen: Dreieck mit Blitz, angelehnt an ISO 7010 W012.
+    p: QPainter; rect: Quadrat (QRectF) für das Zeichen; plain: Tinte sparen, dann weiß statt gelb gefüllt."""
+    p.save()
+    p.setRenderHint(QPainter.Antialiasing)
+    p.translate(rect.topLeft())
+    p.scale(rect.width() / 100, rect.height() / 100)
+    p.setPen(QPen(QColor("#000000"), 9, Qt.SolidLine, Qt.RoundCap, Qt.RoundJoin))
+    p.setBrush(QColor("#ffffff" if plain else HV_YELLOW))
+    p.drawPolygon(QPolygonF([QPointF(50, 9), QPointF(94, 87), QPointF(6, 87)]))
+    p.setPen(Qt.NoPen)
+    p.setBrush(QColor("#000000"))
+    p.drawPolygon(QPolygonF([QPointF(x, y) for x, y in ((53, 27), (38, 57), (50, 55), (44, 70), (39, 68), (45, 81), (57, 72), (51, 71), (62, 47), (50, 49), (59, 29))]))
+    p.restore()
+
+
+def hv_layout(W, pt):
+    """Aufteilung des Warnhinweises für Druck und PNG. W: Breite des Kastens in Geräte-Pixeln; pt: Geräte-Pixel je Punkt.
+    Rückgabe: (Höhe des Kastens, QRectF des Warnzeichens, Liste (QRectF, QFont, Text)), alles ab der linken oberen Ecke des Kastens."""
+    title, lines = hv_texts()
+    pad, sign = 3 * pt, 30 * pt
+    x, y, rows = pad + sign + 6 * pt, pad, []
+    w = max(40 * pt, W - x - pad)
+    for text, size, bold in [(title, 9.5, True)] + [(t, 8, False) for t in lines]:
+        f = QFont()
+        f.setPixelSize(max(6, int(size * pt)))
+        f.setBold(bold)
+        h = QFontMetricsF(f).boundingRect(QRectF(0, 0, w * 0.98, 1e6), int(Qt.AlignLeft | Qt.TextWordWrap), text).height()      # 2 % Reserve
+        rows.append((QRectF(x, y, w, h), f, text))
+        y += h
+    H = max(y + pad, sign + 2 * pad)
+    return H, QRectF(pad, (H - sign) / 2, sign, sign), rows
+
+
+def hv_height(meta, W, pt):
+    """Höhe des Warnhinweises samt Abstand darunter in Geräte-Pixeln, 0 wenn er ausgeschaltet ist. meta: Projektdaten; W, pt: siehe hv_layout."""
+    return hv_layout(W, pt)[0] + 3 * pt if meta.get("hv_warning") else 0
+
+
+def draw_hv_warning(p, x, y, W, pt, plain):
+    """Warnhinweis als Kasten mit Warnzeichen zeichnen. p: QPainter; x, y: linke obere Ecke; W: Breite; pt: Geräte-Pixel je Punkt;
+    plain: Tinte sparen (weiß mit schwarzem Rahmen statt gelb)."""
+    H, sign, rows = hv_layout(W, pt)
+    p.save()
+    p.translate(x, y)
+    p.setPen(QPen(QColor("#000000"), max(1.5, 1.2 * pt)))
+    p.setBrush(QColor("#ffffff" if plain else HV_YELLOW))
+    p.drawRect(QRectF(0, 0, W, H))
+    draw_hv_sign(p, sign, plain)
+    p.setPen(QColor("#000000"))
+    for rect, font, text in rows:
+        p.setFont(font)
+        p.drawText(rect, int(Qt.AlignLeft | Qt.TextWordWrap | Qt.TextDontClip), text)
+    p.restore()
 
 
 def fmt_date(iso):
@@ -5399,6 +5615,10 @@ class ProjectDialog(QDialog):
         b_del.clicked.connect(self.del_entry)
         row.addWidget(b_add); row.addWidget(b_del); row.addStretch(1)
         lay.addLayout(row)
+        self.hv = QCheckBox(T("Warnhinweis Hochspannung anzeigen und drucken (z. B. bei Röhrenschaltungen)"))
+        self.hv.setToolTip("\n".join(hv_texts()[1]))
+        self.hv.setChecked(m.get("hv_warning", False))
+        lay.addWidget(self.hv)
         self.ask = QCheckBox(T("Beim Speichern nach dem Änderungshinweis fragen"))
         self.ask.setChecked(QSettings(*SETTINGS).value("ask_change_note", True, type=bool))
         lay.addWidget(self.ask)
@@ -5455,7 +5675,8 @@ class ProjectDialog(QDialog):
             hist.append({"rev": vals[0], "date": ds, "author": vals[2], "text": vals[3]})
         return {"name": self.name.text().strip(), "author": self.author.text().strip(),
                 "started": self.started.date().toString("yyyy-MM-dd"),
-                "description": self.desc.toPlainText().rstrip(), "history": hist}
+                "description": self.desc.toPlainText().rstrip(), "history": hist,
+                **({"hv_warning": True} if self.hv.isChecked() else {})}
 
 
 
@@ -6219,10 +6440,12 @@ class BoardView(QGraphicsView):
             self.fitted = False                   # der Ausschnitt ist jetzt bewusst gewählt
             self.centerOn(QPointF(x * G, y * G))
 
-    def set_open_pins(self, pins):
-        """Neues Ergebnis pins von find_open_pins übernehmen und bei Bedarf neu zeichnen."""
-        if pins != self.open_pins:
-            self.open_pins = pins
+    dead_ends = ()         # Löcher (x, y), an denen eine Lötbahn unter einem Lötauge endet, siehe find_dead_ends
+
+    def set_open_pins(self, pins, ends=()):
+        """Neues Ergebnis pins von find_open_pins und Löcher ends (Liste von (x, y)) aus find_dead_ends übernehmen und bei Bedarf neu zeichnen."""
+        if pins != self.open_pins or list(ends) != list(self.dead_ends):
+            self.open_pins, self.dead_ends = pins, list(ends)
             if self.show_open:
                 self.refresh()
 
@@ -6244,16 +6467,18 @@ class BoardView(QGraphicsView):
             self._add(self.static, it, 5.51)
 
     def draw_open_pins(self):
-        """Offene Pins mit violettem Ring, absichtlich freie mit kleinem Kreuz zeichnen (nur Bildschirm, nicht im Druck)."""
+        """Offene Pins und Lötbahnen, die unter einem Lötauge enden, mit violettem Ring, absichtlich freie mit kleinem Kreuz zeichnen (nur Bildschirm, nicht im Druck)."""
         pins = {c["id"]: comp_pins(c) for c in self.model.components}      # aktuelle Lage, auch während des Ziehens
-        for marks, is_open in ((self.open_pins[0], True), (self.open_pins[1], False)):
-            for cid, k in marks:
-                if k >= len(pins.get(cid, ())):
+        ends = [("end", *p) for p in self.dead_ends]
+        for marks, is_open in ((self.open_pins[0] + ends, True), (self.open_pins[1], False)):
+            for mark in marks:
+                cid, k = mark[:2]
+                if cid != "end" and k >= len(pins.get(cid, ())):
                     continue
-                x, y = (v * G for v in pins[cid][k])
+                x, y = (v * G for v in (mark[1:] if cid == "end" else pins[cid][k]))
                 path = QPainterPath()
                 if is_open:
-                    focus = (cid, k) in self.open_focus        # in der Liste gewählt: zweiter Ring, gefüllt und über den Nachbarn
+                    focus = mark in self.open_focus        # in der Liste gewählt: zweiter Ring, gefüllt und über den Nachbarn
                     path.addEllipse(QPointF(x, y), 11, 11)
                     if focus:
                         path.addEllipse(QPointF(x, y), 20, 20)
@@ -8620,6 +8845,16 @@ class BoardView(QGraphicsView):
             p.scale(-1, 1)
         self.scene_.render(p, QRectF(img.rect()), b)
         p.end()
+        if self.model.meta.get("hv_warning"):     # Warnhinweis als Streifen über dem Bild, Schrift passend zur Platinengröße
+            pt = scale * G / 7.2
+            top = math.ceil(hv_height(self.model.meta, img.width() - 2 * pt, pt))
+            full = QImage(img.width(), img.height() + top, QImage.Format_ARGB32)
+            full.fill(0)
+            p = QPainter(full)
+            draw_hv_warning(p, pt, pt, img.width() - 2 * pt, pt, False)
+            p.drawImage(0, top, img)
+            p.end()
+            img = full
         ok = img.save(path)
         self.sel, self.show_open, self.show_tied = old_sel, old_open, True
         self.refresh()
@@ -23140,6 +23375,36 @@ class BoardDialog(QDialog):
         self.extra_form.setRowVisible(self.hint, bool(text))
 
 
+class HvBanner(QFrame):
+    """Gelber Warnhinweis Hochspannung über der Platine, sichtbar solange er im Projekt eingeschaltet ist (MainWindow.update_hv)."""
+
+    def __init__(self, parent=None):
+        """parent: Elternfenster. Die Texte gelten für die beim Anlegen eingestellte Sprache, beim Umschalten entsteht das Fenster neu."""
+        super().__init__(parent)
+        self.setObjectName("hv")
+        self.setStyleSheet("#hv { background: %s; border-bottom: 2px solid #000000; } #hv QLabel { color: #000000; background: transparent; }" % HV_YELLOW)
+        lay = QHBoxLayout(self)
+        lay.setContentsMargins(10, 5, 10, 5)
+        lay.setSpacing(10)
+        size, dpr = 48, max(1.0, self.devicePixelRatioF())
+        pm = QPixmap(math.ceil(size * dpr), math.ceil(size * dpr))
+        pm.setDevicePixelRatio(dpr)
+        pm.fill(Qt.transparent)
+        p = QPainter(pm)
+        draw_hv_sign(p, QRectF(0, 0, size, size))
+        p.end()
+        sign = QLabel()
+        sign.setPixmap(pm)
+        lay.addWidget(sign, 0, Qt.AlignVCenter)
+        title, lines = hv_texts()
+        self.text = WrapLabel(f"<b style='font-size: large'>{html.escape(title)}</b><br>" + " ".join(map(html.escape, lines)))
+        self.text.setWordWrap(True)
+        self.text.setMinimumWidth(200)
+        lay.addWidget(self.text, 1)
+        self.setToolTip(T("Ein- und ausschalten unter Platine > Warnhinweis Hochspannung"))
+        self.hide()
+
+
 class MainWindow(QMainWindow):
     print_opts = {"top": True, "bottom": True, "lists": True, "plain": True, "scale": "1:1", "titleblock": True,
                   "stacked": True}                 # stacked: beide Ansichten untereinander auf einem Blatt
@@ -23155,7 +23420,14 @@ class MainWindow(QMainWindow):
         self.view.label_pt = label_pt_setting()
         load_label_style()
         self.view.pinlabel_size = size if size in PINLABEL_SCALE else "mittel"
-        self.setCentralWidget(self.view)
+        self.hv_banner = HvBanner()                       # Warnhinweis Hochspannung über der Platine, meist unsichtbar
+        center = QWidget()
+        lay = QVBoxLayout(center)
+        lay.setContentsMargins(0, 0, 0, 0)
+        lay.setSpacing(0)
+        lay.addWidget(self.hv_banner)
+        lay.addWidget(self.view, 1)
+        self.setCentralWidget(center)
         self.path = path
         self.suggest_name = ""
         self._autosave_file = autosave_dir() / (uuid.uuid4().hex + ".json")   # eigene Sicherungsdatei je Fenster
@@ -23863,6 +24135,10 @@ class MainWindow(QMainWindow):
                                       "Von Hand verschobene bleiben liegen. Sind mehrere Bauteile markiert, gilt es nur für diese."))
         self.act_arrange.setStatusTip(self.act_arrange.toolTip())
         pm.addAction(self.act_arrange)
+        pm.addSeparator()
+        self.hv_act = self._act(T("Warnhinweis Hochspannung"), self.set_hv_warning, checkable=True)
+        self.hv_act.setStatusTip(T("Warnhinweis für Projekte mit lebensgefährlicher Spannung über der Platine und auf jedem Ausdruck zeigen"))
+        pm.addAction(self.hv_act)
 
         lm = mb.addMenu(T("&Bibliothek"))
         lm.addAction(self._act(T("Bauteilbibliothek neu laden"), self.reload_lib, "F5"))
@@ -24312,7 +24588,25 @@ class MainWindow(QMainWindow):
         dlg.resize(720, 600)
         dlg.exec()
 
+    def set_hv_warning(self, on):
+        """Menü Platine > Warnhinweis Hochspannung: für dieses Projekt ein- oder ausschalten (rückgängig zu machen, wird mit dem
+        Projekt gespeichert). on: True = einschalten."""
+        m = self.model
+        m.meta = norm_meta({**m.meta, "hv_warning": bool(on)})
+        m.commit()
+        self.update_undo_state()
+        self.statusBar().showMessage(T("Warnhinweis Hochspannung eingeschaltet. Er wird mit dem Projekt gespeichert und mitgedruckt.") if on
+                                     else T("Warnhinweis Hochspannung ausgeschaltet."), 10000)
+
+    def update_hv(self):
+        """Hinweisfeld über der Platine und Haken im Menü an die Projektdaten anpassen."""
+        on = bool(self.model.meta.get("hv_warning"))
+        self.hv_banner.setVisible(on)
+        if hasattr(self, "hv_act"):
+            self.hv_act.setChecked(on)
+
     def update_title(self):
+        self.update_hv()
         m = self.model
         name = m.meta.get("name")
         pad = m.kind == "pad"
@@ -24778,10 +25072,11 @@ class MainWindow(QMainWindow):
         if not hasattr(self, "short_btn") or not hasattr(self, "open_btn") or state == self._short_state:
             return
         self._short_state = state
-        self.shorts = find_shorts(self.model)
+        self.shorts = sorted(find_shorts(self.model) + find_crossings(self.model), key=lambda s: not s["short"])
         if self.shorts:
             more = len(self.shorts) - 1
-            self.short_btn.setText(short_title(self.shorts[0]) + (T(" (und {n} weitere)", n=more) if more else ""))
+            first = self.shorts[0]
+            self.short_btn.setText((crossing_title(self.model, first) if "cross" in first else short_title(first)) + (T(" (und {n} weitere)", n=more) if more else ""))
             self.short_btn.setStyleSheet("background: %s; color: white; font-weight: bold; border: none; border-radius: 3px; "
                                          "padding: 3px 8px;" % ("#b00020" if self.shorts[0]["short"] else "#8a4b00"))
         self.short_btn.setVisible(bool(self.shorts))
@@ -24858,33 +25153,37 @@ class MainWindow(QMainWindow):
         dlg.fill(self.view.open_pins[0])
 
     def update_open_pins(self):
-        """Offene Pins neu zählen und den Knopf anpassen: gelb, solange welche offen sind, grün bei 0, auf einer Platine
-        ohne Pins ohne Farbe. Der Hinweistext nennt die ersten offenen Pins."""
+        """Offene Pins neu zählen und den Knopf anpassen: gelb, solange welche offen sind oder eine Lötbahn unter einem Lötauge endet
+        (dann mit „!“), sonst grün, auf einer Platine ohne Pins ohne Farbe. Der Hinweistext nennt die ersten offenen Pins."""
         m = self.model
         pins = find_open_pins(m)
-        n = len(pins[0])
-        self.open_act.setIconText(T("Offene Pins: {n}", n=n))
+        n, ends = len(pins[0]), buried_ends(m)
+        dead = find_dead_ends(m, pins[0], ends)
+        self.open_act.setIconText(T("Offene Pins: {n}", n=n) + (" !" if dead else ""))
         tip = T("Pins ohne Verbindung zu einem anderen Bauteil oder Anschlusspin. Klick markiert sie auf der Platine ({key}).",
                 key=self.open_act.shortcut().toString(QKeySequence.NativeText))
         if n:
             names = ", ".join(pin_label(m.comp(cid), k) for cid, k in pins[0][:20]) + (" …" if n > 20 else "")
             tip += "\n" + T("Offen: {p}", p=names) + "\n" + T("Bleibt ein Pin absichtlich frei: Rechtsklick auf den Pin.")
-            buried = find_buried_ends(m, pins[0])
+            buried = find_buried_ends(m, pins[0], ends)
             if buried:
                 tip += "\n" + T("Lötbahn endet unter einem aufgesetzten Pad und ist dort getrennt: {p}",
                                 p=", ".join(pin_label(m.comp(cid), k) for cid, k in list(buried)[:20]) + (" …" if len(buried) > 20 else ""))
-        elif any(pin_counts(c, k) for c in m.components for k in range(len(comp_pins(c)))):
+        if dead:
+            tip += "\n" + T("Lötbahn endet unter einem aufgesetzten Pad und ist dort getrennt: {p}",
+                            p=", ".join(pin_label(c, k) for _p, c, k, _pins in dead[:20]) + (" …" if len(dead) > 20 else ""))
+        elif not n and any(pin_counts(c, k) for c in m.components for k in range(len(comp_pins(c)))):
             tip += "\n" + T("Alle Pins sind verbunden oder als absichtlich frei gekennzeichnet. Ob richtig verdrahtet ist, "
                             "zeigt der Schaltplan.")
         self.open_act.setToolTip(tip)
-        back = "#ffd23f" if n else "#7ddc8a" if "\n" in tip else ""
+        back = "#ffd23f" if n or dead else "#7ddc8a" if "\n" in tip else ""
         self.open_btn.setStyleSheet(
             ("QToolButton { background: %s; color: #1a1a1a; border: 1px solid #777; border-radius: 3px; padding: 3px; }" % back
              if back else "") +
             "QToolButton:checked { border: 2px solid %s; border-radius: 3px; padding: 2px; }" % OPEN_COLOR)
-        self.view.set_open_pins(pins)
+        self.view.set_open_pins(pins, [q[0] for q in dead])
         if self._open_dlg is not None and self._open_dlg.isVisible():
-            self._open_dlg.fill(pins[0])
+            self._open_dlg.fill(pins[0], ends)
 
     def check_shorts(self, *_):
         """Menü Platine > Kurzschlüsse prüfen, Strg+K oder Knopf in der Statusleiste: Fenster mit den Fundstellen zeigen."""
@@ -25772,7 +26071,7 @@ class MainWindow(QMainWindow):
         (y der Überschrift, QRectF der Platine). Bei nur einer Ansicht steht die Überschrift im Blattkopf."""
         b, ext = self.view.scene_.board_rect(), self.view.ext_rect()
         n = len(sides)
-        head_h = 30 * pt
+        head_h = 30 * pt + hv_height(self.model.meta, W, pt)
         cap = 14 * pt if n > 1 else 0              # Überschrift über jeder Ansicht
         gap = 8 * pt                               # Abstand zwischen den Ansichten
         dm = 26 * pt                               # Rand für die Maßlinien
@@ -25822,23 +26121,27 @@ class MainWindow(QMainWindow):
     _print_ok = None         # Stand der Platine, für den der Hinweis vor dem Drucken schon mit „Trotzdem“ bestätigt ist
 
     def confirm_print(self):
-        """Vor Druckvorschau und PDF auf sichere Kurzschlüsse (nicht „Verbindung prüfen“), offene Pins und Pins eines Bauteils auf
+        """Vor Druckvorschau und PDF auf sichere Kurzschlüsse (nicht „Verbindung prüfen“), kreuzende Lötbahnen, offene Pins, Lötbahnen unter einem Lötauge und Pins eines Bauteils auf
         demselben Streifen oder Pad hinweisen. „Auf der Platine zeigen“ bricht ab und markiert die Stellen. Rückgabe: True, wenn gedruckt werden soll."""
         self.update_shorts()
         m = self.model
         state = m.hist[m.hi]
-        shorts, still_open = [s for s in self.shorts if s["short"]], self.view.open_pins[0]
+        shorts, still_open = [s for s in self.shorts if s["short"] or "cross" in s], self.view.open_pins[0]
         clashes = find_pad_clashes(m)
-        if not (shorts or still_open or clashes) or state == self._print_ok:
+        dead = find_dead_ends(m, still_open)
+        if not (shorts or still_open or clashes or dead) or state == self._print_ok:
             return True
-        lines = [short_title(s) for s in shorts[:5]] + (["…"] if len(shorts) > 5 else [])
+        lines = [crossing_title(m, s) if "cross" in s else short_title(s) for s in shorts[:5]] + (["…"] if len(shorts) > 5 else [])
         lines += [pad_clash_text(m, q) for q in clashes[:5]] + ([T("und {n} weitere", n=len(clashes) - 5)] if len(clashes) > 5 else [])
         if still_open:
             lines.append(T("Offene Pins: {n}", n=len(still_open)) + "  (" + ", ".join(
                 pin_label(m.comp(cid), k) for cid, k in still_open[:8]) + (", …" if len(still_open) > 8 else "") + ")")
+        if dead:
+            lines.append(T("Lötbahn endet unter einem aufgesetzten Pad und ist dort getrennt: {p}",
+                           p=", ".join(pin_label(c, k) for _p, c, k, _pins in dead[:8]) + (", …" if len(dead) > 8 else "")))
         box = QMessageBox(QMessageBox.Warning, T("Vor dem Drucken"), "", parent=self)
         box.setTextFormat(Qt.PlainText)                   # Funktionen der Pins sind freier Text
-        box.setText(T("Bitte prüfe die Platine vor dem Drucken:" if clashes else "Die Platine ist noch nicht fertig verbunden:") + "\n\n" + "\n".join("•  " + x for x in lines))
+        box.setText(T("Bitte prüfe die Platine vor dem Drucken:" if clashes or any("cross" in s for s in shorts) else "Die Platine ist noch nicht fertig verbunden:") + "\n\n" + "\n".join("•  " + x for x in lines))
         box.setInformativeText(T("Wer trotzdem fortfährt, wird erst nach der nächsten Änderung an der Platine wieder gefragt."))
         go = box.addButton(T("Trotzdem fortfahren"), QMessageBox.AcceptRole)
         show = box.addButton(T("Auf der Platine zeigen"), QMessageBox.ActionRole)
@@ -25849,7 +26152,7 @@ class MainWindow(QMainWindow):
             self._print_ok = state
             return True
         if box.clickedButton() is show:
-            if still_open and not self.open_act.isChecked():
+            if (still_open or dead) and not self.open_act.isChecked():
                 self.open_act.trigger()
             if clashes:
                 self.show_pad_clash()
@@ -26067,8 +26370,10 @@ class MainWindow(QMainWindow):
         fm = QFontMetricsF(f_list, printer)
         list_lines = [x for ln in list_lines for x in wrap_list_line(ln, W, fm.horizontalAdvance)]
         per_page = max(1, int((H - head_h) / lh))
+        hv_h = hv_height(m.meta, W, pt)                   # Warnhinweis Hochspannung unter dem Blattkopf, 0 = keiner
+        first_page = max(1, int((H - head_h - hv_h) / lh))                # erste Listenseite: Platz für den Warnhinweis
         pages = self.print_sheets(o)
-        sheets = len(pages) + ((len(list_lines) + per_page - 1) // per_page if o["lists"] else 0)
+        sheets = len(pages) + (1 + max(0, math.ceil((len(list_lines) - first_page) / per_page)) if o["lists"] else 0)
         sheet = 0
         p = QPainter()
         if not p.begin(printer):
@@ -26116,6 +26421,8 @@ class MainWindow(QMainWindow):
                         p.setPen(Qt.black)
                         p.drawText(QRectF(target.center().x() - W / 2, cap_y, W, 14 * pt), Qt.AlignCenter, T(labels[bottom]))
                 self._print_header(p, W, head_h, pt, f"{title} – {T(label)}", note)
+                if hv_h:
+                    draw_hv_warning(p, 0, head_h, W, pt, o["plain"])
                 # Maßstabsbalken: 10 Löcher
                 y = H - 12 * pt
                 ln = 10 * G * s
@@ -26146,6 +26453,9 @@ class MainWindow(QMainWindow):
                         note += T("   ·   Blatt {b}/{n}", b=sheet, n=sheets)
                     self._print_header(p, W, head_h, pt, T("{t} – Listen", t=title), note, tb, o["plain"])
                 lhead(False)
+                if hv_h:
+                    draw_hv_warning(p, 0, head_h, W, pt, o["plain"])
+                    y += hv_h
                 for ln in list_lines:
                     if y + lh > H:
                         printer.newPage()
