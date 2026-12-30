@@ -17,7 +17,7 @@ want = {"diode_1n4148_liegend": "1N4148", "diode_1n400x_stehend": "1N400x", "dio
         "diode_bzx55_liegend": "BZX55", "diode_bb112": "BB112", "bc546_7_8_npn": "BC546/7/8", "bd135_137_139_npn_stehend": "BD135/137/139",
         "bs170_n_kanal_mosfet_selbstsperrend": "BS170", "spannungsregler_to_220_7805": "7805", "regulator_7905_d2pak": "7905", "regler_lm317_to220": "LM317",
         "regler_78l05_to92": "78L05", "finder_40_31": "Finder 40.31", "gerth_304": "Gerth 304", "gerth_fl_4": "Gerth FL 4", "mcu_arduino_nano": "Arduino Nano",
-        **{d["id"]: x for d in L.DEFS.values() for n, x in (("Röhre EL84", "EL84"), ("Röhre ECC81", "ECC81/ECC82/ECC83"), ("Octalsockel", "")) if d["name"].startswith(n)}, "cap": "", "elko_radial": "", "to92": "", "diode_do_41_liegend": "", "led_5_mm_rot": "", "ringkern_amidon": "", "eska_503_400": "", "piher_pt6_liegend_v": "",
+        **{d["id"]: x for d in L.DEFS.values() for n, x in (("Röhre EL84", "EL84"), ("Röhre ECC81/", "ECC81/ECC82/ECC83"), ("Röhre ECC81 (", "ECC81"), ("Röhre EL34", "EL34"), ("Octalsockel", "")) if d["name"].startswith(n)}, "cap": "", "elko_radial": "", "to92": "", "diode_do_41_liegend": "", "led_5_mm_rot": "", "ringkern_amidon": "", "eska_503_400": "", "piher_pt6_liegend_v": "",
         "folienkondensator_wima": "", "zementwiderstand_5_w_sqp": ""}
 bad = [(k, L.type_value(k)) for k, x in want.items() if L.type_value(k) != x or k not in L.DEFS]; ok("Typbezeichnung je Bauteil", not bad); print(bad)
 L.register_def(dict(L.DEFS["diode_do_35_liegend"], id="x_own", name="AA119, DO-35 liegend", own_type="AA119", generic=False), hidden=True); ok("Eigener Typ", L.type_value("x_own") == "AA119")

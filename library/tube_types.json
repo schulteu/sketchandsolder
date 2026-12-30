@@ -1,0 +1,4440 @@
+[
+ {
+  "id": "tube_ecc81",
+  "name": "Röhre ECC81 (Doppeltriode, Noval)",
+  "name_en": "Tube ECC81 (double triode, noval)",
+  "prefix": "V",
+  "category": "Tubes",
+  "value": "ECC81",
+  "info": "HF-Doppeltriode für Oszillator, Mischer und Verstärker. System 1 = Stifte 6, 7, 8, System 2 = Stifte 1, 2, 3. Heizung 12,6 V zwischen 4 und 5 oder 6,3 V zwischen 4+5 (verbunden) und 9. Vorsicht: Die Anodenspannung ist lebensgefährlich, zwischen den Leitungen genug Abstand lassen. Die Pins des Novalsockels (B9A) liegen auf einem Kreis Ø 11,9 mm im 36°-Abstand und passen nicht ins 2,54-mm-Raster. Hier ist der Kreis mittig auf ein Loch gelegt und jeder Pin auf das nächste Loch gesetzt; Abweichung je Pin 0,8–1,0 mm (gelbe Ringe = Sollposition). Für Sockel mit Lötfahnen unkritisch (Fahnen etwas biegen); für Printsockel die Löcher auf ca. 1,5 mm aufbohren oder den Sockel auf eine eigene kleine Platine setzen. Draufsicht von der Bestückungsseite, Lücke unten, Pin 1 rechts neben der Lücke, Zählung gegen den Uhrzeigersinn (von unten gesehen im Uhrzeigersinn). Sockelkörper Ø 22 mm gezeichnet, je nach Hersteller abweichend. Variante „Lötfahnen gebogen“: die Fahnen werden flach nach außen gebogen und in das gezeichnete Loch gesteckt (Fahnenlänge 2,1–4,2 mm ab Pinmitte, graue Linien). Reicht eine Fahne nicht, mit einer kurzen Drahtbrücke vom Fahnenende zum Loch verlängern. Sockel dazu mit Abstandshaltern über der Platine montieren.",
+  "info_en": "RF double triode for oscillators, mixers and amplifiers. Section 1 = pins 6, 7, 8, section 2 = pins 1, 2, 3. Heater 12.6 V between 4 and 5 or 6.3 V between 4+5 (joined) and 9. Caution: the anode voltage is lethal, leave enough clearance between conductors. The pins of the noval (B9A) socket sit on a Ø 11.9 mm circle, 36° apart, and do not fit the 2.54 mm grid. Here the circle is centred on a hole and every pin is set to the nearest hole; deviation per pin 0.8–1.0 mm (yellow rings = true position). Uncritical for sockets with solder tags (bend the tags slightly); for PCB sockets drill the holes out to about 1.5 mm or mount the socket on its own small board. Top view from the component side, gap at the bottom, pin 1 right of the gap, numbered counter-clockwise (clockwise seen from below). Socket body drawn Ø 22 mm, varies by manufacturer. Variant \"solder tags bent\": the tags are bent flat outwards and put into the hole shown (tag length 2.1–4.2 mm from pin centre, grey lines). If a tag is too short, extend it with a short wire link from the tag end to the hole. Mount the socket on spacers above the board for this.",
+  "params": {
+   "fahnen": {
+    "label": "Lötfahnen nach außen gebogen (0 = nein, 1 = ja)",
+    "label_en": "Solder tags bent outwards (0 = no, 1 = yes)",
+    "default": 0,
+    "min": 0,
+    "max": 1,
+    "step": 1
+   }
+  },
+  "presets": [
+   {
+    "name": "Röhre ECC81 (Doppeltriode, Noval)",
+    "name_en": "Tube ECC81 (double triode, noval)",
+    "p": {
+     "fahnen": 0
+    },
+    "group": "Lötfahnen nicht gebogen",
+    "group_en": "Solder tags straight"
+   },
+   {
+    "name": "Röhre ECC81 (Doppeltriode, Noval), Lötfahnen gebogen",
+    "name_en": "Tube ECC81 (double triode, noval), solder tags bent",
+    "p": {
+     "fahnen": 1
+    },
+    "group": "Lötfahnen gebogen",
+    "group_en": "Solder tags bent"
+   }
+  ],
+  "pins": [
+   {
+    "x": 1,
+    "y": 2,
+    "name": "1 a2",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "name": "2 g2",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 2,
+    "y": -1,
+    "name": "3 k2",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 1,
+    "y": -2,
+    "name": "4 f",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 0,
+    "y": -2,
+    "name": "5 f",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -1,
+    "y": -2,
+    "name": "6 a1",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -2,
+    "y": -1,
+    "name": "7 g1",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -2,
+    "y": 1,
+    "name": "8 k1",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -1,
+    "y": 2,
+    "name": "9 fM",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "name": "1 a2",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "name": "2 g2",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 3,
+    "y": -1,
+    "name": "3 k2",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 2,
+    "y": -3,
+    "name": "4 f",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 0,
+    "y": -4,
+    "name": "5 f",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -2,
+    "y": -3,
+    "name": "6 a1",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -3,
+    "y": -1,
+    "name": "7 g1",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -3,
+    "y": 1,
+    "name": "8 k1",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -2,
+    "y": 3,
+    "name": "9 fM",
+    "if": "fahnen>0"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 4.331,
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "ring",
+    "cx": 0,
+    "cy": 0,
+    "r": 4.331,
+    "r_inner": 4.055,
+    "fill": "#6b6b6b"
+   },
+   {
+    "shape": "arc",
+    "cx": 0,
+    "cy": 0,
+    "r": 2.343,
+    "from": 0,
+    "to": 360,
+    "color": "#e0c040",
+    "width": 0.06,
+    "dash": [
+     0.4,
+     0.4
+    ]
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.709,
+    "fill": "#d8d2c0"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.377,
+    "cy": 1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 2.228,
+    "cy": 0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 2.228,
+    "cy": -0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.377,
+    "cy": -1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 0.0,
+    "cy": -2.343,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -1.377,
+    "cy": -1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -2.228,
+    "cy": -0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -2.228,
+    "cy": 0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -1.377,
+    "cy": 1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.35,
+      3.566
+     ],
+     [
+      0.35,
+      3.566
+     ],
+     [
+      0,
+      3.116
+     ]
+    ],
+    "fill": "#e0e0e0"
+   },
+   {
+    "shape": "line",
+    "x1": 1.377,
+    "y1": 1.895,
+    "x2": 2,
+    "y2": 3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 2.228,
+    "y1": 0.724,
+    "x2": 3,
+    "y2": 1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 2.228,
+    "y1": -0.724,
+    "x2": 3,
+    "y2": -1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 1.377,
+    "y1": -1.895,
+    "x2": 2,
+    "y2": -3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 0.0,
+    "y1": -2.343,
+    "x2": 0,
+    "y2": -4,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -1.377,
+    "y1": -1.895,
+    "x2": -2,
+    "y2": -3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -2.228,
+    "y1": -0.724,
+    "x2": -3,
+    "y2": -1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -2.228,
+    "y1": 0.724,
+    "x2": -3,
+    "y2": 1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -1.377,
+    "y1": 1.895,
+    "x2": -2,
+    "y2": 3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "text",
+    "x": 0.926,
+    "y": 1.274,
+    "text": "1",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.498,
+    "y": 0.487,
+    "text": "2",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.498,
+    "y": -0.487,
+    "text": "3",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 0.926,
+    "y": -1.274,
+    "text": "4",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 0.0,
+    "y": -1.575,
+    "text": "5",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -0.926,
+    "y": -1.274,
+    "text": "6",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -1.498,
+    "y": -0.487,
+    "text": "7",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -1.498,
+    "y": 0.487,
+    "text": "8",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -0.926,
+    "y": 1.274,
+    "text": "9",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.97,
+    "y": 2.71,
+    "text": "a2",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 3.186,
+    "y": 1.036,
+    "text": "g2",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 3.186,
+    "y": -1.036,
+    "text": "k2",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 1.97,
+    "y": -2.71,
+    "text": "f",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 0.0,
+    "y": -3.35,
+    "text": "f",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -1.97,
+    "y": -2.71,
+    "text": "a1",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -3.186,
+    "y": -1.036,
+    "text": "g1",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -3.186,
+    "y": 1.036,
+    "text": "k1",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -1.97,
+    "y": 2.71,
+    "text": "fM",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "",
+    "name": "1 a2",
+    "func": "Anode der Triode 2",
+    "func_en": "Anode of triode 2"
+   },
+   {
+    "pin": "",
+    "name": "2 g2",
+    "func": "Gitter der Triode 2",
+    "func_en": "Grid of triode 2"
+   },
+   {
+    "pin": "",
+    "name": "3 k2",
+    "func": "Katode der Triode 2",
+    "func_en": "Cathode of triode 2"
+   },
+   {
+    "pin": "",
+    "name": "4 f",
+    "func": "Heizung",
+    "func_en": "Heater"
+   },
+   {
+    "pin": "",
+    "name": "5 f",
+    "func": "Heizung",
+    "func_en": "Heater"
+   },
+   {
+    "pin": "",
+    "name": "6 a1",
+    "func": "Anode der Triode 1",
+    "func_en": "Anode of triode 1"
+   },
+   {
+    "pin": "",
+    "name": "7 g1",
+    "func": "Gitter der Triode 1",
+    "func_en": "Grid of triode 1"
+   },
+   {
+    "pin": "",
+    "name": "8 k1",
+    "func": "Katode der Triode 1",
+    "func_en": "Cathode of triode 1"
+   },
+   {
+    "pin": "",
+    "name": "9 fM",
+    "func": "Mittelanzapfung der Heizung",
+    "func_en": "Heater centre tap"
+   }
+  ],
+  "specs": [
+   {
+    "head": true,
+    "name": "Heizung",
+    "name_en": "Heater"
+   },
+   {
+    "name": "Heizspannung Uf",
+    "name_en": "Heater voltage Vf",
+    "unit": "V",
+    "typ": "12.6",
+    "cond": "Stifte 4 und 5",
+    "cond_en": "pins 4 and 5"
+   },
+   {
+    "name": "Heizstrom If",
+    "name_en": "Heater current If",
+    "unit": "mA",
+    "typ": "150",
+    "cond": "bei 12,6 V",
+    "cond_en": "at 12.6 V"
+   },
+   {
+    "name": "Heizspannung Uf",
+    "name_en": "Heater voltage Vf",
+    "unit": "V",
+    "typ": "6.3",
+    "cond": "Stifte 4+5 und 9",
+    "cond_en": "pins 4+5 and 9"
+   },
+   {
+    "name": "Heizstrom If",
+    "name_en": "Heater current If",
+    "unit": "mA",
+    "typ": "300",
+    "cond": "bei 6,3 V",
+    "cond_en": "at 6.3 V"
+   },
+   {
+    "name": "Spannung Faden–Katode Ukf",
+    "name_en": "Heater–cathode voltage Vkf",
+    "unit": "V",
+    "max": "90"
+   },
+   {
+    "head": true,
+    "name": "Je Triode (beide Systeme gleich)",
+    "name_en": "Each triode (both sections alike)"
+   },
+   {
+    "name": "Anodenspannung Ua",
+    "name_en": "Anode voltage Va",
+    "unit": "V",
+    "typ": "250",
+    "max": "300"
+   },
+   {
+    "name": "Gitterspannung Ug",
+    "name_en": "Grid voltage Vg",
+    "unit": "V",
+    "min": "-50",
+    "typ": "-2.0"
+   },
+   {
+    "name": "Anodenstrom Ia",
+    "name_en": "Anode current Ia",
+    "unit": "mA",
+    "typ": "10"
+   },
+   {
+    "name": "Katodenstrom Ik",
+    "name_en": "Cathode current Ik",
+    "unit": "mA",
+    "max": "15"
+   },
+   {
+    "name": "Steilheit S",
+    "name_en": "Transconductance S",
+    "unit": "mA/V",
+    "typ": "5.5"
+   },
+   {
+    "name": "Verstärkung µ",
+    "name_en": "Amplification factor µ",
+    "unit": "",
+    "typ": "60"
+   },
+   {
+    "name": "Innenwiderstand Ri",
+    "name_en": "Internal resistance Ri",
+    "unit": "kΩ",
+    "typ": "11"
+   },
+   {
+    "name": "Anodenverlustleistung Pa",
+    "name_en": "Anode dissipation Wa",
+    "unit": "W",
+    "max": "2.5"
+   },
+   {
+    "name": "Kapazität Cg",
+    "name_en": "Capacitance Cg",
+    "unit": "pF",
+    "typ": "2.3"
+   },
+   {
+    "name": "Kapazität Ca",
+    "name_en": "Capacitance Ca",
+    "unit": "pF",
+    "typ": "0.45",
+    "cond": "System 1",
+    "cond_en": "section 1"
+   },
+   {
+    "name": "Kapazität Ca",
+    "name_en": "Capacitance Ca",
+    "unit": "pF",
+    "typ": "0.35",
+    "cond": "System 2",
+    "cond_en": "section 2"
+   },
+   {
+    "name": "Kapazität Cag",
+    "name_en": "Capacitance Cag",
+    "unit": "pF",
+    "typ": "1.6"
+   },
+   {
+    "name": "Kapazität Cgf",
+    "name_en": "Capacitance Cgf",
+    "unit": "pF",
+    "max": "0.17"
+   }
+  ],
+  "specs_note": "Philips-Datenblatt ECC81 vom 3.3.1955. Die typischen Werte gelten gemeinsam in einem Arbeitspunkt. Einen Grenzwert für den Anodenstrom nennt das Blatt nicht, begrenzt ist der Katodenstrom. Einen Außenwiderstand nennt das Blatt nicht. Bei Serienheizung den Einschaltstrom begrenzen.",
+  "specs_note_en": "Philips ECC81 datasheet of 3 March 1955. The typical values belong to one common operating point. The datasheet gives no limit for the anode current, the cathode current is limited instead. The datasheet gives no load resistance. Limit the inrush current with series heating."
+ },
+ {
+  "id": "tube_ecc82",
+  "name": "Röhre ECC82 (Doppeltriode, Noval)",
+  "name_en": "Tube ECC82 (double triode, noval)",
+  "prefix": "V",
+  "category": "Tubes",
+  "value": "ECC82",
+  "info": "NF-Doppeltriode mit kleiner Verstärkung und kleinem Innenwiderstand, z. B. für Treiber und Phasenumkehr. System 1 = Stifte 6, 7, 8, System 2 = Stifte 1, 2, 3. Heizung 12,6 V zwischen 4 und 5 oder 6,3 V zwischen 4+5 (verbunden) und 9. Vorsicht: Die Anodenspannung ist lebensgefährlich, zwischen den Leitungen genug Abstand lassen. Die Pins des Novalsockels (B9A) liegen auf einem Kreis Ø 11,9 mm im 36°-Abstand und passen nicht ins 2,54-mm-Raster. Hier ist der Kreis mittig auf ein Loch gelegt und jeder Pin auf das nächste Loch gesetzt; Abweichung je Pin 0,8–1,0 mm (gelbe Ringe = Sollposition). Für Sockel mit Lötfahnen unkritisch (Fahnen etwas biegen); für Printsockel die Löcher auf ca. 1,5 mm aufbohren oder den Sockel auf eine eigene kleine Platine setzen. Draufsicht von der Bestückungsseite, Lücke unten, Pin 1 rechts neben der Lücke, Zählung gegen den Uhrzeigersinn (von unten gesehen im Uhrzeigersinn). Sockelkörper Ø 22 mm gezeichnet, je nach Hersteller abweichend. Variante „Lötfahnen gebogen“: die Fahnen werden flach nach außen gebogen und in das gezeichnete Loch gesteckt (Fahnenlänge 2,1–4,2 mm ab Pinmitte, graue Linien). Reicht eine Fahne nicht, mit einer kurzen Drahtbrücke vom Fahnenende zum Loch verlängern. Sockel dazu mit Abstandshaltern über der Platine montieren.",
+  "info_en": "Audio double triode with low gain and low internal resistance, e.g. for drivers and phase inverters. Section 1 = pins 6, 7, 8, section 2 = pins 1, 2, 3. Heater 12.6 V between 4 and 5 or 6.3 V between 4+5 (joined) and 9. Caution: the anode voltage is lethal, leave enough clearance between conductors. The pins of the noval (B9A) socket sit on a Ø 11.9 mm circle, 36° apart, and do not fit the 2.54 mm grid. Here the circle is centred on a hole and every pin is set to the nearest hole; deviation per pin 0.8–1.0 mm (yellow rings = true position). Uncritical for sockets with solder tags (bend the tags slightly); for PCB sockets drill the holes out to about 1.5 mm or mount the socket on its own small board. Top view from the component side, gap at the bottom, pin 1 right of the gap, numbered counter-clockwise (clockwise seen from below). Socket body drawn Ø 22 mm, varies by manufacturer. Variant \"solder tags bent\": the tags are bent flat outwards and put into the hole shown (tag length 2.1–4.2 mm from pin centre, grey lines). If a tag is too short, extend it with a short wire link from the tag end to the hole. Mount the socket on spacers above the board for this.",
+  "params": {
+   "fahnen": {
+    "label": "Lötfahnen nach außen gebogen (0 = nein, 1 = ja)",
+    "label_en": "Solder tags bent outwards (0 = no, 1 = yes)",
+    "default": 0,
+    "min": 0,
+    "max": 1,
+    "step": 1
+   }
+  },
+  "presets": [
+   {
+    "name": "Röhre ECC82 (Doppeltriode, Noval)",
+    "name_en": "Tube ECC82 (double triode, noval)",
+    "p": {
+     "fahnen": 0
+    },
+    "group": "Lötfahnen nicht gebogen",
+    "group_en": "Solder tags straight"
+   },
+   {
+    "name": "Röhre ECC82 (Doppeltriode, Noval), Lötfahnen gebogen",
+    "name_en": "Tube ECC82 (double triode, noval), solder tags bent",
+    "p": {
+     "fahnen": 1
+    },
+    "group": "Lötfahnen gebogen",
+    "group_en": "Solder tags bent"
+   }
+  ],
+  "pins": [
+   {
+    "x": 1,
+    "y": 2,
+    "name": "1 a2",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "name": "2 g2",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 2,
+    "y": -1,
+    "name": "3 k2",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 1,
+    "y": -2,
+    "name": "4 f",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 0,
+    "y": -2,
+    "name": "5 f",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -1,
+    "y": -2,
+    "name": "6 a1",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -2,
+    "y": -1,
+    "name": "7 g1",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -2,
+    "y": 1,
+    "name": "8 k1",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -1,
+    "y": 2,
+    "name": "9 fM",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "name": "1 a2",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "name": "2 g2",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 3,
+    "y": -1,
+    "name": "3 k2",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 2,
+    "y": -3,
+    "name": "4 f",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 0,
+    "y": -4,
+    "name": "5 f",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -2,
+    "y": -3,
+    "name": "6 a1",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -3,
+    "y": -1,
+    "name": "7 g1",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -3,
+    "y": 1,
+    "name": "8 k1",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -2,
+    "y": 3,
+    "name": "9 fM",
+    "if": "fahnen>0"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 4.331,
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "ring",
+    "cx": 0,
+    "cy": 0,
+    "r": 4.331,
+    "r_inner": 4.055,
+    "fill": "#6b6b6b"
+   },
+   {
+    "shape": "arc",
+    "cx": 0,
+    "cy": 0,
+    "r": 2.343,
+    "from": 0,
+    "to": 360,
+    "color": "#e0c040",
+    "width": 0.06,
+    "dash": [
+     0.4,
+     0.4
+    ]
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.709,
+    "fill": "#d8d2c0"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.377,
+    "cy": 1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 2.228,
+    "cy": 0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 2.228,
+    "cy": -0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.377,
+    "cy": -1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 0.0,
+    "cy": -2.343,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -1.377,
+    "cy": -1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -2.228,
+    "cy": -0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -2.228,
+    "cy": 0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -1.377,
+    "cy": 1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.35,
+      3.566
+     ],
+     [
+      0.35,
+      3.566
+     ],
+     [
+      0,
+      3.116
+     ]
+    ],
+    "fill": "#e0e0e0"
+   },
+   {
+    "shape": "line",
+    "x1": 1.377,
+    "y1": 1.895,
+    "x2": 2,
+    "y2": 3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 2.228,
+    "y1": 0.724,
+    "x2": 3,
+    "y2": 1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 2.228,
+    "y1": -0.724,
+    "x2": 3,
+    "y2": -1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 1.377,
+    "y1": -1.895,
+    "x2": 2,
+    "y2": -3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 0.0,
+    "y1": -2.343,
+    "x2": 0,
+    "y2": -4,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -1.377,
+    "y1": -1.895,
+    "x2": -2,
+    "y2": -3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -2.228,
+    "y1": -0.724,
+    "x2": -3,
+    "y2": -1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -2.228,
+    "y1": 0.724,
+    "x2": -3,
+    "y2": 1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -1.377,
+    "y1": 1.895,
+    "x2": -2,
+    "y2": 3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "text",
+    "x": 0.926,
+    "y": 1.274,
+    "text": "1",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.498,
+    "y": 0.487,
+    "text": "2",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.498,
+    "y": -0.487,
+    "text": "3",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 0.926,
+    "y": -1.274,
+    "text": "4",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 0.0,
+    "y": -1.575,
+    "text": "5",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -0.926,
+    "y": -1.274,
+    "text": "6",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -1.498,
+    "y": -0.487,
+    "text": "7",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -1.498,
+    "y": 0.487,
+    "text": "8",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -0.926,
+    "y": 1.274,
+    "text": "9",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.97,
+    "y": 2.71,
+    "text": "a2",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 3.186,
+    "y": 1.036,
+    "text": "g2",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 3.186,
+    "y": -1.036,
+    "text": "k2",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 1.97,
+    "y": -2.71,
+    "text": "f",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 0.0,
+    "y": -3.35,
+    "text": "f",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -1.97,
+    "y": -2.71,
+    "text": "a1",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -3.186,
+    "y": -1.036,
+    "text": "g1",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -3.186,
+    "y": 1.036,
+    "text": "k1",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -1.97,
+    "y": 2.71,
+    "text": "fM",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "",
+    "name": "1 a2",
+    "func": "Anode der Triode 2",
+    "func_en": "Anode of triode 2"
+   },
+   {
+    "pin": "",
+    "name": "2 g2",
+    "func": "Gitter der Triode 2",
+    "func_en": "Grid of triode 2"
+   },
+   {
+    "pin": "",
+    "name": "3 k2",
+    "func": "Katode der Triode 2",
+    "func_en": "Cathode of triode 2"
+   },
+   {
+    "pin": "",
+    "name": "4 f",
+    "func": "Heizung",
+    "func_en": "Heater"
+   },
+   {
+    "pin": "",
+    "name": "5 f",
+    "func": "Heizung",
+    "func_en": "Heater"
+   },
+   {
+    "pin": "",
+    "name": "6 a1",
+    "func": "Anode der Triode 1",
+    "func_en": "Anode of triode 1"
+   },
+   {
+    "pin": "",
+    "name": "7 g1",
+    "func": "Gitter der Triode 1",
+    "func_en": "Grid of triode 1"
+   },
+   {
+    "pin": "",
+    "name": "8 k1",
+    "func": "Katode der Triode 1",
+    "func_en": "Cathode of triode 1"
+   },
+   {
+    "pin": "",
+    "name": "9 fM",
+    "func": "Mittelanzapfung der Heizung",
+    "func_en": "Heater centre tap"
+   }
+  ],
+  "specs": [
+   {
+    "head": true,
+    "name": "Heizung",
+    "name_en": "Heater"
+   },
+   {
+    "name": "Heizspannung Uf",
+    "name_en": "Heater voltage Vf",
+    "unit": "V",
+    "typ": "12.6",
+    "cond": "Stifte 4 und 5",
+    "cond_en": "pins 4 and 5"
+   },
+   {
+    "name": "Heizstrom If",
+    "name_en": "Heater current If",
+    "unit": "mA",
+    "typ": "150",
+    "cond": "bei 12,6 V",
+    "cond_en": "at 12.6 V"
+   },
+   {
+    "name": "Heizspannung Uf",
+    "name_en": "Heater voltage Vf",
+    "unit": "V",
+    "typ": "6.3",
+    "cond": "Stifte 4+5 und 9",
+    "cond_en": "pins 4+5 and 9"
+   },
+   {
+    "name": "Heizstrom If",
+    "name_en": "Heater current If",
+    "unit": "mA",
+    "typ": "300",
+    "cond": "bei 6,3 V",
+    "cond_en": "at 6.3 V"
+   },
+   {
+    "name": "Spannung Faden–Katode Ukf",
+    "name_en": "Heater–cathode voltage Vkf",
+    "unit": "V",
+    "max": "180"
+   },
+   {
+    "head": true,
+    "name": "Je Triode (beide Systeme gleich)",
+    "name_en": "Each triode (both sections alike)"
+   },
+   {
+    "name": "Anodenspannung Ua",
+    "name_en": "Anode voltage Va",
+    "unit": "V",
+    "typ": "250",
+    "max": "300"
+   },
+   {
+    "name": "Gitterspannung Ug",
+    "name_en": "Grid voltage Vg",
+    "unit": "V",
+    "min": "-100",
+    "typ": "-8.5"
+   },
+   {
+    "name": "Anodenstrom Ia",
+    "name_en": "Anode current Ia",
+    "unit": "mA",
+    "typ": "10.5"
+   },
+   {
+    "name": "Katodenstrom Ik",
+    "name_en": "Cathode current Ik",
+    "unit": "mA",
+    "max": "20"
+   },
+   {
+    "name": "Steilheit S",
+    "name_en": "Transconductance S",
+    "unit": "mA/V",
+    "typ": "2.2"
+   },
+   {
+    "name": "Verstärkung µ",
+    "name_en": "Amplification factor µ",
+    "unit": "",
+    "typ": "17"
+   },
+   {
+    "name": "Innenwiderstand Ri",
+    "name_en": "Internal resistance Ri",
+    "unit": "kΩ",
+    "typ": "7.7"
+   },
+   {
+    "name": "Außenwiderstand Ra",
+    "name_en": "Load resistance Ra",
+    "unit": "kΩ",
+    "typ": "47–220",
+    "cond": "NF-Verstärker",
+    "cond_en": "audio amplifier"
+   },
+   {
+    "name": "Anodenverlustleistung Pa",
+    "name_en": "Anode dissipation Wa",
+    "unit": "W",
+    "max": "2.75"
+   },
+   {
+    "name": "Kapazität Cg",
+    "name_en": "Capacitance Cg",
+    "unit": "pF",
+    "typ": "1.8"
+   },
+   {
+    "name": "Kapazität Ca",
+    "name_en": "Capacitance Ca",
+    "unit": "pF",
+    "typ": "0.37",
+    "cond": "System 1",
+    "cond_en": "section 1"
+   },
+   {
+    "name": "Kapazität Ca",
+    "name_en": "Capacitance Ca",
+    "unit": "pF",
+    "typ": "0.25",
+    "cond": "System 2",
+    "cond_en": "section 2"
+   },
+   {
+    "name": "Kapazität Cag",
+    "name_en": "Capacitance Cag",
+    "unit": "pF",
+    "typ": "1.5"
+   },
+   {
+    "name": "Kapazität Cgf",
+    "name_en": "Capacitance Cgf",
+    "unit": "pF",
+    "max": "0.135"
+   }
+  ],
+  "specs_note": "Philips-Datenblatt ECC82 von 1969. Die typischen Werte gelten gemeinsam in einem Arbeitspunkt. Einen Grenzwert für den Anodenstrom nennt das Blatt nicht, begrenzt ist der Katodenstrom. Brummarm ist vor allem System 1 (Stifte 6, 7, 8), wenn mit 6,3 V geheizt wird und die Mitte der Heizwicklung an Masse liegt.",
+  "specs_note_en": "Philips ECC82 datasheet of 1969. The typical values belong to one common operating point. The datasheet gives no limit for the anode current, the cathode current is limited instead. Section 1 (pins 6, 7, 8) has the lower hum when heated with 6.3 V and the centre of the heater winding is grounded."
+ },
+ {
+  "id": "tube_ecc83",
+  "name": "Röhre ECC83 (Doppeltriode, Noval)",
+  "name_en": "Tube ECC83 (double triode, noval)",
+  "prefix": "V",
+  "category": "Tubes",
+  "value": "ECC83",
+  "info": "NF-Doppeltriode mit hoher Verstärkung, z. B. für Mikrofon- und Gitarrenvorstufen. System 1 = Stifte 6, 7, 8, System 2 = Stifte 1, 2, 3. Heizung 12,6 V zwischen 4 und 5 oder 6,3 V zwischen 4+5 (verbunden) und 9. Vorsicht: Die Anodenspannung ist lebensgefährlich, zwischen den Leitungen genug Abstand lassen. Die Pins des Novalsockels (B9A) liegen auf einem Kreis Ø 11,9 mm im 36°-Abstand und passen nicht ins 2,54-mm-Raster. Hier ist der Kreis mittig auf ein Loch gelegt und jeder Pin auf das nächste Loch gesetzt; Abweichung je Pin 0,8–1,0 mm (gelbe Ringe = Sollposition). Für Sockel mit Lötfahnen unkritisch (Fahnen etwas biegen); für Printsockel die Löcher auf ca. 1,5 mm aufbohren oder den Sockel auf eine eigene kleine Platine setzen. Draufsicht von der Bestückungsseite, Lücke unten, Pin 1 rechts neben der Lücke, Zählung gegen den Uhrzeigersinn (von unten gesehen im Uhrzeigersinn). Sockelkörper Ø 22 mm gezeichnet, je nach Hersteller abweichend. Variante „Lötfahnen gebogen“: die Fahnen werden flach nach außen gebogen und in das gezeichnete Loch gesteckt (Fahnenlänge 2,1–4,2 mm ab Pinmitte, graue Linien). Reicht eine Fahne nicht, mit einer kurzen Drahtbrücke vom Fahnenende zum Loch verlängern. Sockel dazu mit Abstandshaltern über der Platine montieren.",
+  "info_en": "Audio double triode with high gain, e.g. for microphone and guitar input stages. Section 1 = pins 6, 7, 8, section 2 = pins 1, 2, 3. Heater 12.6 V between 4 and 5 or 6.3 V between 4+5 (joined) and 9. Caution: the anode voltage is lethal, leave enough clearance between conductors. The pins of the noval (B9A) socket sit on a Ø 11.9 mm circle, 36° apart, and do not fit the 2.54 mm grid. Here the circle is centred on a hole and every pin is set to the nearest hole; deviation per pin 0.8–1.0 mm (yellow rings = true position). Uncritical for sockets with solder tags (bend the tags slightly); for PCB sockets drill the holes out to about 1.5 mm or mount the socket on its own small board. Top view from the component side, gap at the bottom, pin 1 right of the gap, numbered counter-clockwise (clockwise seen from below). Socket body drawn Ø 22 mm, varies by manufacturer. Variant \"solder tags bent\": the tags are bent flat outwards and put into the hole shown (tag length 2.1–4.2 mm from pin centre, grey lines). If a tag is too short, extend it with a short wire link from the tag end to the hole. Mount the socket on spacers above the board for this.",
+  "params": {
+   "fahnen": {
+    "label": "Lötfahnen nach außen gebogen (0 = nein, 1 = ja)",
+    "label_en": "Solder tags bent outwards (0 = no, 1 = yes)",
+    "default": 0,
+    "min": 0,
+    "max": 1,
+    "step": 1
+   }
+  },
+  "presets": [
+   {
+    "name": "Röhre ECC83 (Doppeltriode, Noval)",
+    "name_en": "Tube ECC83 (double triode, noval)",
+    "p": {
+     "fahnen": 0
+    },
+    "group": "Lötfahnen nicht gebogen",
+    "group_en": "Solder tags straight"
+   },
+   {
+    "name": "Röhre ECC83 (Doppeltriode, Noval), Lötfahnen gebogen",
+    "name_en": "Tube ECC83 (double triode, noval), solder tags bent",
+    "p": {
+     "fahnen": 1
+    },
+    "group": "Lötfahnen gebogen",
+    "group_en": "Solder tags bent"
+   }
+  ],
+  "pins": [
+   {
+    "x": 1,
+    "y": 2,
+    "name": "1 a2",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "name": "2 g2",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 2,
+    "y": -1,
+    "name": "3 k2",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 1,
+    "y": -2,
+    "name": "4 f",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 0,
+    "y": -2,
+    "name": "5 f",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -1,
+    "y": -2,
+    "name": "6 a1",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -2,
+    "y": -1,
+    "name": "7 g1",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -2,
+    "y": 1,
+    "name": "8 k1",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -1,
+    "y": 2,
+    "name": "9 fM",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "name": "1 a2",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "name": "2 g2",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 3,
+    "y": -1,
+    "name": "3 k2",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 2,
+    "y": -3,
+    "name": "4 f",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 0,
+    "y": -4,
+    "name": "5 f",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -2,
+    "y": -3,
+    "name": "6 a1",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -3,
+    "y": -1,
+    "name": "7 g1",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -3,
+    "y": 1,
+    "name": "8 k1",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -2,
+    "y": 3,
+    "name": "9 fM",
+    "if": "fahnen>0"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 4.331,
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "ring",
+    "cx": 0,
+    "cy": 0,
+    "r": 4.331,
+    "r_inner": 4.055,
+    "fill": "#6b6b6b"
+   },
+   {
+    "shape": "arc",
+    "cx": 0,
+    "cy": 0,
+    "r": 2.343,
+    "from": 0,
+    "to": 360,
+    "color": "#e0c040",
+    "width": 0.06,
+    "dash": [
+     0.4,
+     0.4
+    ]
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.709,
+    "fill": "#d8d2c0"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.377,
+    "cy": 1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 2.228,
+    "cy": 0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 2.228,
+    "cy": -0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.377,
+    "cy": -1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 0.0,
+    "cy": -2.343,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -1.377,
+    "cy": -1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -2.228,
+    "cy": -0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -2.228,
+    "cy": 0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -1.377,
+    "cy": 1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.35,
+      3.566
+     ],
+     [
+      0.35,
+      3.566
+     ],
+     [
+      0,
+      3.116
+     ]
+    ],
+    "fill": "#e0e0e0"
+   },
+   {
+    "shape": "line",
+    "x1": 1.377,
+    "y1": 1.895,
+    "x2": 2,
+    "y2": 3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 2.228,
+    "y1": 0.724,
+    "x2": 3,
+    "y2": 1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 2.228,
+    "y1": -0.724,
+    "x2": 3,
+    "y2": -1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 1.377,
+    "y1": -1.895,
+    "x2": 2,
+    "y2": -3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 0.0,
+    "y1": -2.343,
+    "x2": 0,
+    "y2": -4,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -1.377,
+    "y1": -1.895,
+    "x2": -2,
+    "y2": -3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -2.228,
+    "y1": -0.724,
+    "x2": -3,
+    "y2": -1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -2.228,
+    "y1": 0.724,
+    "x2": -3,
+    "y2": 1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -1.377,
+    "y1": 1.895,
+    "x2": -2,
+    "y2": 3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "text",
+    "x": 0.926,
+    "y": 1.274,
+    "text": "1",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.498,
+    "y": 0.487,
+    "text": "2",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.498,
+    "y": -0.487,
+    "text": "3",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 0.926,
+    "y": -1.274,
+    "text": "4",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 0.0,
+    "y": -1.575,
+    "text": "5",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -0.926,
+    "y": -1.274,
+    "text": "6",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -1.498,
+    "y": -0.487,
+    "text": "7",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -1.498,
+    "y": 0.487,
+    "text": "8",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -0.926,
+    "y": 1.274,
+    "text": "9",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.97,
+    "y": 2.71,
+    "text": "a2",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 3.186,
+    "y": 1.036,
+    "text": "g2",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 3.186,
+    "y": -1.036,
+    "text": "k2",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 1.97,
+    "y": -2.71,
+    "text": "f",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 0.0,
+    "y": -3.35,
+    "text": "f",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -1.97,
+    "y": -2.71,
+    "text": "a1",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -3.186,
+    "y": -1.036,
+    "text": "g1",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -3.186,
+    "y": 1.036,
+    "text": "k1",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -1.97,
+    "y": 2.71,
+    "text": "fM",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "",
+    "name": "1 a2",
+    "func": "Anode der Triode 2",
+    "func_en": "Anode of triode 2"
+   },
+   {
+    "pin": "",
+    "name": "2 g2",
+    "func": "Gitter der Triode 2",
+    "func_en": "Grid of triode 2"
+   },
+   {
+    "pin": "",
+    "name": "3 k2",
+    "func": "Katode der Triode 2",
+    "func_en": "Cathode of triode 2"
+   },
+   {
+    "pin": "",
+    "name": "4 f",
+    "func": "Heizung",
+    "func_en": "Heater"
+   },
+   {
+    "pin": "",
+    "name": "5 f",
+    "func": "Heizung",
+    "func_en": "Heater"
+   },
+   {
+    "pin": "",
+    "name": "6 a1",
+    "func": "Anode der Triode 1",
+    "func_en": "Anode of triode 1"
+   },
+   {
+    "pin": "",
+    "name": "7 g1",
+    "func": "Gitter der Triode 1",
+    "func_en": "Grid of triode 1"
+   },
+   {
+    "pin": "",
+    "name": "8 k1",
+    "func": "Katode der Triode 1",
+    "func_en": "Cathode of triode 1"
+   },
+   {
+    "pin": "",
+    "name": "9 fM",
+    "func": "Mittelanzapfung der Heizung",
+    "func_en": "Heater centre tap"
+   }
+  ],
+  "specs": [
+   {
+    "head": true,
+    "name": "Heizung",
+    "name_en": "Heater"
+   },
+   {
+    "name": "Heizspannung Uf",
+    "name_en": "Heater voltage Vf",
+    "unit": "V",
+    "typ": "12.6",
+    "cond": "Stifte 4 und 5",
+    "cond_en": "pins 4 and 5"
+   },
+   {
+    "name": "Heizstrom If",
+    "name_en": "Heater current If",
+    "unit": "mA",
+    "typ": "150",
+    "cond": "bei 12,6 V",
+    "cond_en": "at 12.6 V"
+   },
+   {
+    "name": "Heizspannung Uf",
+    "name_en": "Heater voltage Vf",
+    "unit": "V",
+    "typ": "6.3",
+    "cond": "Stifte 4+5 und 9",
+    "cond_en": "pins 4+5 and 9"
+   },
+   {
+    "name": "Heizstrom If",
+    "name_en": "Heater current If",
+    "unit": "mA",
+    "typ": "300",
+    "cond": "bei 6,3 V",
+    "cond_en": "at 6.3 V"
+   },
+   {
+    "name": "Spannung Faden–Katode Ukf",
+    "name_en": "Heater–cathode voltage Vkf",
+    "unit": "V",
+    "max": "180"
+   },
+   {
+    "head": true,
+    "name": "Je Triode (beide Systeme gleich)",
+    "name_en": "Each triode (both sections alike)"
+   },
+   {
+    "name": "Anodenspannung Ua",
+    "name_en": "Anode voltage Va",
+    "unit": "V",
+    "typ": "250",
+    "max": "300"
+   },
+   {
+    "name": "Gitterspannung Ug",
+    "name_en": "Grid voltage Vg",
+    "unit": "V",
+    "min": "-50",
+    "typ": "-2.0"
+   },
+   {
+    "name": "Anodenstrom Ia",
+    "name_en": "Anode current Ia",
+    "unit": "mA",
+    "typ": "1.2"
+   },
+   {
+    "name": "Katodenstrom Ik",
+    "name_en": "Cathode current Ik",
+    "unit": "mA",
+    "max": "8"
+   },
+   {
+    "name": "Steilheit S",
+    "name_en": "Transconductance S",
+    "unit": "mA/V",
+    "typ": "1.6"
+   },
+   {
+    "name": "Verstärkung µ",
+    "name_en": "Amplification factor µ",
+    "unit": "",
+    "typ": "100"
+   },
+   {
+    "name": "Innenwiderstand Ri",
+    "name_en": "Internal resistance Ri",
+    "unit": "kΩ",
+    "typ": "62.5"
+   },
+   {
+    "name": "Außenwiderstand Ra",
+    "name_en": "Load resistance Ra",
+    "unit": "kΩ",
+    "typ": "47–220",
+    "cond": "NF-Verstärker",
+    "cond_en": "audio amplifier"
+   },
+   {
+    "name": "Anodenverlustleistung Pa",
+    "name_en": "Anode dissipation Wa",
+    "unit": "W",
+    "max": "1"
+   },
+   {
+    "name": "Kapazität Cg",
+    "name_en": "Capacitance Cg",
+    "unit": "pF",
+    "typ": "1.6"
+   },
+   {
+    "name": "Kapazität Ca",
+    "name_en": "Capacitance Ca",
+    "unit": "pF",
+    "typ": "0.33",
+    "cond": "System 1",
+    "cond_en": "section 1"
+   },
+   {
+    "name": "Kapazität Ca",
+    "name_en": "Capacitance Ca",
+    "unit": "pF",
+    "typ": "0.23",
+    "cond": "System 2",
+    "cond_en": "section 2"
+   },
+   {
+    "name": "Kapazität Cag",
+    "name_en": "Capacitance Cag",
+    "unit": "pF",
+    "typ": "1.6"
+   },
+   {
+    "name": "Kapazität Cgf",
+    "name_en": "Capacitance Cgf",
+    "unit": "pF",
+    "max": "0.15"
+   }
+  ],
+  "specs_note": "Philips-Datenblatt ECC83 vom Januar 1970. Die typischen Werte gelten gemeinsam in einem Arbeitspunkt. Einen Grenzwert für den Anodenstrom nennt das Blatt nicht, begrenzt ist der Katodenstrom. Brummarm ist vor allem System 1 (Stifte 6, 7, 8), wenn mit 6,3 V geheizt wird und die Mitte der Heizwicklung an Masse liegt.",
+  "specs_note_en": "Philips ECC83 datasheet of January 1970. The typical values belong to one common operating point. The datasheet gives no limit for the anode current, the cathode current is limited instead. Section 1 (pins 6, 7, 8) has the lower hum when heated with 6.3 V and the centre of the heater winding is grounded."
+ },
+ {
+  "id": "r_hre_el84_noval",
+  "name": "Röhre EL84 (Endpentode, Noval)",
+  "name_en": "Tube EL84 (output pentode, noval)",
+  "prefix": "V",
+  "category": "Tubes",
+  "value": "EL84",
+  "info": "Endpentode für NF-Verstärker, eine Röhre in Klasse A oder zwei im Gegentakt. ic = intern verbunden, nicht als Stützpunkt verwenden. Vorsicht: Die Anodenspannung ist lebensgefährlich, zwischen den Leitungen genug Abstand lassen. Die Pins des Novalsockels (B9A) liegen auf einem Kreis Ø 11,9 mm im 36°-Abstand und passen nicht ins 2,54-mm-Raster. Hier ist der Kreis mittig auf ein Loch gelegt und jeder Pin auf das nächste Loch gesetzt; Abweichung je Pin 0,8–1,0 mm (gelbe Ringe = Sollposition). Für Sockel mit Lötfahnen unkritisch (Fahnen etwas biegen); für Printsockel die Löcher auf ca. 1,5 mm aufbohren oder den Sockel auf eine eigene kleine Platine setzen. Draufsicht von der Bestückungsseite, Lücke unten, Pin 1 rechts neben der Lücke, Zählung gegen den Uhrzeigersinn (von unten gesehen im Uhrzeigersinn). Sockelkörper Ø 22 mm gezeichnet, je nach Hersteller abweichend. Variante „Lötfahnen gebogen“: die Fahnen werden flach nach außen gebogen und in das gezeichnete Loch gesteckt (Fahnenlänge 2,1–4,2 mm ab Pinmitte, graue Linien). Reicht eine Fahne nicht, mit einer kurzen Drahtbrücke vom Fahnenende zum Loch verlängern. Sockel dazu mit Abstandshaltern über der Platine montieren.",
+  "info_en": "Output pentode for audio amplifiers, one tube in class A or two in push-pull. ic = internal connection, do not use as a tie point. Caution: the anode voltage is lethal, leave enough clearance between conductors. The pins of the noval (B9A) socket sit on a Ø 11.9 mm circle, 36° apart, and do not fit the 2.54 mm grid. Here the circle is centred on a hole and every pin is set to the nearest hole; deviation per pin 0.8–1.0 mm (yellow rings = true position). Uncritical for sockets with solder tags (bend the tags slightly); for PCB sockets drill the holes out to about 1.5 mm or mount the socket on its own small board. Top view from the component side, gap at the bottom, pin 1 right of the gap, numbered counter-clockwise (clockwise seen from below). Socket body drawn Ø 22 mm, varies by manufacturer. Variant \"solder tags bent\": the tags are bent flat outwards and put into the hole shown (tag length 2.1–4.2 mm from pin centre, grey lines). If a tag is too short, extend it with a short wire link from the tag end to the hole. Mount the socket on spacers above the board for this.",
+  "params": {
+   "fahnen": {
+    "label": "Lötfahnen nach außen gebogen (0 = nein, 1 = ja)",
+    "label_en": "Solder tags bent outwards (0 = no, 1 = yes)",
+    "default": 0,
+    "min": 0,
+    "max": 1,
+    "step": 1
+   }
+  },
+  "presets": [
+   {
+    "name": "Röhre EL84 (Endpentode, Noval)",
+    "name_en": "Tube EL84 (output pentode, noval)",
+    "p": {
+     "fahnen": 0
+    },
+    "group": "Lötfahnen nicht gebogen",
+    "group_en": "Solder tags straight"
+   },
+   {
+    "name": "Röhre EL84 (Endpentode, Noval), Lötfahnen gebogen",
+    "name_en": "Tube EL84 (output pentode, noval), solder tags bent",
+    "p": {
+     "fahnen": 1
+    },
+    "group": "Lötfahnen gebogen",
+    "group_en": "Solder tags bent"
+   }
+  ],
+  "pins": [
+   {
+    "x": 1,
+    "y": 2,
+    "name": "1 ic",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "name": "2 g1",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 2,
+    "y": -1,
+    "name": "3 k+g3",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 1,
+    "y": -2,
+    "name": "4 f",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 0,
+    "y": -2,
+    "name": "5 f",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -1,
+    "y": -2,
+    "name": "6 ic",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -2,
+    "y": -1,
+    "name": "7 a",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -2,
+    "y": 1,
+    "name": "8 ic",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -1,
+    "y": 2,
+    "name": "9 g2",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "name": "1 ic",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "name": "2 g1",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 3,
+    "y": -1,
+    "name": "3 k+g3",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 2,
+    "y": -3,
+    "name": "4 f",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 0,
+    "y": -4,
+    "name": "5 f",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -2,
+    "y": -3,
+    "name": "6 ic",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -3,
+    "y": -1,
+    "name": "7 a",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -3,
+    "y": 1,
+    "name": "8 ic",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -2,
+    "y": 3,
+    "name": "9 g2",
+    "if": "fahnen>0"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 4.331,
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "ring",
+    "cx": 0,
+    "cy": 0,
+    "r": 4.331,
+    "r_inner": 4.055,
+    "fill": "#6b6b6b"
+   },
+   {
+    "shape": "arc",
+    "cx": 0,
+    "cy": 0,
+    "r": 2.343,
+    "from": 0,
+    "to": 360,
+    "color": "#e0c040",
+    "width": 0.06,
+    "dash": [
+     0.4,
+     0.4
+    ]
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.709,
+    "fill": "#d8d2c0"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.377,
+    "cy": 1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 2.228,
+    "cy": 0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 2.228,
+    "cy": -0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.377,
+    "cy": -1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 0.0,
+    "cy": -2.343,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -1.377,
+    "cy": -1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -2.228,
+    "cy": -0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -2.228,
+    "cy": 0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -1.377,
+    "cy": 1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.35,
+      3.566
+     ],
+     [
+      0.35,
+      3.566
+     ],
+     [
+      0,
+      3.116
+     ]
+    ],
+    "fill": "#e0e0e0"
+   },
+   {
+    "shape": "line",
+    "x1": 1.377,
+    "y1": 1.895,
+    "x2": 2,
+    "y2": 3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 2.228,
+    "y1": 0.724,
+    "x2": 3,
+    "y2": 1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 2.228,
+    "y1": -0.724,
+    "x2": 3,
+    "y2": -1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 1.377,
+    "y1": -1.895,
+    "x2": 2,
+    "y2": -3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 0.0,
+    "y1": -2.343,
+    "x2": 0,
+    "y2": -4,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -1.377,
+    "y1": -1.895,
+    "x2": -2,
+    "y2": -3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -2.228,
+    "y1": -0.724,
+    "x2": -3,
+    "y2": -1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -2.228,
+    "y1": 0.724,
+    "x2": -3,
+    "y2": 1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -1.377,
+    "y1": 1.895,
+    "x2": -2,
+    "y2": 3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "text",
+    "x": 0.926,
+    "y": 1.274,
+    "text": "1",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.498,
+    "y": 0.487,
+    "text": "2",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.498,
+    "y": -0.487,
+    "text": "3",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 0.926,
+    "y": -1.274,
+    "text": "4",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 0.0,
+    "y": -1.575,
+    "text": "5",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -0.926,
+    "y": -1.274,
+    "text": "6",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -1.498,
+    "y": -0.487,
+    "text": "7",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -1.498,
+    "y": 0.487,
+    "text": "8",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -0.926,
+    "y": 1.274,
+    "text": "9",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.97,
+    "y": 2.71,
+    "text": "ic",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 3.186,
+    "y": 1.036,
+    "text": "g1",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 3.186,
+    "y": -1.036,
+    "text": "k",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 1.97,
+    "y": -2.71,
+    "text": "f",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 0.0,
+    "y": -3.35,
+    "text": "f",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -1.97,
+    "y": -2.71,
+    "text": "ic",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -3.186,
+    "y": -1.036,
+    "text": "a",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -3.186,
+    "y": 1.036,
+    "text": "ic",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -1.97,
+    "y": 2.71,
+    "text": "g2",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "",
+    "name": "1 ic",
+    "func": "Intern verbunden, frei lassen",
+    "func_en": "Internal connection, leave open"
+   },
+   {
+    "pin": "",
+    "name": "2 g1",
+    "func": "Steuergitter",
+    "func_en": "Control grid"
+   },
+   {
+    "pin": "",
+    "name": "3 k+g3",
+    "func": "Katode mit Bremsgitter g3",
+    "func_en": "Cathode with suppressor grid g3"
+   },
+   {
+    "pin": "",
+    "name": "4 f",
+    "func": "Heizung",
+    "func_en": "Heater"
+   },
+   {
+    "pin": "",
+    "name": "5 f",
+    "func": "Heizung",
+    "func_en": "Heater"
+   },
+   {
+    "pin": "",
+    "name": "6 ic",
+    "func": "Intern verbunden, frei lassen",
+    "func_en": "Internal connection, leave open"
+   },
+   {
+    "pin": "",
+    "name": "7 a",
+    "func": "Anode",
+    "func_en": "Anode"
+   },
+   {
+    "pin": "",
+    "name": "8 ic",
+    "func": "Intern verbunden, frei lassen",
+    "func_en": "Internal connection, leave open"
+   },
+   {
+    "pin": "",
+    "name": "9 g2",
+    "func": "Schirmgitter",
+    "func_en": "Screen grid"
+   }
+  ],
+  "specs": [
+   {
+    "head": true,
+    "name": "Heizung",
+    "name_en": "Heater"
+   },
+   {
+    "name": "Heizspannung Uf",
+    "name_en": "Heater voltage Vf",
+    "unit": "V",
+    "typ": "6.3"
+   },
+   {
+    "name": "Heizstrom If",
+    "name_en": "Heater current If",
+    "unit": "mA",
+    "typ": "760"
+   },
+   {
+    "name": "Spannung Faden–Katode Ukf",
+    "name_en": "Heater–cathode voltage Vkf",
+    "unit": "V",
+    "max": "100"
+   },
+   {
+    "head": true,
+    "name": "Pentode",
+    "name_en": "Pentode"
+   },
+   {
+    "name": "Anodenspannung Ua",
+    "name_en": "Anode voltage Va",
+    "unit": "V",
+    "typ": "250",
+    "max": "300"
+   },
+   {
+    "name": "Schirmgitterspannung Ug2",
+    "name_en": "Screen grid voltage Vg2",
+    "unit": "V",
+    "typ": "250",
+    "max": "300"
+   },
+   {
+    "name": "Gitterspannung Ug1",
+    "name_en": "Grid voltage Vg1",
+    "unit": "V",
+    "min": "-100",
+    "typ": "-7.3"
+   },
+   {
+    "name": "Anodenstrom Ia",
+    "name_en": "Anode current Ia",
+    "unit": "mA",
+    "typ": "48"
+   },
+   {
+    "name": "Schirmgitterstrom Ig2",
+    "name_en": "Screen grid current Ig2",
+    "unit": "mA",
+    "typ": "5.5"
+   },
+   {
+    "name": "Katodenstrom Ik",
+    "name_en": "Cathode current Ik",
+    "unit": "mA",
+    "max": "65"
+   },
+   {
+    "name": "Steilheit S",
+    "name_en": "Transconductance S",
+    "unit": "mA/V",
+    "typ": "11.3"
+   },
+   {
+    "name": "Verstärkung µ",
+    "name_en": "Amplification factor µ",
+    "unit": "",
+    "typ": "19",
+    "cond": "g2 zu g1",
+    "cond_en": "g2 to g1"
+   },
+   {
+    "name": "Innenwiderstand Ri",
+    "name_en": "Internal resistance Ri",
+    "unit": "kΩ",
+    "typ": "38"
+   },
+   {
+    "name": "Außenwiderstand Ra",
+    "name_en": "Load resistance Ra",
+    "unit": "kΩ",
+    "typ": "5.2",
+    "cond": "Klasse A",
+    "cond_en": "class A"
+   },
+   {
+    "name": "Außenwiderstand Raa",
+    "name_en": "Load resistance Raa",
+    "unit": "kΩ",
+    "typ": "8",
+    "cond": "zwei Röhren im Gegentakt",
+    "cond_en": "two tubes in push-pull"
+   },
+   {
+    "name": "Anodenverlustleistung Pa",
+    "name_en": "Anode dissipation Wa",
+    "unit": "W",
+    "max": "12"
+   },
+   {
+    "name": "Schirmgitterverlustleistung Pg2",
+    "name_en": "Screen grid dissipation Wg2",
+    "unit": "W",
+    "max": "2"
+   },
+   {
+    "name": "Kapazität Cg1",
+    "name_en": "Capacitance Cg1",
+    "unit": "pF",
+    "typ": "10.8"
+   },
+   {
+    "name": "Kapazität Ca",
+    "name_en": "Capacitance Ca",
+    "unit": "pF",
+    "typ": "6.5"
+   },
+   {
+    "name": "Kapazität Cag1",
+    "name_en": "Capacitance Cag1",
+    "unit": "pF",
+    "max": "0.5"
+   },
+   {
+    "name": "Kapazität Cg1f",
+    "name_en": "Capacitance Cg1f",
+    "unit": "pF",
+    "max": "0.25"
+   }
+  ],
+  "specs_note": "Philips-Datenblatt EL84 von 1953/1955. Die typischen Werte gelten gemeinsam in einem Arbeitspunkt. Einen Grenzwert für den Anodenstrom nennt das Blatt nicht, begrenzt ist der Katodenstrom (Ia + Ig2).",
+  "specs_note_en": "Philips EL84 datasheet of 1953/1955. The typical values belong to one common operating point. The datasheet gives no limit for the anode current, the cathode current is limited instead (Ia + Ig2)."
+ },
+ {
+  "id": "r_hre_el34_octal",
+  "name": "Röhre EL34 (Endpentode, Octal)",
+  "name_en": "Tube EL34 (output pentode, octal)",
+  "prefix": "V",
+  "category": "Tubes",
+  "value": "EL34",
+  "info": "Kräftige Endpentode für NF-Verstärker. Das Bremsgitter g3 ist an Stift 1 getrennt herausgeführt und wird meist mit der Katode verbunden. Vorsicht: Die Anodenspannung ist lebensgefährlich, zwischen den Leitungen genug Abstand lassen. Die Pins des Octalsockels liegen auf einem Kreis Ø 17,45 mm im 45°-Abstand und passen nicht ins 2,54-mm-Raster. Hier liegt die Mitte zwischen vier Löchern und der Sockel ist um etwa 26° gedreht (Nase unten links), weil die Pins so am besten ins Raster fallen: Abweichung je Pin 0,67–0,69 mm (gelbe Ringe = Sollposition). Mit Nase genau unten wären es 0,91 mm. Bei Sockeln mit Lötfahnen die Fahnen etwas biegen; Printsockel haben dicke Pins, dafür die Löcher auf ca. 2,5 mm aufbohren oder den Sockel auf eine eigene Platine setzen. Draufsicht von der Bestückungsseite, Pin 1 rechts neben der Nase (Dreieck), Zählung gegen den Uhrzeigersinn (von unten gesehen im Uhrzeigersinn). Sockelkörper Ø 29 mm gezeichnet, je nach Hersteller abweichend. Variante „Lötfahnen gebogen“: die Fahnen werden flach nach außen gebogen und in das gezeichnete Loch gesteckt (Fahnenlänge 2,8–3,9 mm ab Pinmitte, graue Linien). Reicht eine Fahne nicht, mit einer kurzen Drahtbrücke vom Fahnenende zum Loch verlängern. Sockel dazu mit Abstandshaltern über der Platine montieren.",
+  "info_en": "Powerful output pentode for audio amplifiers. The suppressor grid g3 is brought out separately on pin 1 and is usually joined to the cathode. Caution: the anode voltage is lethal, leave enough clearance between conductors. The pins of the octal socket sit on a Ø 17.45 mm circle, 45° apart, and do not fit the 2.54 mm grid. Here the centre lies between four holes and the socket is turned by about 26° (key at lower left), because that fits the pins best: deviation per pin 0.67–0.69 mm (yellow rings = true position). With the key straight down it would be 0.91 mm. For sockets with solder tags bend the tags slightly; PCB sockets have thick pins, drill the holes out to about 2.5 mm or mount the socket on its own board. Top view from the component side, pin 1 right of the key (triangle), numbered counter-clockwise (clockwise seen from below). Socket body drawn Ø 29 mm, varies by manufacturer. Variant \"solder tags bent\": the tags are bent flat outwards and put into the hole shown (tag length 2.8–3.9 mm from pin centre, grey lines). If a tag is too short, extend it with a short wire link from the tag end to the hole. Mount the socket on spacers above the board for this.",
+  "params": {
+   "fahnen": {
+    "label": "Lötfahnen nach außen gebogen (0 = nein, 1 = ja)",
+    "label_en": "Solder tags bent outwards (0 = no, 1 = yes)",
+    "default": 0,
+    "min": 0,
+    "max": 1,
+    "step": 1
+   }
+  },
+  "presets": [
+   {
+    "name": "Röhre EL34 (Endpentode, Octal)",
+    "name_en": "Tube EL34 (output pentode, octal)",
+    "p": {
+     "fahnen": 0
+    },
+    "group": "Lötfahnen nicht gebogen",
+    "group_en": "Solder tags straight"
+   },
+   {
+    "name": "Röhre EL34 (Endpentode, Octal), Lötfahnen gebogen",
+    "name_en": "Tube EL34 (output pentode, octal), solder tags bent",
+    "p": {
+     "fahnen": 1
+    },
+    "group": "Lötfahnen gebogen",
+    "group_en": "Solder tags bent"
+   }
+  ],
+  "pins": [
+   {
+    "x": 0,
+    "y": 4,
+    "name": "1 g3",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "name": "2 f",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "name": "3 a",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 3,
+    "y": -2,
+    "name": "4 g2",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 1,
+    "y": -3,
+    "name": "5 g1",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -2,
+    "y": -2,
+    "name": "6 nc",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -3,
+    "y": 0,
+    "name": "7 f",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -2,
+    "y": 3,
+    "name": "8 k",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 0,
+    "y": 5,
+    "name": "1 g3",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "name": "2 f",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 5,
+    "y": 1,
+    "name": "3 a",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 4,
+    "y": -3,
+    "name": "4 g2",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 1,
+    "y": -4,
+    "name": "5 g1",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -3,
+    "y": -3,
+    "name": "6 nc",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -4,
+    "y": 0,
+    "name": "7 f",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -3,
+    "y": 4,
+    "name": "8 k",
+    "if": "fahnen>0"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 0.5,
+    "cy": 0.5,
+    "r": 5.709,
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "ring",
+    "cx": 0.5,
+    "cy": 0.5,
+    "r": 5.709,
+    "r_inner": 5.433,
+    "fill": "#6b6b6b"
+   },
+   {
+    "shape": "arc",
+    "cx": 0.5,
+    "cy": 0.5,
+    "r": 3.435,
+    "from": 0,
+    "to": 360,
+    "color": "#e0c040",
+    "width": 0.06,
+    "dash": [
+     0.4,
+     0.4
+    ]
+   },
+   {
+    "shape": "circ",
+    "cx": 0.5,
+    "cy": 0.5,
+    "r": 1.575,
+    "fill": "#d8d2c0"
+   },
+   {
+    "shape": "circ",
+    "cx": -0.203,
+    "cy": 1.909,
+    "r": 0.433,
+    "fill": "#d8d2c0"
+   },
+   {
+    "shape": "ring",
+    "cx": 0.26,
+    "cy": 3.927,
+    "r": 0.551,
+    "r_inner": 0.394,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 2.754,
+    "cy": 3.092,
+    "r": 0.551,
+    "r_inner": 0.394,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 3.927,
+    "cy": 0.74,
+    "r": 0.551,
+    "r_inner": 0.394,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 3.092,
+    "cy": -1.754,
+    "r": 0.551,
+    "r_inner": 0.394,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 0.74,
+    "cy": -2.927,
+    "r": 0.551,
+    "r_inner": 0.394,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -1.754,
+    "cy": -2.092,
+    "r": 0.551,
+    "r_inner": 0.394,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -2.927,
+    "cy": 0.26,
+    "r": 0.551,
+    "r_inner": 0.394,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -2.092,
+    "cy": 2.754,
+    "r": 0.551,
+    "r_inner": 0.394,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -2.007,
+      4.743
+     ],
+     [
+      -1.38,
+      5.056
+     ],
+     [
+      -1.426,
+      4.363
+     ]
+    ],
+    "fill": "#e0e0e0"
+   },
+   {
+    "shape": "line",
+    "x1": 0.26,
+    "y1": 3.927,
+    "x2": 0,
+    "y2": 5,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 2.754,
+    "y1": 3.092,
+    "x2": 4,
+    "y2": 4,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 3.927,
+    "y1": 0.74,
+    "x2": 5,
+    "y2": 1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 3.092,
+    "y1": -1.754,
+    "x2": 4,
+    "y2": -3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 0.74,
+    "y1": -2.927,
+    "x2": 1,
+    "y2": -4,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -1.754,
+    "y1": -2.092,
+    "x2": -3,
+    "y2": -3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -2.927,
+    "y1": 0.26,
+    "x2": -4,
+    "y2": 0,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -2.092,
+    "y1": 2.754,
+    "x2": -3,
+    "y2": 4,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "text",
+    "x": 0.33,
+    "y": 2.935,
+    "text": "1",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 2.101,
+    "y": 2.342,
+    "text": "2",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 2.935,
+    "y": 0.67,
+    "text": "3",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 2.342,
+    "y": -1.101,
+    "text": "4",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 0.67,
+    "y": -1.935,
+    "text": "5",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -1.101,
+    "y": -1.342,
+    "text": "6",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -1.935,
+    "y": 0.33,
+    "text": "7",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -1.342,
+    "y": 2.101,
+    "text": "8",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 0.191,
+    "y": 4.931,
+    "text": "g3",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 3.414,
+    "y": 3.853,
+    "text": "f",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 4.931,
+    "y": 0.809,
+    "text": "a",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 3.853,
+    "y": -2.414,
+    "text": "g2",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 0.809,
+    "y": -3.931,
+    "text": "g1",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -2.414,
+    "y": -2.853,
+    "text": "nc",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -3.931,
+    "y": 0.191,
+    "text": "f",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -2.853,
+    "y": 3.414,
+    "text": "k",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "",
+    "name": "1 g3",
+    "func": "Bremsgitter",
+    "func_en": "Suppressor grid"
+   },
+   {
+    "pin": "",
+    "name": "2 f",
+    "func": "Heizung",
+    "func_en": "Heater"
+   },
+   {
+    "pin": "",
+    "name": "3 a",
+    "func": "Anode",
+    "func_en": "Anode"
+   },
+   {
+    "pin": "",
+    "name": "4 g2",
+    "func": "Schirmgitter",
+    "func_en": "Screen grid"
+   },
+   {
+    "pin": "",
+    "name": "5 g1",
+    "func": "Steuergitter",
+    "func_en": "Control grid"
+   },
+   {
+    "pin": "",
+    "name": "6 nc",
+    "func": "Nicht belegt",
+    "func_en": "Not connected"
+   },
+   {
+    "pin": "",
+    "name": "7 f",
+    "func": "Heizung",
+    "func_en": "Heater"
+   },
+   {
+    "pin": "",
+    "name": "8 k",
+    "func": "Katode",
+    "func_en": "Cathode"
+   }
+  ],
+  "specs": [
+   {
+    "head": true,
+    "name": "Heizung",
+    "name_en": "Heater"
+   },
+   {
+    "name": "Heizspannung Uf",
+    "name_en": "Heater voltage Vf",
+    "unit": "V",
+    "typ": "6.3"
+   },
+   {
+    "name": "Heizstrom If",
+    "name_en": "Heater current If",
+    "unit": "mA",
+    "typ": "1500"
+   },
+   {
+    "name": "Spannung Faden–Katode Ukf",
+    "name_en": "Heater–cathode voltage Vkf",
+    "unit": "V",
+    "max": "100"
+   },
+   {
+    "head": true,
+    "name": "Pentode",
+    "name_en": "Pentode"
+   },
+   {
+    "name": "Anodenspannung Ua",
+    "name_en": "Anode voltage Va",
+    "unit": "V",
+    "typ": "250",
+    "max": "800"
+   },
+   {
+    "name": "Schirmgitterspannung Ug2",
+    "name_en": "Screen grid voltage Vg2",
+    "unit": "V",
+    "typ": "265",
+    "max": "500",
+    "cond": "typ. = Ub ohne Rg2",
+    "cond_en": "typ. = Vb without Rg2"
+   },
+   {
+    "name": "Gitterspannung Ug1",
+    "name_en": "Grid voltage Vg1",
+    "unit": "V",
+    "typ": "-13.5"
+   },
+   {
+    "name": "Anodenstrom Ia",
+    "name_en": "Anode current Ia",
+    "unit": "mA",
+    "typ": "100"
+   },
+   {
+    "name": "Schirmgitterstrom Ig2",
+    "name_en": "Screen grid current Ig2",
+    "unit": "mA",
+    "typ": "14.9"
+   },
+   {
+    "name": "Katodenstrom Ik",
+    "name_en": "Cathode current Ik",
+    "unit": "mA",
+    "max": "150"
+   },
+   {
+    "name": "Steilheit S",
+    "name_en": "Transconductance S",
+    "unit": "mA/V",
+    "typ": "12.5"
+   },
+   {
+    "name": "Verstärkung µ",
+    "name_en": "Amplification factor µ",
+    "unit": "",
+    "typ": "11",
+    "cond": "g2 zu g1",
+    "cond_en": "g2 to g1"
+   },
+   {
+    "name": "Innenwiderstand Ri",
+    "name_en": "Internal resistance Ri",
+    "unit": "kΩ",
+    "typ": "17"
+   },
+   {
+    "name": "Außenwiderstand Ra",
+    "name_en": "Load resistance Ra",
+    "unit": "kΩ",
+    "typ": "2.0",
+    "cond": "Klasse A",
+    "cond_en": "class A"
+   },
+   {
+    "name": "Außenwiderstand Raa",
+    "name_en": "Load resistance Raa",
+    "unit": "kΩ",
+    "typ": "3.4",
+    "cond": "zwei Röhren, Klasse AB, 375 V",
+    "cond_en": "two tubes, class AB, 375 V"
+   },
+   {
+    "name": "Anodenverlustleistung Pa",
+    "name_en": "Anode dissipation Wa",
+    "unit": "W",
+    "max": "25",
+    "cond": "ohne Ansteuerung",
+    "cond_en": "without drive"
+   },
+   {
+    "name": "Anodenverlustleistung Pa",
+    "name_en": "Anode dissipation Wa",
+    "unit": "W",
+    "max": "27.5",
+    "cond": "mit Ansteuerung",
+    "cond_en": "with drive"
+   },
+   {
+    "name": "Schirmgitterverlustleistung Pg2",
+    "name_en": "Screen grid dissipation Wg2",
+    "unit": "W",
+    "max": "8"
+   },
+   {
+    "name": "Kapazität Cg1",
+    "name_en": "Capacitance Cg1",
+    "unit": "pF",
+    "typ": "15.2"
+   },
+   {
+    "name": "Kapazität Ca",
+    "name_en": "Capacitance Ca",
+    "unit": "pF",
+    "typ": "8.4"
+   },
+   {
+    "name": "Kapazität Cag1",
+    "name_en": "Capacitance Cag1",
+    "unit": "pF",
+    "max": "1.1"
+   },
+   {
+    "name": "Kapazität Cg1f",
+    "name_en": "Capacitance Cg1f",
+    "unit": "pF",
+    "max": "1.0"
+   }
+  ],
+  "specs_note": "Philips-Datenblatt EL34 vom Januar 1969. Die typischen Werte gelten gemeinsam in einem Arbeitspunkt. Einen Grenzwert für den Anodenstrom nennt das Blatt nicht, begrenzt ist der Katodenstrom (Ia + Ig2).",
+  "specs_note_en": "Philips EL34 datasheet of January 1969. The typical values belong to one common operating point. The datasheet gives no limit for the anode current, the cathode current is limited instead (Ia + Ig2)."
+ },
+ {
+  "id": "tube_pcl82",
+  "name": "Röhre PCL82 (Triode-Pentode, Noval)",
+  "name_en": "Tube PCL82 (triode-pentode, noval)",
+  "prefix": "V",
+  "category": "Tubes",
+  "value": "PCL82",
+  "info": "Verbundröhre für NF-Verstärker: die Triode als Vorstufe, die Pentode als Endstufe. Heizung 300 mA für Serienheizung, einzeln betrieben 16 V an den Stiften 4 und 5. Vorsicht: Die Anodenspannung ist lebensgefährlich, zwischen den Leitungen genug Abstand lassen. Die Pins des Novalsockels (B9A) liegen auf einem Kreis Ø 11,9 mm im 36°-Abstand und passen nicht ins 2,54-mm-Raster. Hier ist der Kreis mittig auf ein Loch gelegt und jeder Pin auf das nächste Loch gesetzt; Abweichung je Pin 0,8–1,0 mm (gelbe Ringe = Sollposition). Für Sockel mit Lötfahnen unkritisch (Fahnen etwas biegen); für Printsockel die Löcher auf ca. 1,5 mm aufbohren oder den Sockel auf eine eigene kleine Platine setzen. Draufsicht von der Bestückungsseite, Lücke unten, Pin 1 rechts neben der Lücke, Zählung gegen den Uhrzeigersinn (von unten gesehen im Uhrzeigersinn). Sockelkörper Ø 22 mm gezeichnet, je nach Hersteller abweichend. Variante „Lötfahnen gebogen“: die Fahnen werden flach nach außen gebogen und in das gezeichnete Loch gesteckt (Fahnenlänge 2,1–4,2 mm ab Pinmitte, graue Linien). Reicht eine Fahne nicht, mit einer kurzen Drahtbrücke vom Fahnenende zum Loch verlängern. Sockel dazu mit Abstandshaltern über der Platine montieren.",
+  "info_en": "Compound tube for audio amplifiers: the triode as input stage, the pentode as output stage. Heater 300 mA for series heating, on its own 16 V at pins 4 and 5. Caution: the anode voltage is lethal, leave enough clearance between conductors. The pins of the noval (B9A) socket sit on a Ø 11.9 mm circle, 36° apart, and do not fit the 2.54 mm grid. Here the circle is centred on a hole and every pin is set to the nearest hole; deviation per pin 0.8–1.0 mm (yellow rings = true position). Uncritical for sockets with solder tags (bend the tags slightly); for PCB sockets drill the holes out to about 1.5 mm or mount the socket on its own small board. Top view from the component side, gap at the bottom, pin 1 right of the gap, numbered counter-clockwise (clockwise seen from below). Socket body drawn Ø 22 mm, varies by manufacturer. Variant \"solder tags bent\": the tags are bent flat outwards and put into the hole shown (tag length 2.1–4.2 mm from pin centre, grey lines). If a tag is too short, extend it with a short wire link from the tag end to the hole. Mount the socket on spacers above the board for this.",
+  "params": {
+   "fahnen": {
+    "label": "Lötfahnen nach außen gebogen (0 = nein, 1 = ja)",
+    "label_en": "Solder tags bent outwards (0 = no, 1 = yes)",
+    "default": 0,
+    "min": 0,
+    "max": 1,
+    "step": 1
+   }
+  },
+  "presets": [
+   {
+    "name": "Röhre PCL82 (Triode-Pentode, Noval)",
+    "name_en": "Tube PCL82 (triode-pentode, noval)",
+    "p": {
+     "fahnen": 0
+    },
+    "group": "Lötfahnen nicht gebogen",
+    "group_en": "Solder tags straight"
+   },
+   {
+    "name": "Röhre PCL82 (Triode-Pentode, Noval), Lötfahnen gebogen",
+    "name_en": "Tube PCL82 (triode-pentode, noval), solder tags bent",
+    "p": {
+     "fahnen": 1
+    },
+    "group": "Lötfahnen gebogen",
+    "group_en": "Solder tags bent"
+   }
+  ],
+  "pins": [
+   {
+    "x": 1,
+    "y": 2,
+    "name": "1 gT",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "name": "2 kP+g3+s",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 2,
+    "y": -1,
+    "name": "3 g1P",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 1,
+    "y": -2,
+    "name": "4 f",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 0,
+    "y": -2,
+    "name": "5 f",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -1,
+    "y": -2,
+    "name": "6 aP",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -2,
+    "y": -1,
+    "name": "7 g2P",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -2,
+    "y": 1,
+    "name": "8 kT",
+    "if": "fahnen<1"
+   },
+   {
+    "x": -1,
+    "y": 2,
+    "name": "9 aT",
+    "if": "fahnen<1"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "name": "1 gT",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "name": "2 kP+g3+s",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 3,
+    "y": -1,
+    "name": "3 g1P",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 2,
+    "y": -3,
+    "name": "4 f",
+    "if": "fahnen>0"
+   },
+   {
+    "x": 0,
+    "y": -4,
+    "name": "5 f",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -2,
+    "y": -3,
+    "name": "6 aP",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -3,
+    "y": -1,
+    "name": "7 g2P",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -3,
+    "y": 1,
+    "name": "8 kT",
+    "if": "fahnen>0"
+   },
+   {
+    "x": -2,
+    "y": 3,
+    "name": "9 aT",
+    "if": "fahnen>0"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 4.331,
+    "fill": "#2b2b2b"
+   },
+   {
+    "shape": "ring",
+    "cx": 0,
+    "cy": 0,
+    "r": 4.331,
+    "r_inner": 4.055,
+    "fill": "#6b6b6b"
+   },
+   {
+    "shape": "arc",
+    "cx": 0,
+    "cy": 0,
+    "r": 2.343,
+    "from": 0,
+    "to": 360,
+    "color": "#e0c040",
+    "width": 0.06,
+    "dash": [
+     0.4,
+     0.4
+    ]
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.709,
+    "fill": "#d8d2c0"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.377,
+    "cy": 1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 2.228,
+    "cy": 0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 2.228,
+    "cy": -0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 1.377,
+    "cy": -1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": 0.0,
+    "cy": -2.343,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -1.377,
+    "cy": -1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -2.228,
+    "cy": -0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -2.228,
+    "cy": 0.724,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "ring",
+    "cx": -1.377,
+    "cy": 1.895,
+    "r": 0.295,
+    "r_inner": 0.177,
+    "fill": "#e0c040"
+   },
+   {
+    "shape": "poly",
+    "pts": [
+     [
+      -0.35,
+      3.566
+     ],
+     [
+      0.35,
+      3.566
+     ],
+     [
+      0,
+      3.116
+     ]
+    ],
+    "fill": "#e0e0e0"
+   },
+   {
+    "shape": "line",
+    "x1": 1.377,
+    "y1": 1.895,
+    "x2": 2,
+    "y2": 3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 2.228,
+    "y1": 0.724,
+    "x2": 3,
+    "y2": 1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 2.228,
+    "y1": -0.724,
+    "x2": 3,
+    "y2": -1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 1.377,
+    "y1": -1.895,
+    "x2": 2,
+    "y2": -3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": 0.0,
+    "y1": -2.343,
+    "x2": 0,
+    "y2": -4,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -1.377,
+    "y1": -1.895,
+    "x2": -2,
+    "y2": -3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -2.228,
+    "y1": -0.724,
+    "x2": -3,
+    "y2": -1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -2.228,
+    "y1": 0.724,
+    "x2": -3,
+    "y2": 1,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "line",
+    "x1": -1.377,
+    "y1": 1.895,
+    "x2": -2,
+    "y2": 3,
+    "color": "#b8b8b8",
+    "width": 0.34,
+    "if": "fahnen>0"
+   },
+   {
+    "shape": "text",
+    "x": 0.926,
+    "y": 1.274,
+    "text": "1",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.498,
+    "y": 0.487,
+    "text": "2",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.498,
+    "y": -0.487,
+    "text": "3",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 0.926,
+    "y": -1.274,
+    "text": "4",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 0.0,
+    "y": -1.575,
+    "text": "5",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -0.926,
+    "y": -1.274,
+    "text": "6",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -1.498,
+    "y": -0.487,
+    "text": "7",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -1.498,
+    "y": 0.487,
+    "text": "8",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": -0.926,
+    "y": 1.274,
+    "text": "9",
+    "size": 0.62,
+    "color": "#ffffff"
+   },
+   {
+    "shape": "text",
+    "x": 1.97,
+    "y": 2.71,
+    "text": "gT",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 3.186,
+    "y": 1.036,
+    "text": "kP",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 3.186,
+    "y": -1.036,
+    "text": "g1P",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 1.97,
+    "y": -2.71,
+    "text": "f",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": 0.0,
+    "y": -3.35,
+    "text": "f",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -1.97,
+    "y": -2.71,
+    "text": "aP",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -3.186,
+    "y": -1.036,
+    "text": "g2P",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -3.186,
+    "y": 1.036,
+    "text": "kT",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   },
+   {
+    "shape": "text",
+    "x": -1.97,
+    "y": 2.71,
+    "text": "aT",
+    "size": 0.5,
+    "color": "#ffe27a",
+    "pinlabel": true,
+    "if": "fahnen<1"
+   }
+  ],
+  "pinout": [
+   {
+    "pin": "",
+    "name": "1 gT",
+    "func": "Gitter der Triode",
+    "func_en": "Triode grid"
+   },
+   {
+    "pin": "",
+    "name": "2 kP+g3+s",
+    "func": "Katode der Pentode mit Bremsgitter g3 und Schirm s",
+    "func_en": "Pentode cathode with suppressor grid g3 and shield s"
+   },
+   {
+    "pin": "",
+    "name": "3 g1P",
+    "func": "Steuergitter der Pentode",
+    "func_en": "Pentode control grid"
+   },
+   {
+    "pin": "",
+    "name": "4 f",
+    "func": "Heizung",
+    "func_en": "Heater"
+   },
+   {
+    "pin": "",
+    "name": "5 f",
+    "func": "Heizung",
+    "func_en": "Heater"
+   },
+   {
+    "pin": "",
+    "name": "6 aP",
+    "func": "Anode der Pentode",
+    "func_en": "Pentode anode"
+   },
+   {
+    "pin": "",
+    "name": "7 g2P",
+    "func": "Schirmgitter der Pentode",
+    "func_en": "Pentode screen grid"
+   },
+   {
+    "pin": "",
+    "name": "8 kT",
+    "func": "Katode der Triode",
+    "func_en": "Triode cathode"
+   },
+   {
+    "pin": "",
+    "name": "9 aT",
+    "func": "Anode der Triode",
+    "func_en": "Triode anode"
+   }
+  ],
+  "specs": [
+   {
+    "head": true,
+    "name": "Heizung",
+    "name_en": "Heater"
+   },
+   {
+    "name": "Heizspannung Uf",
+    "name_en": "Heater voltage Vf",
+    "unit": "V",
+    "typ": "16"
+   },
+   {
+    "name": "Heizstrom If",
+    "name_en": "Heater current If",
+    "unit": "mA",
+    "typ": "300"
+   },
+   {
+    "name": "Spannung Faden–Katode Ukf",
+    "name_en": "Heater–cathode voltage Vkf",
+    "unit": "V",
+    "max": "200"
+   },
+   {
+    "head": true,
+    "name": "Triode",
+    "name_en": "Triode"
+   },
+   {
+    "name": "Anodenspannung Ua",
+    "name_en": "Anode voltage Va",
+    "unit": "V",
+    "typ": "100",
+    "max": "250"
+   },
+   {
+    "name": "Gitterspannung Ug",
+    "name_en": "Grid voltage Vg",
+    "unit": "V",
+    "typ": "0"
+   },
+   {
+    "name": "Anodenstrom Ia",
+    "name_en": "Anode current Ia",
+    "unit": "mA",
+    "typ": "3.5"
+   },
+   {
+    "name": "Katodenstrom Ik",
+    "name_en": "Cathode current Ik",
+    "unit": "mA",
+    "max": "15"
+   },
+   {
+    "name": "Steilheit S",
+    "name_en": "Transconductance S",
+    "unit": "mA/V",
+    "typ": "2.2"
+   },
+   {
+    "name": "Verstärkung µ",
+    "name_en": "Amplification factor µ",
+    "unit": "",
+    "typ": "70"
+   },
+   {
+    "name": "Innenwiderstand Ri",
+    "name_en": "Internal resistance Ri",
+    "unit": "kΩ",
+    "typ": "32",
+    "cond": "berechnet aus µ/S",
+    "cond_en": "calculated from µ/S"
+   },
+   {
+    "name": "Außenwiderstand Ra",
+    "name_en": "Load resistance Ra",
+    "unit": "kΩ",
+    "typ": "100–220",
+    "cond": "NF-Verstärker",
+    "cond_en": "audio amplifier"
+   },
+   {
+    "name": "Anodenverlustleistung Pa",
+    "name_en": "Anode dissipation Wa",
+    "unit": "W",
+    "max": "1"
+   },
+   {
+    "name": "Kapazität Cg",
+    "name_en": "Capacitance Cg",
+    "unit": "pF",
+    "typ": "2.7"
+   },
+   {
+    "name": "Kapazität Ca",
+    "name_en": "Capacitance Ca",
+    "unit": "pF",
+    "typ": "4.3"
+   },
+   {
+    "name": "Kapazität Cag",
+    "name_en": "Capacitance Cag",
+    "unit": "pF",
+    "typ": "4.4"
+   },
+   {
+    "name": "Kapazität Cgf",
+    "name_en": "Capacitance Cgf",
+    "unit": "pF",
+    "max": "0.02"
+   },
+   {
+    "head": true,
+    "name": "Pentode",
+    "name_en": "Pentode"
+   },
+   {
+    "name": "Anodenspannung Ua",
+    "name_en": "Anode voltage Va",
+    "unit": "V",
+    "typ": "170",
+    "max": "250"
+   },
+   {
+    "name": "Schirmgitterspannung Ug2",
+    "name_en": "Screen grid voltage Vg2",
+    "unit": "V",
+    "typ": "170",
+    "max": "250"
+   },
+   {
+    "name": "Gitterspannung Ug1",
+    "name_en": "Grid voltage Vg1",
+    "unit": "V",
+    "typ": "-11.5"
+   },
+   {
+    "name": "Anodenstrom Ia",
+    "name_en": "Anode current Ia",
+    "unit": "mA",
+    "typ": "41"
+   },
+   {
+    "name": "Schirmgitterstrom Ig2",
+    "name_en": "Screen grid current Ig2",
+    "unit": "mA",
+    "typ": "9"
+   },
+   {
+    "name": "Katodenstrom Ik",
+    "name_en": "Cathode current Ik",
+    "unit": "mA",
+    "max": "50"
+   },
+   {
+    "name": "Steilheit S",
+    "name_en": "Transconductance S",
+    "unit": "mA/V",
+    "typ": "7.5"
+   },
+   {
+    "name": "Verstärkung µ",
+    "name_en": "Amplification factor µ",
+    "unit": "",
+    "typ": "9.5",
+    "cond": "g2 zu g1",
+    "cond_en": "g2 to g1"
+   },
+   {
+    "name": "Innenwiderstand Ri",
+    "name_en": "Internal resistance Ri",
+    "unit": "kΩ",
+    "typ": "16"
+   },
+   {
+    "name": "Außenwiderstand Ra",
+    "name_en": "Load resistance Ra",
+    "unit": "kΩ",
+    "typ": "3.25",
+    "cond": "Klasse A, 170 V",
+    "cond_en": "class A, 170 V"
+   },
+   {
+    "name": "Außenwiderstand Ra",
+    "name_en": "Load resistance Ra",
+    "unit": "kΩ",
+    "typ": "4.5",
+    "cond": "Klasse A, 200 V",
+    "cond_en": "class A, 200 V"
+   },
+   {
+    "name": "Außenwiderstand Ra",
+    "name_en": "Load resistance Ra",
+    "unit": "kΩ",
+    "typ": "6",
+    "cond": "Klasse A, 230 V",
+    "cond_en": "class A, 230 V"
+   },
+   {
+    "name": "Anodenverlustleistung Pa",
+    "name_en": "Anode dissipation Wa",
+    "unit": "W",
+    "max": "7",
+    "cond": "NF-Endstufe",
+    "cond_en": "audio output stage"
+   },
+   {
+    "name": "Anodenverlustleistung Pa",
+    "name_en": "Anode dissipation Wa",
+    "unit": "W",
+    "max": "5",
+    "cond": "Vertikalablenkung",
+    "cond_en": "frame output"
+   },
+   {
+    "name": "Schirmgitterverlustleistung Pg2",
+    "name_en": "Screen grid dissipation Wg2",
+    "unit": "W",
+    "max": "1.8"
+   },
+   {
+    "name": "Kapazität Cg1",
+    "name_en": "Capacitance Cg1",
+    "unit": "pF",
+    "typ": "9.3"
+   },
+   {
+    "name": "Kapazität Ca",
+    "name_en": "Capacitance Ca",
+    "unit": "pF",
+    "typ": "8.0"
+   },
+   {
+    "name": "Kapazität Cag1",
+    "name_en": "Capacitance Cag1",
+    "unit": "pF",
+    "max": "0.3"
+   },
+   {
+    "name": "Kapazität Cg1f",
+    "name_en": "Capacitance Cg1f",
+    "unit": "pF",
+    "max": "0.3"
+   }
+  ],
+  "specs_note": "Philips-Datenblatt PCL82 vom 5.5.1960. Die typischen Werte jedes Systems gelten gemeinsam in einem Arbeitspunkt. Einen Grenzwert für den Anodenstrom nennt das Blatt nicht, begrenzt ist der Katodenstrom (bei der Pentode Ia + Ig2).",
+  "specs_note_en": "Philips PCL82 datasheet of 5 May 1960. The typical values of each section belong to one common operating point. The datasheet gives no limit for the anode current, the cathode current is limited instead (Ia + Ig2 for the pentode)."
+ }
+]

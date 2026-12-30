@@ -11,6 +11,11 @@ The version number is the date plus a letter (a to z, then za, zb …). Newest v
 - **Sicherheit / Security:** SBOM, Meldeweg für Sicherheitslücken, automatischer Testlauf auf GitHub, Prüfsummen für die ZIPs / SBOM, vulnerability reporting, automated tests on GitHub, checksums for the ZIPs
 - Ordner gerber/ mit fertigen Gerber- und Bohrdateien der Röhrenpads und IC-Klebeplatinen, einzeln und als Nutzen / gerber/ folder with ready-made Gerber and drill files for the tube pads and stick-on IC boards, as single boards and panels
 
+## 2026-12-30 (a bis b)
+
+- Anschlussbelegung und Kennwerte auch für die Röhren ECC81, ECC82, ECC83, EL84 und EL34. ECC81, ECC82 und ECC83 stehen jetzt einzeln in der Bauteilliste, der frühere gemeinsame Eintrag bleibt für alte Projekte erhalten (b) / pinout and key data for the tubes ECC81, ECC82, ECC83, EL84 and EL34 as well. ECC81, ECC82 and ECC83 are now listed separately, the former joint entry is kept for old projects (b)
+- Neue Röhre PCL82 (Triode-Pentode, Noval) in der Kategorie Röhren, mit Anschlussbelegung und Kennwerten getrennt nach Heizung, Triode und Pentode: Spannungen, Ströme, Steilheit, Verstärkung, Widerstände, Verlustleistung und Kapazitäten. Kennwerte können jetzt Zwischenüberschriften haben (a) / new tube PCL82 (triode-pentode, noval) in the Tubes category, with pinout and key data separately for heater, triode and pentode: voltages, currents, transconductance, amplification factor, resistances, dissipation and capacitances. Key data can now have subheadings (a)
+
 ## 2026-12-29 (a bis d)
 
 - Neuer Rechner „Dämpfungsglieder“ im Werkzeugkasten: T- und Pi-Glied, Dämpfung aus einer Liste von 0,5 bis 40 dB, Ein- und Ausgang mit 50 Ω oder frei wählbar. Die Widerstände kommen aus E12 oder E24, bei zu großer Abweichung aus zwei Werten in Reihe oder parallel. Mit tatsächlicher Dämpfung, SWR, Verlustleistung, Schaltplandruck und Ablegen auf der Platine (d) / new calculator “Attenuators” in the toolbox: T and pi network, attenuation from a list of 0.5 to 40 dB, input and output with 50 Ω or freely selectable. The resistors come from E12 or E24, if the deviation is too large from two values in series or in parallel. With actual attenuation, SWR, dissipation, schematic printing and placing on the board (d)

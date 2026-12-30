@@ -267,6 +267,8 @@ Eigene Bauteile (Ordner library/ neben dieser Datei, F5 lädt neu; ein alter Ord
   Kennwerte (z. B. Operationsverstärker): "specs": [{"name":"Offsetspannung","name_en":"…","min":"","typ":"1","max":"5",
   "unit":"mV","cond":"Bedingung","cond_en":"…"}, …] und "specs_note"/"specs_note_en" (Messbedingungen, Quelle) – stehen als
   Tabelle mit den Spalten min., typ. und max. unter der Anschlussbelegung. Zahlen mit Dezimalpunkt, im Deutschen erscheint ein Komma.
+  Hat ein Bauteil mehrere Systeme (Röhre mit Triode und Pentode), gliedert {"head":true,"name":"Triode","name_en":"Triode"} die Tabelle:
+  Die Zeile ist eine Zwischenüberschrift für alle Kennwerte darunter.
   Kennwerte je Wert (Z-Dioden): "specs_by_value": {"5V1": [Zeilen wie bei "specs"], …} – die Zeilen der Spannung, die als Wert
   eingetragen ist (5V1, 5,1 V, BZX55C5V1), stehen über den allgemeinen Kennwerten. Mit "value_kind": "L" sind die Schlüssel
   Induktivitäten ("100 nH", "4.7 µH"), der Wert darf 4,7 µH, 4u7 oder 4700n heißen.
@@ -353,8 +355,8 @@ NAME_EN = {}      # englische Namen aus JSON-Bauteilen ("name_en", "info_en", "l
 # im Programm T("deutscher Text"), Übersetzung in languages/en.json, danach python dev/gen_languages.py.
 LANG_HASHES = {
     "en.json": "6063c2b241f3013dfcd04b3d68ec28bf932891d7f43d87426ef2b03a202a166f",
-    "manual_de.json": "92880e773ffd4386535ff42485bcaae6345fa3a33de6a198241beabc7e84af1c",
-    "manual_en.json": "d25867ac60c706a23af2f60a2394cf1405d1c51cca62c3909b41130a2dca2e7e",
+    "manual_de.json": "25e898913dec552f252e44fb099dffc0fb0cde2ed57e444fd4eae87e09d53abf",
+    "manual_en.json": "ca9a849ceef365ab6e161faff6b3e7e5ce52132937f171f1dc1fc2e603d4b4bd",
 }
 APP_DIR = Path(__file__).resolve().parent         # Programmordner
 
@@ -584,7 +586,7 @@ SHEET_METALS = {"cu": ("Kupfer", "#e0876a", "#6e2810"), "tin": ("Weißblech", "#
 # ---------------------------------------------------------------------------
 #  Bauteilbibliothek: eingebaute Bauteile + JSON-Dateien im Ordner library/
 # ---------------------------------------------------------------------------
-VERSION = "2026-12-29d"
+VERSION = "2026-12-30b"
 # Pinbeschriftung (Textformen mit "pinlabel": true): Faktor auf die Schrifthöhe aus der Bibliothek je Stufe.
 # "mittel" = Größe wie in den JSON-Dateien (seit 22.12.: 0,62 Raster für A, K, E …; 0,5 für GND, OUT …).
 PINLABEL_SCALE = {"klein": 0.7, "mittel": 1.0, "groß": 1.3}
@@ -1821,6 +1823,7 @@ SEARCH_WORDS = {"Potentiometers and trimmers": "Poti", "Transformers": "Trafo", 
                 "TTL ICs": "Logik Logic Digital Gatter Gate 74xx 74LS 74HC 74HCT IC",
                 "Pads": "Klebeplatine Breakout-Board Adapter Röhrenfassung Röhrensockel", "Microcontroller boards": "Breakout-Board Mikrocontroller MCU",
                 "Rotary encoders": "Drehimpulsgeber Inkrementalgeber Drehencoder Impulsgeber Alps",
+                "Tubes": "Elektronenröhre Radioröhre Vacuum tube Valve",
                 "Switches": "Printtaster Drucktaster Drehschalter Stufenschalter Button Pushbutton Camdenboss CST06S 1241.1022 1241.1072 CK",
                 "RF connectors": "HF-Buchsen HF-Adapter",      # „HF-Adapter“: früherer Name der Kategorie
                 "Displays": "Anzeige Bildschirm Screen Modul I2C IIC SH1106 SSD1306 128x64 128 x 64",
@@ -2140,7 +2143,8 @@ def specs_of(tid, value="", p=None):
     die Zeilen des eingetragenen Typs, siehe specs_filter(); p: Parameter des Bauteils, bestimmt bei Ringkernen
     ("specs_table": "amidon" oder "amidon_ferrite") die Kerngröße, siehe toroid_specs() und ferrite_specs(), und bei Trafos ("specs_by_order") die Wicklungszahl, siehe order_specs().
     Liefert (Hinweistext, Zeilen) in der eingestellten Sprache; Zeilen sind Tupel (Bezeichnung samt Bedingung, min., typ.,
-    max., Einheit). Ohne "specs" ist die Zeilenliste leer. Im Deutschen wird der Dezimalpunkt zum Komma."""
+    max., Einheit). Zwischenüberschriften ("head": true) haben nur die Bezeichnung, die übrigen Felder sind leer.
+    Ohne "specs" ist die Zeilenliste leer. Im Deutschen wird der Dezimalpunkt zum Komma."""
     d = DEFS.get(tid, {})
     en = LANG == "en"
 
@@ -2188,6 +2192,9 @@ def specs_of(tid, value="", p=None):
         note = (hint + " " + note).strip()
     for e in [*extra, *base]:
         name = str((e.get("name_en") if en else None) or e.get("name", ""))
+        if e.get("head"):                            # Zwischenüberschrift, z. B. das System einer Verbundröhre (Uwe, 30.12.)
+            rows.append((name, "", "", "", ""))
+            continue
         cond = str((e.get("cond_en") if en else None) or e.get("cond", ""))
         rows.append((name + (f" ({cond})" if cond else ""), num(e.get("min", "")), num(e.get("typ", "")), num(e.get("max", "")),
                      str(e.get("unit", ""))))
@@ -2197,13 +2204,17 @@ def specs_of(tid, value="", p=None):
 def specs_html(note, rows):
     """Kennwerte als HTML mit Überschrift, Tabelle und Hinweis. note, rows: siehe specs_of(). Fehlende Werte erscheinen
     als Strich, damit typische und maximale Werte nicht verwechselt werden. Die Einheit steht bei der Bezeichnung, so passt
-    die Tabelle in die schmale Spalte der Eigenschaften. Ohne eigene Farben wie pinout_html()."""
+    die Tabelle in die schmale Spalte der Eigenschaften. Ohne eigene Farben wie pinout_html(). Zeilen, die nur eine Bezeichnung
+    haben, sind Zwischenüberschriften und gehen fett über alle Spalten."""
     def cell(tag, text, right=False):
         return (f"<{tag} align='{'right' if right else 'left'}' style='padding: 1px 5px 1px 0'>"
                 f"{html.escape(text)}</{tag}>")
     out = ["<tr>" + cell("th", T("Kennwert")) + "".join(cell("th", T(x), True) for x in ("min.", "typ.", "max."))
            + "</tr>"]
     for name, mn, typ, mx, unit in rows:
+        if not (mn or typ or mx or unit):
+            out.append(f"<tr><th colspan='4' align='left' style='padding: 6px 5px 1px 0'>{html.escape(name)}</th></tr>")
+            continue
         label = re.sub(r"^([^(]*?)(?= \(|$)", lambda k: f"{k[1]} {T('in')} {unit}", name, count=1) if unit else name
         out.append("<tr>" + cell("td", label) + "".join(cell("td", x or "–", True) for x in (mn, typ, mx)) + "</tr>")
     return ("<b>" + html.escape(T("Kennwerte")) + "</b><table cellspacing='0'>" + "".join(out) + "</table>"
