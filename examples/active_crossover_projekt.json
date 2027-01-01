@@ -1,0 +1,22 @@
+{
+  "format": "lochraster-projektdaten",
+  "format_version": 1,
+  "name": "Aktive Frequenzweiche / Active crossover",
+  "author": "SketchAndSolder",
+  "started": "2027-01-01",
+  "description": "Beispielprojekt auf Lochraster 160 × 100 mm: aktive Frequenzweiche für einen Dipol-Lautsprecher, ein Kanal, mit fünf TL072. Basszweig: Eingangspuffer, Tiefpass 24 dB/Okt. (Linkwitz-Riley), Dipol-Entzerrung (P1), Subsonic-Hochpass 33 Hz, Pegel (P2). Hochtonzweig: Hochpass 24 dB/Okt., Dipol-Entzerrung (P3), Pegel (P4). Die Trennfrequenz ist f = 1 / (2π · √2 · R · 47 nF): R = 12k (R1 bis R4, R11, R13) und 2R = 24k (R12, R14) ergeben rund 200 Hz. Diese acht Widerstände sind steckbar: 16k und 32,4k ergeben rund 150 Hz, 9,53k und 19,1k rund 250 Hz. C1 und C3 bestehen aus je zwei Kondensatoren 47 nF parallel (C1a/C1b, C3a/C3b). Das Netzteil liefert ±12 V mit 7812 und 7912. Der Trafo sitzt außerhalb: 2 × 15 V mit Mittelanzapfung an GND zwischen den beiden Anschlüssen „15 V~“, auf der Netzseite abgesichert und berührungssicher eingebaut. Für Stereo wird die Platine zweimal gebraucht. Berechnet, nicht aufgebaut.\nExample project on perfboard 160 × 100 mm: active crossover for a dipole loudspeaker, one channel, with five TL072. Bass branch: input buffer, low-pass 24 dB/oct. (Linkwitz-Riley), dipole equalisation (P1), subsonic high-pass 33 Hz, level (P2). Treble branch: high-pass 24 dB/oct., dipole equalisation (P3), level (P4). The crossover frequency is f = 1 / (2π · √2 · R · 47 nF): R = 12k (R1 to R4, R11, R13) and 2R = 24k (R12, R14) give about 200 Hz. These eight resistors plug into sockets: 16k and 32.4k give about 150 Hz, 9.53k and 19.1k about 250 Hz. C1 and C3 each consist of two 47 nF capacitors in parallel (C1a/C1b, C3a/C3b). The power supply delivers ±12 V with a 7812 and a 7912. The transformer is external: 2 × 15 V with the centre tap at GND between the two “15 V~” terminals, fused on the mains side and installed so that no live part can be touched. Stereo needs the board twice. Calculated, not built.",
+  "history": [],
+  "file": "active_crossover.lrp",
+  "board": {
+    "kind": "perfboard",
+    "width_mm": 160,
+    "height_mm": 100,
+    "columns": 62,
+    "rows": 39,
+    "mount": true
+  },
+  "components": 90,
+  "wires": 295,
+  "last_saved": "2027-01-01T21:00:16",
+  "program_version": "2027-01-01a"
+}

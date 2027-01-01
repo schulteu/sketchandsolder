@@ -1,0 +1,70 @@
+[
+ {
+  "id": "socket_two_contacts",
+  "name": "Steckfassung für Widerstand (2 Kontakte)",
+  "name_en": "Plug-in socket for resistor (2 contacts)",
+  "prefix": "XR",
+  "category": "Resistors",
+  "group": "Steckfassungen",
+  "group_en": "Plug-in sockets",
+  "generic": true,
+  "socket": true,
+  "seats": "any",
+  "symbol": "none",
+  "info": "Zwei einzelne Buchsenkontakte aus einer abbrechbaren Buchsenleiste (2,54 mm), damit sich ein Widerstand ohne Löten tauschen lässt. Den Widerstand auf dieselben Löcher setzen: Er gilt dann als eingesteckt, die Fassung liegt darunter und steht in der Stückliste. Andere Bauteile mit zwei Anschlüssen gehen genauso. Rastermaß wie beim Widerstand einstellen. Zum Auswählen der Fassung auf ihren Rand klicken; beim Verschieben, Drehen und Spiegeln geht der Widerstand mit. Vor dem Kauf prüfen, ob die Kontakte zum Drahtdurchmesser passen: Die Bauform 0207 hat meist 0,6 mm.",
+  "info_en": "Two single socket contacts from a breakable socket strip (2.54 mm), so that a resistor can be exchanged without soldering. Place the resistor on the same holes: it then counts as plugged in, the socket lies underneath and appears in the parts list. Other parts with two leads work the same way. Set the pitch to match the resistor. To select the socket, click its edge; the resistor moves, rotates and mirrors along with it. Before buying, check that the contacts suit the lead diameter: size 0207 usually has 0.6 mm.",
+  "params": {
+   "span": {
+    "label": "Rastermaß (Löcher)",
+    "label_en": "Pitch (holes)",
+    "default": 4,
+    "min": 1,
+    "max": 20
+   }
+  },
+  "pins": [
+   {
+    "x": 0,
+    "y": 0,
+    "name": "1"
+   },
+   {
+    "x": "span",
+    "y": 0,
+    "name": "2"
+   }
+  ],
+  "shapes": [
+   {
+    "shape": "rect",
+    "x": -0.5,
+    "y": -0.5,
+    "w": 1,
+    "h": 1,
+    "fill": "#7f93ab"
+   },
+   {
+    "shape": "circ",
+    "cx": 0,
+    "cy": 0,
+    "r": 0.36,
+    "fill": "#e3eaf2"
+   },
+   {
+    "shape": "rect",
+    "x": "span-0.5",
+    "y": -0.5,
+    "w": 1,
+    "h": 1,
+    "fill": "#7f93ab"
+   },
+   {
+    "shape": "circ",
+    "cx": "span",
+    "cy": 0,
+    "r": 0.36,
+    "fill": "#e3eaf2"
+   }
+  ]
+ }
+]

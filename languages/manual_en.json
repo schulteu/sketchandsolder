@@ -191,6 +191,8 @@
       "## Special components",
       "- **IC sockets:** place the IC on the same holes as the socket. It then counts as plugged in and follows when you move,",
       "rotate or mirror the socket. The IC alone can be pulled out.",
+      "- **Plug-in socket for resistors:** two single socket contacts in the Resistors category. Place the resistor on the same holes, then it",
+      "can be exchanged without soldering, for example to change a crossover frequency. Other parts with two leads work the same way.",
       "- **ICs (generic):** plain DIP-8 to DIP-40 packages for all ICs without an entry of their own. Enter the type as the value.",
       "- **TTL ICs:** 23 logic chips from 7400 to 74595 with a short description, pinout and key data in the properties. A slash",
       "before a name means “active low”, e.g. /CLR. They are placed as 74LS00 and so on, the 74595 as 74HC595. If you have another",

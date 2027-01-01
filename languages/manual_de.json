@@ -194,6 +194,8 @@
       "## Besondere Bauteile",
       "- **IC-Fassungen:** Setze das IC auf dieselben Löcher wie die Fassung. Es gilt dann als eingesteckt und geht mit, wenn du die",
       "Fassung verschiebst, drehst oder spiegelst. Das IC allein lässt sich herausziehen.",
+      "- **Steckfassung für Widerstände:** zwei einzelne Buchsenkontakte in der Kategorie Widerstände. Setze den Widerstand auf dieselben Löcher,",
+      "dann lässt er sich ohne Löten tauschen, zum Beispiel um eine Trennfrequenz zu ändern. Andere Bauteile mit zwei Anschlüssen gehen genauso.",
       "- **ICs (unspezifisch):** leere Gehäuse DIP-8 bis DIP-40 für alle ICs ohne eigenen Eintrag. Den Typ trägst du als Wert ein.",
       "- **TTL-ICs:** 23 Logikbausteine von 7400 bis 74595 mit Kurzbeschreibung, Belegung und Kennwerten in den Eigenschaften. Ein",
       "Schrägstrich vor dem Namen bedeutet „aktiv bei L“, z. B. /CLR. Eingesetzt wird 74LS00 usw., beim 74595 der 74HC595. Hast du",

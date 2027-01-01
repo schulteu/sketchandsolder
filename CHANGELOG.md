@@ -11,6 +11,11 @@ The version number is the date plus a letter (a to z, then za, zb …). Newest v
 - **Sicherheit / Security:** SBOM, Meldeweg für Sicherheitslücken, automatischer Testlauf auf GitHub, Prüfsummen für die ZIPs / SBOM, vulnerability reporting, automated tests on GitHub, checksums for the ZIPs
 - Ordner gerber/ mit fertigen Gerber- und Bohrdateien der Röhrenpads und IC-Klebeplatinen, einzeln und als Nutzen / gerber/ folder with ready-made Gerber and drill files for the tube pads and stick-on IC boards, as single boards and panels
 
+## 2027-01-01 (a)
+
+- Neues Beispielprojekt active_crossover: aktive Frequenzweiche mit fünf TL072 und Netzteil ±12 V (Gleichrichter, 7812, 7912, Trafo außerhalb) auf Lochraster 160 × 100 mm, ein Kanal, Trennfrequenz 200 Hz (a) / new example project active_crossover: active crossover with five TL072 and a ±12 V power supply (rectifier, 7812, 7912, external transformer) on perfboard 160 × 100 mm, one channel, crossover frequency 200 Hz (a)
+- Neu in der Bauteilliste: Steckfassung für Widerstände aus zwei Buchsenkontakten. Der Widerstand wird auf dieselben Löcher gesetzt, gilt als eingesteckt und geht beim Verschieben, Drehen und Spiegeln mit (a) / new in the component list: plug-in socket for resistors made of two socket contacts. The resistor is placed on the same holes, counts as plugged in and follows when the socket is moved, rotated or mirrored (a)
+
 ## 2026-12-30 (a bis h)
 
 - Der Warnhinweis Hochspannung rät bei Röhrenschaltungen zum Trenntrafo und nennt dessen Grenze und steht jetzt auch auf der einzeln gedruckten Stückliste und der Liste der neuen Nummern (h) / the high voltage warning recommends an isolation transformer for tube circuits and names its limits, and is now also printed on the separate parts list and the list of new numbers (h)

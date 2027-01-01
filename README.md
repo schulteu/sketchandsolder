@@ -70,6 +70,7 @@ Im Ordner [examples](examples) liegen fertige Projekte zum Ausprobieren. Öffne 
 
 - `power_supply_5v.lrp`: Netzteil 12 V auf 5 V mit 7805, Verpolschutzdiode und Betriebs-LED
 - `alternating_flasher.lrp`: Wechselblinker mit zwei LEDs und zwei BC547 an 5 V auf Lochraster, gut für den Einstieg, berechnet, nicht aufgebaut
+- `active_crossover.lrp`: aktive Frequenzweiche für einen Dipol-Lautsprecher, ein Kanal mit fünf TL072, Trennfrequenz 200 Hz über steckbare Widerstände änderbar, Netzteil ±12 V mit 7812 und 7912 (Trafo außerhalb), Lochraster 160 × 100 mm, berechnet, nicht aufgebaut
 - `smd_amplifier_bc847.lrp`: Verstärkerstufe mit SMD-Bauteilen auf der Pad-Platine, BC847B an 12 V, berechnet, nicht aufgebaut
 
 ### Fertigungsdaten
@@ -173,6 +174,7 @@ The [examples](examples) folder contains finished projects to try out. Open them
 
 - `power_supply_5v.lrp`: 12 V to 5 V power supply with a 7805, reverse polarity protection diode and power LED
 - `alternating_flasher.lrp`: alternating flasher with two LEDs and two BC547 at 5 V on perfboard, good for getting started, calculated, not built
+- `active_crossover.lrp`: active crossover for a dipole loudspeaker, one channel with five TL072, 200 Hz crossover frequency adjustable with plug-in resistors, ±12 V power supply with 7812 and 7912 (external transformer), perfboard 160 × 100 mm, calculated, not built
 - `smd_amplifier_bc847.lrp`: amplifier stage with SMD parts on a pad board, BC847B at 12 V, calculated, not built
 
 ### Production data

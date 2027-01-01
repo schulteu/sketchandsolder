@@ -355,8 +355,8 @@ NAME_EN = {}      # englische Namen aus JSON-Bauteilen ("name_en", "info_en", "l
 # im Programm T("deutscher Text"), Übersetzung in languages/en.json, danach python dev/gen_languages.py.
 LANG_HASHES = {
     "en.json": "2a8e523cbbe64fc91585da92066f98c3eb90dd550f8e8a603fb769231d384150",
-    "manual_de.json": "25ee44edce032d8a22e64f1b84774289364b67882e00f3fefa2eea849e4d03cf",
-    "manual_en.json": "8d393b9834b910b4538344e6a1ba145fd5cb906358d393b591daaaceb2be6de2",
+    "manual_de.json": "17739580c9c78cc2a2462a66b55ce799bbffd4eda7c02b9399dc1a805ee18d90",
+    "manual_en.json": "acce2cad9dcde1095e1043e18ffec73089a48291377565c15f607001793586ee",
 }
 APP_DIR = Path(__file__).resolve().parent         # Programmordner
 
@@ -586,7 +586,7 @@ SHEET_METALS = {"cu": ("Kupfer", "#e0876a", "#6e2810"), "tin": ("Weißblech", "#
 # ---------------------------------------------------------------------------
 #  Bauteilbibliothek: eingebaute Bauteile + JSON-Dateien im Ordner library/
 # ---------------------------------------------------------------------------
-VERSION = "2026-12-30h"
+VERSION = "2027-01-01a"
 # Pinbeschriftung (Textformen mit "pinlabel": true): Faktor auf die Schrifthöhe aus der Bibliothek je Stufe.
 # "mittel" = Größe wie in den JSON-Dateien (seit 22.12.: 0,62 Raster für A, K, E …; 0,5 für GND, OUT …).
 PINLABEL_SCALE = {"klein": 0.7, "mittel": 1.0, "groß": 1.3}
@@ -4470,19 +4470,21 @@ def pin_twin(c, k):
 
 
 def is_socket(c):
-    """True, wenn das Bauteil c eine IC- oder Quarzfassung ist (JSON-Feld "socket": true)."""
+    """True, wenn das Bauteil c eine Fassung für ICs, Quarze oder Widerstände ist (JSON-Feld "socket": true)."""
     return bool(DEFS.get(c["type"], {}).get("socket"))
 
 
 def seated_ics(model, sock):
     """Bauteile, die in der Fassung sock stecken: mindestens vier Pins, alle auf Löchern der Fassung; in einer Fassung mit
-    zwei Pins ein Quarz auf beiden Löchern. Einzelne Drahtenden oder Widerstände auf der Fassung zählen nicht. model: Platine; Rückgabe: Liste von Bauteilen."""
-    holes = set(comp_pins(sock))
+    zwei Pins ein Quarz auf beiden Löchern, bei "seats": "any" in der Definition (Steckfassung für Widerstände) jedes
+    zweipolige Bauteil auf beiden Löchern. Einzelne Drahtenden oder Widerstände auf der Fassung zählen nicht. model: Platine; Rückgabe: Liste von Bauteilen."""
+    holes, any_part = set(comp_pins(sock)), DEFS.get(sock["type"], {}).get("seats") == "any"
     out = []
     for c in model.components:
         if c is not sock and not is_socket(c) and not is_conn(c) and not is_label(c) and not DEFS.get(c["type"], {}).get("smd"):
             pins = comp_pins(c)
-            fits = len(pins) >= 4 or (len(holes) == 2 and set(pins) == holes and category_of(c["type"]) == "Crystals")
+            fits = len(pins) >= 4 or (len(holes) == 2 and len(pins) == 2 and set(pins) == holes
+                                       and (any_part or category_of(c["type"]) == "Crystals"))
             if fits and holes.issuperset(pins):
                 out.append(c)
     return out
